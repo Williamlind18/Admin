@@ -153,7 +153,9 @@ Ad account 3 again unless the user asks for a fresh copy.
   the user's yes.
 - **Check the new account's currency and time zone first.** Ad account 3 is SEK and Europe/Stockholm.
 - **Learning does not carry over** to another ad account. The pixel's history and the posts' social proof do.
-- **Plan for the agency account** (user, 2026-11-27):
+- **Plan for the agency account** (user, 2026-11-27). The account is **Norrtvatt 1** (1549042227062299): SEK,
+  Europe/Stockholm, owned by the business "William" (1760767145673327), pixel 1262459122680812 connected
+  (checked 2026-11-28). It replaces ARECCS-EV-Norrtvatt-CC-1 (963081019633343), which is no longer used.
   - A direct copy of all 41 ad sets and 227 ads.
   - CBO - Maskinrent at 5 000 kr/day. The others keep their budgets: NO 1 440, Black Week 1 000, DK 1 000, BOF
     1 000.

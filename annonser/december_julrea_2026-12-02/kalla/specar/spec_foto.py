@@ -45,19 +45,8 @@ for P, D, CAMP, Camp, Campn in CAMPS:
 <div class="st">2 FÖR<b>619 kr</b>ord. 998 kr</div>
 <div class="bar">Avslutas <b>ikväll 23:59</b></div>"""})
 
-    # ---------------------------------------------- 08 Lapparna på tvättmaskinen (post-it-formatet)
-    note = ("position:absolute;width:{w}px;height:{w}px;background:{c};transform:rotate({r}deg);box-shadow:0 14px 22px rgba(0,0,0,.35),inset 0 -18px 30px rgba(0,0,0,.06);"
-            "font-family:'Permanent Marker';color:#1d1d1d;text-align:center;display:flex;flex-direction:column;justify-content:center;padding:18px")
-    ADS.append({"out": out("08_lapparna"), "w": 1080, "h": 1350, "css": bg("a3_f.png") + f"""
-.t{{position:absolute;left:40px;right:40px;top:42px;text-align:center}} .t span{{{pill.replace(RED, DGREEN)};font-size:44px}}
-.n1{{{note.format(w=330, c='#FFE45C', r=-6)};left:28px;top:300px;font-size:52px;line-height:1.05}}
-.n2{{{note.format(w=330, c='#FF9EC4', r=4)};left:250px;top:860px;font-size:50px;line-height:1.05}}
-.n3{{{note.format(w=300, c='#9FE6C9', r=-3)};left:745px;top:820px;font-size:40px;line-height:1.1}}
-.big{{font-size:84px;line-height:1;color:{DRED}}}
-""", "body": f"""<div class="t"><span>{Camp} · snabb påminnelse</span></div>
-<div class="n1">KÖP 2<br>&amp; SPARA<br><span class="big">379 KR</span></div>
-<div class="n2">JUST NU<br>UPP TILL<br><span class="big">50 %</span></div>
-<div class="n3">Avslutas<br>ikväll<br>23:59!<br><span style="font-size:32px">+ fri frakt ♡</span></div>"""})
+    # ---------------------------------------------- 08 Lapparna: riktiga post-it-lappar runt kartongen (AI-ritade tomma lappar, text skriven i perspektiv med warp_lappar_*.json)
+    ADS.append({"out": out("08_lapparna"), "w": 1080, "h": 1350, "css": bg(f"pi/p3_{P}.png"), "body": ""})
 
     # ---------------------------------------------- 09 Under granen
     ADS.append({"out": out("09_under_granen"), "w": 1080, "h": 1350, "css": bg("a4_f.png") + f"""

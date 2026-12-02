@@ -27,7 +27,7 @@ Alla annonser är 4:5 (1080×1350). Copy för båda versionerna finns i `copy/co
 | 05 | "En vanlig dag 998 kr" mot rean 619 kr | MA_dec50_vanligdag_v1 / MA_jul50_vanligdag_v1 | BF_10 |
 | 06 | Två kartonger bland julklappar, presentlapp "Till: dig – 2 för 619 kr" | MA_dec50_julklapp_v1 / MA_jul50_julklapp_v1 | nytt |
 | 07 | Kartong i köket med adventsljusstake, pepparkakor och glögg | MA_dec50_koket_v1 / MA_jul50_koket_v1 | nytt |
-| 08 | Tre post-it-lappar på tvättmaskinen, julstjärna i fönstret | MA_dec50_lappar_v1 / MA_jul50_lappar_v1 | post-it-formatet |
+| 08 | Tre riktiga post-it-lappar runt kartongen på ett bord, handskrivna med tusch (pennan ligger bredvid) | MA_dec50_lappar_v1 / MA_jul50_lappar_v1 | post-it-formatet |
 | 09 | Kartong under granen bland julklappar, "2 för 619 kr" | MA_dec50_granen_v1 / MA_jul50_granen_v1 | nytt |
 | 10 | Mobil i handen, låsskärm 21:47 med två notiser från Norrtvätt | MA_dec50_notis_v1 / MA_jul50_notis_v1 | SE_22 Notisen |
 
@@ -40,6 +40,6 @@ Alla tio klarar BOF-testet: tar man bort erbjudandet finns ingen annons kvar.
   - `paste_face.py` har fått `--quad=TLx,TLy,TRx,TRy,BRx,BRy,BLx,BLy`. Den lägger fronten i ett handmätt hörn i stället för SIFT, och används när AI:n har ritat kartongen i fel proportion (granen).
 - `specar/`:
   - `spec_graf.py` (01–05) och `spec_foto.py` (06–10). Båda renderar båda versionerna.
-  - `warp_tag.json` (presentlappen) och `warp_phone_DR/JR.json` (låsskärmen).
+  - `warp_tag.json` (presentlappen), `warp_phone_DR/JR.json` (låsskärmen) och `warp_lappar_DR/JR.json` (texten på post-it-lapparna, skriven i lapparnas perspektiv med multiply så att den ser ut som tusch; den klipps där kartongen ligger över lapparna).
   - Specarna läser `../img/` (frilagd kartong, tablett, `box_8.png` från `../lista1_2026-10-27/kalla/bilder/produkt/`) och `../ai/`. Peka om dem innan de körs.
   - Typsnitten hämtas med `tools/getfonts.py`.

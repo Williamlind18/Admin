@@ -40,6 +40,7 @@
    - 10 är en AI-bild av en hand med mobil. Låsskärmen med Norrtvätt-notiserna är en illustration som jag har lagt in.
      - Norrtvätt skickar inga sådana pushnotiser. Det är en bild av en påminnelse, inte en skärmdump.
      - Kartongen i hörnet är den frilagda produktbilden.
-   - All text är satt i HTML, inte av AI: rubriker, kvitto, presentlapp, post-it-lappar, önskelista och notiser.
+   - All text är satt i HTML, inte av AI: rubriker, kvitto, presentlapp, önskelista och notiser.
+   - I 08 är post-it-lapparna AI-ritade tomma lappar i bilden. Handstilen är satt i HTML och lagd i lapparnas perspektiv.
    - Rekvisitan finns bara i bilderna: julklappar, presentlapp, tomte, adventsljusstake och post-it-lappar. Förpackningen ser ut som vanligt.
    - Annonserna nämner inte "4,8/5" eller "15 000 kunder". Sajten visar 4,8 av 5 från 1 046 recensioner.

@@ -15,6 +15,44 @@ Varje annons finns i två versioner med samma bild och samma text. Bara kampanjn
 - December-rea (DR_), som matchar sajten nu.
 - Julrea (JR_). Kör den först när sajten säger Julrea.
 
+## Gemensam copy för alla bilder (en per kampanj)
+
+Den här texten passar alla tio bilderna i versionen. Använd den om du vill ha samma primary text i hela annonsgruppen.
+
+### December-rea (DR_01–DR_10)
+
+⏳ DECEMBER-REA – sista chansen! Upp till 50 % rabatt på Maskinrent, bara till ikväll 23:59.
+
+Köp 2 och spara 379 kr: 24 tabletter för 619 kr (ord. 998 kr), och det räcker i två år. Ju fler du köper, desto mer sparar du – från 21 kr per tablett.
+
+En tablett i månaden löser upp beläggningen i trumman och gummilisten, så tvätten slutar lukta unket, även med hund och katt hemma.
+
+✓ Fri frakt
+✓ 30 dagars pengarna-tillbaka-garanti
+
+👉 December-rean avslutas ikväll 23:59.
+
+Rubrik: December-rea: upp till 50 % – bara ikväll
+Alternativ: Köp 2 – spara 379 kr ikväll
+Beskrivning: Fri frakt · 30 dagars pengarna-tillbaka
+
+### Julrea (JR_01–JR_10)
+
+🎄 JULREA – sista chansen! Upp till 50 % rabatt på Maskinrent, bara till ikväll 23:59.
+
+Ge tvättmaskinen en julstädning: köp 2 och spara 379 kr. Du får 24 tabletter för 619 kr (ord. 998 kr), och det räcker i två år. Ju fler du köper, desto mer sparar du – från 21 kr per tablett.
+
+En tablett i månaden löser upp beläggningen i trumman och gummilisten, så tvätten luktar fräscht i jul, även med hund och katt hemma.
+
+✓ Fri frakt
+✓ 30 dagars pengarna-tillbaka-garanti
+
+👉 Julrean avslutas ikväll 23:59.
+
+Rubrik: Julrea: upp till 50 % – sista kvällen
+Alternativ: Köp 2 – spara 379 kr i julrean
+Beskrivning: Fri frakt · 30 dagars pengarna-tillbaka
+
 ---
 
 # December-rea

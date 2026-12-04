@@ -357,3 +357,23 @@ defaults to cut_off.
 - **Vmake on a 7-minute video** needed more credits than a 4.5-minute one. The first run failed with
   `credit_required` after the upload. It ran once the user had topped up.
 - **`tighten_pauses.py`** now finds clips 100.mp3 and up (it only globbed two digits before).
+
+## Re-setting a translucent graphic word without a box (video63, B15)
+- The user asked for "HOURS" in a "24 HOURS" clock graphic to become "TIMMAR" in the same style, with no
+  white box. Vmake SKM0002 removes captions only, so the word stayed.
+- What worked:
+  1. Build a glyph mask from edges that stay still while the background moves: average the Sobel
+     magnitude over the static frames of the graphic, keep the top ~18 %, close and dilate 5 px, and
+     clear the rows that belong to the digits above.
+  2. Run `cv2.inpaint` (TELEA, radius 6) on every frame where the word is shown.
+  3. Draw the Swedish word on top in the same style: Liberation Sans Bold, light grey fill at ~60 %
+     opacity, darker 2 px outline, 0.6 px blur.
+- The background stays alive and the new word looks native. Install `opencv-python-headless` with
+  `python3 -m pip`.
+- **Fresh containers:** `pip` can belong to a different Python than `python3`. Install with
+  `python3 -m pip install ...`, and if PIL fails with `_imaging`, run
+  `python3 -m pip install --ignore-installed pillow`.
+- **Contact sheets with `--every 1`:** tile k shows about k+0.5 s.
+- **Shop images:** norrtvatt.se is not Shopify (`/products.json` is a 404). The product shots are on
+  `saaycplurnkwgvqk.public.blob.vercel-storage.com/merchant-assets/...`, linked from the homepage HTML.
+  The 800x800 Maskinrent box on a splash background works for end cards.

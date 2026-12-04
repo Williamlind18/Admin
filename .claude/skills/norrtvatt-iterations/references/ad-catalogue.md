@@ -210,6 +210,35 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   - Captions removed with Vmake SKM0002; new music bed (150 s, looped).
 - Box: ? Learning: –
 
+## B15 – Uproot video63 1:1, three hacks that don't work and grandpa's tablets (2026-12-04)
+- Files: `manus_video63_tre_knep.txt`, `norrtvatt_video63_tre_knep_sv.mp4` (+ .srt), on branch
+  `claude/ecstatic-thompson-it7k4c`. Source tag: video63. 1:01, 720x1280.
+- Made 1:1: the same footage, cuts and story, all 16 sentences in order, no offer in the voice (the
+  original has none).
+- Swaps:
+  - "Washer Machine Cleaner Pro" becomes "Maskinrent från Norrtvätt". "Blue tablets" stays at the
+    user's request.
+  - "Smelling ripe for about a day" becomes "efter ungefär ett dygn luktar maskinen illa igen", to
+    match the "24 HOURS" graphic.
+- Picture:
+  - "HOURS" in the clock graphic was removed (OpenCV inpainting with a glyph mask from edges that stay
+    still over time) and re-set as "TIMMAR" in the same translucent grey style, as the user asked:
+    no white box.
+  - The TikTok UI clip and the grandpa's Uproot box are kept.
+  - Uproot's 3 s white end card is replaced with ours in the same light style.
+- Hook: "Är du desperat efter att få din stinkande tvättmaskin ren, gå inte på de här knepen."
+- Angle: vinegar and baking soda, bleach and hand scrubbing all fail; one tablet does it.
+- Avatar: a woman with a musty washer who has tried the internet hacks.
+- Authority: her grandpa, who used to fix washers (third person), plus the one-wash result.
+- Awareness: solution aware. Emotion: frustration and disgust, then relief. Positioning: against the
+  hacks.
+- Urgency: none in the voice; the offer is on the end card. Format: fast list ad, 1 minute.
+- Production:
+  - Voice `LzJuwbGODHbc1VvzbMrf` ("kvinna 30-40 år skånsk - SE"), eleven_v4 sv, 3 paragraph takes;
+    atempo mean 1.08 (max 1.12).
+  - Captions removed with Vmake SKM0002; new upbeat music bed (61 s).
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

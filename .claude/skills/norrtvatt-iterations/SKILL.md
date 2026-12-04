@@ -71,6 +71,7 @@ source videos are GitHub releases on this repo, named by tag.
 | B12 | I1-B11, the owner tells it (3 hooks) | video22 | Same, told by the older male owner | Technician (3rd person) + teardown | Solution |
 | B13 | Uproot video55 1:1, technician and the three dogs | video55 | The smell is a living layer; one wash gets it out | Repairman 19 yrs + teardown + customer stories | Problem |
 | B14 | Uproot video57 1:1, Danny stopped recommending shelf cleaners | video57 | Shelf cleaners are oxygen bleach; enzymes break down protein | Repairman 19 yrs + techs' Facebook group + customer stories | Solution |
+| B15 | Uproot video63 1:1, three hacks that don't work | video63 | Vinegar, bleach and scrubbing fail; one tablet works | Grandpa who fixed washers (3rd person) | Solution |
 
 Norwegian versions of B03-B06 exist (`nordvask_maskinren*_no.mp4`). Name them `B03-NO` and so on.
 Per CLAUDE.md, only Maskinrent 3-6 get Norwegian versions unless the user names others.

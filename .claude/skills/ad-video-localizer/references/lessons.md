@@ -447,6 +447,15 @@ defaults to cut_off.
 - **Local LaMa instead of Vmake** (the user's choice): masks from OCR'd caption boxes, `lama_inpaint.py` with
   `LAMA_THREADS=4` ran ~0.6 s per frame, so a 6-minute ad takes about 90 minutes. Other CPU work in the same
   container slows it down; start it first and build overlays meanwhile.
+- **Check LaMa masks per caption, not per frame.** The first pass left whole captions on bright backgrounds
+  (a white washer, white shelves): the white-box detector found nothing there, and the fallback reused the
+  previous, narrower caption's box. Build one box per OCR caption segment (the widest reliable detection
+  inside it, else a width estimated from the text in Montserrat Bold 28 × 1.05 + 30 px), union both boxes
+  for ±6 frames around each change, and re-run LaMa only on frames whose box was not inside the first mask
+  (3,898 of 8,643). Then OCR the cleaned band at 2 fps and look at every readable English hit.
+- **`ocr_captions.py` read shifted frames when the band had an odd height** (0.58-0.72 of 1280 = 179 rows):
+  ffmpeg cropped 178 rows for yuv420p, so every frame read from the pipe drifted (8,669 "frames" instead
+  of 8,718). Fixed: the band offsets are now rounded to even rows.
 - **ElevenLabs Scribe nodes in a flow return no word times by default.** Set
   `model_parameters: {"include_timestamps": true}` on every STT node before running it (free).
 - **Frame-accurate reads:** `cv2.VideoCapture.set(CAP_PROP_POS_FRAMES)` was off on these files, and the first

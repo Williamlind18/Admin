@@ -73,7 +73,8 @@ def main():
     os.makedirs(a.out_dir, exist_ok=True)
     info = probe(a.src); Wd, Hd = info["width"], info["height"]
     b0, b1 = (float(x) for x in a.band.split("-"))
-    Y0, Y1 = int(Hd * b0), int(Hd * b1)
+    # even offsets: ffmpeg rounds an odd crop height down for yuv420p, which shifts every frame read from the pipe
+    Y0, Y1 = int(Hd * b0) // 2 * 2, int(Hd * b1) // 2 * 2
     h0, h1 = (float(x) for x in a.box_h.split("-"))
     hmin, hmax = int(Hd * h0), int(Hd * h1)
     ff = ffmpeg_exe()

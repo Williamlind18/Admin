@@ -176,6 +176,23 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   placed on the original's sentence starts (read off its burned-in captions with OCR).
 - Box: ? Learning: –
 
+## B14 – video61, three cleaners vs the buildup, 1:1 Uproot (2026-12-04)
+- Files: `manus_video61_tre_medel.txt`, `norrtvatt_video61_tre_medel_sv.mp4` (+ .srt). Source tag: video61.
+  A 1:1 Swedish version of a 51 s Uproot ad, not an iteration. No parent.
+- Format: a 6 s voice hook ("Det här sitter inuti en djurägares tvättmaskin just nu. Se tre olika medel
+  försöka få bort det."), then no voice: only big animated on-screen text over a side-by-side test
+  (vinegar → shop tablets → one Maskinrent cycle), the drained water BEFORE/AFTER, a woman smelling fresh
+  laundry, the offer and an end still. The original's music runs under everything.
+- Angle: visual proof that only enzymes remove 6 months of pet-home buildup. Avatar: pet home.
+- Authority: the demonstration itself (three cleaners on the same buildup). No person.
+- Awareness: problem aware. Emotion: disgust, then relief. Urgency: "JUST NU HAR VI BEGRÄNSAD REA" +
+  KÖP 2 PAKET, FÅ 2 PÅ KÖPET, PLUS FRI FRAKT, 30 dagars pengarna-tillbaka-garanti (user, 2026-12-04;
+  replaces Uproot's Black Friday and free gift).
+- Edit: Vmake SKM0005 (Smart Pro) removed most text; the rest was inpainted locally. The Affresh logo
+  became "BUTIKENS TABLETTER". Uproot's end still was replaced with a Maskinrent still in the same light style.
+- Voice: OvO33bxTqNfwQfoR6mVh ("Äldre man 50-60 år"), eleven_v4, one take (95 credits).
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

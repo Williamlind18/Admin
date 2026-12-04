@@ -1,0 +1,7 @@
+1
+00:00:00,020 --> 00:00:03,780
+Det här sitter inuti en djurägares tvättmaskin just nu.
+
+2
+00:00:03,945 --> 00:00:06,400
+Se tre olika medel försöka få bort det.

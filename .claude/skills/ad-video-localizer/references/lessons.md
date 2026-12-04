@@ -420,3 +420,25 @@ defaults to cut_off.
 - **Caption boxes on bright footage** (foam, white tubs) are missed by the white-box detector. Mask every
   OCR caption segment with the union of the boxes detected inside it (or a size estimated from the text),
   fill gaps under ~1 s between segments, then OCR the cleaned band again to catch leftovers.
+
+## Text-only ads with a short voice hook (video61, 51 s, 2026-12-04)
+- **Structure:** a 6 s voice hook, then no voice, only animated on-screen text and the original's music.
+  Keep the original audio from where the voice ends. Under the new voice, put a stretch of the same music
+  that continues seamlessly into that point: the music looped every ~4.03 s (120 BPM), and a chroma+mel
+  correlation found the matching section (24.2-30.6 s placed at 0-6.4 s, 60 ms crossfade).
+- **Voice level:** the original voice was loudness-maximized (0-6 s RMS −12.7 dB with music ~17 dB under).
+  eleven_v4 came out at −29 LUFS. `loudnorm` and `speechnorm` could not get there under the peak limit.
+  What worked: `acompressor=threshold=0.05:ratio=3,volume=23dB,alimiter=limit=0.89`, then
+  amix with the bed (normalize=0). The whole ad ended at −18.2 LUFS against the original's −17.3.
+- **Vmake SKM0005 "Smart Pro" now runs** (it needed a Pro membership in November). On 47 s it removed the
+  captions, glowing headlines, BEFORE/AFTER labels and most of the offer text in about 3 minutes. It left
+  two static glowing headlines and white offer boxes with black text. Static leftovers: a mask of the
+  pixels that are text-coloured (white, cyan or green glow) in >50 % of the frames, dilated 31 px, TELEA
+  inpaint, then a blur-feathered blend. The new text in the same place hides the soft patch.
+- **Animated offer boxes** (white bands that slide and stretch in with zooming words): per frame, find
+  rows where >22 % of pixels are white, fill each band's rectangle with white, and draw the Swedish text
+  only when exactly two steady bands are found. Use the condensed font so the text can stay large.
+- **On-screen text in the original style:** Barlow Semi Condensed (ExtraBold/Regular/SemiBold, from the
+  Google Fonts CSS API) with a green Gaussian glow, the key word in red, the product line in cyan, and a
+  typewriter reveal over ~0.75 s. The script `leverans/underlag/video61_render.py` does it all in one
+  pass with PIL and cv2 (51 s rendered in under a minute).

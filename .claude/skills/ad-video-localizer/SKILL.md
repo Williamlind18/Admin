@@ -79,6 +79,9 @@ Note down:
   the `caps_NN.png` sheets. Free-floating overlay text (titles, offer graphics) goes with `remove_overlay_text.py`.
   When the user wants them gone, run `remove_captions.py` on the source
   before anything else, and put the new captions at the old box's centre (see lessons.md, video 22).
+  Outlined captions without a box: `ocr_outlined.py` reads them with times. Big titles to translate in
+  place: `lama_text_remove.py` (letters only, then the Swedish title in the same style); offer graphics
+  over a still camera: `plate_fill.py` (a clean frame of the same shot). Lessons: videos 51 and 64.
 - **Background music** (the audio report says so). It cannot be separated, so warn the user now.
 - **Other brands visible in the footage**, and any burned-in text that will remain.
 

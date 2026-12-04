@@ -70,6 +70,7 @@ source videos are GitHub releases on this repo, named by tag.
 | B11 | C2 in "ny batch 4", monthly cleaner | video22 | Don't scrap it; shelf cleaners can't reach | Technician teardown | Solution |
 | B12 | I1-B11, the owner tells it (3 hooks) | video22 | Same, told by the older male owner | Technician (3rd person) + teardown | Solution |
 | B13 | Video 51, "biofilm in two weeks" (1:1 Uproot) | video51 | Pet homes' machines are already contaminated; three enzymes | Technician 15+ yrs + teardown footage | Problem |
+| B14 | Video 64, "what hides behind the drum" (1:1 Uproot) | video64 | Pet hair stuck in the biofilm behind the drum is the smell; three enzymes in order | None in the original (teardown footage, "proffsen kallar det biofilm"); none added (1:1 brief) | Problem |
 
 Norwegian versions of B03-B06 exist (`nordvask_maskinren*_no.mp4`). Name them `B03-NO` and so on.
 Per CLAUDE.md, only Maskinrent 3-6 get Norwegian versions unless the user names others.

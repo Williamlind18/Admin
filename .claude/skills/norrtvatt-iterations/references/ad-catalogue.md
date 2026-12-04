@@ -182,6 +182,33 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   covered with white boxes, new music bed (ElevenLabs, 140 s looped).
 - Box: ? Learning: –
 
+## B14 – Video 64, "what's hiding behind the drum" (1:1 Uproot, 2026-12-04)
+- Files: `leverans/manus_video64.txt`, `leverans/norrtvatt_video64_sv.mp4` (+ .srt). Source tag: video64
+  (Uproot Clean ad, 1:29, 720x1280). New Uproot source, no parent, made 1:1 after the brief of 2026-11-23:
+  34 sentences translated one for one, each placed where the original's sentence sits (OCR'd captions).
+- Hook: "Det här gömmer sig bakom trumman, särskilt om du har husdjur." in a white box over the teardown,
+  as the original.
+- Angle: the dog bed, towels and sofa blanket leave hair that sticks in the biofilm behind the drum; that is
+  where the smell comes from and why the dog's things never stop smelling. Three enzymes in order, one
+  tablet, one hot cycle; "this came out of a pet owner's machine after a single cycle".
+- Avatar: pet owners. Desire: towels that smell of nothing ("inte lavendel, inte nytvättat, ingenting").
+- Authority: none in the original (teardown footage, "proffsen kallar det biofilm"), so none added, per the
+  1:1 brief. Note for iterations: CLAUDE.md wants authority in every ad; an iteration should add a who.
+- Awareness: problem-unaware. Emotion: disgust (hair in the film), then relief.
+- Mechanism: alfa-amylas (the detergent film), proteas (the hair), lipas (what the film lives on).
+- Offer/urgency: "köp två och få fyrtio procent rabatt, plus fri frakt", "skaffa din nu medan de finns i
+  lager" (user, 2026-12-04, instead of buy 2 get 2 free + free shipping + mystery gift).
+- Changes from the original: Uproot → "Maskinrent från Norrtvätt" (line 22); the offer; the mystery gift
+  dropped; Uproot's end card → Norrtvätt closing still (logo, pack shot, KÖP 2 ST, Få 40 % rabatt, Fri frakt |
+  30 dagars pengarna tillbaka, 4,8/5, 15 000+ nöjda kunder, norrtvatt.se). All clips kept, including the
+  Uproot box in the offer shot (77.8-84.2 s).
+- Edit: eleven_v4, voice LzJuwbGODHbc1VvzbMrf (woman 30-40, Skåne), 5 paragraph takes, max tempo x1.049, no
+  slow-down. Outlined English captions removed; ALPHA AMYLASE / PROTEASE / LIPASE removed with LaMa and set
+  as ALFA AMYLAS / PROTEAS / LIPAS in the original's style and letter-by-letter motion; the offer banner and
+  pills replaced from a clean frame of the static shot (`plate_fill.py`) and redrawn in Swedish ("KÖP 2 FÅ 40%
+  RABATT", "+ FRI FRAKT") with the original's motion; new music bed (ElevenLabs, 90 s).
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

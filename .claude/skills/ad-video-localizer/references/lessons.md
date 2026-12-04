@@ -470,7 +470,7 @@ defaults to cut_off.
   at the same letter height. A box-outline detector failed where the box touched a white background or
   the frame edge; a wide letter-joining kernel bridged the box margin into dark backgrounds.
 - **ASS font size is not the letter size.** Montserrat's ascent+descent make `\fs` render the capitals at
-  only ~0.57 x the size. Label boxes sized by eye came out with text ~40 % too small; check one frame of
+  only ~0.44 x the size (measured on a test frame in video 64; widths = PIL width at em 0.635 x `\fs`). Label boxes sized by eye came out with text ~40 % too small; check one frame of
   every label before the full render (`ffmpeg -ss T -copyts -i edit.mp4 -vf ass=... -frames:v 1`).
 - **`render.py` cuts the video at the end of the audio.** The end card after the last word (242.7-245.8 s)
   disappeared until the voice track was padded: `ffmpeg -i vo.wav -af apad=whole_dur=<video length>`.
@@ -499,3 +499,35 @@ defaults to cut_off.
     where every leftover was found.
 - Music bed: 140 s piece (2 100 credits, half the estimate) looped with `acrossfade=d=4` (second copy from
   20 s) and trimmed to the video with a 2.5 s fade-out, `--bed-db -19`.
+
+## A 1:1 Uproot ad with animated titles and an offer over a static shot (video 64 / B14, 2026-12-04)
+- **eleven_v4 returns word timings.** `creative_get_flow_run_status` lists `media[].words` (word, start, end)
+  for every take; pick the sentence cuts for `split_takes.py --cuts` from the word ends instead of guessing.
+- **Outlined captions without boxes** (white text, black outline): `scripts/ocr_outlined.py SRC --band
+  760-880 --out caps.txt` gives each caption's text and times for the sentence anchors (`ocr_captions.py`
+  only finds boxed captions). Remove them with `remove_overlay_text.py --outlined --stroke 13 --grow 11`;
+  `--grow 5` left dark outline smudges.
+- **LaMa rebuilds what it can still see.** Where a mask or rectangle missed any edge of a title (PROTEASE's
+  top 15 px, LIPASE's first three letters, the bottom of a pill), LaMa grew the remaining strokes back into
+  whole white letters. Take each title's box from its colour mask over its whole life, in to out, with
+  >= 15 px margin, never from one frame.
+- **Measure every title's first and last frame** with a per-frame count of its fill/outline colour. The
+  windows taken from a coarse look started late: the banner rose from 77.83 (window 77.95), PROTEASE from
+  48.09, LIPASE from 51.76, each leaving a few half-titles.
+- **Offer graphics over a static shot: use a clean plate, not LaMa** (`scripts/plate_fill.py SRC OUT --plate
+  77.70 --spec 77.78-84.16:12,188,708,522`). The frame before the banner appears is aligned to each frame
+  (ECC affine on the picture outside the rectangle), brightness-matched on a ring and feathered in. LaMa
+  on a 690x330 area rebuilt "BUY 2 GET 2 FREE" and garbled pills; the plate gave real footage with no
+  flicker. Check first that the camera is static (ECC between the plate and a late frame ~ identity).
+- **Copy the original's motion, measured.** Titles popped in letter by letter and shrank away last letter
+  first: one ASS event per letter, x from PIL advances, `\fscx0\fscy0\t(d,d+90,\fscx118\fscy118)
+  \t(d+90,d+170,\fscx100\fscy100)` and `\t(o,o+90,\fscx0\fscy0)`. The banner rose from behind the product
+  box: piecewise `\move` + `\t` scale events along the measured path (centre y and width per few frames),
+  with `\clip(0,0,1080,<box top>)` so it stays behind the box. The pill grew to the right from its left
+  end: one event per frame for 15 frames with the pill drawn at that width and its content clipped there.
+  Style from sampled pixels: fill (224,235,252), outline (12,151,197) 12 px, white shadow 7 px down.
+- **libass drawings:** with `\an7` the drawing's coordinates are offsets from `\pos` (negative ones too), and
+  `\fscx`/`\frz` act around `\pos`, so shapes centred on 0,0 scale and tilt around their centre. With
+  `\an5` the drawing's size is centred but its offset from 0,0 is kept, which put a -w..w banner off-centre.
+- Only the offer changed in the script (user: "köp 2st och få 40% RABATT", free shipping instead of the
+  mystery gift); the mystery-gift pill's area stays empty, filled from the plate.

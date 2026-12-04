@@ -202,4 +202,9 @@
   up/down, bridge gaps of up to 3 frames, then `lama_inpaint.py` with 4 threads in one process: ~0.6 s per frame (about an
   hour for 6 500 frames), and the captions vanish without a smudge.
 - `ocr_captions.py` (cc mode) found only 490 of 6 748 frames on this footage; `burned_captions.py detect` worked far better.
+- A planned gap is not the heard pause: soft tails at a clip's edge add up to ~0.26 s (mean 0.04 s), so planned gaps of
+  0.40-0.48 s gave 12 pauses of 0.50-0.66 s in the render QA. Fix: after a first `build_voiceover.py`, measure the silence at
+  each boundary in `vo.wav` (render QA method: `db_curve` > -45 dBFS), take extra = measured - planned, and re-plan with a
+  per-boundary cap `--gmax-range k-k=(target - extra)` (target ~0.42 s, 0.47 s where the Swedish runs short). Result: one
+  0.50 s pause (the reveal before "Det är enzymer"), mean 0.31 s, and the key timings unchanged.
 

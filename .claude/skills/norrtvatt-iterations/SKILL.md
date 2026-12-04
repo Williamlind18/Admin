@@ -73,6 +73,7 @@ source videos are GitHub releases on this repo, named by tag.
 | B14 | Uproot video49 1:1, safe for my machine? | video49 | Objection: safe for machine and septic | Own use, 2 months | Solution |
 | B15 | Uproot video50 1:1, the two labels | video50 | Read the label: bleach vs three enzymes | The ingredient lists | Solution |
 | B16 | Uproot video56 1:1, the four-month-old machine | video56 | A new machine is not the fix | Technician ~20 yrs + teardown | Problem |
+| B17 | Uproot video59 1:1, the appliance salesman | video59 | The machine is fine, the cleaner fails | Appliance salesman 10+ yrs | Problem |
 
 Norwegian versions of B03-B06 exist (`nordvask_maskinren*_no.mp4`). Name them `B03-NO` and so on.
 Per CLAUDE.md, only Maskinrent 3-6 get Norwegian versions unless the user names others.

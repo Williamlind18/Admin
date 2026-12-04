@@ -3,7 +3,7 @@
 placed at the height of the original pill at that time. usage: pill_captions.py IN.ass OUT.ass DETECT1.json[,DETECT2.json] FPS DEFAULT_Y [SIZE]"""
 import json, re, sys, statistics
 from PIL import ImageFont
-FONT = "/tmp/claude-0/-home-user-Admin/d39b7636-1eba-5c6d-b314-8084f5795d40/scratchpad/v22it/fonts/Montserrat-ExtraBold.ttf"
+FONT = "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-ExtraBold.ttf"
 inp, outp, dets, fps, ydef = sys.argv[1], sys.argv[2], sys.argv[3].split(","), float(sys.argv[4]), int(sys.argv[5])
 SIZE = int(sys.argv[6]) if len(sys.argv) > 6 and not sys.argv[6].startswith("--") else 31
 IGN = [float(v) for v in sys.argv[sys.argv.index("--ignore") + 1].split("-")] if "--ignore" in sys.argv else None

@@ -1,7 +1,7 @@
 # Uproot-annonser gjorda 1:1 på svenska (Maskinrent)
 
-Gjorda 2026-11-23. Fyra nya Uproot Clean-annonser (GitHub-releaserna `video48`, `video49`, `video50` och `video56`) gjorda om till
-svenska Maskinrent-annonser. Det är inga iterationer: samma film, klipp, berättelse, ton och längd som Uproots original.
+Gjorda 2026-11-23 (`video48`, `video49`, `video50`, `video56`) och 2026-12-04 (`video59`). Fem nya Uproot Clean-annonser
+(GitHub-releaser) gjorda om till svenska Maskinrent-annonser. Det är inga iterationer: samma film, klipp, berättelse, ton och längd som Uproots original.
 Auktoritet finns bara där originalet har den.
 
 | Fil | Källa | Längd | Röst | Katalog |
@@ -10,6 +10,7 @@ Auktoritet finns bara där originalet har den.
 | `Maskinrent video49 sv.mp4` | release `video49` | 1:48 | `LzJuwbGODHbc1VvzbMrf` | B14 |
 | `Maskinrent video50 sv.mp4` | release `video50` | 1:58 | `LzJuwbGODHbc1VvzbMrf` | B15 |
 | `Maskinrent video56 sv.mp4` | release `video56` (4:5, 720x900) | 4:45 | `PLzKW5f9DmyCn5Vot26M` | B16 |
+| `Maskinrent video59 sv.mp4` | release `video59` (720x1280) | 4:26 | `PLzKW5f9DmyCn5Vot26M` | B17 |
 
 Varje film har en .srt med samma namn och ett manus i `manus/`. Manuset har den svenska meningen med starttid och Uproots
 engelska original under.
@@ -49,6 +50,18 @@ engelska original under.
     stället för varannan vecka.
   - Texten togs bort med Vmake (SKM0002) och tre LaMa-pass för de vita kanter och streck Vmake lämnade (`vmake_remnants.py`, `vmake_lines.py`, `vmake_bars3.py`).
   - Vår slutbild i 4:5.
+- **video59 (2026-12-04):**
+  - Säljaren i vitvarubutiken heter Johan i stället för James. "Ett litet företag i Florida" är "ett litet svenskt
+    företag". En tablett i månaden i stället för varannan vecka. $800/$20 är 8 000 kr och runt 250 kr.
+  - Den röda rubriken de första 6 sekunderna: "Det ingen säljare / får berätta för dig", i originalets röda ruta.
+  - Erbjudandekortet (4:04–4:09) är byggt om med vår kartong och de turkosa remsorna "Köp 2 få 2 på köpet" och
+    "+ Fri frakt", med samma rörelse som originalet.
+  - Prisgrafiken (4:11–4:15): "8 000 kr" överkryssat i rött och "250 kr" i en grön ring som ritas och suddas som i
+    originalet.
+  - Uproots slutbild (deras kartong, sista 3 s) är ersatt med vår slutbild. Den sista textremsan ligger i det fria bandet.
+  - Texten togs bort med Vmake (SKM0002) och ett LaMa-pass över allt Vmake ändrade i textbandet, plus POV-rubrikens
+    sköld-emoji och prisgrafiken (`v59_diffmask.py`, `v59_masks.py`).
+  - Musiken är samma bädd som i video56.
 
 ## Att tänka på
 - Uproots, Affresh, Tide och OxiClean kartonger syns i filmen, som i originalet.

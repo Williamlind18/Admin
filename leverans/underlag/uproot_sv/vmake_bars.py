@@ -1,9 +1,9 @@
 """Second pass: white bars left by Vmake in frames where the source pill detector found nothing (or other spots).
 A bar = bright low-saturation elongated box in the Vmake frame whose area in the source held dark text on white.
 usage: vmake_bars.py SRC VMAKE MASKS_IN.json MASKS_OUT.json"""
-import sys, json, subprocess, numpy as np, cv2
+import os, sys, json, subprocess, numpy as np, cv2
 src, vm, mi, mo = sys.argv[1:5]
-W, H = 720, 900; n = W * H * 3
+W, H = int(os.environ.get("VW", 720)), int(os.environ.get("VH", 1280)); n = W * H * 3
 masks = json.load(open(mi))
 def rd(p): return subprocess.Popen(['ffmpeg', '-v', 'error', '-i', p, '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
 a, b = rd(src), rd(vm); f = 0; added = 0

@@ -23,7 +23,15 @@ sv = [l.strip() for l in open(f'{S}/manus/{v}.txt', encoding='utf-8') if l.strip
 starts = {}
 for x in w: starts.setdefault(x['sent'], x['start'])
 key = 'video' + v[1:]
-if os.path.exists(f'{S}/manus/user_transcript_{v}.txt'):
+en_tsv = f'{S}/manus/en_sent_{v}.tsv'
+if os.path.exists(en_tsv):
+    # start<TAB>sentence, start in seconds in the original
+    lines = []
+    for l in open(en_tsv, encoding='utf-8'):
+        if not l.strip(): continue
+        t, s = l.rstrip('\n').split('\t', 1); t = float(t)
+        lines += [f'{int(t // 60):02d}:{int(t % 60):02d}', s]
+elif os.path.exists(f'{S}/manus/user_transcript_{v}.txt'):
     # one transcript per file: everything from the first mm:ss line on
     lines = [l.strip() for l in open(f'{S}/manus/user_transcript_{v}.txt', encoding='utf-8') if l.strip() and l.strip() not in ('Ask AI', 'Copy')]
     lines = lines[next(i for i, l in enumerate(lines) if re.fullmatch(r'\d\d:\d\d', l)):]

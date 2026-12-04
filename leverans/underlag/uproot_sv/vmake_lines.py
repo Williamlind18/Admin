@@ -1,8 +1,8 @@
 """Third pass for Vmake leftovers: thin white lines (the top/bottom edge of an emptied caption pill) in the cleaned video,
 kept only where the source shows caption text right there. usage: vmake_lines.py SRC CLEAN OUT_masks.json"""
-import sys, json, subprocess, numpy as np, cv2
+import os, sys, json, subprocess, numpy as np, cv2
 src, cl, out = sys.argv[1:4]
-W, H = 720, 900; n = W * H * 3
+W, H = int(os.environ.get("VW", 720)), int(os.environ.get("VH", 1280)); n = W * H * 3
 def rd(p): return subprocess.Popen(['ffmpeg', '-v', 'error', '-i', p, '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
 a, b = rd(src), rd(cl); f = 0; masks = {}
 while True:

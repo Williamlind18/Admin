@@ -353,6 +353,22 @@ defaults to cut_off.
   - A full LaMa pass over a 4:45 video writes about 160 MB and takes 75 minutes. Check free disk first (`df -h /`):
     the session allowance ran out at the end of a pass, and the mp4 without its index could not be used, so the pass
     was lost. Delete delivered intermediates (`*_p1.mp4`, old renders, `~/.cache/pip`) before starting.
+- **Mask what Vmake changed, not what a detector finds (video59, 2026-12-04).** The white-pill detector found pills in
+  only 3,655 of 6,388 frames (it misses pills on bright backgrounds), but Uproot's captions run through the whole ad.
+  Comparing the source with Vmake's output in the caption band (`|src − vmake| > 45`, `v59_diffmask.py`) found the
+  changed area in 6,201 frames in 18 seconds. One LaMa pass over that span (±16 px, y 756-842, ±1 frame) removed all
+  bars and lines, so video56's three passes were not needed. Add the other things Vmake leaves to the same pass: the
+  emoji of a burned-in title (the POV shield), the outline of a price graphic (the green $20 ring), a coloured title
+  box's smear (cover it with the rebuilt box).
+  - Two LaMa processes with `LAMA_THREADS=2` each (`--start/--end` halves, concat afterwards) run at about 2 frames/s
+    on 4 cores; a 6,200-frame pass takes about an hour.
+- **Sync the voice to the graphics, not only to the English starts.** `plan_on_reference.py` put "åttatusen kronor"
+  2.1 s before the 8 000 kr graphic, because the Swedish lead-in ("Innan du lägger") is shorter than "Before you spend".
+  The graphics stay where the original has them; move the voice instead: shift whole sentences into silent gaps (here
+  +0.5 s and +1.0 s into the 1.5 s tail), cut `vo.wav` only at points that measure as silence, shift
+  `words_global.json` by the same amounts and rebuild the captions.
+- **Music beds cost more than voice.** A new 268 s ElevenLabs music bed was quoted at about 8,100 credits, more than
+  the whole voice (about 4,250). Reuse a bed from an earlier ad in the same style unless the user wants a new one.
 - **`lama_inpaint.py` needs sides that are multiples of 8.** 720x900 crashed at the bottom edge; the script now pads by
   reflection.
 - **Caption ASS for a 4:5 video:** set `PlayResY` to the real height (900), or libass scales every caption down.

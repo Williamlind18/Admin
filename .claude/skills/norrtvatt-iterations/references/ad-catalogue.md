@@ -190,6 +190,30 @@ sessions on 2026-11-23 also used "B13" for video51, video54 and video55, so renu
   video48–50"), white pill captions like Uproot's.
 - Box: ? Learning: –
 
+## B17 – Uproot video59 made 1:1 in Swedish, the appliance salesman (2026-12-04)
+New Uproot source, no parent, made 1:1 per CLAUDE.md. File `leverans/uproot_sv/Maskinrent video59 sv.mp4` (4:26, 720x1280)
++ .srt on `claude/funny-rubin-truuco`, script `manus/manus_video59_sv.txt`.
+- Hook: "Jag jobbar i en vitvarubutik och måste berätta något om din tvättmaskin som ingen säljare får säga." Red title
+  banner over the first 6 s: "Det ingen säljare / får berätta för dig" (the original's red box, captions under it).
+- Angle: people buy a new washer because the old one smells; the machine is fine, the care fails. Shelf tablets are
+  oxygen bleach, which can't dissolve the protein (pet hair) and fat (dander) the smell lives on.
+- Avatar: pet owner with a 1-5-year-old machine that smells musty, already tried vinegar, cleaners and bleach.
+- Authority: the appliance salesman himself, "Johan", over ten years, thousands of machines sold, hundreds of returns,
+  plus the repair technicians' story (a three-year-old front loader, dark brown drain water, no smell the next morning).
+  Same authority as the original ("James"); no new claims added.
+- Mechanism: alfa-amylas, proteas, lipas, one job each. Positioning: not oxygen bleach with perfume.
+- Awareness: problem aware. Urgency: köp två få två, fri frakt, 30 dagar, "medan erbjudandet gäller"; price anchor
+  8 000 kr for a new washer vs about 250 kr per pack (red "8 000 kr" crossed out, "250 kr" in a green ring, like the
+  original's $800/$20).
+- Changes: Uproot → Maskinrent/Norrtvätt, "small company out of Florida" → "ett litet svenskt företag", once every two
+  weeks → once a month, 60 → 30 days, $800/$20 → 8 000 kr / 250 kr. Uproot's offer card (white, box turning in, teal
+  "Buy 2 Get 2 Free" / "+ Free shipping") rebuilt with our box and "Köp 2 få 2 på köpet" / "+ Fri frakt", same motion.
+  Uproot's end still (their box, 3 s) replaced by our closing card; the last caption runs over it in the free band.
+- Voice `PLzKW5f9DmyCn5Vot26M` (same as B16), eleven_v4 sv, 11 paragraph takes. Music: B16's bed reused (a new 268 s
+  bed would have cost about 8 100 credits). Text removed with Vmake SKM0002 + one LaMa pass over everything Vmake changed
+  in the caption band (masks from source vs Vmake difference), the POV shield icon and the price graphic.
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

@@ -4,7 +4,7 @@ import sys, json, subprocess, numpy as np, cv2, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pilldetect import pills
 src, vm, o1, o2 = sys.argv[1:5]
-W, H = 720, 900; n = W * H * 3
+W, H = int(os.environ.get("VW", 720)), int(os.environ.get("VH", 1280)); n = W * H * 3
 def rd(p): return subprocess.Popen(['ffmpeg', '-v', 'error', '-i', p, '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
 a, b = rd(src), rd(vm)
 sp, masks, f, rem = {}, {}, 0, 0

@@ -2,7 +2,7 @@
 Layout keeps the caption band (y ~780-860) free because video50's last line runs over the card."""
 import sys, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-S0 = '/tmp/claude-0/-home-user-Admin/d39b7636-1eba-5c6d-b314-8084f5795d40/scratchpad/'
+S0 = '/tmp/claude-0/s/088234394265/scratchpad/'
 P = S0 + 'prodimg/'
 FD = S0 + 'bf/fonts/Montserrat-%d.ttf'
 W, H = 720, int(os.environ.get('CARD_H', '1280'))

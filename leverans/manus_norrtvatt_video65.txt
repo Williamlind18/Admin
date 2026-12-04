@@ -1,0 +1,89 @@
+Norrtvätt Maskinrent – video65 (svenska), B16: Uproot-annons "Hon ville slänga en fungerande tvättmaskin" gjord 1:1
+Källa: GitHub-release video65 (Uproot Clean: "She wanted to throw away a perfectly good washing machine ..."), 3:45.
+Samma bild, klipp, struktur, berättelse, ton och längd som originalet. 68 meningar som originalet, i samma ordning och med samma
+  påståenden (kortare formulerade där originalet pratar fort); varje svensk mening ligger där originalets mening ligger i bilden
+  (i snitt 0,6 s ifrån).
+Röst: ElevenLabs eleven_v4, language_code sv, voice ID PLzKW5f9DmyCn5Vot26M ("manlig röst 40-50 år skånsk - SE"). De två första meningarna
+  viskas som i originalet (egen tagning med [whispers]), sedan vanlig röst. 10 tagningar (1–2 viskning, 3–9, 10–16, 17–23, 24–30,
+  31–37, 38–46, 47–54, 55–61, 62–68), atempo x0,95–1,05, pauser 0,2–0,5 s (snitt 0,31 s, mätt i den färdiga ljudfilen).
+Musik: ny instrumental ElevenLabs Music v2.5 i originalets stil (lugn dokumentärstil, ca 100 BPM, e-moll), loopad, ca 19 dB under rösten.
+Text i bild: undertexterna borttagna med LaMa (Vmake-kontot saknade krediter), sedan svenska undertexter på samma ställen
+  (1–3 ord, Montserrat ExtraBold; överst under de viskade meningarna som i originalet).
+Utbytt: "$700" -> "sjutusen kronor", "Affresh, OxiClean" -> "maskinrengörare, fläckmedel", "one tablet every two weeks" ->
+  "en tablett i månaden" (vår rekommendation), "Uproot Washing Machine Cleaner Pro, made by the same people behind those famous pet
+  hair removal tools" -> "Maskinrent, från Norrtvätt, ett litet svenskt företag", "60-day money back" -> "trettio dagars
+  pengarna-tillbaka-garanti". Inga konkurrenter nämns. Användaren har godkänt manuset, sjutusen kronor, en tablett i månaden och
+  teknikern (19 år, över tusen maskiner) med kundhistorien.
+Bild: alla klipp behålls (även konkurrenternas förpackningar och Uproots kartonger; flasketiketten "Lipase" är en del av filmen och står kvar).
+  Slutbilden (Uproot-logga, kartong, Buy 2 Get 2 FREE, SHOP NOW) är bytt mot vår i samma stil: NORRTVÄTT-loggan, Maskinrent-paketet,
+  KÖP 2 FÅ 2 GRATIS, HANDLA NU, 4,8/5 och 15 000+ nöjda kunder.
+
+SVENSKT MANUS (start - slut i videon | originalets start | original)
+01  0:00.00-0:02.47  |0:00.00|  Hon ville slänga en fungerande tvättmaskin.  (She wanted to throw away a perfectly good washing machine.)
+02  0:02.76-0:06.24  |0:03.00|  Min fix på trettio sekunder kan ha sparat henne sjutusen kronor.  (My 30 second fix might have saved her $700.)
+03  0:06.42-0:10.76  |0:06.00|  Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.  (I have been fixing washing machines for 19 years and have pulled apart over a thousand of them.)
+04  0:11.15-0:14.42  |0:12.00|  Förra månaden bad en kund mig ta hennes och skrota den.  (And last month a customer told me to just take hers and junk it.)
+05  0:14.83-0:18.57  |0:15.00|  Den var bara tre år, men allt hon tvättade luktade unket.  (It was only 3 years old, but everything she put into it came out smelling musty.)
+06  0:18.82-0:22.09  |0:19.00|  Handdukar, barnens kläder, hundens filtar.  (Towels, her kids clothes, her dogs blankets.)
+07  0:22.48-0:24.72  |0:22.00|  Hon hade testat allt på hyllan och gav upp.  (She had tried everything on the shelf and she was just done.)
+08  0:25.12-0:27.14  |0:24.79|  Hon ville köpa en ny och glömma den här.  (She wanted to buy a new machine and forget this one ever existed.)
+09  0:27.52-0:28.21  |0:27.81|  Så jag tog den.  (So I took it.)
+10  0:28.64-0:34.38  |0:28.45|  Men i stället för att skrota den ska jag öppna den och visa varför tvätten aldrig luktade rent.  (And instead of just scrapping it, I'm going to open it up and show you exactly why her laundry never smelled clean.)
+11  0:34.64-0:36.17  |0:34.42|  Först tar vi av panelen.  (First, let's take the panel off.)
+12  0:36.57-0:40.05  |0:36.40|  Det här är yttertrumman, bakom den roterande trumman.  (This is the outer tub, the wall behind the rotating basket.)
+13  0:40.42-0:45.61  |0:40.00|  Varje tvätt skickar vatten genom glappet, men ingen svamp eller rengöring når ytorna.  (Every wash sends water through the gap between them, but there is no way to reach these surfaces with a sponge or a cleaning cycle.)
+14  0:46.03-0:47.95  |0:47.00|  Det är förseglat redan på fabriken.  (It is sealed shut at the factory.)
+15  0:48.37-0:50.36  |0:49.00|  Och i ett hem med husdjur händer det här.  (And in a pet home, this is what happens.)
+16  0:50.78-0:54.84  |0:51.00|  Tvättmedel och sköljmedel lämnar en kladdig hinna överallt.  (Soap and softener leave a sticky film on every surface.)
+17  0:55.13-0:58.10  |0:55.00|  Djurhår fastnar i hinnan och släpper aldrig.  (Pet hair sticks to that film and never leaves.)
+18  0:58.52-1:00.90  |0:57.00|  Mjäll och hudfett lägger sig ovanpå.  (Dander and skin oils pile on top.)
+19  1:01.29-1:04.57  |1:00.00|  Sen flyttar bakterierna in, för allt det där är mat.  (And then, bacteria move in, because to them, all of that is food.)
+20  1:04.75-1:07.21  |1:04.00|  Ser du det brunaktiga lagret som täcker allt?  (See that brownish- tan layer coating everything?)
+21  1:07.48-1:08.51  |1:06.00|  Det är inte smuts.  (It's not dirt.)
+22  1:08.94-1:11.41  |1:07.00|  Det är en sköld som kolonin byggt över sig själv.  (That is a shield the colony built over itself.)
+23  1:11.77-1:13.71  |1:10.00|  Proffsen kallar det biofilm.  (The pros call it biofilm.)
+24  1:14.14-1:18.26  |1:12.00|  Den lever, den är pansrad och har överlevt varenda tvätt.  (It is alive, it is armored, and it has survived every wash this machine has ever run.)
+25  1:18.47-1:26.39  |1:18.00|  Varje program skickar vatten rakt genom beläggningen, därför kom lukten tillbaka, vad hon än tvättade och hur ofta hon än rengjorde.  (Every single cycle sends water straight through this buildup, which is why the smell kept coming back, no matter what she washed, and no matter how many times she cleaned the parts she could see.)
+26  1:26.86-1:28.17  |1:27.00|  Men här är det som fick mig.  (Now here is the part that got me.)
+27  1:28.62-1:31.86  |1:29.00|  Hon visade mig skåpet ovanför maskinen, det var fullt.  (She showed me the cabinet above the machine, and it was full.)
+28  1:32.12-1:37.36  |1:31.00|  Maskinrengörare, fläckmedel, ättika, bikarbonat, allt man ska använda.  (A fresh, oxyclean, vinegar, baking soda, everything people say you are supposed to use.)
+29  1:37.83-1:38.77  |1:37.00|  Och här är grejen.  (And here is the thing.)
+30  1:39.23-1:44.92  |1:38.00|  Kolla etiketterna i butiken, och de flesta bygger på samma ämne: syrebaserat blekmedel.  (Check the labels on the cleaners available in stores, and most of it leans on the same active ingredient, oxygen bleach.)
+31  1:45.37-1:52.66  |1:45.00|  De hjälper mot ytrester, kalk och tvålrester, men de var aldrig gjorda för en hinna av protein och fett full av djurhår.  (Those cleaners can help with surface residue, mineral deposits, and ordinary soap buildup, but they were never designed to digest a protein and grease film packed with pet hair.)
+32  1:53.10-1:57.90  |1:53.61|  Så månad efter månad sköljde de över skölden och lämnade kolonin kvar.  (So month after month, they rinsed right over that shield and left the colony exactly where it was.)
+33  1:58.37-2:01.78  |1:59.71|  Det var inte hennes fel, inget i det skåpet var gjort för det här.  (It wasn't her fault, it's just that nothing in that cabinet was ever built for this.)
+34  2:02.23-2:06.64  |2:03.02|  Det som faktiskt bryter isär den här beläggningen är inte ännu ett blekmedel.  (What actually breaks this kind of buildup apart is not another bleach-based cleaner.)
+35  2:07.09-2:08.17  |2:08.00|  Det är enzymer.  (It's enzymes.)
+36  2:08.60-2:11.68  |2:09.00|  För enzymer sköljer inte bara över lagret som allt annat.  (Because those specialized proteins don't just rinse over this layer like everything else you throw at it.)
+37  2:12.15-2:16.77  |2:13.00|  De bryter ner det bit för bit, varje enzym gjort för sitt eget lager.  (They break it down, piece by piece, each one built for a specific layer of the buildup.)
+38  2:17.21-2:19.65  |2:18.00|  Så jag gjorde ett test på just den här maskinen.  (So I ran an experiment on this exact machine.)
+39  2:20.10-2:21.23  |2:21.00|  En enzymtablett.  (One enzyme-based tablet.)
+40  2:21.48-2:22.48  |2:22.00|  Ett varmt program.  (One hot cycle.)
+41  2:22.89-2:23.46  |2:23.00|  Inget annat.  (Nothing else.)
+42  2:23.71-2:25.82  |2:24.00|  Medan den gick hände det här där inne.  (While it ran, here is what was happening inside.)
+43  2:26.00-2:28.81  |2:25.99|  Blandningen angriper de olika ämnena i beläggningen.  (The blend attacks the different materials trapped in that buildup.)
+44  2:28.99-2:32.14  |2:29.00|  Amylas tar sig an den kladdiga hinnan som håller ihop allt.  (Amylase works on the sticky film that holds everything together.)
+45  2:32.32-2:34.46  |2:32.74|  Proteas tar sig an proteinresterna.  (Protease works on the protein residue.)
+46  2:34.64-2:35.50  |2:34.87|  Det är djurhåren.  (That is the pet hair.)
+47  2:35.68-2:38.77  |2:35.99|  Och lipas tar sig an fettlagret som bakterierna lever av.  (And lipase works on the greasy layer the bacteria feed on.)
+48  2:38.95-2:40.42  |2:39.00|  Ett bryter isär hinnan.  (One breaks apart the film.)
+49  2:40.60-2:42.12  |2:40.34|  Ett angriper proteinet.  (One attacks the protein.)
+50  2:42.30-2:43.71  |2:41.57|  Ett skär genom fettet.  (One cuts through the grease.)
+51  2:43.89-2:45.65  |2:43.01|  Kolla nu vad som kom ut i avloppsvattnet.  (Now watch what came out in the drain water.)
+52  2:45.83-2:49.02  |2:44.92|  Det är tre års beläggning från bakom panelen som spolas ut.  (That's three years of what you saw behind that panel, breaking apart and flushing out.)
+53  2:49.20-2:51.11  |2:48.65|  Så jag öppnade den igen för att se själv.  (So I opened it back up to see for myself.)
+54  2:51.29-2:53.37  |2:50.75|  Samma panel, samma yttertrumma.  (Same panel, same outer tub.)
+55  2:53.55-2:54.06  |2:52.70|  Titta nu.  (Look at it now.)
+56  2:54.24-2:59.96  |2:53.89|  En tablett och ett varmt program rensade det inga andra medel eller huskurer ens repade.  (One tablet and one hot cycle cleared what none of those other products or DIY solves could even scratch.)
+57  3:00.34-3:02.87  |3:00.23|  Så maskinen hon ville skrota körde jag tillbaka.  (So the machine she asked me to scrap, I brought it back to her.)
+58  3:03.29-3:07.61  |3:03.21|  Hon körde handdukar, ringde dagen efter och sa att de inte luktade något alls.  (She ran a load of towels through it, called me the next day, and said they came out smelling like nothing at all.)
+59  3:07.98-3:09.45  |3:08.46|  Första gången på tre år.  (First time in three years.)
+60  3:09.78-3:12.69  |3:09.78|  Hon trodde maskinen var död, men det var aldrig fel på den.  (She thought this machine was dead, but there was never anything wrong with it.)
+61  3:13.03-3:14.42  |3:13.05|  Det bodde bara något i den.  (There was just something living in it.)
+62  3:14.73-3:17.70  |3:14.73|  Och den här lilla tabletten vräkte ut det direkt.  (And this little tablet evicted it in one go.)
+63  3:18.00-3:21.95  |3:17.06|  Nu kör hon en tablett i månaden så att beläggningen inte kommer tillbaka.  (Now she just runs one tablet every two weeks to keep that buildup from ever coming back.)
+64  3:22.36-3:26.60  |3:21.46|  Tabletten heter Maskinrent, från Norrtvätt, ett litet svenskt företag.  (The tablet is called the Uproot Washing Machine Cleaner Pro, made by the same people behind those famous pet hair removal tools.)
+65  3:27.00-3:31.90  |3:28.00|  Just nu kör de köp två, få två, med trettio dagars pengarna-tillbaka-garanti.  (Right now they are running a buy two get two free with a 60-day money back guarantee.)
+66  3:32.11-3:34.37  |3:33.00|  Funkar den inte, skickar du bara tillbaka den.  (If it does not work, you send it back.)
+67  3:34.55-3:39.66  |3:35.00|  Så innan du skyller på hunden, tvättmedlet eller maskinen: tänk på vad som fanns bakom panelen.  (So before you blame your dog, your detergent, or your machine, remember what was behind that panel.)
+68  3:39.84-3:42.05  |3:40.00|  Klicka på länken nedanför och ta din nu.  (Click the link below to get yours now.)

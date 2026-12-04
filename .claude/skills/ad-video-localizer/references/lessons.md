@@ -236,3 +236,15 @@ defaults to cut_off.
 - **Keep captions at one height.** Following the original's caption boxes made the Swedish captions jump between
   y 535 and 850, and the user disliked it. Once the old pills are removed, put every caption at one fixed height (the
   original's most common one) and move a redrawn headline a little instead when the two would overlap.
+
+## Text-only Uproot ad (video62, December 2026)
+- **libass draws Montserrat ExtraBold smaller than PIL suggests.** At `\fs` N the cap height is about 0.46·N px and
+  the width about 0.63 × PIL's `getlength` at size N. To match an original's text, set N = its cap height / 0.46 and cap
+  the width at the original line's width.
+- **LaMa masks for animated texts:** read each text's extent over its whole life, not one frame. Texts that slide in
+  (video62's "But you'll know", "30-Day") or fly in letter by letter (the cost-per-cycle lines) need per-frame boxes:
+  detect the coloured letters and their green glow, and bridge missed frames by interpolating boxes of the same line.
+- **When the mask covers almost the whole background** (white bars sliding in over a static shot), LaMa fills it with a
+  pale band. Copy that band from a clean frame just before the bars, shifted by `cv2.phaseCorrelate` on an untouched
+  strip of the same frame. Pick a frame with no faint start of the bars in it.
+

@@ -177,6 +177,22 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   offer still from 81.13 s. All Uproot and Affresh box shots stay.
 - Box: ? Learning: –
 
+## B14 – Uproot 1:1, technician scrapes a year of buildup (video62, made 2026-12-04)
+- Files: `leverans/norrtvatt_video62_tekniker_sv.mp4` (+ .srt), `leverans/manus_video62_tekniker.txt`. Source tag: video62
+  (Uproot, 63.6 s). Only the first sentence (0-5 s) is spoken; the rest is on-screen text over music, kept that way.
+- Voice "kvinna 30-40 år skånsk - SE" `LzJuwbGODHbc1VvzbMrf`, eleven_v4 sv, one sentence at atempo 1.06. New
+  ElevenLabs music in the same style (103 BPM), ducked under the voice, then full level; -14 LUFS like the original.
+- On-screen texts in Swedish at the original's places, sizes and colours: "Har du husdjur, så här ser den unkna lukten
+  faktiskt ut", "Den här maskinen är bara 1 år gammal", "Kostnad för tekniker … 500–4 500 kr", "Kostnad för en
+  Maskinrent-körning: ~20 kr", "30 dagars pengarna-tillbaka-garanti / Men du märker det redan efter första tvätten",
+  "Säg hejdå till kläder som luktar unket", "TRYCK NEDAN OCH SÄKRA ÅRETS BÄSTA ERBJUDANDE."
+- Offer (user, 2026-12-04): köp två för 40 % rabatt, fri frakt, 30 dagars pengarna-tillbaka-garanti. The lid sticker
+  "BLACK FRIDAY SALE / Buy Two, Get TWO FREE / PLUS a free gift" became our own round sticker "BEGRÄNSAD REA / Köp två
+  för 40 % RABATT / PLUS fri frakt!" (tracked with the lid). The user approved "~20 kr" per cycle and 500–4 500 kr.
+- Text removal: Vmake had no credits, so LaMa removed the English text (per-frame masks, ~35 min). Uproot's end still
+  is replaced by the Norrtvätt offer still from 59.0 s. All clips are kept.
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

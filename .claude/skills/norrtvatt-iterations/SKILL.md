@@ -70,6 +70,7 @@ source videos are GitHub releases on this repo, named by tag.
 | B11 | C2 in "ny batch 4", monthly cleaner | video22 | Don't scrap it; shelf cleaners can't reach | Technician teardown | Solution |
 | B12 | I1-B11, the owner tells it (3 hooks) | video22 | Same, told by the older male owner | Technician (3rd person) + teardown | Solution |
 | B13 | Uproot 1:1, label comparison (video54) | video54 | Read the labels: same bleach, plus three enzymes | Side-by-side test + drained water | Solution |
+| B14 | Uproot 1:1, technician scrapes (video62, text-only) | video62 | A year of buildup scraped out; technician costs 500-4 500 kr, a cycle ~20 kr | Technician + putty-knife demonstration | Problem |
 
 Norwegian versions of B03-B06 exist (`nordvask_maskinren*_no.mp4`). Name them `B03-NO` and so on.
 Per CLAUDE.md, only Maskinrent 3-6 get Norwegian versions unless the user names others.

@@ -1,0 +1,955 @@
+1
+00:00:00,380 --> 00:00:02,233
+För ett år sedan slutade jag tipsa
+
+2
+00:00:02,253 --> 00:00:04,714
+husdjursägare om maskinrengöring,
+
+3
+00:00:04,734 --> 00:00:05,836
+oavsett märke.
+
+4
+00:00:05,968 --> 00:00:08,215
+Luktar din rena tvätt fortfarande unket,
+
+5
+00:00:08,235 --> 00:00:10,279
+vad du än testat, behöver jag
+
+6
+00:00:10,299 --> 00:00:12,511
+två minuter för att förklara varför.
+
+7
+00:00:12,607 --> 00:00:13,507
+Jag heter Danny.
+
+8
+00:00:13,557 --> 00:00:15,099
+Jag kör runt med min servicebil
+
+9
+00:00:15,119 --> 00:00:16,540
+och lagar tvättmaskiner.
+
+10
+00:00:16,605 --> 00:00:17,804
+Jag har hållit på med det här
+
+11
+00:00:17,824 --> 00:00:20,481
+i över 19 år, och nästan varje samtal
+
+12
+00:00:20,501 --> 00:00:22,939
+jag får nu för tiden handlar om samma sak,
+
+13
+00:00:22,959 --> 00:00:24,986
+särskilt från hem med husdjur.
+
+14
+00:00:25,170 --> 00:00:27,422
+Någons tvätt luktar unket.
+
+15
+00:00:27,513 --> 00:00:29,206
+De har testat allt de kan komma på,
+
+16
+00:00:29,226 --> 00:00:30,860
+och vill att jag ska komma och säga
+
+17
+00:00:30,880 --> 00:00:32,340
+vad som är fel på maskinen.
+
+18
+00:00:32,438 --> 00:00:33,839
+Och nio gånger av tio
+
+19
+00:00:33,859 --> 00:00:35,496
+är det inget fel på maskinen.
+
+20
+00:00:35,572 --> 00:00:37,487
+Mekaniskt går den som den ska.
+
+21
+00:00:37,556 --> 00:00:39,634
+Problemet är något de aldrig har sett,
+
+22
+00:00:39,654 --> 00:00:41,579
+och något de flesta inte ens vet
+
+23
+00:00:41,599 --> 00:00:43,337
+finns inne i tvättmaskinen.
+
+24
+00:00:43,422 --> 00:00:45,170
+Bakom trumman finns ett
+
+25
+00:00:45,190 --> 00:00:47,329
+slutet utrymme som du inte kan se,
+
+26
+00:00:47,349 --> 00:00:49,834
+där vattnet rinner igenom vid varje tvätt.
+
+27
+00:00:49,976 --> 00:00:52,268
+Med tiden börjar tvättmedelsrester,
+
+28
+00:00:52,288 --> 00:00:54,602
+sköljmedel, kalkavlagringar
+
+29
+00:00:54,622 --> 00:00:57,159
+och djurhår samlas på ytorna där inne.
+
+30
+00:00:57,380 --> 00:00:59,840
+Djurhår gör problemet ännu värre.
+
+31
+00:00:59,979 --> 00:01:02,046
+De är täckta av en naturlig olja
+
+32
+00:01:02,066 --> 00:01:03,684
+som heter talg, som drar till sig
+
+33
+00:01:03,704 --> 00:01:06,365
+som en magnet, fångar ännu mer rester
+
+34
+00:01:06,385 --> 00:01:08,146
+och skapar den perfekta miljön
+
+35
+00:01:08,166 --> 00:01:09,472
+för beläggningen att växa.
+
+36
+00:01:09,571 --> 00:01:11,418
+Varje gång du tvättar rinner vattnet
+
+37
+00:01:11,438 --> 00:01:13,776
+genom samma slutna utrymme, sköljer över
+
+38
+00:01:13,796 --> 00:01:16,126
+beläggningen och för med sig mikroskopiska
+
+39
+00:01:16,146 --> 00:01:18,043
+partiklar tillbaka in i kläderna.
+
+40
+00:01:18,098 --> 00:01:20,585
+Det är därifrån den unkna lukten kommer.
+
+41
+00:01:20,635 --> 00:01:22,433
+Den kommer inte från tvätten.
+
+42
+00:01:22,500 --> 00:01:24,584
+Den kommer inifrån tvättmaskinen.
+
+43
+00:01:24,649 --> 00:01:26,395
+Och här är det du behöver förstå
+
+44
+00:01:26,415 --> 00:01:28,157
+om allt du redan har testat.
+
+45
+00:01:28,221 --> 00:01:30,368
+Inget av det är gjort för att bryta ner
+
+46
+00:01:30,388 --> 00:01:32,439
+det som faktiskt byggs upp i din maskin.
+
+47
+00:01:32,491 --> 00:01:33,807
+Jag har testat i stort sett allt
+
+48
+00:01:33,827 --> 00:01:35,341
+jag har kunnat få tag på.
+
+49
+00:01:35,442 --> 00:01:37,257
+Maskinrengöringarna på hyllan
+
+50
+00:01:37,277 --> 00:01:39,102
+är gjorda för att ta bort tvålhinna,
+
+51
+00:01:39,122 --> 00:01:41,640
+tvättmedelsrester och kalkavlagringar.
+
+52
+00:01:41,737 --> 00:01:43,344
+Och det gör de helt okej.
+
+53
+00:01:43,456 --> 00:01:44,539
+Här är förklaringen.
+
+54
+00:01:44,677 --> 00:01:47,560
+De har nästan alla samma aktiva ämne,
+
+55
+00:01:47,580 --> 00:01:49,030
+natriumperkarbonat,
+
+56
+00:01:49,050 --> 00:01:52,007
+som kemiskt sett bara är syreblekmedel.
+
+57
+00:01:52,140 --> 00:01:54,390
+Vissa har det till och med i namnet: oxi.
+
+58
+00:01:54,439 --> 00:01:55,997
+Syreblekmedel är bra på
+
+59
+00:01:56,017 --> 00:01:56,835
+det det är gjort för.
+
+60
+00:01:56,885 --> 00:01:58,708
+Det bryter ner tvättmedelshinna,
+
+61
+00:01:58,728 --> 00:02:00,368
+kalkavlagringar och tvålfilm.
+
+62
+00:02:00,418 --> 00:02:02,701
+Men det kan inte bryta ner protein.
+
+63
+00:02:02,750 --> 00:02:03,793
+Det är kemi.
+
+64
+00:02:03,843 --> 00:02:05,282
+Det går helt enkelt inte.
+
+65
+00:02:05,332 --> 00:02:07,058
+Och djurhår är protein.
+
+66
+00:02:07,108 --> 00:02:09,214
+Hundmjäll och hudfetter, det är den
+
+67
+00:02:09,234 --> 00:02:11,295
+biologiska beläggningen bakom trumman.
+
+68
+00:02:11,345 --> 00:02:12,795
+Syreblekmedlet når den,
+
+69
+00:02:12,815 --> 00:02:14,628
+men det kan inte lösa upp den.
+
+70
+00:02:14,678 --> 00:02:16,328
+Så du kör maskinrengöringen,
+
+71
+00:02:16,348 --> 00:02:17,841
+vattnet spolar över beläggningen,
+
+72
+00:02:17,861 --> 00:02:18,997
+och beläggningen sitter kvar
+
+73
+00:02:19,017 --> 00:02:20,291
+precis där den satt.
+
+74
+00:02:20,341 --> 00:02:21,704
+Men tvålhinna och kalk
+
+75
+00:02:21,724 --> 00:02:23,382
+är inte det som orsakar lukten
+
+76
+00:02:23,402 --> 00:02:25,137
+i de flesta hem med husdjur.
+
+77
+00:02:25,187 --> 00:02:26,210
+Det verkliga problemet
+
+78
+00:02:26,230 --> 00:02:27,424
+är lagret av djurhår,
+
+79
+00:02:27,444 --> 00:02:29,645
+mjäll och biologisk beläggning som samlas
+
+80
+00:02:29,665 --> 00:02:31,478
+i det dolda utrymmet bakom trumman.
+
+81
+00:02:31,528 --> 00:02:33,604
+Medlen är helt enkelt inte gjorda
+
+82
+00:02:33,624 --> 00:02:35,358
+för att bryta ner det som lever där.
+
+83
+00:02:35,408 --> 00:02:37,204
+Ättika är inte heller lösningen.
+
+84
+00:02:37,254 --> 00:02:38,415
+Det är en svag syra.
+
+85
+00:02:38,465 --> 00:02:39,967
+Den var aldrig tänkt att lösa upp
+
+86
+00:02:39,987 --> 00:02:41,610
+ett fettigt, biologiskt lager
+
+87
+00:02:41,630 --> 00:02:43,200
+fullt av djurhår och oljor.
+
+88
+00:02:43,250 --> 00:02:45,028
+Bikarbonat har samma problem.
+
+89
+00:02:45,078 --> 00:02:46,491
+Det är svagt basiskt.
+
+90
+00:02:46,541 --> 00:02:47,756
+Det rinner genom maskinen,
+
+91
+00:02:47,776 --> 00:02:48,956
+når beläggningen och gör
+
+92
+00:02:48,976 --> 00:02:50,667
+i stort sett ingenting åt den.
+
+93
+00:02:50,717 --> 00:02:52,545
+Maskinens rengöringsprogram är nog
+
+94
+00:02:52,565 --> 00:02:54,208
+det mest missförstådda av allt.
+
+95
+00:02:54,258 --> 00:02:56,481
+Det är i princip bara varmt vatten
+
+96
+00:02:56,501 --> 00:02:57,549
+som rinner samma väg.
+
+97
+00:02:57,600 --> 00:02:59,867
+Men den här typen av beläggning överlever
+
+98
+00:02:59,887 --> 00:03:02,370
+i en varm och fuktig miljö varenda dag.
+
+99
+00:03:02,419 --> 00:03:04,276
+Värme räcker inte för att få bort den.
+
+100
+00:03:04,326 --> 00:03:05,202
+Det är samma mönster
+
+101
+00:03:05,222 --> 00:03:06,565
+med alla de här lösningarna.
+
+102
+00:03:06,615 --> 00:03:07,717
+De når beläggningen,
+
+103
+00:03:07,737 --> 00:03:09,263
+men de kan inte bryta ner den.
+
+104
+00:03:09,313 --> 00:03:11,276
+Så lukten försvinner i en dag eller två,
+
+105
+00:03:11,296 --> 00:03:12,752
+kanske en vecka om du har tur.
+
+106
+00:03:12,802 --> 00:03:14,485
+Sen kommer den direkt tillbaka.
+
+107
+00:03:14,535 --> 00:03:16,426
+Inte för att du använde fel produkt.
+
+108
+00:03:16,476 --> 00:03:18,246
+Inte för att du körde fel program.
+
+109
+00:03:18,295 --> 00:03:19,823
+Utan för att ingen av de produkterna
+
+110
+00:03:19,843 --> 00:03:21,075
+var gjord för att lösa
+
+111
+00:03:21,095 --> 00:03:22,638
+det verkliga problemet från början.
+
+112
+00:03:22,689 --> 00:03:24,686
+I flera år visste jag allt det här,
+
+113
+00:03:24,706 --> 00:03:26,043
+utan att ha något riktigt svar
+
+114
+00:03:26,063 --> 00:03:26,763
+att ge folk.
+
+115
+00:03:26,813 --> 00:03:28,236
+Jag kunde skruva av panelen,
+
+116
+00:03:28,256 --> 00:03:30,193
+visa exakt var lukten kom ifrån,
+
+117
+00:03:30,213 --> 00:03:31,667
+förklara exakt varför inget
+
+118
+00:03:31,687 --> 00:03:33,384
+de testat var gjort för att fixa det,
+
+119
+00:03:33,404 --> 00:03:35,339
+och sen bara lämna dem tomhänta.
+
+120
+00:03:35,389 --> 00:03:36,863
+Det har alltid stört mig.
+
+121
+00:03:36,913 --> 00:03:38,363
+Sen, för ungefär ett år sedan,
+
+122
+00:03:38,383 --> 00:03:39,302
+satt jag i en privat
+
+123
+00:03:39,322 --> 00:03:41,013
+Facebookgrupp som jag är med i.
+
+124
+00:03:41,063 --> 00:03:42,241
+Bara reparatörer.
+
+125
+00:03:42,291 --> 00:03:43,306
+Killar som jobbar med de här
+
+126
+00:03:43,326 --> 00:03:45,139
+maskinerna varje dag, precis som jag.
+
+127
+00:03:45,189 --> 00:03:46,126
+Någon lade upp en bild
+
+128
+00:03:46,146 --> 00:03:47,686
+på en frontmatad maskin som de hade
+
+129
+00:03:47,706 --> 00:03:49,619
+plockat isär åt en husdjursägare.
+
+130
+00:03:49,669 --> 00:03:51,960
+Beläggning i hela den slutna springan.
+
+131
+00:03:52,011 --> 00:03:53,165
+Ett typiskt fall, inget jag
+
+132
+00:03:53,185 --> 00:03:54,728
+inte hade sett tusen gånger.
+
+133
+00:03:54,778 --> 00:03:55,810
+Men kommentarerna
+
+134
+00:03:55,830 --> 00:03:57,115
+handlade inte om beläggningen,
+
+135
+00:03:57,135 --> 00:03:58,704
+utan om vad som fick bort den.
+
+136
+00:03:58,754 --> 00:04:00,395
+Tre olika reparatörer i tråden
+
+137
+00:04:00,415 --> 00:04:01,795
+rekommenderade en tablett
+
+138
+00:04:01,815 --> 00:04:03,602
+från ett litet svenskt företag.
+
+139
+00:04:03,652 --> 00:04:04,928
+De sa att den var gjord just
+
+140
+00:04:04,948 --> 00:04:06,702
+för att bryta ner den biologiska
+
+141
+00:04:06,722 --> 00:04:08,384
+beläggningen i de slutna utrymmena,
+
+142
+00:04:08,404 --> 00:04:10,554
+inte bara skölja över den som allt annat,
+
+143
+00:04:10,574 --> 00:04:12,343
+utan faktiskt bryta isär den.
+
+144
+00:04:12,393 --> 00:04:14,821
+De sa att tabletten har tre specifika
+
+145
+00:04:14,841 --> 00:04:16,710
+enzymer som gör tre olika jobb.
+
+146
+00:04:16,761 --> 00:04:18,463
+Det första, alfa-amylas,
+
+147
+00:04:18,483 --> 00:04:20,271
+löser upp hinnan av tvättmedel
+
+148
+00:04:20,291 --> 00:04:21,711
+och sköljmedel som håller fast
+
+149
+00:04:21,731 --> 00:04:23,391
+allt mot trumman och gummilisten.
+
+150
+00:04:23,441 --> 00:04:25,237
+När den hinnan bryts upp ligger allt
+
+151
+00:04:25,257 --> 00:04:27,029
+som fastnat i den blottat.
+
+152
+00:04:27,079 --> 00:04:28,998
+Det andra enzymet, proteas,
+
+153
+00:04:29,018 --> 00:04:31,405
+bryter ner själva proteinet i djurhåren.
+
+154
+00:04:31,455 --> 00:04:32,870
+Han sa att det är därför
+
+155
+00:04:32,890 --> 00:04:34,690
+djurhår inte bara sköljs ut.
+
+156
+00:04:34,740 --> 00:04:36,529
+De består av proteinet keratin,
+
+157
+00:04:36,549 --> 00:04:38,420
+och ingenting i ättika eller vanlig
+
+158
+00:04:38,440 --> 00:04:40,649
+maskinrengöring kan lösa upp protein.
+
+159
+00:04:40,699 --> 00:04:42,276
+Det kan proteas.
+
+160
+00:04:42,326 --> 00:04:43,889
+Det bryter ner håren så att de
+
+161
+00:04:43,909 --> 00:04:45,449
+faktiskt spolas ut, i stället för
+
+162
+00:04:45,469 --> 00:04:47,383
+att sitta kvar i maskinen för alltid.
+
+163
+00:04:47,432 --> 00:04:49,316
+Det tredje enzymet, lipas,
+
+164
+00:04:49,336 --> 00:04:50,821
+tar bort det fettiga lagret
+
+165
+00:04:50,841 --> 00:04:52,332
+från mjäll och hudfetter.
+
+166
+00:04:52,382 --> 00:04:54,500
+Han sa att det är fettet som bakterierna
+
+167
+00:04:54,520 --> 00:04:56,634
+lever på när de skapar den unkna lukten.
+
+168
+00:04:56,684 --> 00:04:58,081
+När fettet är borta förlorar
+
+169
+00:04:58,101 --> 00:04:59,655
+bakterierna sin matkälla,
+
+170
+00:04:59,675 --> 00:05:01,384
+och lukten slutar komma tillbaka.
+
+171
+00:05:01,434 --> 00:05:03,395
+Jag var skeptisk, ärligt talat.
+
+172
+00:05:03,444 --> 00:05:05,381
+Jag har testat alla maskinrengöringar
+
+173
+00:05:05,401 --> 00:05:07,154
+på marknaden, men å andra sidan
+
+174
+00:05:07,174 --> 00:05:08,961
+hade ingen av dem rätt enzymer.
+
+175
+00:05:09,012 --> 00:05:10,468
+Bara den här hade det.
+
+176
+00:05:10,517 --> 00:05:11,731
+Så efter att ha sett de här killarna
+
+177
+00:05:11,751 --> 00:05:13,320
+lägga upp före- och efterbilder
+
+178
+00:05:13,340 --> 00:05:14,847
+från kunders maskiner beställde jag
+
+179
+00:05:14,867 --> 00:05:16,534
+en kartong samma kväll och gav den
+
+180
+00:05:16,554 --> 00:05:18,243
+till det värsta fallet på min lista.
+
+181
+00:05:18,298 --> 00:05:20,256
+En kvinna med två huskies
+
+182
+00:05:20,276 --> 00:05:21,625
+och en frontmatad Whirlpool
+
+183
+00:05:21,645 --> 00:05:22,985
+som jag redan hade besökt
+
+184
+00:05:23,005 --> 00:05:24,830
+tre gånger för samma unkna lukt.
+
+185
+00:05:24,905 --> 00:05:27,258
+Hon ringde mig fem dagar senare och sa att
+
+186
+00:05:27,278 --> 00:05:29,253
+handdukarna inte luktade någonting,
+
+187
+00:05:29,273 --> 00:05:30,612
+inte ens hundhanddukarna.
+
+188
+00:05:30,662 --> 00:05:31,673
+Jag åkte tillbaka
+
+189
+00:05:31,693 --> 00:05:33,462
+och skruvade av panelen själv.
+
+190
+00:05:33,512 --> 00:05:35,464
+Beläggningen i den slutna springan
+
+191
+00:05:35,484 --> 00:05:37,284
+var nästan helt nedbruten.
+
+192
+00:05:37,367 --> 00:05:40,613
+Inte uppluckrad, inte tunnare, nedbruten.
+
+193
+00:05:40,687 --> 00:05:42,372
+Utan att jag tog isär maskinen,
+
+194
+00:05:42,392 --> 00:05:44,437
+utan att skrubba något för hand.
+
+195
+00:05:44,561 --> 00:05:47,322
+En tablett bröt ner det som inget annat
+
+196
+00:05:47,342 --> 00:05:50,161
+jag har använt, rekommenderat eller testat
+
+197
+00:05:50,181 --> 00:05:52,734
+på 19 år i yrket ens kunde rubba.
+
+198
+00:05:52,884 --> 00:05:54,516
+Efter det började jag rekommendera den
+
+199
+00:05:54,536 --> 00:05:57,001
+till varenda husdjursägare jag besökte.
+
+200
+00:05:57,051 --> 00:05:59,030
+Huskykvinnan berättade för sin syster,
+
+201
+00:05:59,050 --> 00:06:00,629
+som hade en golden retriever
+
+202
+00:06:00,649 --> 00:06:02,201
+och en fem år gammal Samsung
+
+203
+00:06:02,221 --> 00:06:03,891
+som luktade så illa att de helt
+
+204
+00:06:03,911 --> 00:06:06,055
+hade slutat tvätta hundbäddarna i den.
+
+205
+00:06:06,129 --> 00:06:08,385
+En vecka senare sms:ade hon mig en bild
+
+206
+00:06:08,405 --> 00:06:10,674
+på sina barn som sov på nytvättade filtar,
+
+207
+00:06:10,694 --> 00:06:12,398
+med golden retrievern mellan sig.
+
+208
+00:06:12,454 --> 00:06:14,448
+Hon skrev: första gången
+
+209
+00:06:14,468 --> 00:06:16,788
+de inte luktar blöt hund, tack.
+
+210
+00:06:16,948 --> 00:06:19,641
+Alla de här hade testat samma lista först.
+
+211
+00:06:19,755 --> 00:06:22,552
+Ättika, bikarbonat, rengöringsprogrammet,
+
+212
+00:06:22,572 --> 00:06:24,709
+byta tvättmedel, skrubba gummilisten,
+
+213
+00:06:24,729 --> 00:06:26,455
+hela checklistan från internet.
+
+214
+00:06:26,505 --> 00:06:28,821
+Inget av det fungerade, för inget av det
+
+215
+00:06:28,841 --> 00:06:30,516
+var någonsin gjort för att bryta ner
+
+216
+00:06:30,536 --> 00:06:32,134
+det som faktiskt växer där inne.
+
+217
+00:06:32,184 --> 00:06:35,260
+Produkten heter Maskinrent från Norrtvätt.
+
+218
+00:06:35,310 --> 00:06:36,585
+Ett litet svenskt företag
+
+219
+00:06:36,605 --> 00:06:38,343
+som gör den för hem med husdjur.
+
+220
+00:06:38,392 --> 00:06:39,898
+Och de följde forskningen om vad som
+
+221
+00:06:39,918 --> 00:06:41,859
+faktiskt händer inne i de här maskinerna,
+
+222
+00:06:41,879 --> 00:06:42,899
+och tog fram något som
+
+223
+00:06:42,919 --> 00:06:44,503
+riktar in sig just på det.
+
+224
+00:06:44,580 --> 00:06:45,938
+Jag har gett den till husdjursägare
+
+225
+00:06:45,958 --> 00:06:47,887
+med huskies, golden retrievers,
+
+226
+00:06:47,907 --> 00:06:49,778
+schäfrar, labradorer, you name it.
+
+227
+00:06:49,883 --> 00:06:52,231
+Och resultatet är alltid detsamma.
+
+228
+00:06:52,283 --> 00:06:54,090
+Den unkna lukten är borta,
+
+229
+00:06:54,110 --> 00:06:56,362
+och tvätten luktar bara tvätt igen.
+
+230
+00:06:56,467 --> 00:06:58,770
+Just nu kör de köp två,
+
+231
+00:06:58,790 --> 00:07:01,052
+få två på köpet, plus fri frakt.
+
+232
+00:07:01,123 --> 00:07:03,355
+Fyra paket för priset av två, tillräckligt
+
+233
+00:07:03,375 --> 00:07:05,201
+för att hålla maskinen ren i månader.
+
+234
+00:07:05,250 --> 00:07:06,534
+Och du får 30 dagars
+
+235
+00:07:06,554 --> 00:07:07,986
+pengarna-tillbaka-garanti.
+
+236
+00:07:08,036 --> 00:07:08,896
+Så funkar det inte,
+
+237
+00:07:08,916 --> 00:07:10,182
+skickar du bara tillbaka det.
+
+238
+00:07:10,232 --> 00:07:11,426
+Klicka på länken nedan
+
+239
+00:07:11,446 --> 00:07:12,564
+och kolla in det nu.

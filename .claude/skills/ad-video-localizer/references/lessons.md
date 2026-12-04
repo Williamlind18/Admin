@@ -377,3 +377,24 @@ defaults to cut_off.
 - **Shop images:** norrtvatt.se is not Shopify (`/products.json` is a 404). The product shots are on
   `saaycplurnkwgvqk.public.blob.vercel-storage.com/merchant-assets/...`, linked from the homepage HTML.
   The 800x800 Maskinrent box on a splash background works for end cards.
+
+## Same ad, new voice, and keeping the text-free footage (video66 = video57, B16)
+- **Save the text-free footage.** The B14 Vmake result lived only in the scratchpad and was gone when the
+  user wanted the same ad with a new voice. Vmake keeps no old jobs: `query-task` on an 11-day-old
+  task ID returned `api_status=None` indefinitely.
+  - Store every text-free video in `leverans/underlag/textfri/`, packed under 95 MB.
+  - Without audio, use a two-pass 1650k for 7 minutes.
+- **ElevenLabs results can be re-fetched.** `creative_get_flow_run_status` on an old flow and session
+  ID hands out fresh signed URLs, so B14's music bed came back without new credits.
+- **Local caption removal without Vmake:**
+  - Script: `cap_inpaint.py` in the scratchpad.
+  - Detect the white caption box: a white top-padding row and a white bottom-padding row with dark text
+    between, at the known caption heights. Its width is the text extent plus 16 px.
+  - Fill it with `cv2.inpaint` TELEA (radius 9) on a mask 6 px wider, blur the fill (sigma 2) and
+    feather the edge (sigma 3).
+  - Speed was 0.15 s per frame, about 33 minutes for 7:13. It leaves a soft blurred band that our
+    captions cover.
+  - It also smudges look-alike UI text, such as commenters' names on a white card. Restore those from
+    the source frame in the overlay.
+- **A slower voice:** "Man mörk röst - SE" spoke ~6.5 % slower than B14's voice, which needed a tempo
+  ceiling of 1.15 (mean 1.09) to keep sentences within 0.46 s of the original.

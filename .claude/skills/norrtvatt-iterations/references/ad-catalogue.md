@@ -239,6 +239,19 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   - Captions removed with Vmake SKM0002; new upbeat music bed (61 s).
 - Box: ? Learning: –
 
+## B16 – B14 with a new voice (video66 = video57, 2026-12-04)
+- Files: `norrtvatt_video66_danny_slutade_morkrost_sv.mp4` (+ .srt), on branch
+  `claude/ecstatic-thompson-it7k4c`. The script is B14's (`manus_video57_danny_slutade.txt`). Source tag:
+  video66, the same file as video57 (identical SHA-256).
+- What changed from B14: only the voice, `UkRAtFubBAJ0Ggc3W2XX` ("Man mörk röst - SE"). Script,
+  timing references, cards, text message, end card and music bed are B14's.
+- This voice is ~6.5 % slower than B14's (452 s of speech against 424 s), so atempo averages 1.09
+  (max 1.15).
+- Captions were removed locally with OpenCV inpainting, not Vmake (no credits). It leaves a soft blurred
+  band where the old caption boxes were; our captions sit on top of it.
+- Use it as a voice test against B14: same ad, different voice.
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

@@ -1,0 +1,111 @@
+Norrtvätt Maskinrent – video60 (svenska), B15: Uproot-annons "Reparatören, 19 år, biofilm" gjord 1:1
+Källa: GitHub-release video60 (Uproot Clean: "If your clothes come out smelling musty or a little like wet dog ..."), 4:57.
+Samma bild, klipp, struktur, berättelse, ton och längd som originalet. 89 meningar som originalet, i samma ordning och med samma
+  påståenden (kortare formulerade, eftersom originalets talare pratar mycket fort); varje svensk mening ligger där originalets
+  mening ligger i bilden (i snitt 0,7 s ifrån; biofilm, 1904, enzymer, NASA, alfa-amylas, proteas, lipas och chattbubblan inom 0,7 s).
+Röst: ElevenLabs eleven_v4, language_code sv, voice ID PLzKW5f9DmyCn5Vot26M ("manlig röst 40-50 år skånsk - SE"), 13 stycketagningar
+  (meningarna 1–7, 8–14, 15–21, 22–28, 29–35, 36–42, 43–49, 50–56, 57–63, 64–70, 71–77, 78–83, 84–89),
+  atempo x0,95–1,05, pauser 0,18–0,40 s (snitt 0,22 s).
+Musik: ny instrumental ElevenLabs Music v2.5 i originalets stil (lugn dokumentärstil, ca 95 BPM, e-moll), loopad, ca 19 dB under rösten.
+Text i bild: borttagen med Vmake (undertexter och grafisk text), sedan svensk text på samma ställen.
+Utbytt: "Uproot Washing Machine Cleaner Pro" -> "Maskinrent, från Norrtvätt", "a small company out of Florida" -> "ett litet svenskt
+  företag" (delen om "kända verktyg för djurhår" borttagen), "Affresh, OxiClean, Tide" -> "tre stora märkens maskintabletter",
+  "2,092,051 pet households" -> "över femtontusen kunder", "$9.99 a box" -> "runt tvåhundrafemtio kronor paketet",
+  "60 day money back" -> "pengarna tillbaka inom trettio dagar". Inga konkurrenter nämns. Användaren har bekräftat att alla
+  påståenden stämmer (77 %, teknikern och kundberättelserna, NASA, två veckor, 1904, huden) och erbjudandet.
+Bild: alla klipp behålls (även konkurrenternas förpackningar och Uproots kartonger). Svensk text i bild: Biofilm / Bakterier,
+  UPPFUNNET 1904, ENZYM, ALFA-AMYLAS, PROTEAS, LIPAS, chattbubblorna ("Hon ville ha tillbaka den." / "Tack"), 15 000+ och
+  KÖP 2 FÅ 2 GRATIS. Slutbilden (Uproot-logga, kartong, SHOP NOW) är bytt mot vår i samma stil: NORRTVÄTT-loggan, Maskinrent-paketet,
+  KÖP 2 FÅ 2 GRATIS, + FRI FRAKT, HANDLA NU, 4,8/5 och 15 000+ nöjda kunder.
+  Undertexter: 1–3 ord i Montserrat ExtraBold där originalets satt (överst vid 2:06–2:08 som i originalet).
+
+SVENSKT MANUS (start - slut i videon | originalets start | original)
+01  0:00.00-0:06.07  |0:00.00|  Luktar tvätten unket eller blöt hund, är det sjuttiosju procents risk att mögel eller bakterier följt med.  (If your clothes come out smelling musty or a little like wet dog, there is a 77% chance mold or bacteria came out of that machine with them.)
+02  0:06.25-0:10.19  |0:06.00|  Få husdjursägare känner till knepet som fixar det på en enda tvätt.  (And the surprising part is that most pet parents have no idea about the simple trick that gets rid of it in a single cycle.)
+03  0:10.43-0:12.37  |0:11.00|  Jag har lagat tvättmaskiner i nitton år.  (I have been fixing washing machines for 19 years.)
+04  0:12.55-0:14.67  |0:13.00|  Jag har plockat isär över tusen stycken.  (I have pulled apart well over a thousand of them.)
+05  0:14.85-0:17.29  |0:15.00|  I husdjurshem är samtalet alltid detsamma.  (And in a pet home, the call is always the same.)
+06  0:17.47-0:19.85  |0:17.00|  Handdukar som luktar fukt innan de torkat.  (Towels that smell damp before they are even dry.)
+07  0:20.03-0:22.73  |0:19.00|  Doften av blöt hund i en nytvättad tröja.  (That faint wet dog smell clinging to a shirt you just pulled out of the wash.)
+08  0:23.13-0:26.33  |0:22.00|  Du skäms i smyg och undrar om det är du som luktar.  (And you are quietly embarrassed by it, wondering if you are the one who smells now and just cannot tell anymore.)
+09  0:26.73-0:32.69  |0:26.45|  Så du byter tvättmedel, kör ättika och en tablett i månaden, men lukten kommer alltid tillbaka.  (So you switch detergents, you run vinegar cycles, you drop an Efresh tablet in every month like the box says, and every single time, that smell fades for a day before crawling right back.)
+10  0:33.09-0:35.00  |0:34.94|  Men här är det som överraskar alla.  (Now, here's the part that catches everybody off guard.)
+11  0:35.18-0:37.94  |0:37.03|  I nio fall av tio är maskinen helt felfri.  (Nine times out of ten, there is nothing wrong with that machine.)
+12  0:38.12-0:39.01  |0:39.00|  Den går perfekt.  (It runs perfectly.)
+13  0:39.19-0:41.06  |0:39.84|  Lukten kommer från något som lever.  (The smell is coming from something alive.)
+14  0:41.24-0:46.00  |0:41.71|  Bakom trumman finns ett förseglat utrymme som vattnet forsar genom, men du når det aldrig.  (Behind your drum, there is a sealed space that water rushes through on every wash and you cannot see it, open it, or reach it.)
+15  0:46.18-0:49.87  |0:47.01|  Det försluts på fabriken, och ingen säger att problemen börjar där.  (The machine was built that way, sealed shut at the factory, and no one ever tells you that is where the trouble starts.)
+16  0:50.05-0:52.89  |0:51.65|  Tvättmedel och sköljmedel lämnar en kladdig hinna.  (Soap and softener leave a sticky film on every surface back there.)
+17  0:53.07-0:54.94  |0:54.26|  Djurhår fastnar i den för gott.  (Pet hair sticks to that film and never leaves.)
+18  0:55.12-0:57.24  |0:56.05|  Mjäll och hudfett lägger sig ovanpå.  (Dander and skin oils pile on top.)
+19  0:57.42-1:00.29  |0:57.33|  Sen kommer bakterierna, för allt det där är mat.  (And then bacteria arrive because to them all of that is food.)
+20  1:00.47-1:03.42  |0:59.83|  När de väl flyttat in gör de något som få känner till.  (Once they settle in they do something most people have no idea about.)
+21  1:03.60-1:06.23  |1:02.73|  De bygger en slemmig sköld och gömmer sig under den.  (They build a slimy shield over themselves and hide underneath it.)
+22  1:06.41-1:09.55  |1:06.00|  Skölden kallas biofilm, och den överlever allt.  (That shield is called a biofilm, and it is the reason this thing survives everything you throw at it.)
+23  1:09.73-1:10.93  |1:10.00|  Och det tar inte flera år.  (And it does not take years.)
+24  1:11.11-1:16.11  |1:11.00|  Med husdjur fäster biofilm i en ny maskin på två veckor och växer varje månad.  (In a pet home, biofilm can take hold inside a brand new machine in about two weeks, and every month after that it only grows thicker and harder to reach.)
+25  1:16.29-1:18.92  |1:17.00|  Så just nu lever en koloni bakom din trumma.  (So there is a colony living behind your drum right now.)
+26  1:19.11-1:22.19  |1:19.00|  Under en egen rustning, och den har överlevt varje tvätt.  (Sealed under armor it built itself, and it has survived every wash you have ever run.)
+27  1:22.37-1:24.28  |1:22.00|  Det är den som ger lukten i dina kläder.  (It gives off the exact smell you keep finding on your clothes.)
+28  1:24.45-1:26.54  |1:24.33|  Och lukten är egentligen ingen lukt.  (And that smell is not really a smell at all.)
+29  1:26.72-1:27.82  |1:26.00|  Den är en signal.  (It is a signal.)
+30  1:28.00-1:31.51  |1:26.73|  Bakterier och mögel följer med ut och sätter sig i allt du bär.  (It means bacteria and mold are riding out of that machine on every load and settling into everything you wear.)
+31  1:31.69-1:33.21  |1:31.31|  Tvätten var aldrig smutsig.  (Your laundry was never dirty.)
+32  1:33.39-1:35.45  |1:32.33|  Den har tvättats i kolonin hela tiden.  (It has been washing itself in that colony this whole time.)
+33  1:35.85-1:38.45  |1:34.77|  Och biofilmen är skälet till att inget funkat.  (And that biofilm is the reason nothing you tried ever worked.)
+34  1:38.85-1:42.84  |1:37.58|  Ättika är en svag syra som blir för utspädd i en full maskin.  (Vinegar is a weak acid, and the second a full cycle fills with water, it is too diluted to break through anything at all.)
+35  1:43.24-1:46.90  |1:42.47|  Bikarbonat löser sig knappt i kallt vatten och spolas bort.  (Baking soda never even gets the chance, because it barely dissolves in cold water and washes straight down the drain before it can touch the buildup.)
+36  1:47.30-1:52.23  |1:48.01|  Rengöringsprogrammet är bara varmt vatten, men maskinen är ju alltid varm och fuktig.  (And the self-clean cycle is just hot water, which sounds like it should work until you realize the inside of your machine is warm and wet after every single load.)
+37  1:52.63-1:55.35  |1:54.00|  Kolonin har levt i varmt vatten hela livet.  (That colony has been living in hot water its whole life.)
+38  1:55.75-1:57.00  |1:56.26|  Det är just det den tål.  (It is the one thing it is built to survive.)
+39  1:57.40-1:59.69  |1:58.00|  Sen har vi branschens största skandal.  (Then there is what I would call the biggest scandal in this entire industry.)
+40  2:00.09-2:03.61  |2:00.62|  Vänd på tre stora märkens maskintabletter och läs innehållet.  (Pick up an Afresh or an OxiClean or a Tide washer tablet, peel the label off, and read what is actually inside.)
+41  2:03.79-2:07.39  |2:05.42|  Samma kemikalie i alla tre: syrebaserat blekmedel.  (It is the same chemical in all three, oxygen bleach.)
+42  2:07.57-2:11.60  |2:07.74|  Tre kartonger, tre priser, och samma formel från nittonhundrafyra.  (Three different boxes, three different prices, one identical formula that was invented back in 1904, over 120 years ago.)
+43  2:11.78-2:15.40  |2:12.82|  Den kan irritera huden, men bryter ändå inte igenom biofilm.  (It is harsh enough to irritate your skin, and after all that, it still cannot break through a biofilm.)
+44  2:15.58-2:19.19  |2:17.00|  Utan husdjur gör det inte så mycket, då finns knappt mat för en koloni.  (In a home with no pets, that is fine, because there is barely anything for a colony to feed on.)
+45  2:19.37-2:21.76  |2:20.86|  Men med husdjur är det en helt annan värld.  (But a pet home is a different world entirely.)
+46  2:21.94-2:25.79  |2:22.73|  Djurhår är protein, mjäll är fett, och skölden likaså.  (Pet hair is protein, dander is grease, and that armored shell is more of the same.)
+47  2:25.97-2:28.85  |2:26.23|  Och blekmedel kan inte bryta ner protein eller fett.  (And oxygen bleach physically cannot break down protein or grease.)
+48  2:29.03-2:31.00  |2:28.88|  Det är ren kemi, det har aldrig gått.  (It is chemistry, and it has never once been possible.)
+49  2:31.18-2:34.52  |2:31.00|  Det skummar, sköljer över rustningen och lämnar kolonin kvar.  (So it foams up, rinses right over the armor, and leaves the colony exactly where it was.)
+50  2:34.70-2:35.93  |2:34.67|  Alla når beläggningen.  (So they all reach the buildup.)
+51  2:36.11-2:37.64  |2:35.99|  Men ingen bryter igenom den.  (Not one of them breaks through it.)
+52  2:37.82-2:42.13  |2:37.49|  Lukten kommer tillbaka och du skyller på dig själv, men ingen av dem var gjord för det här.  (The smell fades for a day, then it comes right back, and you blame yourself for buying the wrong product, when the truth is, none of them were ever built for this.)
+53  2:42.31-2:45.18  |2:43.49|  Det som bryter isär biofilm är inte kemikalier.  (So what actually breaks a biofilm apart is not a chemical at all.)
+54  2:45.36-2:46.32  |2:46.00|  Det är enzymer.  (It is enzymes.)
+55  2:46.50-2:48.60  |2:47.00|  Enzymer sköljer inte över rustningen.  (Enzymes do not rinse over that armor.)
+56  2:48.78-2:52.66  |2:48.00|  De löser upp den, för varje enzym bryter ner ett enda ämne.  (They dissolve it, because each one is built to break apart one specific material and nothing else.)
+57  2:52.84-2:54.38  |2:53.00|  Det är ingen konspiration.  (And this is not some conspiracy.)
+58  2:54.56-2:56.19  |2:54.00|  Det kommer från NASA:s forskning.  (It came out of NASA research.)
+59  2:56.37-3:01.03  |2:55.00|  I rymdskepp växer biofilm i ledningarna, där starka medel förstör utrustningen.  (Up in a sealed spacecraft, biofilm grows inside the water lines and the waste systems, and you cannot pour anything harsh in there without destroying the equipment.)
+60  3:01.21-3:04.23  |3:01.00|  Så de tog fram enzymer som bara bryter ner biofilmen.  (So they engineered enzymes to break the biofilm down without touching anything else.)
+61  3:04.41-3:07.35  |3:04.00|  Sen tog sjukhusen efter, och använder enzymer än i dag.  (Hospitals picked it up next, and they have used enzymes to clean ever since.)
+62  3:07.53-3:08.97  |3:06.30|  Det gör stortvätterier också.  (So do industrial laundries.)
+63  3:09.15-3:12.38  |3:07.51|  Ingen av dem använder blekmedel, för de vet att det inte funkar.  (Not one of them uses oxygen bleach for this, because they all know it does not work.)
+64  3:12.56-3:14.45  |3:11.19|  Proffsen har vetat i årtionden.  (So the pros have known for decades.)
+65  3:14.63-3:17.93  |3:12.77|  Du fick aldrig veta, för blekmedel är billigt och drar in pengar.  (You were simply never told, because oxygen bleach is cheap to make, and it prints money sitting on a shelf.)
+66  3:18.11-3:23.01  |3:16.50|  Därför har få husdjursägare haft en riktigt ren maskin eller riktigt rena kläder.  (And that is the real reason most pet parents have never once had a truly clean washing machine, or clothes that come out genuinely clean instead of coated in whatever was living in there.)
+67  3:23.39-3:29.10  |3:23.48|  Nu har ett litet svenskt företag satt de tre enzymer som behövs i en tablett för husdjurshem.  (A small company out of Florida finally built all three of the enzymes that matter into one tablet for pet homes.)
+68  3:29.33-3:34.23  |3:29.10|  Alfa-amylas löser hinnan som håller fast kolonin, så allt under blottas.  (Alpha amylase dissolves the film holding the colony against the drum, so the biofilm loses its foundation and everything underneath is exposed.)
+69  3:34.63-3:40.79  |3:34.85|  Proteas bryter ner keratinet i djurhåren, som blekmedel inte rår på, så håren spolas ut.  (Protease breaks down the keratin protein in the pet hair, the exact thing oxygen bleach cannot touch, so it finally flushes free instead of recirculating load after load.)
+70  3:41.19-3:45.75  |3:41.55|  Och lipas tar bort fettet som bakterierna lever av, så lukten slutar komma tillbaka.  (And lipase strips the greasy dander layer the bacteria feed on, so the colony loses its food and the smell stops coming back.)
+71  3:45.93-3:49.34  |3:46.35|  Ett blottar, ett förstör, och ett svälter ut resten.  (One exposes it, one destroys it, one starves whatever is left.)
+72  3:49.52-3:53.59  |3:48.92|  Jag gav den till mitt värsta fall: en mamma med två schäfrar och en grand danois.  (I gave it to the worst case on my list, a mom with two German Shepherds and a Great Dane.)
+73  3:53.77-3:57.29  |3:52.26|  Hon hade testat allt, och jag hade varit där tre gånger för lukten.  (Her top loader had been through everything, and I had already been out there three times for the same smell.)
+74  3:57.47-4:02.36  |3:56.32|  Dagarna efter ringde hon: handdukarna luktade ingenting, och hon hade sniffat som en galning.  (She called me a few days later and said her towels came out of the dryer smelling like nothing at all, and she had stood there sniffing a hand towel like a crazy person just to be sure.)
+75  4:02.54-4:04.17  |4:02.52|  Så jag skruvade loss panelen själv.  (So I went back and pulled the panel myself.)
+76  4:04.35-4:06.88  |4:03.85|  Lagret hade inte bara lossnat eller tunnats ut.  (That layer in the sealed gap was not loosened, and it was not thinned out.)
+77  4:07.06-4:09.35  |4:07.00|  Det var sönderbrutet och bortspolat.  (It was broken apart and flushed out.)
+78  4:09.53-4:13.12  |4:09.00|  En tablett klarade det inget annat klarat på nitton år.  (One tablet did what nothing else I had used or tested in 19 years could even scratch.)
+79  4:13.52-4:15.86  |4:14.00|  Sen dess tipsar jag alla husdjursägare.  (I have recommended it to every pet parent I visit ever since.)
+80  4:16.11-4:22.57  |4:16.00|  En kunds dotter vägrade sova med sin filt för lukten, och snart kom en bild på henne under den, med hunden vid fötterna.  (One of them had a daughter who refused to sleep with her own blanket anymore because of the smell, and a couple weeks later, she sent me a photo of that little girl curled up under it with a dog at her feet.)
+81  4:22.97-4:25.43  |4:23.00|  Det stod bara: hon ville ha tillbaka den. Tack.  (The message just said, she asked for it back, Thank you.)
+82  4:25.61-4:30.10  |4:25.56|  Den heter Maskinrent, från Norrtvätt, ett litet svenskt företag.  (It is called the Uproot Washing Machine Cleaner Pro, made by that small Florida company behind those famous pet hair removal tools.)
+83  4:30.50-4:34.57  |4:31.00|  Den är gjord för det som växer i maskinen, och den är skonsam mot alla ytor.  (They built it specifically for what grows inside a pet owner's machine, and it is gentle on every surface inside.)
+84  4:34.75-4:37.58  |4:34.98|  Inga starka kemikalier genom trumman eller rören.  (No harsh chemicals running through the drum or the pipes.)
+85  4:37.76-4:40.15  |4:38.53|  Över femtontusen kunder har redan bytt.  (More than 2,092,051 pet households have already switched to it.)
+86  4:40.33-4:45.11  |4:41.63|  Just nu är det köp två, få två och fri frakt, runt tvåhundrafemtio kronor paketet.  (Right now, they are running a buy two, get two free deal, plus free shipping, which comes to around $9.99 a box with a 60 day money back guarantee.)
+87  4:45.29-4:48.31  |4:47.75|  Och funkar den inte får du pengarna tillbaka inom trettio dagar.  (If it does not work, you send it back.)
+88  4:48.49-4:52.95  |4:49.10|  Har du husdjur och unken tvätt, sluta med medel som aldrig var gjorda för biofilm.  (So if your laundry still smells musty and you have pets, stop trying to clean a biofilm with something that was never built to break it.)
+89  4:53.13-4:55.15  |4:53.67|  Klicka på länken medan erbjudandet gäller.  (Click the link below while the deal is still running.)

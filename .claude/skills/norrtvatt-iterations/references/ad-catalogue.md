@@ -332,3 +332,24 @@ chance ...", 4:57). The same Uproot ad as B04, now made 1:1. Delivery on branch 
   positioning "the industry scandal" (100-year-old oxygen bleach); urgency offer + "medan erbjudandet gäller".
 Box: ? (label after 7 days live).
 
+## B16 – Maskinrent 16, she wanted to scrap a good washer (made 2026-12-04, 1:1 of an Uproot ad)
+Source: release video65 (Uproot Clean, "She wanted to throw away a perfectly good washing machine. My 30 second fix might have
+saved her $700", 3:45). Delivery on branch claude/inspiring-feynman-uo7z24: `leverans/norrtvatt_maskinrent_video65_sv.mp4`
++ `.srt`, script `leverans/manus_norrtvatt_video65.txt`. No parent (a new Uproot source), so no I part.
+- Made 1:1: same shots, cuts, structure, story, tone and length; 68 sentences as in the original, each placed where the
+  original's sentence sits (mean 0.55 s off). The first two sentences are whispered as in the original (own take with
+  `[whispers]`), then the normal voice.
+- Voice PLzKW5f9DmyCn5Vot26M ("manlig röst 40-50 år skånsk - SE", the technician), eleven_v4 sv, 10 takes, atempo
+  0.95-1.05, pauses 0.18-0.48 s (mean 0.34; the Swedish is shorter than the English, so it slows a little). New ElevenLabs
+  music bed in the original's style (calm documentary, ~100 BPM, E minor) at -19 dB.
+- Captions removed with LaMa (the Vmake account had no credits), Swedish captions in the same places (top for the whispered
+  hook). Our end card in the original's layout (NORRTVÄTT logo, Maskinrent pack, KÖP 2 FÅ 2 GRATIS, HANDLA NU, 4,8/5,
+  15 000+ nöjda kunder). The handwritten "Lipase" label on a beaker is part of the footage and stays.
+- Swaps: $700 → "sjutusen kronor", Affresh/OxiClean → "maskinrengörare, fläckmedel" (packs stay in the footage), "one tablet
+  every two weeks" → "en tablett i månaden" (our usage), Uproot + "the people behind those famous pet hair removal tools" →
+  "Maskinrent, från Norrtvätt, ett litet svenskt företag", 60 → 30 days money back. Approved by the user.
+- Components: angle "the machine isn't broken, the smell lives behind the drum"; avatar pet owner about to replace a washer;
+  desire save the machine and the money; mechanism three enzymes; authority technician 19 years + teardown + one-tablet test
+  with drain water; awareness problem aware; format whispered hook + teardown story; urgency offer + "ta din nu".
+Box: ? (label after 7 days live).
+

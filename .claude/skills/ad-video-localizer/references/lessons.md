@@ -193,3 +193,13 @@
 - `plan_on_reference.py` with `--tmax 1.08` put half the sentences at 1.08; capping at 1.05 with key-visual weights
   cost only 0.14 s of mean offset.
 
+## Whispered hook and LaMa without Vmake (video65, B16, Dec 2026)
+- A whispered opening: give the whispered sentences their own short take with `[whispers]` at the start (eleven_v4 tag);
+  the voiced share of active frames dropped from ~0.45 to ~0.22, so it really whispers. The normal takes follow as usual.
+- Vmake can fail with `credit_required`; nothing is charged and the task must not be re-run. LaMa is then the clean option:
+  `burned_captions.py detect --box-h 48` (measure the box) found 6 037 of 6 748 frames; the whole-height pass found the top
+  hook captions, and four short manual ranges covered the rest (white backgrounds). Pad the boxes 8 px sideways and 10 px
+  up/down, bridge gaps of up to 3 frames, then `lama_inpaint.py` with 4 threads in one process: ~0.6 s per frame (about an
+  hour for 6 500 frames), and the captions vanish without a smudge.
+- `ocr_captions.py` (cc mode) found only 490 of 6 748 frames on this footage; `burned_captions.py detect` worked far better.
+

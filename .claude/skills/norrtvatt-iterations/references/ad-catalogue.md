@@ -307,3 +307,28 @@ about the smell", 6:51). Delivery on branch claude/inspiring-feynman-uo7z24: `le
   enzymes (alfa-amylas, proteas, lipas); authority the husband who fixed washers as a hobby (3rd person) plus the mechanism;
   awareness problem aware; format long first-person story (6:51); urgency offer + "medan erbjudandet gäller".
 Box: ? (label after 7 days live).
+
+## B15 – Maskinrent 15, repairman 19 years, biofilm (made 2026-12-04, 1:1 of an Uproot ad)
+Source: release video60 (Uproot Clean, "If your clothes come out smelling musty or a little like wet dog, there is a 77%
+chance ...", 4:57). The same Uproot ad as B04, now made 1:1. Delivery on branch claude/inspiring-feynman-uo7z24:
+`leverans/norrtvatt_maskinrent_video60_sv.mp4` + `.srt`, script `leverans/manus_norrtvatt_video60.txt`. No I part.
+- Made 1:1: same shots, cuts, structure, story, tone and length; 89 sentences as in the original, each placed where the
+  original's sentence sits (mean 0.7 s off; biofilm, 1904, enzymes, NASA, alfa-amylas, proteas, lipas and the chat bubble
+  within 0.7 s). The original speaker reads ~25 characters/s, so every Swedish sentence is shorter (4 786 characters) but
+  keeps its claim.
+- Voice PLzKW5f9DmyCn5Vot26M ("manlig röst 40-50 år skånsk - SE", the technician), eleven_v4 sv, 13 paragraph takes,
+  atempo 0.95-1.05, pauses 0.18-0.40 s (mean 0.22). New ElevenLabs music bed in the original's style (calm documentary,
+  ~95 BPM, E minor) at -19 dB.
+- Text removed with Vmake SKM0002 (captions and graphic text), then Swedish text in the same places: Biofilm / Bakterier,
+  UPPFUNNET 1904, ENZYM, ALFA-AMYLAS, PROTEAS, LIPAS, the chat bubbles, 15 000+, KÖP 2 FÅ 2 GRATIS; our end card
+  (NORRTVÄTT logo, Maskinrent pack, KÖP 2 FÅ 2 GRATIS, + FRI FRAKT, HANDLA NU, 4,8/5, 15 000+ nöjda kunder).
+- Swaps: Uproot → "Maskinrent, från Norrtvätt", Florida → "ett litet svenskt företag" (the "famous pet hair tools" part
+  dropped), Affresh/OxiClean/Tide → "tre stora märkens maskintabletter" (their packs stay in the footage), 2,092,051
+  households → "över femtontusen kunder", $9.99 a box → ~250 kr per pack, 60 → 30 days money back. The user confirmed
+  every claim (77 %, the technician and his case stories, NASA, two weeks, 1904, skin irritation) and the offer.
+- Components: angle "the smell is a living colony (biofilm) behind the drum; oxygen bleach can't break it, enzymes can";
+  avatar pet owner; desire smell gone, shame gone; mechanism three enzymes (expose, destroy, starve); authority technician
+  19 years / 1 000+ machines, NASA → hospitals → industrial laundries, two case stories; awareness solution aware;
+  positioning "the industry scandal" (100-year-old oxygen bleach); urgency offer + "medan erbjudandet gäller".
+Box: ? (label after 7 days live).
+

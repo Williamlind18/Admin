@@ -177,3 +177,19 @@
 - Green graphics (an EWG badge, FREE tags and banner) are easy to track by colour on the source: the bbox of the green pixels,
   a median over ±2 frames, and a white box that pops in at full opacity (a half-transparent box over the graphic looks messy).
 - A third-party seal we don't have (EWG VERIFIED) goes under a white box with a true claim ("SKONSAM MOT ALLA YTOR").
+
+## Vmake + a very fast original speaker (video60, B15, Dec 2026)
+- Vmake `SKM0002` on a 4:57 ad took ~2 minutes, kept fps and length, and removed captions plus most graphic words.
+  Animated title words (ALPHA-AMYLASE, PROTEASE, LIPASE, ENZYME, INVENTED 1904) were only partly removed and left
+  smears or letters ("P...SE"); a white box with the Swedish word over the word's whole on-screen time covers them.
+  Find what Vmake touched with a per-frame diff source vs. clean outside the caption band, then check the clean video
+  at 4-10 fps around each hit for leftovers and the word's real start and end.
+- Chat bubbles: Vmake blanked one bubble and left the other; redraw both bubbles with Swedish typed text.
+- eleven_v4 status results now include word timings. They give good sentence cuts, but can be compressed at a take's
+  start (a 0.65 s sentence that really took 1.2 s), so cut with `split_takes.py`'s pause search and use the word times
+  only as a check. The status call can exceed the tool output limit; it is then saved to a file you can parse.
+- The English speaker read ~25 characters/s; Swedish v4 reads ~16. A 1:1 version keeps every sentence and claim but
+  needs ~65 % of a literal translation's length. A 400-credit tempo test before the takes set the target length.
+- `plan_on_reference.py` with `--tmax 1.08` put half the sentences at 1.08; capping at 1.05 with key-visual weights
+  cost only 0.14 s of mean offset.
+

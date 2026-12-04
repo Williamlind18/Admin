@@ -442,3 +442,25 @@ defaults to cut_off.
   Google Fonts CSS API) with a green Gaussian glow, the key word in red, the product line in cyan, and a
   typewriter reveal over ~0.75 s. The script `leverans/underlag/video61_render.py` does it all in one
   pass with PIL and cv2 (51 s rendered in under a minute).
+
+## Redoing the original's graphics in Swedish (video65, 6:04 Uproot grandpa ad, 2026-12-04)
+- **Local LaMa instead of Vmake** (the user's choice): masks from OCR'd caption boxes, `lama_inpaint.py` with
+  `LAMA_THREADS=4` ran ~0.6 s per frame, so a 6-minute ad takes about 90 minutes. Other CPU work in the same
+  container slows it down; start it first and build overlays meanwhile.
+- **ElevenLabs Scribe nodes in a flow return no word times by default.** Set
+  `model_parameters: {"include_timestamps": true}` on every STT node before running it (free).
+- **Frame-accurate reads:** `cv2.VideoCapture.set(CAP_PROP_POS_FRAMES)` was off on these files, and the first
+  frame after `ffmpeg -ss` can be a bad decode. Seek 3 frames early and drop them (`ov/fr.py` pattern), or
+  decode sequentially.
+- **Replace graphics per frame, keep their animation:** detect each element on the original (`src.mp4`) and
+  draw on the cleaned frame with the same box, so pop-ins, slides and pulses stay intact:
+  - chat bubbles: blue connected components give the box and scale; fill the text area with the bubble
+    colour, redraw the text in Roboto, and type it at the original's pace (ink right edge of the typed
+    English → same share of the Swedish line). Labels ("Emily // 12:30") go with `cv2.inpaint` on the blurred
+    background.
+  - teal offer pills that open vertically: clip a pre-rendered Swedish pill to the detected teal box.
+  - price and badge: mask the saturated pixels (`g-r>70 & b-r>50`), dilate, inpaint with LaMa, then paste
+    the Swedish version scaled to the detected box. Zoom animations leave a faint, larger ghost copy:
+    clear a disc 1.45× the box in the moving frames, and blur our badge by 1-3 px there.
+- **Hide burned captions where the original hides them:** the original showed no captions while the text
+  messages, offer pills and price were on screen (they carry the words). Keep those lines in the .srt.

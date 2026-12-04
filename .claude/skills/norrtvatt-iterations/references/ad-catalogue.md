@@ -193,6 +193,32 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
 - Voice: OvO33bxTqNfwQfoR6mVh ("Äldre man 50-60 år"), eleven_v4, one take (95 credits).
 - Box: ? Learning: –
 
+## B15 – video65, grandpa repairman, Emma and Cooper, 1:1 Uproot (2026-12-04)
+- Files: `manus_video65_morfar_cooper.txt`, `norrtvatt_video65_morfar_cooper_sv.mp4` (+ .srt). Source tag:
+  video65. A 1:1 Swedish version of a 6:04 Uproot ad, not an iteration: same footage, cuts, story, tone and
+  length, 80 sentences translated in order. No parent.
+- Hook: "Luktar handdukarna blöt hund och är fulla av hår, så skyll inte på hunden." + "Efter fyrtio år som
+  tvättmaskinsreparatör kan jag visa NASA-knepet som fixar det på en körning."
+- Story: the granddaughter Emma's house smells of wet dog, she tried everything and nearly rehomed the golden
+  retriever Cooper; grandpa (repairman 40 years) shows the gasket sludge, explains biofilm, why vinegar,
+  baking soda, hot cycles and bleach tablets fail, and fixes it with one enzyme tablet. Ending: the text
+  "Han ska ingenstans. Tack, morfar." and the advice to run one tablet a month.
+- Angle: don't blame the dog, the smell lives in the machine. Avatar: pet home (dog) that has tried everything.
+- Authority: grandpa, washing-machine repairman 40 years, the gasket pull and the drained water on camera,
+  plus the NASA enzyme line. Awareness: problem aware. Emotion: guilt and fear of losing the dog, disgust,
+  relief.
+- Mechanism: three enzymes (amylas, proteas, lipas). Positioning: enzymes vs oxygen bleach (a 1904 formula),
+  made for pet homes, no bleach. Urgency: köp två, få två, fri frakt, ~250 kr/paket, 30 days money back.
+- Edit: all clips kept (Uproot packaging and booth included), captions removed with local LaMa (no Vmake),
+  Swedish captions at the old height. The original's own graphics were redone in Swedish in the same style:
+  the text messages (Emma, "Han ska ingenstans." / "Tack, morfar", typed at the original's pace), the offer
+  pills (KÖP 2 FÅ 2 GRATIS / + FRI FRAKT), the price (250 KR) and a 30-day badge. Like the original, no
+  burned captions while the messages, pills and price are on screen. New ElevenLabs music bed. Uproot's
+  white end still replaced with a Maskinrent still in the same white style.
+- Voice: PLzKW5f9DmyCn5Vot26M ("manlig röst 40-50 år skånsk"), eleven_v4, 11 paragraph takes (5,810
+  credits) placed on the original's sentence starts (OCR of its captions); music 2,100 credits.
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

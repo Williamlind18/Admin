@@ -21,6 +21,8 @@ MODE picks the text pixels (RGB):
   dark    dark text inside the largest light shape (a pill): max(R,G,B) < 190
   white3d white letter faces plus the grey 3D extrusion next to them (3D titles)
   cyan    light cyan/white glowing letters (keeps green bubbles)
+  bluetitle light letters plus their blue outline (masking only the fill left the outline, and LaMa grew it
+          back into blue blocks; not for scenes with blue water)
   rect    the whole rectangle (LaMa may rebuild letter shapes from what is left at the edges)
 GROW (px, default 6) dilates the mask over the outline/shadow.
 Video 51: the white "YOUR WASHER IS ALREADY CONTAMINATED", "AS LITTLE AS 2 WEEKS", "HOW DO YOU BREAK IT?",
@@ -78,6 +80,9 @@ def text_mask(crop, mode):
         m = (face > 0) | (near & (mn >= 95) & (mx - mn < 45))
     elif mode == "cyan":  # light cyan/white glowing letters (green bubbles left alone)
         m = ((mn >= 160) & (mx - mn < 80) & (B >= G - 25)) | ((B > 170) & (G > 160) & (R > 100) & (B >= G - 10) & (G - R < 110))
+    elif mode == "bluetitle":  # light letters with a blue outline (video 64's enzyme titles): fill and outline
+        m = (((mn >= 185) & (B >= R + 5) & (mx - mn < 70))
+             | ((R < 90) & (B > G + 20) & (B > 140) & (G > 90)))
     elif mode == "rect":
         m = np.ones(R.shape, bool)
     else:

@@ -1,227 +1,227 @@
 1
-00:00:00,000 --> 00:00:02,567
+00:00:00,000 --> 00:00:02,500
 Hon ville slänga en
 fungerande tvättmaskin.
 
 2
-00:00:02,760 --> 00:00:06,336
+00:00:02,580 --> 00:00:06,623
 Min fix på 30 sekunder kan
 ha sparat henne 7 000 kronor.
 
 3
-00:00:06,416 --> 00:00:10,863
+00:00:06,703 --> 00:00:11,150
 Jag har lagat tvättmaskiner
 i 19 år och plockat isär över 1 000.
 
 4
-00:00:11,154 --> 00:00:14,517
+00:00:11,440 --> 00:00:14,741
 Förra månaden bad en kund
 mig ta hennes och skrota den.
 
 5
-00:00:14,827 --> 00:00:18,674
+00:00:15,052 --> 00:00:18,862
 Den var bara tre år,
 men allt hon tvättade luktade unket.
 
 6
-00:00:18,824 --> 00:00:22,187
+00:00:19,012 --> 00:00:22,329
 Handdukar, barnens kläder, hundens filtar.
 
 7
-00:00:22,477 --> 00:00:24,819
+00:00:22,619 --> 00:00:24,961
 Hon hade testat allt
 på hyllan och gav upp.
 
 8
-00:00:25,120 --> 00:00:27,241
+00:00:25,261 --> 00:00:27,382
 Hon ville köpa en ny och glömma den här.
 
 9
-00:00:27,521 --> 00:00:28,316
+00:00:27,662 --> 00:00:28,438
 Så jag tog den.
 
 10
-00:00:28,635 --> 00:00:31,351
+00:00:28,757 --> 00:00:31,473
 Men i stället för att
 skrota den ska jag öppna
 
 11
-00:00:31,351 --> 00:00:34,482
+00:00:31,473 --> 00:00:34,604
 den och visa varför tvätten
 aldrig luktade rent.
 
 12
-00:00:34,643 --> 00:00:36,269
+00:00:34,765 --> 00:00:36,391
 Först tar vi av panelen.
 
 13
-00:00:36,569 --> 00:00:40,153
+00:00:36,691 --> 00:00:40,275
 Det här är yttertrumman,
 bakom den roterande trumman.
 
 14
-00:00:40,423 --> 00:00:42,781
+00:00:40,545 --> 00:00:42,903
 Varje tvätt skickar vatten genom glappet,
 
 15
-00:00:42,781 --> 00:00:45,712
+00:00:42,903 --> 00:00:45,834
 men ingen svamp eller
 rengöring når ytorna.
 
 16
-00:00:46,033 --> 00:00:48,049
+00:00:46,155 --> 00:00:48,171
 Det är förseglat redan på fabriken.
 
 17
-00:00:48,369 --> 00:00:50,458
+00:00:48,490 --> 00:00:50,579
 Och i ett hem med husdjur händer det här.
 
 18
-00:00:50,778 --> 00:00:54,941
+00:00:50,900 --> 00:00:55,063
 Tvättmedel och sköljmedel lämnar
 en kladdig hinna överallt.
 
 19
-00:00:55,126 --> 00:00:58,205
+00:00:55,248 --> 00:00:58,327
 Djurhår fastnar i hinnan
 och släpper aldrig.
 
 20
-00:00:58,525 --> 00:01:01,004
+00:00:58,647 --> 00:01:01,126
 Mjäll och hudfett lägger sig ovanpå.
 
 21
-00:01:01,294 --> 00:01:04,668
+00:01:01,416 --> 00:01:04,790
 Sen flyttar bakterierna in,
 för allt det där är mat.
 
 22
-00:01:04,748 --> 00:01:07,311
+00:01:04,870 --> 00:01:07,433
 Ser du det brunaktiga
 lagret som täcker allt?
 
 23
-00:01:07,481 --> 00:01:08,613
+00:01:07,603 --> 00:01:08,735
 Det är inte smuts.
 
 24
-00:01:08,942 --> 00:01:11,505
+00:01:09,064 --> 00:01:11,627
 Det är en sköld som kolonin
 byggt över sig själv.
 
 25
-00:01:11,766 --> 00:01:13,813
+00:01:11,888 --> 00:01:13,935
 Proffsen kallar det biofilm.
 
 26
-00:01:14,143 --> 00:01:18,359
+00:01:14,265 --> 00:01:18,481
 Den lever, den är pansrad och
 har överlevt varenda tvätt.
 
 27
-00:01:18,469 --> 00:01:22,406
+00:01:18,591 --> 00:01:22,528
 Varje program skickar vatten rakt
 genom beläggningen, därför kom
 
 28
-00:01:22,406 --> 00:01:26,495
+00:01:22,528 --> 00:01:26,617
 lukten tillbaka, vad hon än tvättade
 och hur ofta hon än rengjorde.
 
 29
-00:01:26,855 --> 00:01:28,271
+00:01:26,977 --> 00:01:28,393
 Men här är det som fick mig.
 
 30
-00:01:28,621 --> 00:01:31,963
+00:01:28,743 --> 00:01:32,085
 Hon visade mig skåpet ovanför
 maskinen, det var fullt.
 
 31
-00:01:32,123 --> 00:01:37,465
+00:01:32,245 --> 00:01:37,587
 Maskinrengörare, fläckmedel, ättika,
 bikarbonat, allt man ska använda.
 
 32
-00:01:37,825 --> 00:01:38,872
+00:01:37,947 --> 00:01:38,994
 Och här är grejen.
 
 33
-00:01:39,232 --> 00:01:41,811
+00:01:39,354 --> 00:01:41,933
 Kolla etiketterna i butiken, och de flesta
 
 34
-00:01:41,811 --> 00:01:45,016
+00:01:41,933 --> 00:01:45,138
 bygger på samma ämne:
 syrebaserat blekmedel.
 
 35
-00:01:45,367 --> 00:01:49,072
+00:01:45,489 --> 00:01:49,194
 De hjälper mot ytrester,
 kalk och tvålrester, men de var
 
 36
-00:01:49,072 --> 00:01:52,762
+00:01:49,194 --> 00:01:52,884
 aldrig gjorda för en hinna av
 protein och fett full av djurhår.
 
 37
-00:01:53,101 --> 00:01:58,001
+00:01:53,223 --> 00:01:58,123
 Så månad efter månad sköljde de över
 skölden och lämnade kolonin kvar.
 
 38
-00:01:58,371 --> 00:02:01,882
+00:01:58,493 --> 00:02:02,004
 Det var inte hennes fel,
 inget i det skåpet var gjort för det här.
 
 39
-00:02:02,232 --> 00:02:06,743
+00:02:02,354 --> 00:02:06,865
 Det som faktiskt bryter isär den här
 beläggningen är inte ännu ett blekmedel.
 
 40
-00:02:07,092 --> 00:02:08,266
+00:02:07,214 --> 00:02:08,388
 Det är enzymer.
 
 41
-00:02:08,596 --> 00:02:11,780
+00:02:08,718 --> 00:02:11,902
 För enzymer sköljer inte bara
 över lagret som allt annat.
 
 42
-00:02:12,150 --> 00:02:16,871
+00:02:12,272 --> 00:02:16,993
 De bryter ner det bit för bit,
 varje enzym gjort för sitt eget lager.
 
 43
-00:02:17,211 --> 00:02:19,753
+00:02:17,333 --> 00:02:19,875
 Så jag gjorde ett test
 på just den här maskinen.
 
 44
-00:02:20,104 --> 00:02:21,334
+00:02:20,225 --> 00:02:21,450
 En enzymtablett.
 
 45
-00:02:21,483 --> 00:02:22,576
+00:02:21,600 --> 00:02:22,692
 Ett varmt program.
 
 46
-00:02:22,894 --> 00:02:23,564
+00:02:22,927 --> 00:02:23,597
 Inget annat.
 
 47
-00:02:23,707 --> 00:02:25,925
+00:02:23,711 --> 00:02:25,927
 Medan den gick hände det här där inne.
 
 48
-00:02:26,004 --> 00:02:28,910
+00:02:26,007 --> 00:02:28,911
 Blandningen angriper de
 olika ämnena i beläggningen.
 
 49
-00:02:28,990 --> 00:02:32,244
+00:02:28,991 --> 00:02:32,244
 Amylas tar sig an den kladdiga
 hinnan som håller ihop allt.
 
@@ -272,12 +272,12 @@ Samma panel, samma yttertrumma.
 Titta nu.
 
 61
-00:02:54,240 --> 00:02:57,034
+00:02:54,241 --> 00:02:57,035
 En tablett och ett varmt
 program rensade det
 
 62
-00:02:57,034 --> 00:03:00,055
+00:02:57,035 --> 00:03:00,056
 inga andra medel eller
 huskurer ens repade.
 

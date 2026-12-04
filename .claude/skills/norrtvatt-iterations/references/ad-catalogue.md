@@ -210,8 +210,9 @@ New Uproot source, no parent, made 1:1 per CLAUDE.md. File `leverans/uproot_sv/M
   "Buy 2 Get 2 Free" / "+ Free shipping") rebuilt with our box and "Köp 2 få 2 på köpet" / "+ Fri frakt", same motion.
   Uproot's end still (their box, 3 s) replaced by our closing card; the last caption runs over it in the free band.
 - Voice `PLzKW5f9DmyCn5Vot26M` (same as B16), eleven_v4 sv, 11 paragraph takes. Music: B16's bed reused (a new 268 s
-  bed would have cost about 8 100 credits). Text removed with Vmake SKM0002 + one LaMa pass over everything Vmake changed
-  in the caption band (masks from source vs Vmake difference), the POV shield icon and the price graphic.
+  bed would have cost about 8 100 credits). The POV title is in Swedish ("POV: Proffsets städtips! / 🛡 Säker för
+  husdjur"). Text removed with LaMa on the source (the user's choice); Vmake's output was not used, because it also
+  removed text that belongs to the footage.
 - Box: ? Learning: –
 
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)

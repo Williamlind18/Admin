@@ -199,8 +199,39 @@ END = np.asarray(Image.open(f'{S}/tmp/endcard_sv.png').convert('RGB').resize((W,
 BANNER = make_banner()
 
 
+# ---------------- POV title (frames 89-147): white bold italic with a black outline, the original's shield emoji
+LSBI = '/usr/share/fonts/truetype/liberation/LiberationSans-BoldItalic.ttf'
+SHIELD = Image.open(f'{S}/tmp/shield.png').convert('RGBA')   # cut from the source title, placed at (169, 64)
+
+
+def make_title():
+    Z = 3
+    im = Image.new('RGBA', (W * Z, 130 * Z), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    # size: the English line 1 'POV: Pro Cleaner Tip!' is 511 px wide (x 100-611) including the outline
+    for s in range(40, 70):
+        if d.textlength('POV: Pro Cleaner Tip!', font=F(LSBI, s * Z)) + 6 * Z > 511 * Z: break
+    s -= 1
+    l1, l2 = 'POV: Proffsets städtips!', 'Säker för husdjur'
+    while d.textlength(l1, font=F(LSBI, s * Z)) > 560 * Z: s -= 1
+    f = F(LSBI, s * Z); hb = f.getbbox('P'); st = 3 * Z
+    # line 1: cap top at y 14 (as the original), centred on x 356
+    tw = d.textlength(l1, font=f)
+    d.text((356 * Z - tw / 2, 14 * Z - hb[1]), l1, font=f, fill=(255, 255, 255, 255), stroke_width=st, stroke_fill=(0, 0, 0, 255))
+    # line 2: shield + text centred on x 362, cap top at y 64
+    sw = SHIELD.width * Z; gap = 16 * Z
+    tw2 = d.textlength(l2, font=f)
+    x0 = 362 * Z - (sw + gap + tw2) / 2
+    d.text((x0 + sw + gap, 64 * Z - hb[1]), l2, font=f, fill=(255, 255, 255, 255), stroke_width=st, stroke_fill=(0, 0, 0, 255))
+    out = im.resize((W, 130), Image.LANCZOS)
+    out.alpha_composite(SHIELD, (int(round(x0 / Z)), 64))
+    print('title font', s)
+    return out
+TITLE = make_title()
+
+
 def apply(frame, f):
     if f <= 147: comp(frame, BANNER, 0, 0)
+    if 89 <= f <= 147: comp(frame, TITLE, 0, 0)
     if 5859 <= f <= 5977: offer(frame, f)
     if 6036 <= f <= 6125: price(frame, f)
     if f >= 6318: frame[:] = END

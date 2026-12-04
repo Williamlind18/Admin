@@ -59,8 +59,11 @@ engelska original under.
   - Prisgrafiken (4:11–4:15): "8 000 kr" överkryssat i rött och "250 kr" i en grön ring som ritas och suddas som i
     originalet.
   - Uproots slutbild (deras kartong, sista 3 s) är ersatt med vår slutbild. Den sista textremsan ligger i det fria bandet.
-  - Texten togs bort med Vmake (SKM0002) och ett LaMa-pass över allt Vmake ändrade i textbandet, plus POV-rubrikens
-    sköld-emoji och prisgrafiken (`v59_diffmask.py`, `v59_masks.py`).
+  - POV-rubriken (0:04–0:06) är på svenska: "POV: Proffsets städtips! / 🛡 Säker för husdjur", i originalets stil med
+    samma sköld.
+  - Texten är borttagen med LaMa direkt på originalet (`v59_masks_src.py`), inte med Vmake. Vmake tog också bort text
+    som hör till filmen (trycket "WARRIOR" på en tröja blev en svart fläck, text på en Borax-kartong och en skylt).
+    Maskerna för textremsorna kommer från var Vmake ändrade textbandet (`v59_diffmask.py`), utvidgade till pillrets kant.
   - Musiken är samma bädd som i video56.
 
 ## Att tänka på

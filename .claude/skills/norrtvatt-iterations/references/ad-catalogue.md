@@ -337,8 +337,8 @@ Source: release video65 (Uproot Clean, "She wanted to throw away a perfectly goo
 saved her $700", 3:45). Delivery on branch claude/inspiring-feynman-uo7z24: `leverans/norrtvatt_maskinrent_video65_sv.mp4`
 + `.srt`, script `leverans/manus_norrtvatt_video65.txt`. No parent (a new Uproot source), so no I part.
 - Made 1:1: same shots, cuts, structure, story, tone and length; 68 sentences as in the original, each placed where the
-  original's sentence sits (mean 0.6 s off; "Det är enzymer" 0.9 s early). The first two sentences are whispered as in the original (own take with
-  `[whispers]`), then the normal voice.
+  original's sentence sits (mean 0.6 s off; "Det är enzymer" 0.8 s early). The first two sentences are whispered all the way to "sjutusen kronor" as in
+  the original (own take with `[whispers] [softly]` before each phrase, redone after the user's note), then the normal voice.
 - Voice PLzKW5f9DmyCn5Vot26M ("manlig röst 40-50 år skånsk - SE", the technician), eleven_v4 sv, 10 takes, atempo
   0.95-1.05, heard pauses 0.2-0.5 s (mean 0.31; the Swedish is shorter than the English, so it slows a little). New ElevenLabs
   music bed in the original's style (calm documentary, ~100 BPM, E minor) at -19 dB.

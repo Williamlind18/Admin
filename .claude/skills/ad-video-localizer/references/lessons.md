@@ -196,6 +196,12 @@
 ## Whispered hook and LaMa without Vmake (video65, B16, Dec 2026)
 - A whispered opening: give the whispered sentences their own short take with `[whispers]` at the start (eleven_v4 tag);
   the voiced share of active frames dropped from ~0.45 to ~0.22, so it really whispers. The normal takes follow as usual.
+- One `[whispers]` tag does not hold through a second sentence: the user heard only sentence 1 as whispered. Sentence 2 had a
+  voiced "Min fix" and was 6-8 dB louder than sentence 1, as loud as the normal voice. What worked: `[whispers] [softly]`
+  before each sentence and `[whispers]` again mid-sentence ("... sekunder [whispers] kan ha sparat ..."), two takes (~160
+  credits each), then the softer one. Check each whispered phrase: pyin voiced share ~0 and median level within ~2-3 dB of
+  sentence 1. Then lower a lone voiced syllable 5 dB (20 ms ramps) and lift the whisper clips +4-5.5 dB so they sit ~3-5 dB
+  under the normal voice and stay above the music.
 - Vmake can fail with `credit_required`; nothing is charged and the task must not be re-run. LaMa is then the clean option:
   `burned_captions.py detect --box-h 48` (measure the box) found 6 037 of 6 748 frames; the whole-height pass found the top
   hook captions, and four short manual ranges covered the rest (white backgrounds). Pad the boxes 8 px sideways and 10 px

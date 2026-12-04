@@ -531,3 +531,22 @@ defaults to cut_off.
   `\an5` the drawing's size is centred but its offset from 0,0 is kept, which put a -w..w banner off-centre.
 - Only the offer changed in the script (user: "köp 2st och få 40% RABATT", free shipping instead of the
   mystery gift); the mystery-gift pill's area stays empty, filled from the plate.
+
+## A 30-second UGC ad in 4:5 with a condensed offer title (video 67 / B15, 2026-12-04)
+- **Swedish runs ~12 % longer than English.** This voice reads ~16.3 characters/s (measured on video 64:
+  1 286 characters in 79.1 s); pass `--rate 16.25` to `split_script.py`. The first draft needed x1.14, so the
+  wording was tightened (no claim dropped) to 476 characters before any credits were spent: x1.04.
+- **Don't cut a take where the voice runs on.** v4 read "...i maskinen, och som ingen tablett..." with a
+  0.04 s gap; the two transcript lines became one sentence instead of a cut inside the breath.
+- **Anchor windows:** six tight windows gave x1.11; dropping the anchor that only shifted a mid-scene line
+  and using `--anchor-gap 0.2` with ~1 s windows gave x1.04.
+- **Condensed titles:** the original's "BUY 2 GET 2 FREE" is a condensed heavy face; Anton (Google Fonts,
+  OFL: `cdn.jsdelivr.net/gh/google/fonts@main/ofl/anton/Anton-Regular.ttf`) matches it. In libass, Anton's
+  cap height is 0.48 x `\fs`; centre the caps with `\pos` y = centre - 0.06 x fs. The 3D look is two
+  events: a cyan copy with the navy outline offset (+12, +13) px, then the white text with the navy outline.
+- **`lama_text_remove.py --spec ...:whitecyan:7`** masks the white letters, the navy outline and the cyan
+  shadow together. The `white` mask with an 18 px grow left cyan bits of the shadow and smeared a much
+  larger area. Keep the rectangle off printed text next to the title (box lids): navy matches dark print.
+- **4:5 closing still:** re-lay the 9:16 card (`v64/endcard.png`) in bands: logo x0.85, product tile 520 px,
+  offer block x0.92, top 75 px, bottom 84 px.
+

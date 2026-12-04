@@ -209,6 +209,29 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   RABATT", "+ FRI FRAKT") with the original's motion; new music bed (ElevenLabs, 90 s).
 - Box: ? Learning: –
 
+## B15 – Video 67, the host whose guests notice the fresh linens (1:1 Uproot, 2026-12-04)
+- Files: `leverans/manus_video67.txt`, `leverans/norrtvatt_video67_sv.mp4` (+ .srt). Source tag: video67
+  (Uproot Clean UGC ad, 0:30, 720x900 → delivered 1080x1350). Made 1:1 after the brief of 2026-11-23; eight
+  sentences (the original's lines 4 and 5 are one sentence, read without a pause), each where the original's sits.
+- Hook: "Har du husdjur och luktar tvätten unket, så är det här jag använder."
+- Angle: social proof at home: she hosts guests every week and since switching every guest comments on how
+  fresh the linens smell; three enzymes dissolve the pet hair and dander buildup "som ingen tablett från
+  butiken rår på"; one tablet, one cycle, the musty wet-dog smell is gone.
+- Avatar: pet owners who host (guest rooms, Airbnb-like). Desire: a home that smells fresh to visitors.
+- Authority: the host's own experience (UGC testimonial). The user chose to keep the first-person story
+  and the absolute claim "ingen tablett från butiken" as in the original (2026-12-04).
+- Awareness: solution-aware. Emotion: pride/relief (guests notice).
+- Offer/urgency: "köp två, få fyrtio procent rabatt, med fri frakt" + "KÖP 2 FÅ 40% RABATT" title (user,
+  2026-12-04, instead of buy 2 get 2 free).
+- Changes from the original: the offer; the script tightened by ~12 % to fit 30 s without passing x1.04
+  ("fortfarande", "ända sedan", "beläggningen av", "av blöt hund" → "hundlukten", "gått tillbaka till" →
+  "använt"); Uproot's end card → Norrtvätt closing still re-laid in 4:5. All clips kept, incl. the Uproot
+  boxes at 4-6 s and 21-27 s.
+- Edit: eleven_v4, voice LzJuwbGODHbc1VvzbMrf (woman 30-40, Skåne), one take, max tempo x1.041; outlined
+  captions removed; "BUY 2 GET 2 FREE" removed with LaMa (`whitecyan` mask) and set in Anton with the same
+  navy outline and cyan 3D shadow; new music bed (ElevenLabs, 30 s).
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

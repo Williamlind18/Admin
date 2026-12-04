@@ -211,10 +211,11 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   made for pet homes, no bleach. Urgency: köp två, få två, fri frakt, ~250 kr/paket, 30 days money back.
 - Edit: all clips kept (Uproot packaging and booth included), captions removed with local LaMa (no Vmake),
   Swedish captions at the old height. The original's own graphics were redone in Swedish in the same style:
-  the text messages (Emma, "Han ska ingenstans." / "Tack, morfar", typed at the original's pace), the offer
+  "OXYGEN BLEACH" → "SYREBASERAT / BLEKMEDEL", the text messages (Emma, "Han ska ingenstans." / "Tack, morfar", typed at the original's pace), the offer
   pills (KÖP 2 FÅ 2 GRATIS / + FRI FRAKT), the price (250 KR) and a 30-day badge. Like the original, no
   burned captions while the messages, pills and price are on screen. New ElevenLabs music bed. Uproot's
-  white end still replaced with a Maskinrent still in the same white style.
+  white end still replaced with a Maskinrent still in the same white style. The enzyme labels on 3D objects
+  (Alpha Amylase, Protease, AMYLASE/PROTEASE/LIPASE) were kept: nearly the same words in Swedish.
 - Voice: PLzKW5f9DmyCn5Vot26M ("manlig röst 40-50 år skånsk"), eleven_v4, 11 paragraph takes (5,810
   credits) placed on the original's sentence starts (OCR of its captions); music 2,100 credits.
 - Box: ? Learning: –

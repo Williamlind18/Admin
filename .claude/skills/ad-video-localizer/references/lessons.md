@@ -471,5 +471,11 @@ defaults to cut_off.
   - price and badge: mask the saturated pixels (`g-r>70 & b-r>50`), dilate, inpaint with LaMa, then paste
     the Swedish version scaled to the detected box. Zoom animations leave a faint, larger ghost copy:
     clear a disc 1.45× the box in the moving frames, and blur our badge by 1-3 px there.
+- **Scan the whole ad for graphic text, not only the end:** OCR the full frame at 1 fps, and look separately at
+  dark frames with bright elements (glowing titles such as "OXYGEN BLEACH" are missed by OCR). Rebuild such a
+  title from the empty background frame before it plus the Swedish lines with the same glow and flip-in timing.
+- **Pause cap vs. sync:** with `--gmax 0.42` every measured pause stayed ≤ 0.5 s, but where the Swedish is
+  shorter some sentences land 1-1.6 s off the original. Pin only the lines that must hit a visual (the
+  spoken word on a title card) and check the shifted ones against the shots.
 - **Hide burned captions where the original hides them:** the original showed no captions while the text
   messages, offer pills and price were on screen (they carry the words). Keep those lines in the .srt.

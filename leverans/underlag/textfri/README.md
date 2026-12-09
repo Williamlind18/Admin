@@ -9,6 +9,7 @@ Se även `leverans/underlag/textfri_vinnare/` (de sju vinnarna, Vmake) och `leve
 | `textfri_02_panelen.mp4` | `leverans/norrtvatt_panelen_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | LaMa, halv upplösning, mask = detektor + SRT-band y 0,66–0,76 (2026-12-09) | Uproot-lådans text vid ~211 s blev lite suddig där bandet gick |
 | `textfri_03_vsltvattomat.mp4` | `leverans/norrtvatt_vsl_tvattomat.mp4` @ `claude/video-editing-15noqg` | LaMa, halv upplösning, mask = detektor + SRT-band y 0,63–0,73 (2026-12-09) | – |
 | `textfri_04_video29.mp4` | `leverans/norrtvatt_video29_sv.mp4` @ `claude/quirky-mayer-tsglxb` | LaMa, bara captions (band y 0,59–0,69, 2026-12-09) | **Svensk whiteboard-text, rubrikruta 0–9 s och KÖP 2-erbjudandet 81–87 s ("tillbaka-garanti") finns kvar**; svaga grå fläckar på den vita tavlan där captions låg. För en ny språkversion: bygg hellre om whiteboarden från release `video29` |
+| `textfri_05_mr9tvattstuga.mp4` | `leverans/norrtvatt_maskinrent9_sv.mp4` @ `claude/zealous-dijkstra-nzvyw0` | LaMa, band y 0,72–0,81 + **0,57–0,71 för de första 7,7 s** (captions sitter högre där) (2026-12-09) | Svenska skyltar: ALFA-AMYLAS, PROTEAS, LIPAS, HÖSTREA-kortet, VANLIGA MEDEL/MASKINRENT, 30 DAGARS PENGARNA TILLBAKA |
 | `textfri_06_video34.mp4` | `leverans/norrtvatt_video34_manadsresultat_sv.mp4` @ `claude/focused-hamilton-930j6d` | LaMa, band y 0,62–0,72 (2026-12-09) | Svenska REA-slutkortet från 102,567 s finns kvar (byts mot `endcard.py`-kortet) |
 
 Inte rensade här eftersom en textfri version redan finns:

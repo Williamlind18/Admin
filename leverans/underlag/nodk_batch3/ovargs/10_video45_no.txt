@@ -1,0 +1,6 @@
+--png stl/10/SY_no.png:76.40:78.20
+--png stl/10/KE_no.png:137.30:139.64
+--png stl/10/LI_no.png:147.00:148.00
+--png stl/10/P1_no.png:155.60:157.50
+--png stl/10/P4_no.png:157.50:158.60
+--png stl/10/AV_no.png:221.80:222.70

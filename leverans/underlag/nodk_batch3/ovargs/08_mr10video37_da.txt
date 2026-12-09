@@ -1,0 +1,4 @@
+--spec stl/08/ov/IBc_da/seq/spec.json
+--spec stl/08/ov/FFs_da/seq/spec.json
+--png stl/08/REA_da.png:380.93:385.4
+--png cards/end08_da.png:408.10:411.1

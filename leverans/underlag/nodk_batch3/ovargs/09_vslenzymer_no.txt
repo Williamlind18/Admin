@@ -1,0 +1,9 @@
+--png stl/09/H_no.png:0:4.84
+--png stl/09/AM.png:23.77:25.42
+--png stl/09/PR.png:40.83:43.27
+--png stl/09/LI.png:60.48:63.71
+--png stl/09/AM2.png:142.48:143.29
+--png stl/09/PR2.png:144.94:145.96
+--png stl/09/LI2.png:147.06:148.21
+--png stl/09/OJ_no.png:148.52:150.09
+--png cards/prod_single_720x1280.png:179.79:184.1

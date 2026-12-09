@@ -29,30 +29,51 @@ ir = np.where(ink.sum(1) > 0)[0]
 svl, nl = sv.split("|"), new.split("|")
 f100 = ImageFont.truetype(FONT, 100)
 def bb(s, f): l, tt, r, bt = f.getbbox(s); return r - l, bt - tt, l, tt
-# size: total ink height of the Swedish block / its height at size 100
-blk = ir[-1] - ir[0] + 1 if len(ir) else (by1 - by0) * 0.4
-lh100 = bb("ÅÄÖ", f100)[1] if any(c in sv for c in "ÅÄÖ") else bb("H", f100)[1]
-nlines = len(svl)
-gap = 0.35
-size = 100 * blk / (lh100 * (nlines + gap * (nlines - 1)))
-ic = np.where(ink.any(0))[0]
-wsv = (ic[-1] - ic[0] + 1) if len(ic) else (bx1 - bx0) * 0.7
-size_w = min(100 * wsv / bb(s, f100)[0] for s in svl) if svl else size
-size = min(size, size_w * 1.05)
-if "--size" in sys.argv: size = float(sys.argv[sys.argv.index("--size") + 1])
+# ink bands (text lines) inside the Swedish box; merge accent rows into the line below
+bands, cur = [], []
+for r in ir:
+    if cur and r - cur[-1] > 2: bands.append(cur); cur = []
+    cur.append(r)
+if cur: bands.append(cur)
+merged = []
+for b_ in bands:
+    if merged and len(merged[-1]) < 0.45 * len(b_) and b_[0] - merged[-1][-1] < 0.8 * len(b_):
+        merged[-1] = merged[-1] + b_
+    else:
+        merged.append(b_)
+bands = merged
+if len(bands) != len(svl) and len(ir):
+    top, bot = ir[0], ir[-1]; step = (bot - top + 1) / len(svl)
+    bands = [[int(top + k * step + 0.15 * step), int(top + (k + 1) * step - 0.15 * step)] for k in range(len(svl))]
+layout = []
+for b_, svt, nt in zip(bands, svl, nl):
+    cols = np.where(ink[b_[0]:b_[-1] + 1].any(0))[0]
+    hh = b_[-1] - b_[0] + 1
+    ref = svt if svt.strip() else "H"
+    sz_h = 100 * hh / bb(ref, f100)[1]
+    sz_w = 100 * (cols[-1] - cols[0] + 1) / bb(ref, f100)[0] if len(cols) else sz_h
+    sz = min(sz_h, sz_w) if abs(sz_h - sz_w) / max(sz_w, 1) > 0.12 else (sz_h + sz_w) / 2
+    layout.append(dict(text=nt, size=sz, cy=by0 + (b_[0] + b_[-1]) / 2))
+szs = [L_["size"] for L_ in layout]
+if len(szs) > 1 and max(szs) / min(szs) < 1.3:
+    med = float(np.median(szs))
+    for L_ in layout: L_["size"] = med
+if "--size" in sys.argv:
+    for L_ in layout: L_["size"] = float(sys.argv[sys.argv.index("--size") + 1])
 bwid, bhei = bx1 - bx0 + 2 * pad, by1 - by0 + 2 * pad
-while max(bb(s, ImageFont.truetype(FONT, int(size)))[0] for s in nl) > 0.88 * bwid * 1.3:
-    size *= 0.97
-need = max(bb(s, ImageFont.truetype(FONT, int(size)))[0] for s in nl) / 0.86
-bwid = max(bwid, int(need))
-cx, cy = (bx0 + bx1) / 2, (by0 + by1) / 2
+maxw = min(1.3 * bwid, 0.94 * W)
+for L_ in layout:
+    while bb(L_["text"], ImageFont.truetype(FONT, int(L_["size"])))[0] > 0.9 * maxw: L_["size"] *= 0.97
+need = max(bb(L_["text"], ImageFont.truetype(FONT, int(L_["size"])))[0] for L_ in layout) / 0.88
+bwid = int(min(max(bwid, need), W))
+cx = (bx0 + bx1) / 2; cy = (by0 + by1) / 2
+cx = min(max(cx, bwid / 2), W - bwid / 2)
 img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
 d.rounded_rectangle((cx - bwid / 2, cy - bhei / 2, cx + bwid / 2, cy + bhei / 2), rad * min(bwid, bhei), fill=(255, 255, 255, 255))
-f = ImageFont.truetype(FONT, int(size))
-lh = bb("H", f)[1]; tot = lh * len(nl) + gap * lh * (len(nl) - 1)
-for i, s in enumerate(nl):
-    w_, h_, l_, t_ = bb(s, f)
-    yc = cy - tot / 2 + lh / 2 + i * lh * (1 + gap)
-    d.text((cx - w_ / 2 - l_, yc - bb("H", f)[1] / 2 - bb("H", f)[3]), s, font=f, fill=(0, 0, 0, 255))
+for L_ in layout:
+    f = ImageFont.truetype(FONT, int(L_["size"]))
+    w_, h_, l_, t_ = bb(L_["text"], f)
+    hH, tH = bb("H", f)[1], bb("H", f)[3]
+    d.text((cx - w_ / 2 - l_, L_["cy"] - hH / 2 - tH), L_["text"], font=f, fill=(0, 0, 0, 255))
 img.save(out)
-print(out, "box", int(bx0), int(by0), int(bx1), int(by1), "size", round(size, 1))
+print(out, "box", int(bx0), int(by0), int(bx1), int(by1), "sizes", [round(L_["size"], 1) for L_ in layout])

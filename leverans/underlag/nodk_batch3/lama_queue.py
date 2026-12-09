@@ -20,21 +20,28 @@ def nframes(src):
 
 
 def masks_for(k, y0, y1, mode):
-    m = f"{W}/masks/{k}.json"
-    if os.path.exists(m) and os.path.getsize(m) > 10:
-        return m
+    final = f"{W}/masks/{k}.final.json"
+    if os.path.exists(final):
+        return final
+    m = f"{W}/masks/{k}.json"   # detector boxes (capmasks.py)
     lock = f"{W}/masks/{k}.lock"
     try:
         os.mkdir(lock)
     except FileExistsError:
-        while not os.path.exists(m):
+        while not os.path.exists(final):
             time.sleep(10)
-        return m
-    tmp = f"{W}/masks/{k}.tmp.json"
-    subprocess.run([PY, f"{W}/tools/capmasks.py", f"{W}/sv/{k}.mp4", tmp, y0, y1, mode], check=True)
-    os.rename(tmp, m)
+        return final
+    if not (os.path.exists(m) and os.path.getsize(m) > 10):
+        tmp = f"{W}/masks/{k}.tmp.json"
+        subprocess.run([PY, f"{W}/tools/capmasks.py", f"{W}/sv/{k}.mp4", tmp, y0, y1, mode], check=True)
+        os.rename(tmp, m)
+    if mode == "outline":   # add the SRT caption band (detector misses text on light backgrounds)
+        subprocess.run([PY, f"{W}/tools/srtmasks.py", k, m, final + ".tmp", y0, y1], check=True, cwd=W)
+        os.rename(final + ".tmp", final)
+    else:
+        import shutil; shutil.copy(m, final)
     os.rmdir(lock)
-    return m
+    return final
 
 
 def concat(k, n):

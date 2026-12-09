@@ -1,0 +1,2 @@
+--png cards/title04_$l.png:0:8.967
+--spec stl/04/ov/OF_$l/seq/spec.json

@@ -147,6 +147,17 @@ and burned-in captions. Fetch it with `git show <branch>:<path>`. The script and
 - **Method:** see "Danish versions" in `.claude/skills/ad-video-localizer/references/lessons.md`. The Danish
   delivery is `leverans/danmark/`.
 
+## Before any work on an existing Swedish ad
+
+Read `leverans/underlag/sv_annonser_index.md` first. It lists:
+- each Swedish ad's source, voice, music, caption height and overlays;
+- the text-free versions;
+- release download via REST, the bulk ElevenLabs node workflow and the resumable LaMa queue;
+- the overlay tools (`leverans/underlag/nodk_batch3/`).
+
+Every caption cleaning is saved to `leverans/underlag/textfri/` right away (user, 2026-12-09). Look there before
+cleaning anything.
+
 ## Norwegian versions
 
 All 26 ads in the launch set exist in Norwegian; their files are in the launch-set table. The old closed list of

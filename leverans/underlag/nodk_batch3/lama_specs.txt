@@ -1,0 +1,13 @@
+# key y0 y1 mode   (order = priority)
+02_panelen 0.66 0.76 outline
+03_vsltvattomat 0.63 0.73 outline
+04_video29 0.59 0.69 outline
+05_mr9tvattstuga 0.72 0.81 outline
+06_video34 0.62 0.72 outline
+07_video36 0.71 0.80 outline
+09_vslenzymer 0.60 0.70 outline
+10_video45 0.58 0.78 outline
+12_mr10teknikern 0.70 0.80 outline
+13_b6c1h1 0.70 0.80 outline
+08_mr10video37 0.04 0.96 pill
+11_video40 0.60 0.70 outline

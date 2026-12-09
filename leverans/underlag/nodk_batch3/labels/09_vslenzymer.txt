@@ -1,0 +1,8 @@
+H|0|4.84|60,250,680,430|Husdjursägare kör enzymer i|tvättmaskinen. Här är varför.|Dyreeiere kjører enzymer i|vaskemaskinen. Her er hvorfor.|Kæledyrsejere kører enzymer i|vaskemaskinen. Her er hvorfor.|2.5
+AM|23.75|25.42|60,440,660,800|ALFA-|AMYLAS|ALFA-|AMYLASE|ALFA-|AMYLASE|24.6
+PR|40.8|43.27|60,440,660,800|PROTEAS|PROTEASE|PROTEASE|42
+LI|60.45|63.71|60,440,660,800|LIPAS|LIPASE|LIPASE|62
+AM2|142.45|143.29|60,440,680,820|ALFA-|AMYLAS|ALFA-|AMYLASE|ALFA-|AMYLASE|142.9
+PR2|144.9|145.96|60,440,700,820|PROTEAS|PROTEASE|PROTEASE|145.4
+LI2|147.03|148.21|60,440,680,820|LIPAS|LIPASE|LIPASE|147.6
+OJ|148.5|150.09|0,1120,600,1280|och där inne, oj oj|og der inne, oi oi|og derinde, uha uha|149.3

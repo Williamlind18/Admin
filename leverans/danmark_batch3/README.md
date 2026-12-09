@@ -10,7 +10,7 @@ Varje annons har en `.mp4`, en `.srt` med samma namn och ett manus i `manus/` (e
 |---|---|---|---|---|
 | `Nordvask DK batch 3 - C1.mp4` | NASA-enzymer (Maskinrent 3, video7) | `leverans/norrtvatt_maskinrent3_sv.mp4` @ `claude/gallant-planck-pw09eg` | kvinna | klar |
 | `Nordvask DK batch 3 - C2.mp4` | Panelen | `leverans/norrtvatt_panelen_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | man | klar |
-| `Nordvask DK batch 3 - C3.mp4` | VSL tvättomat | `leverans/norrtvatt_vsl_tvattomat.mp4` @ `claude/video-editing-15noqg` | kvinna | kommer |
+| `Nordvask DK batch 3 - C3.mp4` | VSL tvättomat | `leverans/norrtvatt_vsl_tvattomat.mp4` @ `claude/video-editing-15noqg` | kvinna | klar |
 | `Nordvask DK batch 3 - C4.mp4` | video29, whiteboard | `leverans/norrtvatt_video29_sv.mp4` @ `claude/quirky-mayer-tsglxb` | kvinna | kommer |
 | `Nordvask DK batch 3 - C5.mp4` | Maskinrent 9, tvättstugan | `leverans/norrtvatt_maskinrent9_sv.mp4` @ `claude/zealous-dijkstra-nzvyw0` | äldre kvinna | kommer |
 | `Nordvask DK batch 3 - C6.mp4` | video34, månadsresultat | `leverans/norrtvatt_video34_manadsresultat_sv.mp4` @ `claude/focused-hamilton-930j6d` | kvinna | kommer |

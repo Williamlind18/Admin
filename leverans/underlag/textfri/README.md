@@ -8,6 +8,7 @@ Se även `leverans/underlag/textfri_vinnare/` (de sju vinnarna, Vmake) och `leve
 |---|---|---|---|
 | `textfri_02_panelen.mp4` | `leverans/norrtvatt_panelen_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | LaMa, halv upplösning, mask = detektor + SRT-band y 0,66–0,76 (2026-12-09) | Uproot-lådans text vid ~211 s blev lite suddig där bandet gick |
 | `textfri_03_vsltvattomat.mp4` | `leverans/norrtvatt_vsl_tvattomat.mp4` @ `claude/video-editing-15noqg` | LaMa, halv upplösning, mask = detektor + SRT-band y 0,63–0,73 (2026-12-09) | – |
+| `textfri_04_video29.mp4` | `leverans/norrtvatt_video29_sv.mp4` @ `claude/quirky-mayer-tsglxb` | LaMa, bara captions (band y 0,59–0,69, 2026-12-09) | **Svensk whiteboard-text, rubrikruta 0–9 s och KÖP 2-erbjudandet 81–87 s ("tillbaka-garanti") finns kvar**; svaga grå fläckar på den vita tavlan där captions låg. För en ny språkversion: bygg hellre om whiteboarden från release `video29` |
 
 Inte rensade här eftersom en textfri version redan finns:
 - 01 NASA (Maskinrent 3, `leverans/norrtvatt_maskinrent3_sv.mp4` @ `claude/gallant-planck-pw09eg`): release `video7` är textfri med samma tidslinje.

@@ -9,7 +9,7 @@ Varje annons har en `.mp4`, en `.srt` med samma namn och ett manus i `manus/` (e
 | Fil | Svensk källa | Svensk fil (sökväg @ gren) | Röst | Status |
 |---|---|---|---|---|
 | `Nordvask NO batch 3 - C1.mp4` | NASA-enzymer (Maskinrent 3, video7) | `leverans/norrtvatt_maskinrent3_sv.mp4` @ `claude/gallant-planck-pw09eg` | kvinna | klar |
-| `Nordvask NO batch 3 - C2.mp4` | Panelen | `leverans/norrtvatt_panelen_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | man | kommer |
+| `Nordvask NO batch 3 - C2.mp4` | Panelen | `leverans/norrtvatt_panelen_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | man | klar |
 | `Nordvask NO batch 3 - C3.mp4` | VSL tvättomat | `leverans/norrtvatt_vsl_tvattomat.mp4` @ `claude/video-editing-15noqg` | kvinna | kommer |
 | `Nordvask NO batch 3 - C4.mp4` | video29, whiteboard | `leverans/norrtvatt_video29_sv.mp4` @ `claude/quirky-mayer-tsglxb` | kvinna | kommer |
 | `Nordvask NO batch 3 - C5.mp4` | Maskinrent 9, tvättstugan | `leverans/norrtvatt_maskinrent9_sv.mp4` @ `claude/zealous-dijkstra-nzvyw0` | äldre kvinna | kommer |

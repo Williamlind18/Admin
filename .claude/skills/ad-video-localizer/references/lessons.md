@@ -392,10 +392,13 @@ line, and the rest of the parent (body, ending, offer, length, music) is untouch
   is not found by brightness: use fixed boxes for those few frames.
 - **Headline:** white rounded box, black Montserrat ExtraBold capitals, centred at 0.175 H, about 4 % of H, wrapped
   to two balanced lines when wide. Shown over the whole opening only.
-- **Music under a longer opening:** the bed time goes negative. Take a later repeat of the phrase (autocorrelation over
-  the bed, the first match beyond the gap) and cross-fade back to the true bed time at about 1 s. No new music needed.
+- **Music under a longer opening:** the bed time goes negative. Take a later spot where the music repeats its
+  opening bars and cross-fade back to the true bed time at about 1 s. No new music needed. Find the repeat with chroma
+  plus onset-strength similarity (0.93-0.98 on all four beds), then fine-tune ±40 ms by waveform correlation. Waveform
+  correlation alone scored only 0.2-0.3 on these beds and picked spots that were not real repeats.
 - **A missing music bed** (b6 C4 had none on disk): rebuild it from several finished mixes with the same music. Take
-  the per-bin minimum STFT magnitude across the gain-normalised mixes (the voices differ, the music is shared).
+  the per-bin minimum STFT magnitude across the mixes (the voices differ, the music is shared). Do it in 20 s chunks
+  with 1 s padding: twelve full-length STFTs at once ran the session out of memory.
 - **Save Scribe word timings to a file at once.** They only come back in the flow-run status result; after a context
   reset they had to be dug out of the session transcript.
 - **Text on borrowed footage:**

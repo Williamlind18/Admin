@@ -42,6 +42,12 @@ while True:
                 ov = cv2.imread(it["pat"] % (f - it["f0"]), cv2.IMREAD_UNCHANGED)
                 if ov is None:
                     continue
+                if ov.ndim == 2:
+                    ov = cv2.cvtColor(ov, cv2.COLOR_GRAY2BGR)
+                if ov.shape[2] == 3:   # opaque full frames (prodseq.py)
+                    ov = np.dstack([ov, np.full(ov.shape[:2], 255, np.uint8)])
+                if ov.shape[:2] != (H, W):
+                    ov = cv2.resize(ov, (W, H), interpolation=cv2.INTER_AREA)
                 k = 1.0
             else:
                 ov = it["img"]

@@ -1,0 +1,24 @@
+Ny batch 10 – C5 (I2 av b5 C5): ny öppning och ny visuell krok på enzymerna
+Förälder: b5 C5 (Maskinrent 9, enzymer, 53 s), KPI-vinnare utan auktoritet. b7 C2 sänkte medvetenheten; här läggs
+auktoritet och avatar till, och backloggens oanvända mekanism-hook testas.
+Ärvs: hela formatet från "Alfa-amylas, proteas och lipas." (53 s), rösten, erbjudandet.
+Röst: UPl4IVQHmNGPUn6Qs7Uf, eleven_v3, sv (samma som föräldern).
+Musik: förälderns, obruten.
+
+Förälderns öppning (ersätts, 0–5 s): "Varför funkar Maskinrent när andra slutar verka efter tre dagar?"
+Berättelsen fortsätter med: "Alfa-amylas, proteas och lipas."
+
+H1 (auktoritet: experten) – nb10_C5_H1_I2-b5C5_sv.mp4
+  Fråga en kemist vad som bryter ner djurhår och hundfett, så får du tre ord:
+  Rubrik i bild: 3 ORD ATT LETA EFTER
+  Bild: kemist i labbrock förklarar (video11 164–169 s)
+
+H2 (avatar) – nb10_C5_H2_I2-b5C5_sv.mp4
+  Fäller din hund? Då behöver din maskinrengörare de här tre:
+  Rubrik i bild: FÄLLER HUNDEN?
+  Bild: hund borstas, hårtussar (video59 196–198 s) → schäfer (video57 408–409 s) → flicka med golden retriever (video55 240–242 s)
+
+H3 (mekanism → nytta) – nb10_C5_H3_I2-b5C5_sv.mp4
+  Djurhår är protein, och därför biter inte vanliga maskinrengörare. Det som biter heter:
+  Rubrik i bild: DJURHÅR ÄR PROTEIN
+  Bild: hår och mjäll i makro (video65 206–207 s) → hårstrå med fett i makro (video60 144–147 s) → molekylanimation (video65 239–244 s)

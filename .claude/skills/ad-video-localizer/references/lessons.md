@@ -377,3 +377,35 @@ defaults to cut_off.
 - **`lama_inpaint.py` needs sides that are multiples of 8.** 720x900 crashed at the bottom edge; the script now pads by
   reflection.
 - **Caption ASS for a 4:5 video:** set `PlayResY` to the real height (900), or libass scales every caption down.
+
+## New visual hooks on a winner (batch 10, December 2026)
+Each hook gets a new opening: a new line in the parent's voice over new footage from the GitHub releases, a Swedish
+headline and captions in the parent's style. It is spliced into the parent at the pause before the parent's next
+line, and the rest of the parent (body, ending, offer, length, music) is untouched. Tools: `b10_build.py`,
+`b10_shots.py` and `cfg.py` in `leverans/underlag/batch10/`.
+- **Splice.** Audio at Ta (in the pause before the next line, from the parent's level curve); picture at a scene cut
+  Tv ≤ Ta. The opening voice starts at 0.10 s and ends with the parent's own pause, so the next line lands where it
+  should. Opening length O = 0.10 + V + pause; everything after moves by O − onset. Read parent frames by frame
+  number from a full decode (`round(Tv·fps)`), not after an `-ss` seek, or the cut lands one frame off.
+- **The parent's last hook caption stays until the next caption starts,** not until its last word ends. Remove it
+  with LaMa from Tv to the next line's onset. White text on white footage (house siding, a white machine in video22)
+  is not found by brightness: use fixed boxes for those few frames.
+- **Headline:** white rounded box, black Montserrat ExtraBold capitals, centred at 0.175 H, about 4 % of H, wrapped
+  to two balanced lines when wide. Shown over the whole opening only.
+- **Music under a longer opening:** the bed time goes negative. Take a later repeat of the phrase (autocorrelation over
+  the bed, the first match beyond the gap) and cross-fade back to the true bed time at about 1 s. No new music needed.
+- **A missing music bed** (b6 C4 had none on disk): rebuild it from several finished mixes with the same music. Take
+  the per-bin minimum STFT magnitude across the gain-normalised mixes (the voices differ, the music is shared).
+- **Save Scribe word timings to a file at once.** They only come back in the flow-run status result; after a context
+  reset they had to be dug out of the session transcript.
+- **Text on borrowed footage:**
+  - White pills merge with bright footage at a 215 threshold. Also run a strict 240 pass and take the union.
+  - White text with a black edge and no pill (video64) needs an "outline" detector: white pixels next to black ones,
+    grouped into lines. Pill detection only covers the letters, and LaMa then leaves the black edges as dark blobs.
+  - A box a quarter of the frame high (video61) smears under LaMa. Crop the clean part and zoom instead.
+  - Check every cleaned shot on a contact sheet. Before building, re-run the strictest detector on the source and
+    redo every shot where it finds text the old masks miss (`recheck.py`).
+  - Trim a borrowed shot 1-2 frames before the scene cut: one frame of the next scene slipped in.
+  - 4:5 footage in a 9:16 opening: fit the width over a blurred copy of itself.
+- **Stopping a LaMa run:** kill the `lama_inpaint.py` child too, and delete its partial output and masks. The runner
+  skips files that exist, so a half-written shot would be kept.

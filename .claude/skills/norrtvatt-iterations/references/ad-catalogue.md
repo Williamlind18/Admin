@@ -317,3 +317,22 @@ voice and picture, original music laid again without a seam).
 - An opening shorter than the original drops whole shots (or the still end of a shot) instead of speeding the
   picture up (`keep` in the spec); a longer one slows the b-roll (C3 H1 1.26x, C5 H2/H3 1.29-1.33x).
 Box: ? (label on 2026-11-25).
+
+## Batch 10 (produced 2026-12-09)
+Labeling 17 Nov-7 Dec (21 days, both ad accounts; numbers only in the user's handoff file, never in the repo): b4 C2
+breakthrough, b8.1 C2 (video52, Danny) breakthrough in Norrtvatt 1, b6 C4 H1 / b5 C6 / b5 C5 KPI winners. Files in
+`leverans/batch10/C<n>_…/` (`nb10_C<n>_H<m>_I<k>-<parent>_sv.mp4` + .srt + manus), Meta setup in
+`leverans/batch10/README.md`, plan in `batchplan_b10.md`. Ad sets: `ny batch 10 – C<n> (I<k> av <parent>)`.
+New in this batch: **every hook also gets a new visual hook.** Batch 7 and the BF waves kept the parent's own opening
+shots, which Meta can read as the same ad. Here the opening (4-10 s) is new footage from the releases (video11,
+video55-65, video67), with a Swedish headline in a white box and captions in the parent's style. The rest is the
+parent, unchanged. Method and tools: "New visual hooks on a winner" in the ad-video-localizer lessons.
+
+| Ad set | Parent | Leads into | H1 / H2 / H3 | Voice |
+|---|---|---|---|---|
+| C1 (I1 av b8.1 C2) | video52, 4:43 | "Efter den här videon ser du aldrig …" | scandal (the big brands' cleaners) / proof first (under the gasket) / money (don't buy a new machine) | PLzKW, v4 sv |
+| C2 (I4 av b4 C2) | video22, 3:48 | "Jag har lagat tvättmaskiner i nitton år …" | scandal (same oxygen bleach) / proof first (six months of buildup) / problem + avatar (towels smell of dog) | OvO33, v3 sv [confident] |
+| C3 (I1 av b6 C4 H1) | b6 C4 H1, 3:06 | "Titta på det här." | scandal (only bleach) / test it yourself tonight / authority + number (9 of 10 pet homes) | OvO33, v4 sv |
+| C4 (I1 av b5 C6) | video39, 1:49 | "Sen körde vi en enzymtablett. Det här kom ut." | authority added (the repairman) / positioning (store cleaner every month) / avatar (two dogs) | LzJu, v3 sv |
+| C5 (I2 av b5 C5) | Maskinrent 9, 53 s | "Alfa-amylas, proteas och lipas." | authority (ask a chemist) / avatar (shedding dog) / mechanism → benefit (hair is protein) | UPl4, v3 sv |
+Box: ? (label 7 days after launch).

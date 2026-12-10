@@ -141,8 +141,8 @@ Hooksen i varje koncept leder med olika komponenter, inte bara med olika ord.
   - **Hundbilder** visas bara på raden "Har du husdjur …". Materialet har hundbilder (b4-C2 0:51, 3:39 och 3:42) som
     annars hoppas över.
 - **Captions:** 1–3 ord i Montserrat ExtraBold.
-- **Erbjudandebild:** EN bild med alla erbjudanden medan rösten talar om erbjudandet (logga, produkt, svart pill, köp 2
-  få 2, förtroenderad). Bilden släpps när manuset går vidare. En slutstillbild läggs bara in om det blir minst 6 s riktig
+- **Erbjudandebild:** EN bild med alla erbjudanden medan rösten talar om erbjudandet (logga, produkt, svart pill, 2 paket
+  −40 % för 619 kr, räcker i 2 år, förtroenderad). Bilden släpps när manuset går vidare. En slutstillbild läggs bara in om det blir minst 6 s riktig
   film mellan erbjudandebilden och slutet, annars slutar videon på film.
 - **Musik:** b4 C2:s bädd (`leverans/underlag/musik_vinnare/`), mixad till cirka −15 LUFS.
 - **Leverans:** förhandsvisning i chatten, full kvalitet här, .srt.
@@ -157,4 +157,5 @@ Hooksen i varje koncept leder med olika komponenter, inte bara med olika ord.
   moderna tvättmedel innehåller proteas, amylas och lipas.
 - **Personan:** en reparatör med 19 år i yrket och fallet med "det unga paret" är berättelser som läses av en AI-röst,
   som i vinnarna. Användaren beslutar, som tidigare.
-- **Erbjudandet:** köp två få två, fri frakt, runt 250 kr per paket och 30 dagars pengarna tillbaka. Gäller det fortfarande?
+- **Erbjudandet (bekräftat av användaren 2026-12-10):** två paket med 40 % rabatt för 619 kr, och de räcker i två år.
+  30 dagars pengarna tillbaka står kvar.

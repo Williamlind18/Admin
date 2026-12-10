@@ -1,7 +1,7 @@
 # C5 Skeptikern. A=b4-C2 B=b1-C3 C=b5-C2 D=b5.1-C3. Man in basement (C112-117) is the narrator.
 H1.0 -0.10 C 112.2
 H1.0 2.00 D 146
-H1.1 -0.28 C 115.2
+H1.1 -0.28 C 114.65
 H2.0 -0.10 C 68.2
 H2.0 2.20 A 166
 H2.1 -0.28 C 112.2
@@ -10,14 +10,14 @@ H3.0 1.80 B 126
 H3.1 -0.28 B 128
 H3.2 -0.28 D 146
 =Jag är inte den som går på reklam | -0.30 C 112.2
-=Jag läser det finstilta | -0.28 C 13
+=Jag läser det finstilta | -0.28 A 9
 =Så när min fru sa att handdukarna | -0.28 C 104
-=Maskinen är ren, sa jag | -0.26 C 115.2
+=Maskinen är ren, sa jag | -0.26 C 114.65
 =Jag torkar ur den och kör nittio | -0.28 B 160
 =Jag torkar ur den och kör nittio | 1.70 B 105
 =En vecka senare låg det | -0.28 D 146
 =Tabletter som ska rengöra | -0.28 C 198
-=Jag har hört det förut | -0.24 C 13.8
+=Jag har hört det förut | -0.24 C 13.05
 =Maskinrengöraren från butiken | -0.28 D 33
 =Ättikan och bikarbonaten | -0.28 B 98
 =Ättikan och bikarbonaten | 1.80 B 103
@@ -25,15 +25,15 @@ H3.2 -0.28 D 146
 =Jag bestämde mig för att testa | -0.28 C 112.2
 =Och sen visa henne resultatet | -0.28 C 106
 =Först ville jag ha något att jämföra | -0.28 C 133.0
-=Först ville jag ha något att jämföra | 0.90 C 21.6
+=Först ville jag ha något att jämföra | 0.42 B 15.2
 =Så jag drog ut tömningsslangen | -0.28 D 73
 =Det blev många hinkar | -0.28 D 74
 =Jag körde nittio grader med tom maskin | -0.28 C 19.2
 =Vattnet som kom ut såg ut som vatten | -0.28 D 198
-=Där ser du, sa jag | -0.26 C 115.2
+=Där ser du, sa jag | -0.26 C 114.65
 =Sen la jag i tabletten | -0.28 C 198
 =Sen la jag i tabletten | 2.00 D 156
-=Jag räknade med samma klara | -0.28 D 199.5
+=Jag räknade med samma klara | -0.28 C 141.06
 =Det här kom ut | -0.28 C 68.2
 =Brunt | -0.20 A 166
 =Ur en maskin som jag just | -0.28 A 167
@@ -50,7 +50,7 @@ H3.2 -0.28 D 146
 =Där fastnar rester av tvätt | -0.28 A 53
 =Där fastnar rester av tvätt | 2.00 A 59
 =Tvättar man på trettio eller fyrtio | -0.24 C 133.0
-=Tvättar man på trettio eller fyrtio | 0.90 A 62
+=Tvättar man på trettio eller fyrtio | 0.42 A 62
 =Det blir en hinna, och i den | -0.28 B 164
 =Det blir en hinna, och i den | 1.80 D 120
 =Varje tvätt sköljer rakt igenom | -0.28 A 80
@@ -80,7 +80,7 @@ H3.2 -0.28 D 146
 =Ingen lavendel | 1.00 D 168
 =Hon frågade om jag hade något | -0.28 C 106
 =Jag sa att hon hade rätt | -0.28 C 172
-=Det säger jag inte ofta | -0.24 C 173
+=Det säger jag inte ofta | -0.24 D 174.1
 =Och jag är inte ensam om att ha tvivlat | -0.28 A 200
 =Läs recensionerna | -0.24 A 172
 =En av dem har rubriken | -0.28 A 178
@@ -95,4 +95,4 @@ H3.2 -0.28 D 146
 =Vi kör en i månaden nu | -0.28 D 146
 =Just nu får du fyrtio | -0.28 OFFER 0
 =Klicka på länken | -0.28 A 224
-=Klicka på länken | 1.40 A 226
+=Klicka på länken | 1.40 B 233.35

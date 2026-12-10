@@ -12,9 +12,10 @@ H3.1 -0.28 B 18
 H3.1 1.80 B 158
 H3.2 -0.28 A 53
 =Jag fick mitt första barn | -0.30 E 5.2
-=Och jag gjorde allt som man ska | -0.28 E 0.4
-=Parfymfritt tvättmedel, fyrtio grader | -0.28 E 25.2
+=Och jag gjorde allt som man ska | -0.28 C 150
+=Parfymfritt tvättmedel, fyrtio grader | -0.28 E 27.3
 =Parfymfritt tvättmedel, fyrtio grader | 1.80 C 132.99
+=Parfymfritt tvättmedel, fyrtio grader | 2.45 C 156.4
 =Allt hans tvättades för sig | -0.28 D 42
 =Allt hans tvättades för sig | 2.00 D 159
 =Ändå luktade kläderna sur mjölk | -0.28 E 10.2
@@ -25,7 +26,8 @@ H3.2 -0.28 A 53
 =Jag körde maskinens rengöringsprogram | -0.28 C 21.6
 =Jag körde maskinens rengöringsprogram | 0.70 B 105
 =Sen var lukten tillbaka | -0.28 D 58
-=Varmare eller starkare | -0.28 D 138
+=Varmare eller starkare | -0.28 D 137.55
+=Varmare eller starkare | 2.20 E 5.5
 =Till slut ringde jag en reparatör | -0.28 C 130
 =Han har lagat tvättmaskiner | -0.30 C 120
 =Och han ställde en enda fråga | -0.28 C 10.2
@@ -34,7 +36,7 @@ H3.2 -0.28 A 53
 =Då vet jag vad det är | -0.28 C 120.8
 =Det är inget fel på maskinen | -0.28 B 38
 =Det är det som sitter bakom trumman | -0.28 C 25
-=Han bad mig tänka på | -0.28 C 131
+=Han bad mig tänka på | -0.28 E 16.0
 =Välling och gröt är stärkelse | -0.30 E 20.2
 =Mjölk är protein och fett | -0.28 C 138
 =Just de tre sakerna | -0.28 D 39
@@ -69,12 +71,14 @@ H3.2 -0.28 A 53
 =Och det var då det föll på plats | -0.28 C 131.2
 =Stärkelse, protein och fett | -0.28 E 21.0
 =Stärkelse, protein och fett | 1.30 C 138.3
+=Stärkelse, protein och fett | 2.60 A 62
 =Amylas bryter ner stärkelsen | -0.28 B 211
 =Proteas bryter ner proteinet | -0.28 B 216
 =Och lipas tar bort fettet | -0.24 B 218
 =Ett enzym för var och en | -0.28 B 223
 =Han tipsade om en tablett | -0.28 D 146
-=Jag tvekade | -0.28 C 107
+=Jag tvekade | -0.28 C 106.25
+=Jag tvekade | 1.60 E 5.2
 =Men tabletten körs i tom maskin | -0.28 C 198
 =Men tabletten körs i tom maskin | 1.80 D 156
 =Den sköljs ur innan | -0.28 C 190
@@ -88,6 +92,7 @@ H3.2 -0.28 A 53
 =Nästa morgon tvättade jag | -0.28 D 181
 =Samma tvättmedel, samma fyrtio | -0.28 E 25.2
 =Samma tvättmedel, samma fyrtio | 1.40 C 132.99
+=Samma tvättmedel, samma fyrtio | 2.05 C 156.4
 =Jag tog upp en body och luktade | -0.28 E 10.2
 =Ingenting. | -0.30 E 12.8
 =Ingen sur mjölk, ingen parfym | -0.28 D 212

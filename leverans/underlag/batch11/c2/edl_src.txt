@@ -13,7 +13,7 @@ H3.2 -0.28 A 22
 =Förra månaden ringde ett par | -0.28 C 130
 =Tvättmaskinen stod kvar | -0.28 B 38
 =Den såg nästan ny ut | -0.28 D 42
-=Den såg nästan ny ut | 1.80 B 59
+=Den såg nästan ny ut | 1.80 C 156.2
 =Men efter några veckor | -0.28 C 104
 =Och lakanen luktade blöt hund | -0.28 B 18
 =Och lakanen luktade blöt hund | 1.80 D 58
@@ -21,7 +21,7 @@ H3.2 -0.28 A 22
 =De torkade ur trumman | -0.28 D 65
 =De torkade ur trumman | 1.60 B 160
 =De körde nittio grader | -0.24 C 133.0
-=De körde nittio grader | 0.80 B 105
+=De körde nittio grader | 0.42 B 105
 =De köpte maskinrengörare | -0.28 D 33
 =Lukten försvann i några dagar | -0.28 B 91
 =Huset hade de besiktat | -0.28 C 7.6

@@ -424,3 +424,24 @@ line, and the rest of the parent (body, ending, offer, length, music) is untouch
   - 4:5 footage in a 9:16 opening: fit the width over a blurred copy of itself.
 - **Stopping a LaMa run:** kill the `lama_inpaint.py` child too, and delete its partial output and masks. The runner
   skips files that exist, so a half-written shot would be kept.
+
+## Many new ads from the text-free winners (batch 11, 15 ads, December 2026)
+- **One edit list per concept, keyed by sentence text.** Write body rows as `=Start of the sentence | offset src in` and
+  hook rows as `H2.1 offset src in`; `edl_make.py` turns them into one EDL per hook, so H2 and H3 reuse H1's body.
+  Cache picture segments by content (source, in point, frames, speed) and H2/H3 build in a fraction of the time. Never
+  build two hooks of the same concept at once: they write the same cache file and one gets a truncated segment. Check
+  every segment's frame count (`verify_segs.py`) before finishing.
+- **Shots in the winners that end badly** (seen on the QA sheets, first and last frame per segment):
+  - b5-C2 132.97–133.65 is the temperature dial at 40; it then crossfades into a woman on the phone. Keep it ≤ 0.65 s.
+  - b5-C2 174+ is a woman holding Uproot's box, 109+ a branded baking-soda jar, 140.0 a printed tablet pouch, 15–16 a
+    blue packet in the drum, 115.2+ fades to white.
+  - b1-C3 121.5–124 is Affresh, then OxiClean (right after the clean shelf shot 118.9–121.5); 59 is letterboxed.
+  - b5.1-C3 141 and 201 show a box of tablet pouches; 0–2.5 s is the swirling grime, then a cut the detector misses.
+  - The last clip must have footage to the end: with no closing still, a short final shot got slowed to 0.46.
+- **ElevenLabs status for many takes:** ask for 10+ session ids at once so the result is saved to a file, then read
+  words and URLs from the file (`fetch_status.py`, matched on the prompt). Asking for a few puts everything in context.
+- **Re-takes rarely calm a voice.** One retake per hot take, keep the calmer; the level is mostly the voice's own. The
+  older man `OvO33bxTqNfwQfoR6mVh` is much livelier on v4 than the others (wide pitch range, no octave errors).
+- **Higgsfield b-roll:** the default video model (seedance_2_5) gives 5 s 9:16 clips for 35 credits, realistic enough
+  for hands-and-objects shots. Max 6 jobs at a time. "Baby bottle … creamy" was blocked by the filter; "a bowl of
+  oatmeal porridge and a glass of oat drink" passed.

@@ -182,3 +182,12 @@ b5.1 C3 and b5 C5 (same files as in `leverans/danmark/`); C2, C5 and C7 are new.
 Swedish source. Voices as the other Danish ads: "dansk man 40-50 år" `Fc1E2eP0cRA7NC70Jdgt` (C2, C5), "dansk kvinna
 40-50 år" `B1bvPObPV34zuzdnfbgb` (C7).
 
+## NO/DK batch 3 (2026-12-10)
+
+The first 15 Swedish ads (in creation order) that had no Norwegian or Danish version are now in both languages:
+- **Files:** `leverans/norge_batch3/Nordvask NO batch 3 - C1.mp4` to `C15.mp4` and `leverans/danmark_batch3/Nordvask DK batch 3 -
+  C1.mp4` to `C15.mp4` on `claude/funny-rubin-truuco`, each with an .srt; scripts in `manus/`. The READMEs there map each file to
+  its Swedish source.
+- **Text-free versions** of all of them are in `leverans/underlag/textfri/`; tools, overlay specs and lessons in
+  `leverans/underlag/nodk_batch3/` and `leverans/underlag/sv_annonser_index.md`.
+- "Höstrea" became "salg" / "udsalg" (user, 2026-12-09).

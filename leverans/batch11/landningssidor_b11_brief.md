@@ -72,7 +72,7 @@ Status är en av: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägare
    - kontrollera den enligt avsnitt 8;
    - visa ägaren en förhandsvisning, och vänta på ägarens ja innan du börjar på nästa sida.
 4. **Publicera ingenting.** En sida publiceras först när ägaren säger till, och det sker när konceptets annons är klar.
-   Texten till C2–C5 kan få små justeringar innan dess. Ägaren skickar dem i så fall.
+   Sidtexten är avstämd mot annonsmanusen (2026-12-10). Ändras ett manus skickar ägaren ändringen.
 5. **Kopiera inte en färdig batch 11-sida till nästa koncept** utan att gå igenom varje block mot det nya bladet.
    30-gradersorden från C1 står på många ställen (avsnitt 8 har en lista).
 6. **Texten används ordagrant.** Inga egna tillägg och inga nya påståenden. Saknas en bild eller en uppgift: fråga.
@@ -114,7 +114,7 @@ texten här.**
 | 3b | Recension och garanti högst upp | bara C5 |
 | 4 | Beviset | bladet |
 | 5a | Förklaringen, början | bladet |
-| 5b | Förklaringen, fortsättning | stommen |
+| 5b | Förklaringen, fortsättning | stommen (C4 har egen) |
 | 5c | Förklaringen, slutrad | stommen (C2 och C3 har egen) |
 | 6a | Knepen som inte hjälper: rubrik, ingress, lista | stommen (C2 har egen rubrik och ingress) |
 | 6b | Raden om hett vatten | stommen (C1 har egen) |
@@ -465,8 +465,8 @@ Bild, om den finns: ett igenslammat tvättmedelsfack ur C3-annonsen. Tills dess 
 
 **Block 5c – slutrad** (i stället för stommens):
 
-> Och så börjar cirkeln. Ju sämre tvätten luktar, desto mer sköljmedel häller du i. Och ju mer du häller i, desto mer
-> har hinnan att växa av.
+> Och så börjar cirkeln. Ju sämre tvätten luktar, desto mer sköljmedel häller du i. Och ju mer du häller i, desto
+> tjockare blir hinnan.
 >
 > Har du hund eller katt går det ännu fortare, eftersom håren fastnar i hinnan.
 
@@ -533,6 +533,17 @@ Bild, om den finns: ett igenslammat tvättmedelsfack ur C3-annonsen. Tills dess 
 >
 > På 40 grader löser sig inte fett, protein och stärkelse helt. Lite blir kvar efter varje tvätt. Inte i trumman du ser,
 > utan på baksidan av den.
+
+**Block 5b – förklaringen, fortsättning** (i stället för stommens; ordet bakterier används inte på den här sidan):
+
+> Dagens maskiner är dessutom snålare än för 20 år sedan. EU:s krav på energi- och vattenförbrukning har gjort att de
+> använder mindre vatten och har täta luckor som stänger inne fukten långt efter att programmet är klart.
+>
+> Resultatet är en fet hinna i ett mörkt, fuktigt utrymme som aldrig blir riktigt varmt.
+>
+> I den hinnan växer det som luktar surt, och varje tvätt sköljer rakt igenom den.
+>
+> Det är den du känner lukten av.
 
 **Block 7a – enzymerna, ingress** (i stället för stommens):
 

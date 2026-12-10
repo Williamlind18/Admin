@@ -132,11 +132,13 @@ Hooksen i varje koncept leder med olika komponenter, inte bara med olika ord.
 - **Hooks:**
   - H1 (avatar och äckel): "Du har ingen hund. Men det hade de som ägde din tvättmaskin före dig. Titta vad de lämnade
     kvar bakom trumman."
-  - H2 (urgency ur berättelsen): "Kör inte första tvätten i nya huset förrän du har sett det här."
+  - H2 (urgency ur berättelsen): "Kör inte första tvätten i nya huset förrän du har sett det här. Jag öppnade en
+    tvättmaskin som följde med i köpet."
   - H3 (positionering): "Du besiktade huset innan du köpte det. Tvättmaskinen var det ingen som öppnade. Så jag gjorde
     det."
 - **Svaghet.** Ögonblicket är smalt. Kroppen ska därför också gälla den som "aldrig har sett insidan" av en maskin som
   följde med för flera år sedan.
+- **Manus:** `C2_maskinen-som-foljde-med/manus_b11_c2.txt` (657 ord med H1).
 
 ### C3 – Sköljmedelsfällan
 - **Insikt.** När tvätten slutar dofta gott häller man i mer sköljmedel, och sköljmedlet bygger hinnan som luktar. "Ju
@@ -146,13 +148,15 @@ Hooksen i varje koncept leder med olika komponenter, inte bara med olika ord.
   - Tittaren kan kontrollera beviset själv: dra ut tvättmedelsfacket.
   - Materialet har många bilder på igenslammade tvättmedelsfack.
 - **Hooks:**
-  - H1 (inversion): "Ju mer sköljmedel du häller i, desto sämre luktar tvätten. Det här är varför."
+  - H1 (inversion): "Ju mer sköljmedel du häller i, desto sämre luktar tvätten. Jag ska visa varför, och du behöver
+    inte sluta med sköljmedlet."
   - H2 (testa själv): "Dra ut tvättmedelsfacket på din tvättmaskin i kväll. Ser det ut så här bakom, vet du varför
     handdukarna luktar."
-  - H3 (auktoritet): "Jag har lagat tvättmaskiner i nitton år. Det första jag frågar är inte om du har hund, utan hur
-    mycket sköljmedel du använder."
+  - H3 (auktoritet): "När någon ringer om sur tvätt frågar jag inte om de har hund. Jag frågar hur mycket sköljmedel
+    de använder." (Omskriven i manuset: "nitton år" låg i hooken och skulle ha sagts två gånger.)
 - **Håll påståendet där vinnarna redan står:** "tvätt- och sköljmedel lämnar en kladdig hinna". Säg inte att sköljmedel
   är farligt eller att man ska sluta.
+- **Manus:** `C3_skoljmedelsfallan/manus_b11_c3.txt` (686 ord med H1).
 
 ### C4 – Barnens kläder
 - **Insikt.** Barnens kläder tvättas försiktigast av alla: milt, parfymfritt, 40 grader. Det är precis vad maskinen inte
@@ -163,10 +167,12 @@ Hooksen i varje koncept leder med olika komponenter, inte bara med olika ord.
   - H1 (omsorg, omedveten): "Jag tvättade bebisens kläder i parfymfritt tvättmedel på fyrtio grader. Det jag aldrig
     tänkte på var vad de tvättades i."
   - H2 (problem): "Bodyn var nytvättad, men luktade sur mjölk. Felet satt inte i tvättmedlet."
-  - H3 (mor- och farföräldrar): "Barnbarnen skulle sova över. Lakanen var nytvättade, men de luktade källare."
+  - H3 (mor- och farföräldrar): "Mamma bäddade rent åt barnbarnen. Lakanen var nytvättade, men de luktade källare.
+    Felet var samma som hemma hos mig." (Omskriven i manuset så att den leder in i mammans berättelse.)
 - **Varningar.**
   - Inga hälsopåståenden om barn. Håll det till lukt och rester, och frikänn föräldern.
   - Materialet har få barnbilder. Öppningen kräver nya bilder (AI eller arkiv), vilket kostar. Fråga först.
+- **Manus:** `C4_barnens-klader/manus_b11_c4.txt` (657 ord med H1). Ordet bakterier är struket i den här annonsen.
 
 ### C5 – Skeptikern
 - **Insikt.** Många har sett våra annonser och tror att tabletten är bluff. En riktig recension säger det rakt ut: "Trodde
@@ -176,10 +182,13 @@ Hooksen i varje koncept leder med olika komponenter, inte bara med olika ord.
 - **Hooks:**
   - H1 (skepsis): "Min fru köpte tabletter som skulle rengöra tvättmaskinen. Jag bestämde mig för att bevisa att de var
     bluff."
-  - H2 (bevis först): "Det här vattnet kom ur en tvättmaskin som jag hade svurit på var ren."
-  - H3 (positionering): "Jag läste innehållsförteckningen på tre maskinrengörare i butiken. Alla tre byggde på samma
-    ämne."
+  - H2 (bevis först): "Det här vattnet kom ur en tvättmaskin som jag hade svurit på var ren. Jag skulle bara bevisa
+    att min fru hade blivit lurad."
+  - H3 (positionering): "Jag läste innehållet på tre maskinrengörare i butiken. Alla tre byggde på samma ämne. Den
+    fjärde hade min fru redan köpt på nätet."
 - **Krav.** Recensionen visas ordagrant från norrtvatt.se. Berättaren är en påhittad person, som i vinnarna.
+- **Manus:** `C5_skeptikern/manus_b11_c5.txt` (599 ord med H1). Raden "så gör inte om det" finns med för att ingen ska
+  lägga tömningsslangen i en hink hemma.
 
 ### Ordning efter C1
 C3 (bredast i den publik som redan köper), C2 (bäst material), C5 (män), C4 (kräver nya bilder).

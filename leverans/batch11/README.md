@@ -13,12 +13,17 @@
 | `C3_skoljmedelsfallan/manus_b11_c3.txt` | C3-manuset, 686 ord med H1 (reparatören, samma röst som C1) |
 | `C3_skoljmedelsfallan/nb11_C3_H1…H3_skoljmedelsfallan_sv.mp4` + `.srt` | C3 H1–H3, 4:08–4:09 |
 | `C4_barnens-klader/manus_b11_c4.txt` | C4-manuset, 657 ord med H1 (en mamma berättar; kvinnoröst 30–40) |
-| `C4_barnens-klader/nb11_C4_H1…H3_barnens-klader_sv.mp4` + `.srt` | C4 H1–H3, H1 4:11, H2 och H3 renderas (sju Higgsfield-klipp på bebiskläder) |
+| `C4_barnens-klader/nb11_C4_H1…H3_barnens-klader_sv.mp4` + `.srt` | C4 H1–H3, 4:09–4:11 (sju Higgsfield-klipp på bebiskläder) |
 | `C5_skeptikern/manus_b11_c5.txt` | C5-manuset, 599 ord med H1 (en skeptisk man testar; mansröst) |
-| `C5_skeptikern/nb11_C5_H1…H3_skeptikern_sv.mp4` + `.srt` | C5 H1–H3, H1 3:42, H2 3:43, H3 renderas (slutar på film, ingen slutbild) |
+| `C5_skeptikern/nb11_C5_H1…H3_skeptikern_sv.mp4` + `.srt` | C5 H1–H3, 3:42–3:44 (slutar på film, ingen slutbild; butikshyllan har oskärpa) |
 
 Alla 15 annonser är 1080x1920, cirka 90 MiB, −15,5 till −16,3 LUFS. Ads Manager: `ny batch 11 – C<n> H<n>`.
 Underlag för ombyggnad (tagningar, klipplistor, grafik, verktyg): `leverans/underlag/batch11/`.
+
+**Märken i bilden (kontrollerat 2026-12-10, en bild per scen i alla 15):** inga maskinrengörare från konkurrenter.
+Butikshyllorna ur de egna vinnarna finns kvar: b5 C2:s hylla med Ariel m.fl. (C1–C4, cirka 2–5 s per annons) och
+b1 C3:s hylla med Bounce, Downy och Snuggle (C3, 2,5 s vid 2:03). I C5 har hyllan oskärpa, eftersom rösten där säger
+"maskinrengörare" över den. Samma oskärpa kan läggas på C1–C4 om användaren vill (ny rendering av tolv annonser).
 
 ## Inför produktionen av C2–C5
 

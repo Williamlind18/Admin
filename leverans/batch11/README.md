@@ -7,12 +7,18 @@
 | `landningssida_c1_brief.md` | Granskning av nuvarande landningssida. Byggdelen är ersatt av filen ovan. |
 | `C1_30-grader/manus_b11_c1.txt` | C1-manuset (godkänt 2026-12-10) |
 | `C1_30-grader/nb11_C1_H1_30-grader_sv.mp4` + `.srt` | C1 H1, 4:18, 1080x1920 (röst utan regi-taggar, 2026-12-10) |
+| `C1_30-grader/nb11_C1_H2_30-grader_sv.mp4`, `_H3_` + `.srt` | C1 H2 (4:17) och H3 (4:15), samma kropp, ny hook |
 | `C2_maskinen-som-foljde-med/manus_b11_c2.txt` | C2-manuset, 657 ord med H1 (reparatören, samma röst som C1) |
+| `C2_maskinen-som-foljde-med/nb11_C2_H1…H3_maskinen-som-foljde-med_sv.mp4` + `.srt` | C2 H1–H3, 4:05–4:06 |
 | `C3_skoljmedelsfallan/manus_b11_c3.txt` | C3-manuset, 686 ord med H1 (reparatören, samma röst som C1) |
+| `C3_skoljmedelsfallan/nb11_C3_H1…H3_skoljmedelsfallan_sv.mp4` + `.srt` | C3 H1–H3, 4:08–4:09 |
 | `C4_barnens-klader/manus_b11_c4.txt` | C4-manuset, 657 ord med H1 (en mamma berättar; kvinnoröst 30–40) |
+| `C4_barnens-klader/nb11_C4_H1…H3_barnens-klader_sv.mp4` + `.srt` | C4 H1–H3, H1 4:11, H2 och H3 renderas (sju Higgsfield-klipp på bebiskläder) |
 | `C5_skeptikern/manus_b11_c5.txt` | C5-manuset, 599 ord med H1 (en skeptisk man testar; mansröst) |
+| `C5_skeptikern/nb11_C5_H1…H3_skeptikern_sv.mp4` + `.srt` | C5 H1–H3, H1 3:42, H2 3:43, H3 renderas (slutar på film, ingen slutbild) |
 
-Ads Manager: `ny batch 11 – C1 H1`. H2/H3 görs när H1 är godkänd (samma kropp, ingen ny röst).
+Alla 15 annonser är 1080x1920, cirka 90 MiB, −15,5 till −16,3 LUFS. Ads Manager: `ny batch 11 – C<n> H<n>`.
+Underlag för ombyggnad (tagningar, klipplistor, grafik, verktyg): `leverans/underlag/batch11/`.
 
 ## Inför produktionen av C2–C5
 
@@ -37,9 +43,11 @@ C1 är 694 ord och blev 4:18, så C2–C5 hamnar på ungefär 3:45–4:15.
 2. **Nya bilder till C4:** ja, sex till åtta korta klipp på bebiskläder utan barn i bild, genererade med Higgsfield.
 3. **Skyltarna "UTAN TABLETT" och "MED TABLETT" i C5:** ja, de ska vara med.
 
-**Görs under produktionen:**
-- C5: hämta recensionen "Var skeptisk men blev positivt överraskad" ordagrant från norrtvatt.se till recensionskortet.
-- C4: kontrollera att den nuvarande landningssidan fortfarande säger "parfymfri".
+**Gjort under produktionen (2026-12-10):**
+- C5: recensionen "Var skeptisk men blev positivt överraskad" (Leif M., verifierad kund) är hämtad ordagrant från
+  norrtvatt.se till recensionskortet (`underlag/batch11/c5/gfx/review.png`).
+- C4: produktsidan säger fortfarande "Doft: parfymfri" och "Passar: alla tvättmaskiner", och artikeln
+  `darfor-luktar-tvatten` säger "Tabletten är parfymfri".
 - En annons får budget först när dess landningssida är publicerad. Sidorna byggs i en annan session.
 Erbjudande i videon: två paket med 40 % rabatt för 619 kr, räcker i två år, 30 dagars pengarna tillbaka.
 Verktyg och röstinspelningar: `leverans/underlag/batch11/`.

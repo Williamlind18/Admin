@@ -75,6 +75,18 @@ eller krediter att ta reda på igen. Uppdatera filen när du hittar något nytt.
       originalet: ruta 70 px hög, mitt y 637 (av 900), text ASS fs 52 (= 263 px för "Sen skyllde jag").
     - Röd karaoke-hook (12, Maskinrent 10): `tools/karaoke_hook.py` (skillens skript utan `imageio_ffmpeg`).
       Ta bort de vanliga captions före mening 2 och lägg till en `Lab`-stil.
+13. **Kvalitetskontroll efter LaMa (lärdomar 2026-12-09/10).**
+    - Kontrollera hela bilden, inte bara caption-bandet: `fullsheet.py VIDEO UT.png STEG` (12 kolumner). Ett smalt band
+      missade att 05:s captions satt högre (y 0,60–0,69) de första 7,7 s; de fick rensas om och skarvas in.
+    - Leta efter svenska skyltar med `label_scan.py` **och** en fullsheet av den svenska källan innan du renderar. Index-
+      raden räckte inte: 05 hade sju skyltar (ALFA-AMYLAS, PROTEAS, LIPAS, HÖSTREA-kortet, VANLIGA MEDEL/MASKINRENT,
+      30 DAGARS PENGARNA TILLBAKA), 10 ett PROTEAS-kort och ett kundinlägg, 11 FÖRE/EFTER, 13–15 slutkort med svensk förpackning.
+    - Vita caption-band som flyttar runt (08) missas av detektorn när bandet smälter ihop med ljus bakgrund. Ta bandens
+      rutor från den svenska källan (`capbars.py`, ren vit > 245), slå ihop dem per SRT-rad och rensa om de bildrutor där
+      bandet fortfarande syns i den rensade filmen (`remnants2.py`).
+    - Textfria kopior: välj bithastighet efter längden så att filen blir < 95 MB (`after2.sh`). 5000k för en 4-minutersfilm
+      gav 141 MB och push-felet "exceeds GitHub's file size limit".
+    - En container-omstart stoppar LaMa och renderingar. Starta kön med `lama_launch.sh` och kör om den render som stoppades.
 
 ## De 15 svenska annonserna efter lanseringsset och batch 2 (NO/DK batch 3, december 2026)
 

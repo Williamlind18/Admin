@@ -1,92 +1,127 @@
-Norrtvätt Maskinrent – ny batch 11, C1 "30-gradersfällan" (nytt koncept, ingen förälder), svenskt manus, UTKAST
-Målgrupp: hushåll som tvättar på 30–40 grader och ekoprogram för att spara el. Inga husdjur krävs.
-Format: lång reparatörsberättelse med isärplockning (samma längd som vinnarna, mål ca 3:40). Röst: väntar på röst-ID.
-Hooks: alla tre läses i första tagningen. Varje hook leder in i samma rad ("Jag har lagat tvättmaskiner i nitton år …").
+Norrtvätt Maskinrent – ny batch 11, C1 "30-gradersfällan" (nytt koncept, ingen förälder), svenskt manus, VERSION 2
+Målgrupp: hushåll som tvättar på 30–40 grader för att spara el. Inga husdjur krävs.
+Format: reparatörsberättelse med isärplockning, samma längd som vinnarna (ca 3:50–4:00; b4 C2 är 3:48 och b8.1 C2 är 4:43).
+Röst: PLzKW5f9DmyCn5Vot26M, eleven_v4, language_code sv. Varje stycke nedan är en tagning. Röstregi står sist.
+Erbjudande (bekräftat 2026-12-10): två paket med 40 % rabatt för 619 kr, räcker i två år.
 
-H1 (drivkraft pengar, omedveten):
-Tvättar du på trettio grader för att spara el? Då växer det här inne i din tvättmaskin just nu.
+TAGNING 1 – tre hooks (alla leder in i "Jag har lagat tvättmaskiner …")
+
+H1 (fallet först, samma uppbyggnad som b4 C2:s hook):
+Hon tvättade allt på trettio grader för att spara el.
+Efter två år luktade varenda handduk surt.
+Jag löste det på ett enda program, och hon tvättar fortfarande på trettio.
 
 H2 (auktoritet: manualen):
-Det står i manualen till många tvättmaskiner, men nästan ingen läser det. Och det är därför tvätten luktar surt.
+I manualen till många tvättmaskiner står en mening som nästan ingen läser.
+Den förklarar varför handdukarna luktar surt, fast du gör allt rätt.
 
-H3 (inversion och positionering):
-Det snålaste programmet på din tvättmaskin är också det som får handdukarna att lukta surt.
+H3 (omedveten, "visste du"):
+Visste du att tvättmaskinen blir smutsigare ju kallare du tvättar?
+Det är därför handdukarna luktar surt, fast de är nytvättade.
 
-KROPP
-Jag har lagat tvättmaskiner i nitton år, och samtalen jag får har ändrats.
-Förr kom de nästan bara från hem med hund eller katt.
-Nu kommer de från helt vanliga hem.
-Nya maskiner, energiklass A och inga djur.
-Folk som gör allt rätt.
-De tvättar på trettio grader, kör ekoprogram och sparar el.
-Och ändå luktar handdukarna surt dagen efter tvätten.
+TAGNING 2 – auktoritet och fallet
+Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.
+Förra månaden ringde en kund som ville reklamera sin tvättmaskin.
+Den var bara två år gammal, men allt hon tvättade luktade surt.
+Handdukarna luktade gammal disktrasa innan de ens hunnit torka.
+Träningskläderna luktade svett så fort de blev varma.
+Och lakanen luktade källare när hon tog fram dem ur skåpet.
 
-Förra månaden ringde ett ungt par.
-Deras maskin var två år gammal.
-De tvättade nästan allt på trettio, för att spara el och för att kläderna skulle hålla.
-Men handdukarna luktade unket innan de ens hunnit torka.
-Träningströjorna luktade svett så fort de blev varma.
-Så de tvättade om, med mer tvättmedel och mer sköljmedel.
-Det blev bara värre.
-Till slut ville de reklamera maskinen.
-I stället för att skicka tillbaka den öppnade jag den och visade dem varför.
+TAGNING 3 – hon gjorde allt rätt
+Och hon gjorde allt rätt.
+Hon tvättade på trettio grader för att spara el och skona kläderna.
+När lukten kom bytte hon tvättmedel och hällde i mer sköljmedel.
+Det gjorde det bara värre, men det visste hon inte då.
+Hon körde maskinrengörare från butiken, och ett varmt program med tom maskin.
+Lukten försvann i några dagar, och sen var den tillbaka.
+Till slut var hon säker på att hon fått ett måndagsexemplar.
+Så i stället för att skicka tillbaka maskinen öppnade jag den.
 
+TAGNING 4 – bakom panelen
 Först tar vi av panelen.
 Det här är yttertrumman, väggen bakom trumman du ser.
-Vid varje tvätt forsar vattnet genom glipan mellan dem.
-Men utrymmet är förseglat från fabriken.
-Hit når varken du eller rengöringsprogrammet.
+Vid varje tvätt forsar vattnet genom glipan där emellan.
+Men utrymmet är förseglat från fabriken, och hit når varken svamp eller borste.
 Ser du den gråbruna hinnan som täcker allt?
+Det där är två år av tvättar på trettio grader.
 
+TAGNING 5 – så blir hinnan till
 Så här blir den till.
-Trettio grader sparar el, men allt följer inte med ut.
-Lite hudfett från kläderna, lite tvättmedel och lite sköljmedel blir kvar, tvätt efter tvätt.
-Det lägger sig som en fet hinna i mörkret bakom trumman.
-Sen flyttar bakterierna in, och för dem är allt det där mat.
-De bygger en slemmig sköld över sig själva.
-Proffsen kallar det biofilm.
-Och varje tvätt sköljer rakt genom den och vidare in i handdukarna.
-Ju svalare och snålare du tvättar, desto fortare växer den.
-Har du husdjur går det ännu fortare.
+Tänk dig att du diskar en flottig stekpanna i ljummet vatten.
+Den ser ren ut, men hinnan sitter kvar.
+Samma sak händer bakom trumman.
+På trettio grader löser sig inte hudfett och sköljmedel helt.
+Lite blir kvar efter varje tvätt, lager på lager.
+Sen flyttar bakterierna in, för allt det där är mat för dem.
+De bygger en slemmig sköld över sig, och proffsen kallar den biofilm.
 
-Och nu kommer det som fick dem att tappa hakan.
-Tillverkarna vet om det här.
+TAGNING 6 – lukten, och manualen
+Varje tvätt sköljer rakt igenom den och ut i handdukarna.
+Har du husdjur går det ännu fortare, för håren fastnar i hinnan.
+Och det här är inget jag hittar på.
+Tillverkarna vet om det.
 Slå upp manualen till din tvättmaskin.
-I många står det svart på vitt: tvättar du mest på låga temperaturer ska du köra ett varmt rengöringsprogram med jämna mellanrum.
-Vissa maskiner har till och med en lampa som tänds och påminner dig.
-Men nästan ingen läser manualen, och ingen säljare berättar det.
+I många står det svart på vitt.
+Tvättar du ofta på låga temperaturer ska du köra ett varmt underhållsprogram regelbundet.
 
-Fast ett varmt program med bara vatten räcker inte heller.
-Det sköljer över skölden, men skölden sitter kvar.
-Och läser du etiketterna i butiken bygger de flesta maskinrengörare på samma ämne, syrebaserat blekmedel.
+TAGNING 7 – inte hennes fel, och haken
+En del maskiner har till och med en lampa som påminner dig.
+Men ingen läser manualen, och ingen säljare säger det i butiken.
+Så det var aldrig hennes fel.
+Men här är haken.
+Det varma programmet hade hon ju redan testat.
+Hett vatten ensamt är som att skölja stekpannan utan diskmedel.
+Och läs etiketterna på maskinrengörarna i butiken.
+De flesta bygger på samma ämne, syrebaserat blekmedel.
+
+TAGNING 8 – enzymerna
 Det tar kalk och tvålrester, men det rår inte på fett och protein.
-Därför kommer lukten tillbaka efter några dagar.
-
+Därför kom lukten tillbaka efter några dagar.
 Det som bryter ner hinnan är enzymer.
-Samma sorts ämnen som får ditt tvättmedel att fungera på låga temperaturer, fast här riktade mot beläggningen i maskinen.
-Tre enzymer, och varje enzym tar ett eget lager.
-Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt.
-Proteas bryter ner proteinet från hudflagor och svett.
-Och lipas tar bort fettet som bakterierna lever av.
-Precis det som trettiogradarstvätten lämnar kvar.
+Det är enzymer som gör att ditt tvättmedel alls fungerar på trettio grader.
+Men där är de gjorda för kläderna, inte för maskinen.
+Så jag la en enzymtablett i tom trumma och körde ett varmt program, inget annat.
+Medan programmet gick hände det här där inne.
 
-Så jag körde en enda tablett i deras maskin, tom trumma och ett varmt program.
-Titta på vattnet som kom ut.
+TAGNING 9 – tre jobb, och beviset
+Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt.
+Proteas bryter ner proteinet från hud och svett.
+Och lipas tar bort fettet som bakterierna lever på.
+Ett blottar, ett förstör och ett svälter ut resten.
+Titta nu på vattnet som kom ut.
 Två år av det du såg bakom panelen, som bryts isär och spolas ut.
 Sen öppnade jag den igen.
 Samma panel, samma yttertrumma.
+
+TAGNING 10 – resultatet
 Titta på den nu.
+Hon ringde dagen efter.
+Handdukarna luktade ingenting.
+Ingen lavendel, ingen havsbris, bara ingenting.
+Och det bästa är att hon fortfarande tvättar på trettio grader.
+Det enda hon har lagt till är en tablett och ett varmt program i månaden.
+Då växer hinnan aldrig tillbaka.
 
-Dagen efter fick jag ett sms: handdukarna luktade ingenting.
-Och det bästa är att de fortfarande tvättar på trettio grader.
-De sparar elen precis som förut.
-De kör bara en tablett i månaden, så att hinnan aldrig hinner växa tillbaka.
-
-Tabletten heter Maskinrent, från svenska Norrtvätt.
-Tre enzymer för beläggningen som låga temperaturer lämnar kvar, och för djurhåren om du har husdjur.
-Den passar alla tvättmaskiner, och ett paket räcker ett helt år.
-Över femtontusen kunder har redan bytt.
+TAGNING 11 – produkten och erbjudandet
+Tabletten heter Maskinrent och kommer från svenska Norrtvätt.
+Tre enzymer mot beläggningen som låga temperaturer lämnar kvar.
+Den passar alla tvättmaskiner, och över femtontusen kunder har redan bytt.
 Just nu får du fyrtio procents rabatt när du köper två paket.
-Då kostar båda bara sexhundranitton kronor, och de räcker i två hela år.
+Då kostar båda sexhundranitton kronor, och de räcker i två hela år.
+Det blir ungefär tjugosex kronor i månaden.
 Fungerar den inte får du pengarna tillbaka inom trettio dagar.
 Klicka på länken och säkra erbjudandet medan det gäller.
+
+RÖSTREGI (en tagg först i varje tagning, på engelska som modellen vill ha dem; texten ovan läses oförändrad)
+1  [confident]   hooks: rakt och säkert, som någon som vet
+2  [calm]        berättar om kunden, lågmält
+3  [warmly]      på hennes sida, medkännande
+4  [curious]     visar och pekar: "Ser du …?"
+5  [serious]     förklarar, lugnt tempo
+6  [serious]     byter till eftertryck vid "Och det här är inget jag hittar på"
+7  [annoyed]     lätt irriterad på branschen, inte arg
+8  [confident]   lösningen, säker
+9  [excited]     beviset, mer energi vid "Titta nu"
+10 [warmly]      lättnad
+11 [happy]       erbjudandet, tydligt och utan att ropa
+Testa tagning 1 först. Blir taggarna överdrivna eller hörs som ord, kör utan taggar som i tidigare annonser.

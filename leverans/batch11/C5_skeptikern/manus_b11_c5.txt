@@ -1,9 +1,9 @@
-Norrtvätt Maskinrent – ny batch 11, C5 "Skeptikern" (nytt koncept, ingen förälder), svenskt manus, VERSION 1
+Norrtvätt Maskinrent – ny batch 11, C5 "Skeptikern" (nytt koncept, ingen förälder), svenskt manus, VERSION 1 (godkänt av användaren 2026-12-10)
 Målgrupp: män 35–64 och alla som har sett annonserna men tror att tabletten är bluff. Inga husdjur krävs.
 Format: ett test i stället för en berättelse. En man berättar i första person hur han skulle bevisa att tabletten inte
 fungerar.
-Röst: man, eleven_v4, language_code sv. FRÅGA ANVÄNDAREN EFTER RÖST-ID (gärna en annan röst än reparatören i C1–C3; annars
-PLzKW5f9DmyCn5Vot26M). Varje stycke nedan är en tagning. Inga regi-taggar.
+Röst: OvO33bxTqNfwQfoR6mVh ("Äldre man 50-60 år - SE", vald av användaren 2026-12-10), eleven_v4, language_code sv.
+Varje stycke nedan är en tagning. Inga regi-taggar.
 Erbjudande (samma som C1): två paket med 40 % rabatt för 619 kr, räcker i två år.
 Annonsnamn: ny batch 11 – C5 H1, H2, H3. Landningssida: norrtvatt.se/pages/fungerar-maskinrent
 
@@ -145,8 +145,8 @@ SKYLTAR (vit ruta, svart text, som i C1)
 PÅSTÅENDEN ATT KÄNNA TILL
 - Berättaren och hans fru är påhittade, som personerna i vinnarna. Recensionen är riktig och visas ordagrant.
 - Jämförelsen är dramatiserad med befintliga bilder: klart vatten utan tablett, brunt vatten med. Skyltarna "UTAN
-  TABLETT" och "MED TABLETT" gör det till ett tydligare påstående än i de andra annonserna. Användaren avgör om
-  skyltarna ska vara med.
+  TABLETT" och "MED TABLETT" gör det till ett tydligare påstående än i de andra annonserna. Användaren har godkänt
+  att skyltarna är med (2026-12-10).
 - Raden "så gör inte om det" finns med för att ingen ska lägga tömningsslangen i en hink hemma. En maskin tömmer mer
   vatten än en hink rymmer. Stryk den inte.
 - Manuset säger att tabletten har aktivt syre och tre enzymer. Det stämmer med innehållslistan, och annonsen säger

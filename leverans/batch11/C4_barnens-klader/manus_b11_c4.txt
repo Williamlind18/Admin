@@ -1,8 +1,8 @@
-Norrtvätt Maskinrent – ny batch 11, C4 "Barnens kläder" (nytt koncept, ingen förälder), svenskt manus, VERSION 1
+Norrtvätt Maskinrent – ny batch 11, C4 "Barnens kläder" (nytt koncept, ingen förälder), svenskt manus, VERSION 1 (godkänt av användaren 2026-12-10)
 Målgrupp: småbarnsföräldrar, och mor- och farföräldrar. Inga husdjur krävs.
 Format: en mamma berättar i första person (samma format som vinnaren b5.1 C3). Reparatören är med i ett telefonsamtal.
-Röst: kvinna 30–40 år, eleven_v4, language_code sv. FRÅGA ANVÄNDAREN EFTER RÖST-ID. Varje stycke nedan är en tagning.
-Inga regi-taggar.
+Röst: LzJuwbGODHbc1VvzbMrf ("kvinna 30-40 år skånsk - SE", vald av användaren 2026-12-10), eleven_v4, language_code sv.
+Varje stycke nedan är en tagning. Inga regi-taggar.
 Erbjudande (samma som C1): två paket med 40 % rabatt för 619 kr, räcker i två år.
 Annonsnamn: ny batch 11 – C4 H1, H2, H3. Landningssida: norrtvatt.se/pages/barnens-tvatt
 
@@ -129,8 +129,8 @@ BILD (förslag ur kontaktarken, en bild per sekund; kontrollera scenklippen)
 Källor: A = b4-C2, B = b1-C3, C = b5-C2, D = b5.1-C3 i leverans/underlag/textfri_vinnare/.
 Inga hundbilder och inga konkurrentförpackningar.
 
-NYA BILDER BEHÖVS (fråga användaren om kostnaden innan något genereras). Materialet har nästan inga barnkläder.
-Sex till åtta korta klipp utan barn i bild räcker:
+NYA BILDER BEHÖVS. Materialet har nästan inga barnkläder. Användaren har godkänt att de genereras med Higgsfield
+(2026-12-10). Sex till åtta korta klipp utan barn i bild räcker:
   1. en vit body som lyfts ur en tvättmaskin (H1, H2, T11)
   2. bebiskläder på ett torkställ (T2)
   3. en hand som luktar på en liten tröja (H2, T2)
@@ -138,8 +138,9 @@ Sex till åtta korta klipp utan barn i bild räcker:
   5. en nappflaska med välling och en skål gröt (T5)
   6. en flaska parfymfritt tvättmedel utan märke bredvid maskinen (H1, T2)
   7. rena lakan som bäddas i en gästsäng (H3, T12)
-Säger användaren nej går annonsen att bildsätta med det som finns, men öppningen blir svagare: vita plagg
-(C150–153, D62–64), mjölkvitt glas (C138–139) och ljus massa i skål (D39–40).
+Klippen ska se ut som mobilfilm i ett vanligt hem, i 9:16, utan text, märken eller ansikten. Blir ett klipp inte
+bra finns reserver i materialet: vita plagg (C150–153, D62–64), mjölkvitt glas (C138–139) och ljus massa i skål
+(D39–40).
 
 Ur materialet:
 - H3 och T12: lakan (B18–19, B27–28), kvinna som håller för näsan (B158–159).

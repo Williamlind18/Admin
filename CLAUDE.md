@@ -191,3 +191,19 @@ The first 15 Swedish ads (in creation order) that had no Norwegian or Danish ver
 - **Text-free versions** of all of them are in `leverans/underlag/textfri/`; tools, overlay specs and lessons in
   `leverans/underlag/nodk_batch3/` and `leverans/underlag/sv_annonser_index.md`.
 - "Höstrea" became "salg" / "udsalg" (user, 2026-12-09).
+
+## Batch 11: new concepts for audiences without pets (2026-12-10)
+
+Five new concepts (C1–C5), not iterations. Everything is in `leverans/batch11/` on `claude/funny-rubin-truuco`. Read its
+README first: file list, build order, the user's decisions and the landing page for each concept.
+- **Status:** all five scripts are approved by the user. C1 H1 is delivered. Build order: C1 H2 and H3 (new hook only,
+  no new voice), then C3, C2, C5, C4.
+- **Voices** (eleven_v4, `sv`): C1–C3 `PLzKW5f9DmyCn5Vot26M`, C4 `LzJuwbGODHbc1VvzbMrf`, C5 `OvO33bxTqNfwQfoR6mVh`.
+- **No eleven_v4 audio tags.** They made the voice change tempo and almost shout. Measure every voice with
+  `voice_stats.py` and `f0_windows.py` in `leverans/underlag/batch11/tools/` before building the picture.
+- **C4** needs 6–8 new clips of baby clothes with no children in frame. The user approved generating them with
+  Higgsfield.
+- **Landing pages:** each concept has its own page, and an ad links only to its concept's page. They are built in
+  another session from `landningssidor_b11_brief.md`. Do not build or change store pages from here.
+- **Offer in all five:** two packs, "40 % rabatt", 619 kr, lasts two years (the user's decision; the real discount is
+  about 38 %).

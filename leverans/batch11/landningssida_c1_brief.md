@@ -1,8 +1,29 @@
 # Landningssida för batch 11, C1 "30-gradersfällan": granskning och byggbrief (2026-12-10)
 
 Granskad sida: `norrtvatt.se/pages/darfor-luktar-tvatten` (mobil, hela sidan) och produktsidan den länkar till.
-Den här filen beskriver vad som ska byggas. Själva bygget görs i en senare omgång. Siffror om trafik och konvertering
+Den här filen beskriver vad som ska byggas. Själva bygget görs i en annan session, som börjar med avsnitt 0. Siffror om trafik och konvertering
 står bara i chatten, inte här.
+
+## 0. Regler för den som bygger (läs först)
+
+**Uppdraget är en enda sak: skapa en ny sida på `/pages/tvatta-pa-30-grader` som utkast.** Bakgrund: C1 är en ny
+videoannons för hushåll som tvättar på 30 grader. Den här filen innehåller allt som behövs för bygget.
+
+**Det här får inte ändras, tas bort, döpas om eller publiceras om:**
+- Sidan `/pages/darfor-luktar-tvatten` (id `gid://shopify/Page/716210602332`). Den får bara läsas.
+- Produktsidan `/products/norrtvatt-maskinvard-for-tvattmaskiner` och dess paketväljare och priser.
+- Temat, mallen `page` och alla delade sektioner (nedräkningen, den fasta raden längst ner, sidhuvud, sidfot). En ändring
+  där slår igenom på den nuvarande landningssidan och på andra sidor.
+- Menyn, omdirigeringar och alla andra sidor.
+
+**Arbetssätt:**
+- Den nya sidan får en egen adress. Ingen omdirigering från den gamla sidan, och den nya läggs inte i menyn.
+- Behöver den nya sidan avvika från en delad del, till exempel texten i den fasta raden, löses det inne i den nya sidans
+  eget innehåll. Går det inte utan att röra delade delar: stanna och fråga ägaren.
+- Texten i avsnitt 4 används ordagrant. Inga egna tillägg och inga nya påståenden.
+- Saknas en bild eller en uppgift: fråga, hitta inte på.
+- Publicera inte. Visa en förhandsvisning och vänta på ägarens ja.
+- Ta en skärmbild av den nuvarande landningssidan före och efter bygget, och visa att den är oförändrad.
 
 ## 1. Bedömning
 
@@ -33,7 +54,9 @@ Uppbyggnaden fungerar, så den nya sidan ska se likadan ut och använda samma st
 - Den fasta raden längst ner på skärmen och nedräkningen högst upp.
 - Köpflödet: sidan länkar till produktsidan, där två paket redan är markerat som "Mest köpta".
 
-## 3. Det här ändras
+## 3. Skillnader mellan den nuvarande sidan och den nya
+
+Den nuvarande sidan ändras inte. Tabellen visar vad som ska vara annorlunda på den nya.
 
 | Del | Nuvarande sida | Ny sida för C1 |
 |---|---|---|
@@ -61,8 +84,8 @@ Sidan läggs inte i menyn.
 - Rubrik, mörkblå del: **Tvättar du på 30 grader för att spara el?**
 - Rubrik, turkos del: **Då vet vi varför handdukarna luktar surt – och du behöver inte höja temperaturen**
 - Under: Av Norrtvätt · 4 min läsning · ★★★★★ 4,8 av 5 · 1 046 recensioner
-- Bild: hinnan bakom trumman (stillbild ur C1-annonsens isärplockning). Bildtext som i dag: "Så här kan det se ut bakom
-  trumman – där du aldrig tittar."
+- Bild: hinnan bakom trumman. Använd tills vidare den bild på nuvarande sidan som har bildtexten "Så här kan det se ut
+  bakom trumman – där du aldrig tittar.", med samma bildtext. Den byts senare mot en stillbild ur C1-annonsen.
 
 **Block 3 – inledning.**
 
@@ -211,15 +234,18 @@ Sedan de sex befintliga frågorna med sina svar, ordagrant.
 3. **Kontrollera de delar som ligger utanför sidans innehåll.**
    - Nedräkningen, den fasta raden längst ner och två små rutor kommer från egna temasektioner (`ark__bf-countdown`,
      `ark__bf-lp-sticky`, `ark__bf-lp-pill`, `ark__bf-lp-small`).
-   - Den fasta raden säger "Upp till 50 % rabatt + fri frakt". Går texten inte att sätta per sida, dölj den på den nya
-     sidan och använd sidans egen `nt-sticky` med texten i block 16.
+   - Ändra inte de sektionerna. De delas med den nuvarande sidan.
+   - Den fasta raden säger "Upp till 50 % rabatt + fri frakt". På den nya sidan ska texten i block 16 stå. Dölj den
+     delade raden bara på den nya sidan, med en stil som ligger i den nya sidans eget innehåll, och använd sidans egen
+     `nt-sticky`. Går det inte: stanna och fråga.
 4. **Köpknapparna.**
    - Länka till `/products/norrtvatt-maskinvard-for-tvattmaskiner`, som i dag.
-   - Kontrollera att "2 Pack" är förvalt där och kostar 619 kr.
+   - Kontrollera att "2 Pack" är förvalt där och kostar 619 kr. Ändra inget på produktsidan. Stämmer det inte:
+     rapportera till ägaren.
    - Testa om en direktlänk till varukorgen med två paket ger 619 kr. Använd den bara om rabatten följer med.
 5. **Bilder.**
    - Återanvänd bilderna från nuvarande sidan där texten i avsnitt 4 säger det.
-   - Ny bild: stillbilden på hinnan ur C1-annonsen, när videon är klar.
+   - Första bilden: se block 2. Stillbilden ur C1-annonsen läggs in senare, när videon är klar.
    - Valfri ny bild: ett foto ur en riktig manual.
 6. **Kontroll före publicering.**
    - Skärmbilder i mobilbredd (390 px) och på dator, jämförda sida vid sida med den nuvarande sidan.

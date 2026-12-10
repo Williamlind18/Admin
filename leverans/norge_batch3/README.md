@@ -19,7 +19,7 @@ Varje annons har en `.mp4`, en `.srt` med samma namn och ett manus i `manus/` (e
 | `Nordvask NO batch 3 - C9.mp4` | VSL enzymer | `leverans/norrtvatt_vsl_enzymer.mp4` @ `claude/video-editing-15noqg` | kvinna | klar |
 | `Nordvask NO batch 3 - C10.mp4` | video45 | `leverans/norrtvatt_video45_sv.mp4` @ `claude/quirky-mayer-tsglxb` | man | klar |
 | `Nordvask NO batch 3 - C11.mp4` | video40 | `leverans/norrtvatt_maskinrent_video40_sv.mp4` @ `claude/inspiring-feynman-uo7z24` | kvinna | kommer |
-| `Nordvask NO batch 3 - C12.mp4` | Maskinrent 10, teknikern | `leverans/norrtvatt_maskinrent10_teknikern_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | man | kommer |
+| `Nordvask NO batch 3 - C12.mp4` | Maskinrent 10, teknikern | `leverans/norrtvatt_maskinrent10_teknikern_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | man | klar |
 | `Nordvask NO batch 3 - C13.mp4` | b6 C1 H1, ägaren (hook 1) | `leverans/batch6_meta/C1_I1-b4C2_agaren/norrtvatt_maskinrent11_agaren_h1_sv.mp4` @ `main` | man | kommer |
 | `Nordvask NO batch 3 - C14.mp4` | b6 C1 H2, ägaren (hook 2) | `…_agaren_h2_sv.mp4` @ `main` | man | kommer |
 | `Nordvask NO batch 3 - C15.mp4` | b6 C1 H3, ägaren (hook 3) | `…_agaren_h3_sv.mp4` @ `main` | man | kommer |

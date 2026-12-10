@@ -15,6 +15,7 @@ Se även `leverans/underlag/textfri_vinnare/` (de sju vinnarna, Vmake) och `leve
 | `textfri_09_vslenzymer.mp4` | `leverans/norrtvatt_vsl_enzymer.mp4` @ `claude/video-editing-15noqg` | LaMa, band y 0,60–0,70 (2026-12-09) | Svenska skyltar: rubrik 0–4,8 s, ALFA-AMYLAS, PROTEAS, LIPAS (två gånger), "och där inne, oj oj", Maskinrent-produktbild från 179,8 s |
 | `textfri_10_video45.mp4` | `leverans/norrtvatt_video45_sv.mp4` @ `claude/quirky-mayer-tsglxb` | LaMa, band y 0,58–0,78 (inkl. erbjudandetexten, 2026-12-09) | Svenska skyltar: SYREBLEKMEDEL, PROTEAS, KERATIN, LIPAS, Syreblekmedel = 20 %, kundinlägget 190,5–193,4 s, SÄKER FÖR AVLOPP |
 | `textfri_12_mr10teknikern.mp4` | `leverans/norrtvatt_maskinrent10_teknikern_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | LaMa, band y 0,70–0,80 + hook-ruta [150,340,570,440] bild 0–173 (2026-12-09) | – (release `video44` = `video24` har samma film) |
+| `textfri_13_b6c1h1.mp4` | `leverans/batch6_meta/C1_I1-b4C2_agaren/norrtvatt_maskinrent11_agaren_h1_sv.mp4` @ `main` | LaMa, band y 0,70–0,80 (2026-12-10) | Svenska slutkort: Maskinrent-förpackning 184–187 s, 50 % RABATT 190,7–192,9 s, 30 DAGARS PENGARNA TILLBAKA 192,9–196,4 s, 50 % RABATT + BESTÄLL NU 199,6 s–slut (`cards13.py` gör NO/DA-korten) |
 
 Inte rensade här eftersom en textfri version redan finns:
 - 01 NASA (Maskinrent 3, `leverans/norrtvatt_maskinrent3_sv.mp4` @ `claude/gallant-planck-pw09eg`): release `video7` är textfri med samma tidslinje.

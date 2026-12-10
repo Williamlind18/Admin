@@ -1,1 +1,2 @@
 --spec stl/11/ov/FE_$l/seq/spec.json
+--spec stl/11/ov/TI_$l/seq/spec.json

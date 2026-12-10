@@ -1,5 +1,9 @@
 # Landningssida för batch 11, C1 "30-gradersfällan": granskning och byggbrief (2026-12-10)
 
+> **Byggdelen i den här filen är ersatt (2026-12-10).** Bygg efter `landningssidor_b11_brief.md`, som har alla fem
+> sidorna, en per koncept. Den här filen finns kvar som granskning av den nuvarande sidan (avsnitt 1–3 och 8).
+> Avsnitt 7 är ofullständigt: 30-gradersorden står på fler ställen än de fyra block som tabellen nämner.
+
 Granskad sida: `norrtvatt.se/pages/darfor-luktar-tvatten` (mobil, hela sidan) och produktsidan den länkar till.
 Den här filen beskriver vad som ska byggas. Själva bygget görs i en annan session, som börjar med avsnitt 0. Siffror om trafik och konvertering
 står bara i chatten, inte här.

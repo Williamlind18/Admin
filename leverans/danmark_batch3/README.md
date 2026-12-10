@@ -22,6 +22,6 @@ Varje annons har en `.mp4`, en `.srt` med samma namn och ett manus i `manus/` (e
 | `Nordvask DK batch 3 - C12.mp4` | Maskinrent 10, teknikern | `leverans/norrtvatt_maskinrent10_teknikern_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | man | klar |
 | `Nordvask DK batch 3 - C13.mp4` | b6 C1 H1, ägaren (hook 1) | `leverans/batch6_meta/C1_I1-b4C2_agaren/norrtvatt_maskinrent11_agaren_h1_sv.mp4` @ `main` | man | klar |
 | `Nordvask DK batch 3 - C14.mp4` | b6 C1 H2, ägaren (hook 2) | `…_agaren_h2_sv.mp4` @ `main` | man | klar |
-| `Nordvask DK batch 3 - C15.mp4` | b6 C1 H3, ägaren (hook 3) | `…_agaren_h3_sv.mp4` @ `main` | man | kommer |
+| `Nordvask DK batch 3 - C15.mp4` | b6 C1 H3, ägaren (hook 3) | `…_agaren_h3_sv.mp4` @ `main` | man | klar |
 
 Verktyg, maskor och lärdomar: `leverans/underlag/nodk_batch3/` och `leverans/underlag/sv_annonser_index.md`.

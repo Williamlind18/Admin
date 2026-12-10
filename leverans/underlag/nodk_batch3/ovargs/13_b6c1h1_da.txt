@@ -1,0 +1,4 @@
+--png cards/b6c1_c1_$l.png:184.000:186.967
+--png cards/b6c1_c2_$l.png:190.733:192.933
+--png cards/b6c1_pill30_$l.png:192.933:196.400
+--png cards/b6c1_c4_$l.png:199.567:999.000

@@ -13,6 +13,7 @@ Se även `leverans/underlag/textfri_vinnare/` (de sju vinnarna, Vmake) och `leve
 | `textfri_06_video34.mp4` | `leverans/norrtvatt_video34_manadsresultat_sv.mp4` @ `claude/focused-hamilton-930j6d` | LaMa, band y 0,62–0,72 (2026-12-09) | Svenska REA-slutkortet från 102,567 s finns kvar (byts mot `endcard.py`-kortet) |
 | `textfri_07_video36.mp4` | `leverans/norrtvatt_video36_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | LaMa, band y 0,71–0,80 (2026-12-09) | Svenska skyltar (hook-rutor, MISSTAG 1–3, ALFA-AMYLAS, PROTEAS, LIPAS) och Maskinrent-produktbilden från 129,8 s; release `video36` har samma tidslinje med engelsk text |
 | `textfri_09_vslenzymer.mp4` | `leverans/norrtvatt_vsl_enzymer.mp4` @ `claude/video-editing-15noqg` | LaMa, band y 0,60–0,70 (2026-12-09) | Svenska skyltar: rubrik 0–4,8 s, ALFA-AMYLAS, PROTEAS, LIPAS (två gånger), "och där inne, oj oj", Maskinrent-produktbild från 179,8 s |
+| `textfri_10_video45.mp4` | `leverans/norrtvatt_video45_sv.mp4` @ `claude/quirky-mayer-tsglxb` | LaMa, band y 0,58–0,78 (inkl. erbjudandetexten, 2026-12-09) | Svenska skyltar: SYREBLEKMEDEL, PROTEAS, KERATIN, LIPAS, Syreblekmedel = 20 %, kundinlägget 190,5–193,4 s, SÄKER FÖR AVLOPP |
 
 Inte rensade här eftersom en textfri version redan finns:
 - 01 NASA (Maskinrent 3, `leverans/norrtvatt_maskinrent3_sv.mp4` @ `claude/gallant-planck-pw09eg`): release `video7` är textfri med samma tidslinje.

@@ -1,0 +1,293 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Jag tvättade bebisens kläder i parfymfritt tvättmedel på fyrtio grader.",
+   "Det jag aldrig tänkte på var vad de tvättades i.",
+   "Bodyn var nytvättad, men luktade sur mjölk.",
+   "Felet satt inte i tvättmedlet.",
+   "Mamma bäddade rent åt barnbarnen.",
+   "Lakanen var nytvättade, men de luktade källare.",
+   "Felet var samma som hemma hos mig."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H3",
+   "H3",
+   "H3"
+  ],
+  "prompt": "Jag tvättade bebisens kläder i parfymfritt tvättmedel på fyrtio grader. Det jag aldrig tänkte på var vad de tvättades i. Bodyn var nytvättad, men luktade sur mjölk. Felet satt inte i tvättmedlet. Mamma bäddade rent åt barnbarnen. Lakanen var nytvättade, men de luktade källare. Felet var samma som hemma hos mig."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag fick mitt första barn i våras.",
+   "Och jag gjorde allt som man ska.",
+   "Parfymfritt tvättmedel, fyrtio grader och inget sköljmedel.",
+   "Allt hans tvättades för sig, i en maskin som bara är tre år gammal.",
+   "Ändå luktade kläderna sur mjölk när de kom ur maskinen.",
+   "Och haklapparna luktade unket innan de ens hade torkat."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag fick mitt första barn i våras. Och jag gjorde allt som man ska. Parfymfritt tvättmedel, fyrtio grader och inget sköljmedel. Allt hans tvättades för sig, i en maskin som bara är tre år gammal. Ändå luktade kläderna sur mjölk när de kom ur maskinen. Och haklapparna luktade unket innan de ens hade torkat."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Först trodde jag att det var fläckarna som satt kvar.",
+   "Så jag tvättade om allt, en gång till.",
+   "Jag bytte tvättmedel, och sen bytte jag tillbaka.",
+   "Jag körde maskinens rengöringsprogram, och det hjälpte i några dagar.",
+   "Sen var lukten tillbaka.",
+   "Varmare eller starkare ville jag inte tvätta, inte hans kläder.",
+   "Till slut ringde jag en reparatör och frågade om maskinen var trasig."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Först trodde jag att det var fläckarna som satt kvar. Så jag tvättade om allt, en gång till. Jag bytte tvättmedel, och sen bytte jag tillbaka. Jag körde maskinens rengöringsprogram, och det hjälpte i några dagar. Sen var lukten tillbaka. Varmare eller starkare ville jag inte tvätta, inte hans kläder. Till slut ringde jag en reparatör och frågade om maskinen var trasig."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Han har lagat tvättmaskiner i nitton år.",
+   "Och han ställde en enda fråga.",
+   "Vad tvättar du mest?",
+   "Bebiskläder, sa jag, milt och på fyrtio grader.",
+   "Då vet jag vad det är, sa han.",
+   "Det är inget fel på maskinen, och inget fel på tvättmedlet.",
+   "Det är det som sitter bakom trumman."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Han har lagat tvättmaskiner i nitton år. Och han ställde en enda fråga. Vad tvättar du mest? Bebiskläder, sa jag, milt och på fyrtio grader. Då vet jag vad det är, sa han. Det är inget fel på maskinen, och inget fel på tvättmedlet. Det är det som sitter bakom trumman."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Han bad mig tänka på vad som sitter i en bebis tvätt.",
+   "Välling och gröt är stärkelse.",
+   "Mjölk är protein och fett.",
+   "Just de tre sakerna löser sig inte helt i en sval och skonsam tvätt.",
+   "Det mesta går ur kläderna.",
+   "Men lite blir kvar i maskinen efter varje tvätt.",
+   "Inte i trumman du ser, utan på baksidan av den."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Han bad mig tänka på vad som sitter i en bebis tvätt. Välling och gröt är stärkelse. Mjölk är protein och fett. Just de tre sakerna löser sig inte helt i en sval och skonsam tvätt. Det mesta går ur kläderna. Men lite blir kvar i maskinen efter varje tvätt. Inte i trumman du ser, utan på baksidan av den."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Vik undan gummilisten runt luckan, sa han, och titta i vecket.",
+   "Jag gjorde det med telefonen i handen.",
+   "Där var det svart.",
+   "Så ser det ut bakom trumman också, sa han, fast mer.",
+   "Där finns ett utrymme som är förseglat från fabriken.",
+   "Dit når varken svamp eller borste.",
+   "Resterna lägger sig som en hinna, lager på lager.",
+   "Och i den hinnan växer det som luktar surt."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Vik undan gummilisten runt luckan, sa han, och titta i vecket. Jag gjorde det med telefonen i handen. Där var det svart. Så ser det ut bakom trumman också, sa han, fast mer. Där finns ett utrymme som är förseglat från fabriken. Dit når varken svamp eller borste. Resterna lägger sig som en hinna, lager på lager. Och i den hinnan växer det som luktar surt."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Varje tvätt sköljer rakt igenom den.",
+   "Det var den lukten som satt i hans kläder.",
+   "Inte fläckarna, och inte tvättmedlet.",
+   "Jag frågade vad jag hade gjort för fel.",
+   "Ingenting, sa han.",
+   "Du har tvättat rätt för kläderna.",
+   "Det är maskinen som ingen har sagt något om."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Varje tvätt sköljer rakt igenom den. Det var den lukten som satt i hans kläder. Inte fläckarna, och inte tvättmedlet. Jag frågade vad jag hade gjort för fel. Ingenting, sa han. Du har tvättat rätt för kläderna. Det är maskinen som ingen har sagt något om."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Rengöringsprogrammet är bara varmt vatten.",
+   "Och de flesta maskinrengörare i butiken bygger på syrebaserat blekmedel.",
+   "Det tar kalk och tvålrester, men det rår inte på fett och protein.",
+   "Det som bryter ner hinnan är enzymer.",
+   "Och det var då det föll på plats för mig.",
+   "Stärkelse, protein och fett, tre sorters rester."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Rengöringsprogrammet är bara varmt vatten. Och de flesta maskinrengörare i butiken bygger på syrebaserat blekmedel. Det tar kalk och tvålrester, men det rår inte på fett och protein. Det som bryter ner hinnan är enzymer. Och det var då det föll på plats för mig. Stärkelse, protein och fett, tre sorters rester."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Amylas bryter ner stärkelsen och resterna av tvättmedel.",
+   "Proteas bryter ner proteinet.",
+   "Och lipas tar bort fettet.",
+   "Ett enzym för var och en.",
+   "Han tipsade om en tablett som har alla tre.",
+   "Jag tvekade, för jag ville inte ha något nytt i hans tvätt.",
+   "Men tabletten körs i tom maskin, på ett varmt program.",
+   "Den sköljs ur innan jag lägger i ett enda plagg."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Amylas bryter ner stärkelsen och resterna av tvättmedel. Proteas bryter ner proteinet. Och lipas tar bort fettet. Ett enzym för var och en. Han tipsade om en tablett som har alla tre. Jag tvekade, för jag ville inte ha något nytt i hans tvätt. Men tabletten körs i tom maskin, på ett varmt program. Den sköljs ur innan jag lägger i ett enda plagg."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Så jag körde den på kvällen, när han hade somnat.",
+   "Hos oss går tömningsslangen ner i golvbrunnen.",
+   "Så jag såg vattnet som kom ut.",
+   "Det var brunt.",
+   "Rester av allt vi hade tvättat.",
+   "Ur en maskin som jag trodde var ren."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Så jag körde den på kvällen, när han hade somnat. Hos oss går tömningsslangen ner i golvbrunnen. Så jag såg vattnet som kom ut. Det var brunt. Rester av allt vi hade tvättat. Ur en maskin som jag trodde var ren."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Nästa morgon tvättade jag hans kläder precis som vanligt.",
+   "Samma tvättmedel, samma fyrtio grader.",
+   "Jag tog upp en body och luktade.",
+   "Ingenting.",
+   "Ingen sur mjölk, ingen parfym, bara ingenting.",
+   "Det är precis så bebiskläder ska lukta.",
+   "Nu kör jag en tablett i månaden, i tom maskin."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Nästa morgon tvättade jag hans kläder precis som vanligt. Samma tvättmedel, samma fyrtio grader. Jag tog upp en body och luktade. Ingenting. Ingen sur mjölk, ingen parfym, bara ingenting. Det är precis så bebiskläder ska lukta. Nu kör jag en tablett i månaden, i tom maskin."
+ },
+ {
+  "take": 12,
+  "tag": null,
+  "lines": [
+   "Jag gav ett paket till mamma också.",
+   "Hennes gästlakan luktade källare varje gång barnbarnen skulle sova över.",
+   "Nu luktar de ingenting.",
+   "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
+   "Den är parfymfri och passar alla tvättmaskiner.",
+   "Över femtontusen kunder har redan bytt."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag gav ett paket till mamma också. Hennes gästlakan luktade källare varje gång barnbarnen skulle sova över. Nu luktar de ingenting. Tabletten heter Maskinrent och kommer från svenska Norrtvätt. Den är parfymfri och passar alla tvättmaskiner. Över femtontusen kunder har redan bytt."
+ },
+ {
+  "take": 13,
+  "tag": null,
+  "lines": [
+   "Just nu får du fyrtio procents rabatt när du köper två paket.",
+   "Då kostar båda sexhundranitton kronor, och de räcker i två hela år.",
+   "Det blir ungefär tjugosex kronor i månaden.",
+   "Fungerar den inte får du pengarna tillbaka inom trettio dagar.",
+   "Klicka på länken och säkra erbjudandet medan det gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Just nu får du fyrtio procents rabatt när du köper två paket. Då kostar båda sexhundranitton kronor, och de räcker i två hela år. Det blir ungefär tjugosex kronor i månaden. Fungerar den inte får du pengarna tillbaka inom trettio dagar. Klicka på länken och säkra erbjudandet medan det gäller."
+ }
+]

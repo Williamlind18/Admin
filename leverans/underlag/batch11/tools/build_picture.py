@@ -23,10 +23,11 @@ for l in open(f'{W}/edl_{H}.txt'):
     l = l.split('#')[0].split()
     if not l: continue
     si, off, s, tin = int(l[0]), float(l[1]), l[2], float(l[3])
-    t = 0.0 if si == 0 else sent[si]['start'] + off
+    t = 0.0 if (si == 0 and off <= 0) else sent[si]['start'] + off
     ents.append([t, s, tin])
 ents.sort()
-ents.append([vo_end, 'END', 0])
+NOEND = bool(os.environ.get('NO_ENDCARD'))
+ents.append([total if NOEND else vo_end, 'END', 0])
 segs = []
 for (t0, s, tin), (t1, _, _) in zip(ents, ents[1:]):
     f0, f1 = round(t0 * FPS), round(t1 * FPS)
@@ -52,13 +53,18 @@ for (t0, s, tin), (t1, _, _) in zip(ents, ents[1:]):
         seg.update({'in': round(tin, 3), 'speed': round(sp, 4)})
     segs.append(seg)
 # end still placeholder
-segs.append({'t0': round(vo_end * FPS) / FPS, 'frames': round(total * FPS) - round(vo_end * FPS), 'src': 'ENDCARD', 'in': 0, 'speed': 1})
+if not NOEND: segs.append({'t0': round(vo_end * FPS) / FPS, 'frames': round(total * FPS) - round(vo_end * FPS), 'src': 'ENDCARD', 'in': 0, 'speed': 1})
 os.makedirs(f'{W}/build/seg_{H}', exist_ok=True)
 lst = []
 for i, g in enumerate(segs):
     out = f'{W}/build/seg_{H}/{i:03d}.mp4'
     lst.append(out)
+    key = f"{g['src']}_{g['in']:.3f}_{g['frames']}_{g['speed']:.4f}".replace('/', '_')
+    cache = f'{W}/build/segcache/{key}.mp4'
+    os.makedirs(f'{W}/build/segcache', exist_ok=True)
     if os.path.exists(out) and not os.environ.get('REDO'): continue
+    if os.path.exists(cache) and not os.environ.get('REDO'):
+        import shutil; shutil.copy(cache, out); continue
     vf_fit = 'scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1'
     if g['src'] in SRC:
         sp = g['speed']
@@ -76,6 +82,8 @@ for i, g in enumerate(segs):
                              'stream=nb_read_frames', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout)
     if nf != g['frames']:
         print('WARN frames', i, nf, g['frames'], g)
+    else:
+        import shutil; shutil.copy(out, cache)
 with open(f'{W}/build/seg_{H}/list.txt', 'w') as f:
     for p in lst: f.write(f"file '{p}'\n")
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{W}/build/seg_{H}/list.txt',

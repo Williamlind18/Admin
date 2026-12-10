@@ -1,0 +1,107 @@
+# C4 Barnens kläder. A=b4-C2 B=b1-C3 C=b5-C2 D=b5.1-C3 E=Higgsfield-klippen (5 s var):
+# E0 body ur trumman, E5 torkställ, E10 händer luktar på body, E15 haklappar, E20 välling/gröt, E25 tvättmedel i facket, E30 gästsäng
+H1.0 -0.10 E 25.2
+H1.0 2.40 C 132.99
+H1.0 3.20 E 0.4
+H1.1 -0.28 A 53
+H2.0 -0.10 E 10.2
+H2.1 -0.28 E 26.0
+H2.1 1.20 A 59
+H3.0 -0.10 E 30.2
+H3.1 -0.28 B 18
+H3.1 1.80 B 158
+H3.2 -0.28 A 53
+=Jag fick mitt första barn | -0.30 E 5.2
+=Och jag gjorde allt som man ska | -0.28 E 0.4
+=Parfymfritt tvättmedel, fyrtio grader | -0.28 E 25.2
+=Parfymfritt tvättmedel, fyrtio grader | 1.80 C 132.99
+=Allt hans tvättades för sig | -0.28 D 42
+=Allt hans tvättades för sig | 2.00 D 159
+=Ändå luktade kläderna sur mjölk | -0.28 E 10.2
+=Och haklapparna luktade unket | -0.28 E 15.2
+=Först trodde jag att det var fläckarna | -0.28 C 50
+=Så jag tvättade om allt | -0.28 B 32
+=Jag bytte tvättmedel, och sen | -0.28 C 148
+=Jag körde maskinens rengöringsprogram | -0.28 C 21.6
+=Jag körde maskinens rengöringsprogram | 0.70 B 105
+=Sen var lukten tillbaka | -0.28 D 58
+=Varmare eller starkare | -0.28 D 138
+=Till slut ringde jag en reparatör | -0.28 C 130
+=Han har lagat tvättmaskiner | -0.30 C 120
+=Och han ställde en enda fråga | -0.28 C 10.2
+=Vad tvättar du mest | -0.24 C 12
+=Bebiskläder, sa jag | -0.28 E 6.0
+=Då vet jag vad det är | -0.28 C 120.8
+=Det är inget fel på maskinen | -0.28 B 38
+=Det är det som sitter bakom trumman | -0.28 C 25
+=Han bad mig tänka på | -0.28 C 131
+=Välling och gröt är stärkelse | -0.30 E 20.2
+=Mjölk är protein och fett | -0.28 C 138
+=Just de tre sakerna | -0.28 D 39
+=Det mesta går ur kläderna | -0.28 E 1.4
+=Men lite blir kvar i maskinen | -0.28 A 45
+=Inte i trumman du ser | -0.28 B 48
+=Inte i trumman du ser | 1.60 A 53
+=Vik undan gummilisten | -0.28 D 65
+=Jag gjorde det med telefonen | -0.28 D 77
+=Där var det svart | -0.30 D 79
+=Så ser det ut bakom trumman också | -0.28 A 59
+=Där finns ett utrymme som är förseglat | -0.28 A 28
+=Där finns ett utrymme som är förseglat | 1.60 A 40
+=Dit når varken svamp | -0.28 A 42
+=Resterna lägger sig som en hinna | -0.28 A 62
+=Och i den hinnan växer | -0.28 A 67
+=Och i den hinnan växer | 1.30 A 70
+=Varje tvätt sköljer rakt igenom den | -0.28 A 80
+=Det var den lukten som satt | -0.28 C 104
+=Inte fläckarna, och inte tvättmedlet | -0.28 C 50.6
+=Inte fläckarna, och inte tvättmedlet | 1.20 E 27.0
+=Jag frågade vad jag hade gjort | -0.28 C 134
+=Ingenting, sa han | -0.24 C 121.5
+=Du har tvättat rätt för kläderna | -0.28 C 150
+=Det är maskinen som ingen | -0.28 B 15
+=Rengöringsprogrammet är bara | -0.28 B 106
+=Och de flesta maskinrengörare | -0.28 C 144
+=Och de flesta maskinrengörare | 2.00 B 126
+=Det tar kalk och tvålrester | -0.28 B 148
+=Det tar kalk och tvålrester | 1.90 A 115
+=Det som bryter ner hinnan är enzymer | -0.28 B 151
+=Och det var då det föll på plats | -0.28 C 131.2
+=Stärkelse, protein och fett | -0.28 E 21.0
+=Stärkelse, protein och fett | 1.30 C 138.3
+=Amylas bryter ner stärkelsen | -0.28 B 211
+=Proteas bryter ner proteinet | -0.28 B 216
+=Och lipas tar bort fettet | -0.24 B 218
+=Ett enzym för var och en | -0.28 B 223
+=Han tipsade om en tablett | -0.28 D 146
+=Jag tvekade | -0.28 C 107
+=Men tabletten körs i tom maskin | -0.28 C 198
+=Men tabletten körs i tom maskin | 1.80 D 156
+=Den sköljs ur innan | -0.28 C 190
+=Den sköljs ur innan | 1.80 D 159
+=Så jag körde den på kvällen | -0.28 D 214
+=Hos oss går tömningsslangen | -0.28 B 0.2
+=Så jag såg vattnet som kom ut | -0.28 D 3.2
+=Det var brunt | -0.30 D 41
+=Rester av allt vi hade tvättat | -0.28 D 109
+=Ur en maskin som jag trodde var ren | -0.28 D 42
+=Nästa morgon tvättade jag | -0.28 D 181
+=Samma tvättmedel, samma fyrtio | -0.28 E 25.2
+=Samma tvättmedel, samma fyrtio | 1.40 C 132.99
+=Jag tog upp en body och luktade | -0.28 E 10.2
+=Ingenting. | -0.30 E 12.8
+=Ingen sur mjölk, ingen parfym | -0.28 D 212
+=Det är precis så bebiskläder | -0.28 E 5.2
+=Nu kör jag en tablett i månaden | -0.28 A 198
+=Nu kör jag en tablett i månaden | 1.80 B 246
+=Jag gav ett paket till mamma | -0.28 D 225
+=Hennes gästlakan luktade källare | -0.28 E 30.2
+=Nu luktar de ingenting | -0.28 E 32.6
+=Tabletten heter Maskinrent | -0.32 C 205
+=Den är parfymfri och passar | -0.28 B 38
+=Den är parfymfri och passar | 2.00 D 174
+=Över femtontusen kunder | -0.28 D 184
+=Just nu får du fyrtio | -0.28 OFFER 0
+=Fungerar den inte | -0.28 D 174
+=Klicka på länken | -0.28 A 224
+=Klicka på länken | 1.40 A 226

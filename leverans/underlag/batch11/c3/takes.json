@@ -1,0 +1,265 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Ju mer sköljmedel du häller i, desto sämre luktar tvätten.",
+   "Jag ska visa varför, och du behöver inte sluta med sköljmedlet.",
+   "Dra ut tvättmedelsfacket på din tvättmaskin i kväll.",
+   "Ser det ut så här bakom, vet du varför handdukarna luktar.",
+   "När någon ringer om sur tvätt frågar jag inte om de har hund.",
+   "Jag frågar hur mycket sköljmedel de använder."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H3",
+   "H3"
+  ],
+  "prompt": "Ju mer sköljmedel du häller i, desto sämre luktar tvätten. Jag ska visa varför, och du behöver inte sluta med sköljmedlet. Dra ut tvättmedelsfacket på din tvättmaskin i kväll. Ser det ut så här bakom, vet du varför handdukarna luktar. När någon ringer om sur tvätt frågar jag inte om de har hund. Jag frågar hur mycket sköljmedel de använder."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.",
+   "Förra månaden ringde en kund som älskar när tvätten doftar.",
+   "Hon hade tre sorters sköljmedel på hyllan och en burk doftpärlor.",
+   "Ändå luktade handdukarna surt så fort hon torkade sig med dem.",
+   "Det luktade blommor och källare på samma gång.",
+   "Så hon gjorde det alla gör, och hällde i lite mer."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen. Förra månaden ringde en kund som älskar när tvätten doftar. Hon hade tre sorters sköljmedel på hyllan och en burk doftpärlor. Ändå luktade handdukarna surt så fort hon torkade sig med dem. Det luktade blommor och källare på samma gång. Så hon gjorde det alla gör, och hällde i lite mer."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Det hjälpte i en vecka.",
+   "Sen hällde hon i ännu lite mer.",
+   "Hon bytte tvättmedel och dubblade dosen.",
+   "Hon körde maskinrengörare från butiken, och ett varmt program med tom maskin.",
+   "Lukten försvann i några dagar, och sen var den tillbaka.",
+   "Till slut trodde hon att det var fel på maskinen.",
+   "Det var det inte.",
+   "Jag bad henne dra ut tvättmedelsfacket."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Det hjälpte i en vecka. Sen hällde hon i ännu lite mer. Hon bytte tvättmedel och dubblade dosen. Hon körde maskinrengörare från butiken, och ett varmt program med tom maskin. Lukten försvann i några dagar, och sen var den tillbaka. Till slut trodde hon att det var fel på maskinen. Det var det inte. Jag bad henne dra ut tvättmedelsfacket."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Titta här.",
+   "Det där blågrå slammet är sköljmedel som aldrig har sköljts ur.",
+   "Och det här är bara det du kan se.",
+   "Gör samma sak hemma i kväll.",
+   "Dra ut facket så långt det går och titta in bakom.",
+   "Ser det ut så här i facket, ser det värre ut längre in.",
+   "Så jag tog av panelen."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Titta här. Det där blågrå slammet är sköljmedel som aldrig har sköljts ur. Och det här är bara det du kan se. Gör samma sak hemma i kväll. Dra ut facket så långt det går och titta in bakom. Ser det ut så här i facket, ser det värre ut längre in. Så jag tog av panelen."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Det här är yttertrumman, väggen bakom trumman du ser.",
+   "Utrymmet är förseglat från fabriken, och hit når varken svamp eller borste.",
+   "Ser du den gråbruna hinnan som täcker allt?",
+   "Så här blir den till.",
+   "Sköljmedel är gjort för att fastna.",
+   "Det är så det gör handduken mjuk, det lägger sig som en hinna på tyget.",
+   "Men det fastnar inte bara på tyget.",
+   "Det fastnar här också, tvätt efter tvätt."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Det här är yttertrumman, väggen bakom trumman du ser. Utrymmet är förseglat från fabriken, och hit når varken svamp eller borste. Ser du den gråbruna hinnan som täcker allt? Så här blir den till. Sköljmedel är gjort för att fastna. Det är så det gör handduken mjuk, det lägger sig som en hinna på tyget. Men det fastnar inte bara på tyget. Det fastnar här också, tvätt efter tvätt."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "I hinnan fastnar hudfett och svett från allt du tvättar.",
+   "Sen flyttar bakterierna in, för allt det där är mat för dem.",
+   "De bygger en slemmig sköld över sig, och proffsen kallar den biofilm.",
+   "Varje tvätt sköljer rakt igenom den och ut i handdukarna.",
+   "Det är den du känner under doften.",
+   "Och nu ser du fällan.",
+   "Ju sämre tvätten luktar, desto mer sköljmedel häller du i.",
+   "Och ju mer du häller i, desto tjockare blir hinnan."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "I hinnan fastnar hudfett och svett från allt du tvättar. Sen flyttar bakterierna in, för allt det där är mat för dem. De bygger en slemmig sköld över sig, och proffsen kallar den biofilm. Varje tvätt sköljer rakt igenom den och ut i handdukarna. Det är den du känner under doften. Och nu ser du fällan. Ju sämre tvätten luktar, desto mer sköljmedel häller du i. Och ju mer du häller i, desto tjockare blir hinnan."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Hon försökte dränka lukten i det som byggde den.",
+   "Och det var aldrig hennes fel.",
+   "Det är inget man får veta när man köper sköljmedel.",
+   "Men här är haken.",
+   "Det varma programmet hade hon ju redan testat.",
+   "Hett vatten ensamt är som att skölja en flottig stekpanna utan diskmedel.",
+   "Och läs etiketterna på maskinrengörarna i butiken.",
+   "De flesta bygger på samma ämne, syrebaserat blekmedel."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Hon försökte dränka lukten i det som byggde den. Och det var aldrig hennes fel. Det är inget man får veta när man köper sköljmedel. Men här är haken. Det varma programmet hade hon ju redan testat. Hett vatten ensamt är som att skölja en flottig stekpanna utan diskmedel. Och läs etiketterna på maskinrengörarna i butiken. De flesta bygger på samma ämne, syrebaserat blekmedel."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Det tar kalk och tvålrester, men det rår inte på en fet hinna.",
+   "Därför kom lukten tillbaka efter några dagar.",
+   "Det som bryter ner hinnan är enzymer.",
+   "Det är enzymer som gör att ditt tvättmedel alls fungerar på trettio grader.",
+   "Men där är de gjorda för kläderna, inte för maskinen.",
+   "Så jag la en enzymtablett i tom trumma och körde ett varmt program, inget annat.",
+   "Medan programmet gick hände det här där inne."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Det tar kalk och tvålrester, men det rår inte på en fet hinna. Därför kom lukten tillbaka efter några dagar. Det som bryter ner hinnan är enzymer. Det är enzymer som gör att ditt tvättmedel alls fungerar på trettio grader. Men där är de gjorda för kläderna, inte för maskinen. Så jag la en enzymtablett i tom trumma och körde ett varmt program, inget annat. Medan programmet gick hände det här där inne."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt.",
+   "Proteas bryter ner proteinet från hud och svett.",
+   "Och lipas tar bort fettet som bakterierna lever på.",
+   "Ett blottar, ett förstör och ett svälter ut resten.",
+   "Titta nu på vattnet som kom ut.",
+   "Åratal av sköljmedel, som bryts isär och spolas ut.",
+   "Sen öppnade jag den igen.",
+   "Samma panel, samma yttertrumma."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt. Proteas bryter ner proteinet från hud och svett. Och lipas tar bort fettet som bakterierna lever på. Ett blottar, ett förstör och ett svälter ut resten. Titta nu på vattnet som kom ut. Åratal av sköljmedel, som bryts isär och spolas ut. Sen öppnade jag den igen. Samma panel, samma yttertrumma."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Titta på den nu.",
+   "Hon ringde dagen efter.",
+   "Handdukarna luktade ingenting när de kom ur maskinen.",
+   "Ingen källare, inget surt, bara rent.",
+   "Och sen kom det hon egentligen ville ha.",
+   "Med en vanlig dos sköljmedel doftade de äntligen som de skulle.",
+   "För nu finns det inget där bakom som luktar emot.",
+   "Hon använder fortfarande sitt sköljmedel, och en tablett i månaden."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Titta på den nu. Hon ringde dagen efter. Handdukarna luktade ingenting när de kom ur maskinen. Ingen källare, inget surt, bara rent. Och sen kom det hon egentligen ville ha. Med en vanlig dos sköljmedel doftade de äntligen som de skulle. För nu finns det inget där bakom som luktar emot. Hon använder fortfarande sitt sköljmedel, och en tablett i månaden."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
+   "Tre enzymer mot hinnan som tvätt- och sköljmedel lämnar kvar.",
+   "Den passar alla tvättmaskiner, och över femtontusen kunder har redan bytt.",
+   "Just nu får du fyrtio procents rabatt när du köper två paket.",
+   "Då kostar båda sexhundranitton kronor, och de räcker i två hela år.",
+   "Det blir ungefär tjugosex kronor i månaden.",
+   "Fungerar den inte får du pengarna tillbaka inom trettio dagar.",
+   "Klicka på länken och säkra erbjudandet medan det gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Tabletten heter Maskinrent och kommer från svenska Norrtvätt. Tre enzymer mot hinnan som tvätt- och sköljmedel lämnar kvar. Den passar alla tvättmaskiner, och över femtontusen kunder har redan bytt. Just nu får du fyrtio procents rabatt när du köper två paket. Då kostar båda sexhundranitton kronor, och de räcker i två hela år. Det blir ungefär tjugosex kronor i månaden. Fungerar den inte får du pengarna tillbaka inom trettio dagar. Klicka på länken och säkra erbjudandet medan det gäller."
+ }
+]

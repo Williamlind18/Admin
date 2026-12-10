@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Hand-picked caption chunks for some sentences: fix_caps.py H"""
 import json, re, sys
-W = '/tmp/claude-0/s/088234394265/scratchpad/c1'; H = sys.argv[1]
+W = '/tmp/claude-0/s/088234394265/scratchpad/c2'; H = sys.argv[1]
 G = json.load(open(f'{W}/build/words_global_{H}.json'))
 sent = json.load(open(f'{W}/build/sent_{H}.json'))
 FIX = {
@@ -20,6 +20,7 @@ FIX = {
  'Hett vatten ensamt är som att skölja stekpannan utan diskmedel.': 'Hett vatten|ensamt är|som att skölja|stekpannan|utan diskmedel',
  'Tabletten heter Maskinrent och kommer från svenska Norrtvätt.': 'Tabletten heter|Maskinrent|och kommer från|svenska Norrtvätt',
 }
+FIX.update(json.load(open('/tmp/claude-0/s/088234394265/scratchpad/b11/capfix.json', encoding='utf-8')))
 p = f'{W}/build/cap_{H}/captions.ass'
 L = open(p, encoding='utf-8').read().split('\n')
 def ts(t): return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"

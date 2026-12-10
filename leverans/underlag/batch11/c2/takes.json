@@ -1,0 +1,265 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Du har ingen hund.",
+   "Men det hade de som ägde din tvättmaskin före dig.",
+   "Titta vad de lämnade kvar bakom trumman.",
+   "Kör inte första tvätten i nya huset förrän du har sett det här.",
+   "Jag öppnade en tvättmaskin som följde med i köpet.",
+   "Du besiktade huset innan du köpte det.",
+   "Tvättmaskinen var det ingen som öppnade.",
+   "Så jag gjorde det."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H3",
+   "H3",
+   "H3"
+  ],
+  "prompt": "Du har ingen hund. Men det hade de som ägde din tvättmaskin före dig. Titta vad de lämnade kvar bakom trumman. Kör inte första tvätten i nya huset förrän du har sett det här. Jag öppnade en tvättmaskin som följde med i köpet. Du besiktade huset innan du köpte det. Tvättmaskinen var det ingen som öppnade. Så jag gjorde det."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.",
+   "Förra månaden ringde ett par som precis hade köpt sitt första hus.",
+   "Tvättmaskinen stod kvar i tvättstugan och ingick i köpet.",
+   "Den såg nästan ny ut, och trumman var blank.",
+   "Men efter några veckor luktade handdukarna unket.",
+   "Och lakanen luktade blöt hund, fast de aldrig har haft hund."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen. Förra månaden ringde ett par som precis hade köpt sitt första hus. Tvättmaskinen stod kvar i tvättstugan och ingick i köpet. Den såg nästan ny ut, och trumman var blank. Men efter några veckor luktade handdukarna unket. Och lakanen luktade blöt hund, fast de aldrig har haft hund."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "De gjorde som man ska.",
+   "De torkade ur trumman och gummilisten.",
+   "De körde nittio grader med tom maskin.",
+   "De köpte maskinrengörare i butiken och körde den också.",
+   "Lukten försvann i några dagar, och sen var den tillbaka.",
+   "Huset hade de besiktat, från taket till grunden.",
+   "Men tvättmaskinen hade ingen öppnat.",
+   "Så det gjorde jag."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "De gjorde som man ska. De torkade ur trumman och gummilisten. De körde nittio grader med tom maskin. De köpte maskinrengörare i butiken och körde den också. Lukten försvann i några dagar, och sen var den tillbaka. Huset hade de besiktat, från taket till grunden. Men tvättmaskinen hade ingen öppnat. Så det gjorde jag."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Först tar vi av panelen.",
+   "Det här är yttertrumman, väggen bakom trumman du ser.",
+   "Vid varje tvätt forsar vattnet genom glipan där emellan.",
+   "Men utrymmet är förseglat från fabriken, och hit når varken svamp eller borste.",
+   "Ser du det gråbruna lagret som täcker allt?",
+   "Det där är inte deras.",
+   "Det är allt som förra ägarna tvättade, år efter år."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Först tar vi av panelen. Det här är yttertrumman, väggen bakom trumman du ser. Vid varje tvätt forsar vattnet genom glipan där emellan. Men utrymmet är förseglat från fabriken, och hit når varken svamp eller borste. Ser du det gråbruna lagret som täcker allt? Det där är inte deras. Det är allt som förra ägarna tvättade, år efter år."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Och titta närmare.",
+   "Det sitter hår i det.",
+   "Hundhår, hos en familj som aldrig har haft hund.",
+   "Så här går det till.",
+   "Tvätt- och sköljmedel lämnar en kladdig hinna bakom trumman.",
+   "I hinnan fastnar hår, hudfett och svett från allt som tvättas.",
+   "Sen flyttar bakterierna in, för allt det där är mat för dem.",
+   "De bygger en slemmig sköld över sig, och proffsen kallar den biofilm."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Och titta närmare. Det sitter hår i det. Hundhår, hos en familj som aldrig har haft hund. Så här går det till. Tvätt- och sköljmedel lämnar en kladdig hinna bakom trumman. I hinnan fastnar hår, hudfett och svett från allt som tvättas. Sen flyttar bakterierna in, för allt det där är mat för dem. De bygger en slemmig sköld över sig, och proffsen kallar den biofilm."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Och den flyttar inte ut när huset byter ägare.",
+   "Varje tvätt sköljer rakt igenom den och ut i handdukarna.",
+   "Så de tvättade sina kläder i en annan familjs gamla smuts.",
+   "Och det gäller inte bara nya hus.",
+   "Samma sak gäller en maskin du har köpt begagnad, eller en som följde med lägenheten.",
+   "Du kan titta själv i kväll.",
+   "Vik undan gummilisten runt luckan och titta i vecket.",
+   "Ser du något svart där, sitter det mer bakom trumman."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Och den flyttar inte ut när huset byter ägare. Varje tvätt sköljer rakt igenom den och ut i handdukarna. Så de tvättade sina kläder i en annan familjs gamla smuts. Och det gäller inte bara nya hus. Samma sak gäller en maskin du har köpt begagnad, eller en som följde med lägenheten. Du kan titta själv i kväll. Vik undan gummilisten runt luckan och titta i vecket. Ser du något svart där, sitter det mer bakom trumman."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Så det var aldrig deras fel.",
+   "Ingen besiktar en tvättmaskin, och ingen mäklare nämner den.",
+   "Och det de provade kunde aldrig fungera.",
+   "Nittio grader med tom maskin är bara hett vatten.",
+   "Det är som att skölja en flottig stekpanna utan diskmedel.",
+   "Och läs etiketterna på maskinrengörarna i butiken.",
+   "De flesta bygger på samma ämne, syrebaserat blekmedel.",
+   "Det tar kalk och tvålrester, men det rår inte på fett och protein."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Så det var aldrig deras fel. Ingen besiktar en tvättmaskin, och ingen mäklare nämner den. Och det de provade kunde aldrig fungera. Nittio grader med tom maskin är bara hett vatten. Det är som att skölja en flottig stekpanna utan diskmedel. Och läs etiketterna på maskinrengörarna i butiken. De flesta bygger på samma ämne, syrebaserat blekmedel. Det tar kalk och tvålrester, men det rår inte på fett och protein."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Därför kom lukten tillbaka efter några dagar.",
+   "Det som bryter ner ett sånt lager är enzymer.",
+   "Det är enzymer som gör att ditt tvättmedel alls fungerar på trettio grader.",
+   "Men där är de gjorda för kläderna, inte för maskinen.",
+   "Så jag la en enzymtablett i tom trumma och körde ett varmt program, inget annat.",
+   "Medan programmet gick hände det här där inne."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Därför kom lukten tillbaka efter några dagar. Det som bryter ner ett sånt lager är enzymer. Det är enzymer som gör att ditt tvättmedel alls fungerar på trettio grader. Men där är de gjorda för kläderna, inte för maskinen. Så jag la en enzymtablett i tom trumma och körde ett varmt program, inget annat. Medan programmet gick hände det här där inne."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt.",
+   "Proteas bryter ner proteinet i hår, hud och svett.",
+   "Och lipas tar bort fettet som bakterierna lever på.",
+   "Ett blottar, ett förstör och ett svälter ut resten.",
+   "Titta nu på vattnet som kom ut.",
+   "Flera år av en annan familjs tvätt, som bryts isär och spolas ut.",
+   "Sen öppnade jag den igen.",
+   "Samma panel, samma yttertrumma."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt. Proteas bryter ner proteinet i hår, hud och svett. Och lipas tar bort fettet som bakterierna lever på. Ett blottar, ett förstör och ett svälter ut resten. Titta nu på vattnet som kom ut. Flera år av en annan familjs tvätt, som bryts isär och spolas ut. Sen öppnade jag den igen. Samma panel, samma yttertrumma."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Titta på den nu.",
+   "De ringde dagen efter.",
+   "Handdukarna luktade ingenting.",
+   "Ingen lavendel, ingen havsbris, bara ingenting.",
+   "Nu är det deras maskin, på riktigt.",
+   "De kör en tablett och ett varmt program i månaden.",
+   "Då byggs lagret aldrig upp igen."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Titta på den nu. De ringde dagen efter. Handdukarna luktade ingenting. Ingen lavendel, ingen havsbris, bara ingenting. Nu är det deras maskin, på riktigt. De kör en tablett och ett varmt program i månaden. Då byggs lagret aldrig upp igen."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
+   "Tre enzymer mot det som sitter bakom trumman, vem som än lämnade det där.",
+   "Den passar alla tvättmaskiner, och över femtontusen kunder har redan bytt.",
+   "Just nu får du fyrtio procents rabatt när du köper två paket.",
+   "Då kostar båda sexhundranitton kronor, och de räcker i två hela år.",
+   "Det blir ungefär tjugosex kronor i månaden.",
+   "Fungerar den inte får du pengarna tillbaka inom trettio dagar.",
+   "Klicka på länken och säkra erbjudandet medan det gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Tabletten heter Maskinrent och kommer från svenska Norrtvätt. Tre enzymer mot det som sitter bakom trumman, vem som än lämnade det där. Den passar alla tvättmaskiner, och över femtontusen kunder har redan bytt. Just nu får du fyrtio procents rabatt när du köper två paket. Då kostar båda sexhundranitton kronor, och de räcker i två hela år. Det blir ungefär tjugosex kronor i månaden. Fungerar den inte får du pengarna tillbaka inom trettio dagar. Klicka på länken och säkra erbjudandet medan det gäller."
+ }
+]

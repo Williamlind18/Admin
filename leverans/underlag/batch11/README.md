@@ -55,3 +55,38 @@ Verktygen och röstinspelningarna bakom `leverans/batch11/`. C1 "30-gradersfäll
 Kroppen är densamma. Kör `build_vo.py H2`, flytta klipplistan med H2-hookens längd, byt rubrikruta
 (`gfx/lab_hook_H2.png` = "DET STÅR I MANUALEN", `lab_hook_H3.png` = "SMUTSIGARE JU KALLARE DU TVÄTTAR") och rendera.
 Ingen ny röst behövs.
+
+## C2–C5 och alla hookar (2026-12-10)
+
+Alla 15 annonser byggs med samma kedja. Mapparna `c2/` … `c5/` har per koncept: `takes/` (röstinspelningarna med
+ordtider), `takes.json`, `edl_src.txt` (klipplistan), `finish.json` (musik och skyltar) och `gfx/` (skyltarna).
+
+**Röster:** C1–C3 `PLzKW5f9DmyCn5Vot26M`, C4 `LzJuwbGODHbc1VvzbMrf` (kvinna 30–40), C5 `OvO33bxTqNfwQfoR6mVh`
+(äldre man). Alla i ElevenLabs-flödet `s8psJQbaBdT8RTnJF6kW`, eleven_v4, inga regi-taggar.
+- Varje koncept mättes med `voice_stats.py` och `f0_windows.py`. De tagningar som stack ut gjordes om en gång, och den
+  lugnaste behölls (C3 T04, C5 T02 och T10). En ny tagning blev sällan lugnare: tonläget är röstens eget.
+- C5-rösten är livligare än de andra (bredare tonomfång, inga oktavfel enligt pyin). Den är samma röst som i b4 C2.
+
+**Kedjan för ett koncept** (verktygen i `tools/`, sökvägarna pekar på sessionens scratchpad):
+1. `parse_manus.py MANUS DIR` gör `takes.json` ur manusfilen.
+2. Röstnoderna dupliceras i flödet, fylls med `creative_update_flow_nodes` och körs. Statussvaret blir för stort och sparas
+   som fil; `fetch_status.py FIL c3 …` matchar på prompttexten och sparar mp3 och ordtider (`--dir=takes_b` för en
+   omtagning, `--gens=` för att välja generationer).
+3. `build_vo.py H1|H2|H3` sätter ihop röstspåret. Meningar som går mycket fortare än resten saktas ner med atempo
+   (aldrig under 0,88).
+4. `edl_src.txt` har en rad per bild: hookrader `H2.1 offset källa in`, kroppsrader `=Början på meningen | offset källa in`.
+   `edl_make.py DIR` gör `edl_H1/H2/H3.txt`, så samma kropp gäller alla tre hookar.
+5. `build_picture.py H` bygger bilden. Klippen sparas i `build/segcache/` efter innehåll, så H2 och H3 återanvänder H1:s
+   klipp. `NO_ENDCARD=1 END_STILL=1.6` slutar på film i stället för slutbild (C5, där erbjudandet ligger för nära slutet).
+   `fix_segs.py` tar bort enstaka klipp som ska byggas om.
+6. `finish.py DIR H` gör captions (skillens `make_captions.py` plus de handplockade delningarna i `capfix.json`),
+   skyltar, musik, ljudnivå i två pass, slutfilen, GitHub-kopian (cirka 90 MiB) och förhandsvisningen.
+7. `qa_final.py DIR H` tar bilder vid hooken, skyltarna, erbjudandet och slutet, och kontrollerar att varje ord har en caption.
+
+**C4:s nya bilder:** sju klipp från Higgsfield (seedance_2_5, 9:16, 5 s, 35 krediter styck) i `c4/higgsfield/E1–E7.mp4`:
+body ur trumman, torkställ, händer som luktar på en body, haklappar, gröt och havredryck, tvättmedel i facket, gästsäng.
+De sätts ihop till källa E (35 s) med `c4/build_picture_med_E.py`. Prompten om välling i nappflaska stoppades av
+filtret; "a bowl of oatmeal porridge and a glass of oat drink" gick igenom.
+
+**Bildkontroll:** b1-C3 121,5–124 s visar Affresh och OxiClean direkt efter hyllorna (118,9–121,5). b5-C2 133,0–133,9 är
+temperaturvredet, sedan en övertoning. b5.1-C3 0–2,5 s är snurrande smuts, sedan en scen som detektorn missar.

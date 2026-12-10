@@ -1,0 +1,111 @@
+# C3 Sköljmedelsfällan. A=b4-C2 B=b1-C3 C=b5-C2 D=b5.1-C3
+H1.0 -0.10 C 76.0
+H1.0 2.10 C 85.0
+H1.1 -0.28 D 85.0
+H1.1 2.00 C 127.3
+H2.0 -0.10 C 63.0
+H2.1 -0.28 C 126.0
+H2.1 2.00 C 104.0
+H3.0 -0.10 C 7.2
+H3.0 1.90 C 10.2
+H3.1 -0.28 C 127.3
+=Jag har lagat tvättmaskiner | -0.30 A 9
+=Förra månaden ringde en kund | -0.28 C 134
+=Hon hade tre sorters | -0.28 C 144.0
+=Ändå luktade handdukarna | -0.28 D 24
+=Det luktade blommor | -0.28 C 79
+=Så hon gjorde det alla gör | -0.28 C 127.3
+=Det hjälpte i en vecka | -0.28 B 32
+=Sen hällde hon i ännu | -0.28 C 76.0
+=Hon bytte tvättmedel | -0.28 C 148
+=Hon körde maskinrengörare | -0.28 D 33
+=Hon körde maskinrengörare | 2.10 B 105
+=Lukten försvann i några dagar | -0.28 D 58
+=Till slut trodde hon | -0.28 C 130
+=Det var det inte | -0.24 C 10.2
+=Jag bad henne dra ut | -0.28 C 63.0
+=Titta här | -0.24 C 85.0
+=Det där blågrå slammet | -0.24 C 86.0
+=Det där blågrå slammet | 2.00 C 126.0
+=Och det här är bara det du kan se | -0.28 D 95.0
+=Gör samma sak hemma | -0.28 D 85.0
+=Dra ut facket så långt | -0.28 C 63.0
+=Dra ut facket så långt | 1.70 C 125.0
+=Ser det ut så här i facket | -0.28 C 126.0
+=Ser det ut så här i facket | 1.90 B 48
+=Så jag tog av panelen | -0.24 A 22
+=Det här är yttertrumman | -0.28 A 28
+=Det här är yttertrumman | 1.80 A 40
+=Utrymmet är förseglat | -0.28 C 25
+=Utrymmet är förseglat | 2.40 A 42
+=Ser du den gråbruna hinnan | -0.28 A 59
+=Så här blir den till | -0.28 A 45
+=Sköljmedel är gjort för att fastna | -0.28 C 127.3
+=Det är så det gör handduken mjuk | -0.28 C 150
+=Det är så det gör handduken mjuk | 2.00 B 144
+=Men det fastnar inte bara på tyget | -0.28 A 62
+=Det fastnar här också | -0.28 A 67
+=Det fastnar här också | 1.40 A 70
+=I hinnan fastnar hudfett | -0.28 B 136
+=I hinnan fastnar hudfett | 2.10 B 156
+=Sen flyttar bakterierna in | -0.28 B 164
+=Sen flyttar bakterierna in | 1.80 D 120
+=De bygger en slemmig sköld | -0.28 B 205
+=Varje tvätt sköljer rakt igenom | -0.28 A 80
+=Varje tvätt sköljer rakt igenom | 1.90 B 41
+=Det är den du känner under doften | -0.28 D 138
+=Och nu ser du fällan | -0.24 C 76.0
+=Ju sämre tvätten luktar | -0.28 B 91
+=Ju sämre tvätten luktar | 1.80 C 127.3
+=Och ju mer du häller i | -0.28 A 53
+=Och ju mer du häller i | 1.80 A 119
+=Hon försökte dränka lukten | -0.28 C 148
+=Och det var aldrig hennes fel | -0.28 B 158
+=Det är inget man får veta | -0.28 B 118.95
+=Men här är haken | -0.28 A 83
+=Det varma programmet hade hon | -0.28 B 106
+=Hett vatten ensamt | -0.28 A 85
+=Hett vatten ensamt | 1.90 A 87
+=Och läs etiketterna | -0.28 C 145.0
+=De flesta bygger på samma ämne | -0.28 B 126
+=De flesta bygger på samma ämne | 1.80 B 133
+=Det tar kalk och tvålrester | -0.28 B 148
+=Det tar kalk och tvålrester | 1.90 A 115
+=Därför kom lukten tillbaka | -0.28 C 104
+=Det som bryter ner hinnan är enzymer | -0.28 B 151
+=Det är enzymer som gör | -0.28 B 173
+=Det är enzymer som gör | 2.00 D 101
+=Men där är de gjorda för kläderna | -0.28 C 88
+=Så jag la en enzymtablett | -0.28 C 198
+=Så jag la en enzymtablett | 2.00 D 156
+=Medan programmet gick | -0.28 C 190
+=Alfa-amylas | -0.28 B 211
+=Proteas bryter ner | -0.28 B 216
+=Och lipas tar bort | -0.28 B 218
+=Ett blottar | -0.28 B 223
+=Ett blottar | 1.80 A 149
+=Titta nu på vattnet | -0.32 A 166
+=Åratal av sköljmedel | -0.25 A 167
+=Åratal av sköljmedel | 2.10 D 109
+=Sen öppnade jag den igen | -0.28 A 172
+=Samma panel, samma yttertrumma | -0.23 A 178
+=Titta på den nu | -0.32 A 182
+=Hon ringde dagen efter | -0.28 C 130
+=Handdukarna luktade ingenting när | -0.28 A 189
+=Ingen källare, inget surt | -0.26 C 182
+=Ingen källare, inget surt | 1.00 D 168
+=Och sen kom det hon egentligen | -0.28 D 212
+=Med en vanlig dos sköljmedel | -0.28 D 176
+=Med en vanlig dos sköljmedel | 1.90 B 233
+=För nu finns det inget där bakom | -0.28 A 200
+=Hon använder fortfarande | -0.28 A 198
+=Hon använder fortfarande | 2.00 B 246
+=Tabletten heter Maskinrent | -0.32 C 205
+=Tre enzymer mot hinnan | -0.28 D 225
+=Tre enzymer mot hinnan | 1.80 D 146
+=Den passar alla tvättmaskiner | -0.28 B 38
+=Den passar alla tvättmaskiner | 2.20 D 181
+=Just nu får du fyrtio | -0.28 OFFER 0
+=Fungerar den inte | -0.28 D 174
+=Klicka på länken | -0.28 A 224
+=Klicka på länken | 1.40 A 226

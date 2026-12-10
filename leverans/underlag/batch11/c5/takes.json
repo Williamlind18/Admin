@@ -1,0 +1,255 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Min fru köpte tabletter som skulle rengöra tvättmaskinen.",
+   "Jag bestämde mig för att bevisa att de var bluff.",
+   "Det här vattnet kom ur en tvättmaskin som jag hade svurit på var ren.",
+   "Jag skulle bara bevisa att min fru hade blivit lurad.",
+   "Jag läste innehållet på tre maskinrengörare i butiken.",
+   "Alla tre byggde på samma ämne.",
+   "Den fjärde hade min fru redan köpt på nätet."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H3",
+   "H3",
+   "H3"
+  ],
+  "prompt": "Min fru köpte tabletter som skulle rengöra tvättmaskinen. Jag bestämde mig för att bevisa att de var bluff. Det här vattnet kom ur en tvättmaskin som jag hade svurit på var ren. Jag skulle bara bevisa att min fru hade blivit lurad. Jag läste innehållet på tre maskinrengörare i butiken. Alla tre byggde på samma ämne. Den fjärde hade min fru redan köpt på nätet."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag är inte den som går på reklam.",
+   "Jag läser det finstilta, och jag lagar det mesta själv.",
+   "Så när min fru sa att handdukarna luktade surt hade jag svaret klart.",
+   "Maskinen är ren, sa jag.",
+   "Jag torkar ur den och kör nittio grader med tom maskin varje månad.",
+   "En vecka senare låg det ett paket tabletter i brevlådan."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag är inte den som går på reklam. Jag läser det finstilta, och jag lagar det mesta själv. Så när min fru sa att handdukarna luktade surt hade jag svaret klart. Maskinen är ren, sa jag. Jag torkar ur den och kör nittio grader med tom maskin varje månad. En vecka senare låg det ett paket tabletter i brevlådan."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Tabletter som ska rengöra tvättmaskinen.",
+   "Jag har hört det förut.",
+   "Maskinrengöraren från butiken hjälpte i en vecka.",
+   "Ättikan och bikarbonaten som alla tipsar om gjorde ingenting.",
+   "Så varför skulle en tablett från nätet vara annorlunda?",
+   "Jag bestämde mig för att testa den ordentligt.",
+   "Och sen visa henne resultatet."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Tabletter som ska rengöra tvättmaskinen. Jag har hört det förut. Maskinrengöraren från butiken hjälpte i en vecka. Ättikan och bikarbonaten som alla tipsar om gjorde ingenting. Så varför skulle en tablett från nätet vara annorlunda? Jag bestämde mig för att testa den ordentligt. Och sen visa henne resultatet."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Först ville jag ha något att jämföra med.",
+   "Så jag drog ut tömningsslangen och la den i en hink.",
+   "Det blev många hinkar och ett blött golv, så gör inte om det.",
+   "Jag körde nittio grader med tom maskin, utan något i.",
+   "Vattnet som kom ut såg ut som vatten.",
+   "Där ser du, sa jag.",
+   "Sen la jag i tabletten och körde exakt samma program igen."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Först ville jag ha något att jämföra med. Så jag drog ut tömningsslangen och la den i en hink. Det blev många hinkar och ett blött golv, så gör inte om det. Jag körde nittio grader med tom maskin, utan något i. Vattnet som kom ut såg ut som vatten. Där ser du, sa jag. Sen la jag i tabletten och körde exakt samma program igen."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Jag räknade med samma klara vatten.",
+   "Det här kom ut.",
+   "Brunt.",
+   "Ur en maskin som jag just hade kört på nittio grader.",
+   "Jag stod kvar och tittade ner i hinken.",
+   "Min fru sa ingenting.",
+   "Det behövde hon inte."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag räknade med samma klara vatten. Det här kom ut. Brunt. Ur en maskin som jag just hade kört på nittio grader. Jag stod kvar och tittade ner i hinken. Min fru sa ingenting. Det behövde hon inte."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Men jag ville veta var det kom ifrån.",
+   "Så jag läste på.",
+   "Bakom trumman du ser finns en yttertrumma.",
+   "Utrymmet mellan dem är förseglat från fabriken, och dit når ingen trasa.",
+   "Där fastnar rester av tvätt- och sköljmedel, hudfett och svett.",
+   "Tvättar man på trettio eller fyrtio grader löser det sig aldrig helt.",
+   "Det blir en hinna, och i den lever bakterierna som luktar.",
+   "Varje tvätt sköljer rakt igenom den och ut i handdukarna."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Men jag ville veta var det kom ifrån. Så jag läste på. Bakom trumman du ser finns en yttertrumma. Utrymmet mellan dem är förseglat från fabriken, och dit når ingen trasa. Där fastnar rester av tvätt- och sköljmedel, hudfett och svett. Tvättar man på trettio eller fyrtio grader löser det sig aldrig helt. Det blir en hinna, och i den lever bakterierna som luktar. Varje tvätt sköljer rakt igenom den och ut i handdukarna."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Mina nittio grader hade bara sköljt över den.",
+   "Hett vatten ensamt är som att skölja en flottig stekpanna utan diskmedel.",
+   "Sen gick jag till butiken och läste på maskinrengörarna.",
+   "Jag läste innehållet på tre stycken.",
+   "Alla tre byggde på samma ämne, syrebaserat blekmedel.",
+   "Det tar kalk och tvålrester, men det rår inte på fett och protein.",
+   "Sen läste jag på paketet som min fru hade köpt."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Mina nittio grader hade bara sköljt över den. Hett vatten ensamt är som att skölja en flottig stekpanna utan diskmedel. Sen gick jag till butiken och läste på maskinrengörarna. Jag läste innehållet på tre stycken. Alla tre byggde på samma ämne, syrebaserat blekmedel. Det tar kalk och tvålrester, men det rår inte på fett och protein. Sen läste jag på paketet som min fru hade köpt."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Där fanns aktivt syre, precis som i de andra.",
+   "Men där fanns tre enzymer också.",
+   "Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt.",
+   "Proteas bryter ner proteinet från hud och svett.",
+   "Och lipas tar bort fettet som bakterierna lever på.",
+   "Ett blottar, ett förstör och ett svälter ut resten.",
+   "Det var det som låg i hinken."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Där fanns aktivt syre, precis som i de andra. Men där fanns tre enzymer också. Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt. Proteas bryter ner proteinet från hud och svett. Och lipas tar bort fettet som bakterierna lever på. Ett blottar, ett förstör och ett svälter ut resten. Det var det som låg i hinken."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Dagen efter tvättade min fru handdukarna som vanligt.",
+   "Jag luktade på dem innan hon hann fråga.",
+   "De luktade ingenting.",
+   "Ingen lavendel, ingen havsbris, bara ingenting.",
+   "Hon frågade om jag hade något att säga.",
+   "Jag sa att hon hade rätt.",
+   "Det säger jag inte ofta."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Dagen efter tvättade min fru handdukarna som vanligt. Jag luktade på dem innan hon hann fråga. De luktade ingenting. Ingen lavendel, ingen havsbris, bara ingenting. Hon frågade om jag hade något att säga. Jag sa att hon hade rätt. Det säger jag inte ofta."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Och jag är inte ensam om att ha tvivlat.",
+   "Läs recensionerna.",
+   "En av dem har rubriken: Var skeptisk men blev positivt överraskad.",
+   "Så tro inte på mig.",
+   "Jag trodde inte på min fru.",
+   "Kör en tablett i tom maskin och lukta på handdukarna efteråt.",
+   "Märker du ingen skillnad får du pengarna tillbaka inom trettio dagar."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Och jag är inte ensam om att ha tvivlat. Läs recensionerna. En av dem har rubriken: Var skeptisk men blev positivt överraskad. Så tro inte på mig. Jag trodde inte på min fru. Kör en tablett i tom maskin och lukta på handdukarna efteråt. Märker du ingen skillnad får du pengarna tillbaka inom trettio dagar."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
+   "Den passar alla tvättmaskiner, och över femtontusen kunder har redan bytt.",
+   "Vi kör en i månaden nu, så att hinnan aldrig växer tillbaka.",
+   "Just nu får du fyrtio procents rabatt när du köper två paket.",
+   "Då kostar båda sexhundranitton kronor, och de räcker i två hela år.",
+   "Det blir ungefär tjugosex kronor i månaden.",
+   "Klicka på länken och säkra erbjudandet medan det gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Tabletten heter Maskinrent och kommer från svenska Norrtvätt. Den passar alla tvättmaskiner, och över femtontusen kunder har redan bytt. Vi kör en i månaden nu, så att hinnan aldrig växer tillbaka. Just nu får du fyrtio procents rabatt när du köper två paket. Då kostar båda sexhundranitton kronor, och de räcker i två hela år. Det blir ungefär tjugosex kronor i månaden. Klicka på länken och säkra erbjudandet medan det gäller."
+ }
+]

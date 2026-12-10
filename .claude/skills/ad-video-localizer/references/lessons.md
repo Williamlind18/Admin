@@ -25,6 +25,18 @@
   back 0.3 s longer. Settle the wording before the take.
 - The user's subscription allows 5 concurrent ElevenLabs requests; more fail with "Too many
   concurrent requests" and must be started again.
+- **No eleven_v4 audio tags (`[excited]`, `[confident]`, `[annoyed]`, `[curious]` …).** On batch 11 C1 every
+  paragraph take opened with a tag. The user heard the voice "change tempo completely and almost shout", e.g. on
+  "Alfa-amylas löser upp hinnan …". Measured: that line sat at 224 Hz median F0 against the voice's 136 Hz
+  (+8.6 semitones), and 82 s of the takes held a raised pitch (> 175 Hz over 1.5 s windows). The same text without
+  tags: the line at 152 Hz and 32 s raised, mostly short emphasis (2026-12-10). Steer the delivery with the wording
+  and punctuation instead. The tag also comes back as its own 0-0.2 s "word" in the word timings.
+- **Measure before delivery.** `leverans/underlag/batch11/tools/voice_stats.py` (per sentence: loudness, median
+  F0, syllables/s with z-scores) and `f0_windows.py` (stretches where the F0 stays high for 1.5 s) find raised or
+  rushed lines. Per-word F0 is too noisy (sentence-final creak gives false octave jumps). When one take is clearly
+  hotter than the rest (the offer take at 217 Hz), regenerate that take once and keep the calmer one. Short
+  sentences read much faster than the rest (8.7 vs 6.0 syllables/s); `build_vo.py` slows those with atempo
+  (never below 0.88), which evens the pace without a new take.
 
 ## Audio
 - If the original ad has music under the voice, it cannot be separated here (source-separation models

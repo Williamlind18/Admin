@@ -64,6 +64,25 @@ for t in takes:
         sentences.append({'take': t['take'], 'k': k, 'label': lab, 'text': line, 'audio': clip, 'words': rw,
                           'dur': len(clip) / SR, 'natural_pause': nat})
 
+# even out pace: sentences far faster than the rest are slowed a little with atempo (never below 0.88)
+import re, tempfile
+def _rate(s):
+    syl = len(re.findall(r'[aeiouyåäö]+', s['text'].lower()))
+    return syl / max(sum(w['end'] - w['start'] for w in s['words']), 0.1)
+_r = np.array([_rate(s) for s in sentences]); _med, _sd = np.median(_r), _r.std()
+for s, r in zip(sentences, _r):
+    if r > _med + 1.6 * _sd:
+        f = max(0.88, (_med + 1.2 * _sd) / r)
+        with tempfile.TemporaryDirectory() as td:
+            wav = os.path.join(td, 'a.f32')
+            s['audio'].astype(np.float32).tofile(wav)
+            o = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', wav,
+                                '-af', f'atempo={f:.4f}', '-f', 'f32le', '-'], capture_output=True, check=True)
+        s['audio'] = np.frombuffer(o.stdout, np.float32).copy()
+        for w in s['words']: w['start'] /= f; w['end'] /= f
+        s['dur'] = len(s['audio']) / SR
+        print(f"  tempo {f:.3f} ({r:.2f} -> {r*f:.2f} stav/s): {s['text'][:60]}")
+
 hooks = {'H1': 'H1', 'H2': 'H2', 'H3': 'H3'}
 order = [s for s in sentences if s['take'] == 1 and s['label'] == H] + [s for s in sentences if s['take'] > 1]
 LONG_BEFORE = ('Jag har lagat', 'Först tar vi av panelen', 'Titta nu på vattnet', 'Titta på den nu', 'Tabletten heter')

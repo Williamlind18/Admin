@@ -188,8 +188,9 @@ C3 (bredast i den publik som redan köper), C2 (bäst material), C5 (män), C4 (
 
 - **Längd:** cirka 3:50–4:00. Manuset har cirka 695 ord med H1 (b4 C2: 594 ord på 3:48, b8.1 C2: 848 ord på 4:43).
   Format 9:16.
-- **Röst:** `PLzKW5f9DmyCn5Vot26M`, eleven_v4 sv, elva stycketagningar, alla tre hooks i den första. En regi-tagg per
-  tagning står sist i manuset. Tagning 1 testas först.
+- **Röst:** `PLzKW5f9DmyCn5Vot26M`, eleven_v4 sv, elva stycketagningar, alla tre hooks i den första. Inga regi-taggar:
+  med v4-taggar bytte rösten tempo och lät nästan som att den skrek (gjort om 2026-12-10). Tonen styrs av hur manuset
+  är skrivet.
 - **Bild (röst först):** varje replik får bilder som visar just det den säger. Kontrollerat i de textfria vinnarna
   (`leverans/underlag/textfri_vinnare/`):
   - **Isärplockningen:** b4-C2 panelen 0:09–0:36, trumman lyfts ut 0:39–0:48, beläggningen 0:54–1:21, slangen i hinken

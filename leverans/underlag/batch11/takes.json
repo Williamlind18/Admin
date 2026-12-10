@@ -1,7 +1,7 @@
 [
  {
   "take": 1,
-  "tag": "confident",
+  "tag": null,
   "lines": [
    "Hon tvättade allt på trettio grader för att spara el.",
    "Efter två år luktade varenda handduk surt.",
@@ -20,11 +20,11 @@
    "H3",
    "H3"
   ],
-  "prompt": "[confident] Hon tvättade allt på trettio grader för att spara el. Efter två år luktade varenda handduk surt. Jag löste det på ett enda program, och hon tvättar fortfarande på trettio. I manualen till många tvättmaskiner står en mening som nästan ingen läser. Den förklarar varför handdukarna luktar surt, fast du gör allt rätt. Visste du att tvättmaskinen blir smutsigare ju kallare du tvättar? Det är därför handdukarna luktar surt, fast de är nytvättade."
+  "prompt": "Hon tvättade allt på trettio grader för att spara el. Efter två år luktade varenda handduk surt. Jag löste det på ett enda program, och hon tvättar fortfarande på trettio. I manualen till många tvättmaskiner står en mening som nästan ingen läser. Den förklarar varför handdukarna luktar surt, fast du gör allt rätt. Visste du att tvättmaskinen blir smutsigare ju kallare du tvättar? Det är därför handdukarna luktar surt, fast de är nytvättade."
  },
  {
   "take": 2,
-  "tag": "calm",
+  "tag": null,
   "lines": [
    "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.",
    "Förra månaden ringde en kund som ville reklamera sin tvättmaskin.",
@@ -41,11 +41,11 @@
    "b",
    "b"
   ],
-  "prompt": "[calm] Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen. Förra månaden ringde en kund som ville reklamera sin tvättmaskin. Den var bara två år gammal, men allt hon tvättade luktade surt. Handdukarna luktade gammal disktrasa innan de ens hunnit torka. Träningskläderna luktade svett så fort de blev varma. Och lakanen luktade källare när hon tog fram dem ur skåpet."
+  "prompt": "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen. Förra månaden ringde en kund som ville reklamera sin tvättmaskin. Den var bara två år gammal, men allt hon tvättade luktade surt. Handdukarna luktade gammal disktrasa innan de ens hunnit torka. Träningskläderna luktade svett så fort de blev varma. Och lakanen luktade källare när hon tog fram dem ur skåpet."
  },
  {
   "take": 3,
-  "tag": "warmly",
+  "tag": null,
   "lines": [
    "Och hon gjorde allt rätt.",
    "Hon tvättade på trettio grader för att spara el och skona kläderna.",
@@ -66,11 +66,11 @@
    "b",
    "b"
   ],
-  "prompt": "[warmly] Och hon gjorde allt rätt. Hon tvättade på trettio grader för att spara el och skona kläderna. När lukten kom bytte hon tvättmedel och hällde i mer sköljmedel. Det gjorde det bara värre, men det visste hon inte då. Hon körde maskinrengörare från butiken, och ett varmt program med tom maskin. Lukten försvann i några dagar, och sen var den tillbaka. Till slut var hon säker på att hon fått ett måndagsexemplar. Så i stället för att skicka tillbaka maskinen öppnade jag den."
+  "prompt": "Och hon gjorde allt rätt. Hon tvättade på trettio grader för att spara el och skona kläderna. När lukten kom bytte hon tvättmedel och hällde i mer sköljmedel. Det gjorde det bara värre, men det visste hon inte då. Hon körde maskinrengörare från butiken, och ett varmt program med tom maskin. Lukten försvann i några dagar, och sen var den tillbaka. Till slut var hon säker på att hon fått ett måndagsexemplar. Så i stället för att skicka tillbaka maskinen öppnade jag den."
  },
  {
   "take": 4,
-  "tag": "curious",
+  "tag": null,
   "lines": [
    "Först tar vi av panelen.",
    "Det här är yttertrumman, väggen bakom trumman du ser.",
@@ -87,11 +87,11 @@
    "b",
    "b"
   ],
-  "prompt": "[curious] Först tar vi av panelen. Det här är yttertrumman, väggen bakom trumman du ser. Vid varje tvätt forsar vattnet genom glipan där emellan. Men utrymmet är förseglat från fabriken, och hit når varken svamp eller borste. Ser du den gråbruna hinnan som täcker allt? Det där är två år av tvättar på trettio grader."
+  "prompt": "Först tar vi av panelen. Det här är yttertrumman, väggen bakom trumman du ser. Vid varje tvätt forsar vattnet genom glipan där emellan. Men utrymmet är förseglat från fabriken, och hit når varken svamp eller borste. Ser du den gråbruna hinnan som täcker allt? Det där är två år av tvättar på trettio grader."
  },
  {
   "take": 5,
-  "tag": "serious",
+  "tag": null,
   "lines": [
    "Så här blir den till.",
    "Tänk dig att du diskar en flottig stekpanna i ljummet vatten.",
@@ -112,11 +112,11 @@
    "b",
    "b"
   ],
-  "prompt": "[serious] Så här blir den till. Tänk dig att du diskar en flottig stekpanna i ljummet vatten. Den ser ren ut, men hinnan sitter kvar. Samma sak händer bakom trumman. På trettio grader löser sig inte hudfett och sköljmedel helt. Lite blir kvar efter varje tvätt, lager på lager. Sen flyttar bakterierna in, för allt det där är mat för dem. De bygger en slemmig sköld över sig, och proffsen kallar den biofilm."
+  "prompt": "Så här blir den till. Tänk dig att du diskar en flottig stekpanna i ljummet vatten. Den ser ren ut, men hinnan sitter kvar. Samma sak händer bakom trumman. På trettio grader löser sig inte hudfett och sköljmedel helt. Lite blir kvar efter varje tvätt, lager på lager. Sen flyttar bakterierna in, för allt det där är mat för dem. De bygger en slemmig sköld över sig, och proffsen kallar den biofilm."
  },
  {
   "take": 6,
-  "tag": "serious",
+  "tag": null,
   "lines": [
    "Varje tvätt sköljer rakt igenom den och ut i handdukarna.",
    "Har du husdjur går det ännu fortare, för håren fastnar i hinnan.",
@@ -135,11 +135,11 @@
    "b",
    "b"
   ],
-  "prompt": "[serious] Varje tvätt sköljer rakt igenom den och ut i handdukarna. Har du husdjur går det ännu fortare, för håren fastnar i hinnan. Och det här är inget jag hittar på. Tillverkarna vet om det. Slå upp manualen till din tvättmaskin. I många står det svart på vitt. Tvättar du ofta på låga temperaturer ska du köra ett varmt underhållsprogram regelbundet."
+  "prompt": "Varje tvätt sköljer rakt igenom den och ut i handdukarna. Har du husdjur går det ännu fortare, för håren fastnar i hinnan. Och det här är inget jag hittar på. Tillverkarna vet om det. Slå upp manualen till din tvättmaskin. I många står det svart på vitt. Tvättar du ofta på låga temperaturer ska du köra ett varmt underhållsprogram regelbundet."
  },
  {
   "take": 7,
-  "tag": "annoyed",
+  "tag": null,
   "lines": [
    "En del maskiner har till och med en lampa som påminner dig.",
    "Men ingen läser manualen, och ingen säljare säger det i butiken.",
@@ -160,11 +160,11 @@
    "b",
    "b"
   ],
-  "prompt": "[annoyed] En del maskiner har till och med en lampa som påminner dig. Men ingen läser manualen, och ingen säljare säger det i butiken. Så det var aldrig hennes fel. Men här är haken. Det varma programmet hade hon ju redan testat. Hett vatten ensamt är som att skölja stekpannan utan diskmedel. Och läs etiketterna på maskinrengörarna i butiken. De flesta bygger på samma ämne, syrebaserat blekmedel."
+  "prompt": "En del maskiner har till och med en lampa som påminner dig. Men ingen läser manualen, och ingen säljare säger det i butiken. Så det var aldrig hennes fel. Men här är haken. Det varma programmet hade hon ju redan testat. Hett vatten ensamt är som att skölja stekpannan utan diskmedel. Och läs etiketterna på maskinrengörarna i butiken. De flesta bygger på samma ämne, syrebaserat blekmedel."
  },
  {
   "take": 8,
-  "tag": "confident",
+  "tag": null,
   "lines": [
    "Det tar kalk och tvålrester, men det rår inte på fett och protein.",
    "Därför kom lukten tillbaka efter några dagar.",
@@ -183,11 +183,11 @@
    "b",
    "b"
   ],
-  "prompt": "[confident] Det tar kalk och tvålrester, men det rår inte på fett och protein. Därför kom lukten tillbaka efter några dagar. Det som bryter ner hinnan är enzymer. Det är enzymer som gör att ditt tvättmedel alls fungerar på trettio grader. Men där är de gjorda för kläderna, inte för maskinen. Så jag la en enzymtablett i tom trumma och körde ett varmt program, inget annat. Medan programmet gick hände det här där inne."
+  "prompt": "Det tar kalk och tvålrester, men det rår inte på fett och protein. Därför kom lukten tillbaka efter några dagar. Det som bryter ner hinnan är enzymer. Det är enzymer som gör att ditt tvättmedel alls fungerar på trettio grader. Men där är de gjorda för kläderna, inte för maskinen. Så jag la en enzymtablett i tom trumma och körde ett varmt program, inget annat. Medan programmet gick hände det här där inne."
  },
  {
   "take": 9,
-  "tag": "excited",
+  "tag": null,
   "lines": [
    "Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt.",
    "Proteas bryter ner proteinet från hud och svett.",
@@ -208,11 +208,11 @@
    "b",
    "b"
   ],
-  "prompt": "[excited] Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt. Proteas bryter ner proteinet från hud och svett. Och lipas tar bort fettet som bakterierna lever på. Ett blottar, ett förstör och ett svälter ut resten. Titta nu på vattnet som kom ut. Två år av det du såg bakom panelen, som bryts isär och spolas ut. Sen öppnade jag den igen. Samma panel, samma yttertrumma."
+  "prompt": "Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller ihop allt. Proteas bryter ner proteinet från hud och svett. Och lipas tar bort fettet som bakterierna lever på. Ett blottar, ett förstör och ett svälter ut resten. Titta nu på vattnet som kom ut. Två år av det du såg bakom panelen, som bryts isär och spolas ut. Sen öppnade jag den igen. Samma panel, samma yttertrumma."
  },
  {
   "take": 10,
-  "tag": "warmly",
+  "tag": null,
   "lines": [
    "Titta på den nu.",
    "Hon ringde dagen efter.",
@@ -231,11 +231,11 @@
    "b",
    "b"
   ],
-  "prompt": "[warmly] Titta på den nu. Hon ringde dagen efter. Handdukarna luktade ingenting. Ingen lavendel, ingen havsbris, bara ingenting. Och det bästa är att hon fortfarande tvättar på trettio grader. Det enda hon har lagt till är en tablett och ett varmt program i månaden. Då växer hinnan aldrig tillbaka."
+  "prompt": "Titta på den nu. Hon ringde dagen efter. Handdukarna luktade ingenting. Ingen lavendel, ingen havsbris, bara ingenting. Och det bästa är att hon fortfarande tvättar på trettio grader. Det enda hon har lagt till är en tablett och ett varmt program i månaden. Då växer hinnan aldrig tillbaka."
  },
  {
   "take": 11,
-  "tag": "happy",
+  "tag": null,
   "lines": [
    "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
    "Tre enzymer mot beläggningen som låga temperaturer lämnar kvar.",
@@ -256,6 +256,6 @@
    "b",
    "b"
   ],
-  "prompt": "[happy] Tabletten heter Maskinrent och kommer från svenska Norrtvätt. Tre enzymer mot beläggningen som låga temperaturer lämnar kvar. Den passar alla tvättmaskiner, och över femtontusen kunder har redan bytt. Just nu får du fyrtio procents rabatt när du köper två paket. Då kostar båda sexhundranitton kronor, och de räcker i två hela år. Det blir ungefär tjugosex kronor i månaden. Fungerar den inte får du pengarna tillbaka inom trettio dagar. Klicka på länken och säkra erbjudandet medan det gäller."
+  "prompt": "Tabletten heter Maskinrent och kommer från svenska Norrtvätt. Tre enzymer mot beläggningen som låga temperaturer lämnar kvar. Den passar alla tvättmaskiner, och över femtontusen kunder har redan bytt. Just nu får du fyrtio procents rabatt när du köper två paket. Då kostar båda sexhundranitton kronor, och de räcker i två hela år. Det blir ungefär tjugosex kronor i månaden. Fungerar den inte får du pengarna tillbaka inom trettio dagar. Klicka på länken och säkra erbjudandet medan det gäller."
  }
 ]

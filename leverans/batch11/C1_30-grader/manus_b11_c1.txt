@@ -112,16 +112,8 @@ Det blir ungefär tjugosex kronor i månaden.
 Fungerar den inte får du pengarna tillbaka inom trettio dagar.
 Klicka på länken och säkra erbjudandet medan det gäller.
 
-RÖSTREGI (en tagg först i varje tagning, på engelska som modellen vill ha dem; texten ovan läses oförändrad)
-1  [confident]   hooks: rakt och säkert, som någon som vet
-2  [calm]        berättar om kunden, lågmält
-3  [warmly]      på hennes sida, medkännande
-4  [curious]     visar och pekar: "Ser du …?"
-5  [serious]     förklarar, lugnt tempo
-6  [serious]     byter till eftertryck vid "Och det här är inget jag hittar på"
-7  [annoyed]     lätt irriterad på branschen, inte arg
-8  [confident]   lösningen, säker
-9  [excited]     beviset, mer energi vid "Titta nu"
-10 [warmly]      lättnad
-11 [happy]       erbjudandet, tydligt och utan att ropa
-Testa tagning 1 först. Blir taggarna överdrivna eller hörs som ord, kör utan taggar som i tidigare annonser.
+RÖSTREGI
+Inga taggar (2026-12-10). Första versionen hade en v4-tagg först i varje tagning ([confident], [excited] …), och då
+bytte rösten tempo och lät nästan som att den skrek, t.ex. på "Alfa-amylas löser upp hinnan …". Alla tagningar är
+gjorda om utan taggar. Tonen styrs av hur meningarna är skrivna: korta meningar och punkt där rösten ska landa,
+frågor där den ska peka ("Ser du …?").

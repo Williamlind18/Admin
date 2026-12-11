@@ -15,15 +15,14 @@
 | `C4_barnens-klader/manus_b11_c4.txt` | C4-manuset, 657 ord med H1 (en mamma berättar; kvinnoröst 30–40) |
 | `C4_barnens-klader/nb11_C4_H1…H3_barnens-klader_sv.mp4` + `.srt` | C4 H1–H3, 4:09–4:11 (sju Higgsfield-klipp på bebiskläder) |
 | `C5_skeptikern/manus_b11_c5.txt` | C5-manuset, 599 ord med H1 (en skeptisk man testar; mansröst) |
-| `C5_skeptikern/nb11_C5_H1…H3_skeptikern_sv.mp4` + `.srt` | C5 H1–H3, 3:42–3:44 (slutar på film, ingen slutbild; butikshyllan har oskärpa) |
+| `C5_skeptikern/nb11_C5_H1…H3_skeptikern_sv.mp4` + `.srt` | C5 H1–H3, 3:42–3:44 (slutar på film, ingen slutbild) |
 
 Alla 15 annonser är 1080x1920, cirka 90 MiB, −15,5 till −16,3 LUFS. Ads Manager: `ny batch 11 – C<n> H<n>`.
 Underlag för ombyggnad (tagningar, klipplistor, grafik, verktyg): `leverans/underlag/batch11/`.
 
-**Märken i bilden (kontrollerat 2026-12-10, en bild per scen i alla 15):** inga maskinrengörare från konkurrenter.
-Butikshyllorna ur de egna vinnarna finns kvar: b5 C2:s hylla med Ariel m.fl. (C1–C4, cirka 2–5 s per annons) och
-b1 C3:s hylla med Bounce, Downy och Snuggle (C3, 2,5 s vid 2:03). I C5 har hyllan oskärpa, eftersom rösten där säger
-"maskinrengörare" över den. Samma oskärpa kan läggas på C1–C4 om användaren vill (ny rendering av tolv annonser).
+**Märken i bilden:** användaren vill inte att klipp byts ut eller får oskärpa för att ett märke syns (2026-12-11).
+Uproots kartong, Tide, OxiClean, Ariel och andra förpackningar i originalklippen får synas. Alla 15 använder
+originalklippen.
 
 ## Inför produktionen av C2–C5
 
@@ -40,7 +39,7 @@ C1 är 694 ord och blev 4:18, så C2–C5 hamnar på ungefär 3:45–4:15.
   resten när den är jämn.
 - Röst först, sedan bild som visar det varje mening säger. Klipp på källans scenklipp.
 - EN erbjudandebild medan rösten talar om erbjudandet, samma som i C1. Slutbild bara om det blir minst 6 s film emellan.
-- Inga konkurrentförpackningar. Hundbilder bara i C2, där de visar förra ägarnas rester.
+- Märken i klippen får synas (användaren, 2026-12-11). Hundbilder bara i C2, där de visar förra ägarnas rester.
 
 **Användarens beslut (2026-12-10):**
 1. **Röster:** C1–C3 `PLzKW5f9DmyCn5Vot26M` (manlig röst 40–50 år, skånsk), C4 `LzJuwbGODHbc1VvzbMrf` (kvinna 30–40

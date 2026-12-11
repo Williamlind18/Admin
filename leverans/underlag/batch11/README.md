@@ -89,10 +89,8 @@ De sätts ihop till källa E (35 s) med `c4/build_picture_med_E.py`. Prompten om
 filtret; "a bowl of oatmeal porridge and a glass of oat drink" gick igenom.
 
 **Bildkontroll:** b1-C3 121,5–124 s visar Affresh och OxiClean direkt efter hyllorna (118,9–121,5), och 128,73–130,6
-s en stapel kartonger med Tide, OxiClean och Affresh direkt efter kristallerna (126,47–128,73). C5 körde in i den
-stapeln vid in-punkt 128,0 och byggdes om (B 130,65 i stället). `tools/shots_sheet.py` visar en bild per scen i alla
-annonser, också scener som bara syns mitt i ett klipp; titta på den efter varje ändring av klipplistan.
-**Butikshyllorna** b5-C2 144–147,8 (Ariel m.fl.) och b1-C3 118,9–121,5 (Bounce, Downy, Snuggle) kommer från användarens
-egna vinnare och finns i C1–C4. I C5 har hyllan oskärpa (`c5/build_picture_med_blur.py`), eftersom rösten där säger
-"maskinrengörare" över den. b5-C2 133,0–133,9 är
+s en stapel kartonger med Tide, OxiClean och Affresh direkt efter kristallerna (126,47–128,73). `tools/shots_sheet.py`
+visar en bild per scen i alla annonser, också scener som bara syns mitt i ett klipp.
+**Märken får synas** (användaren, 2026-12-11): byt inte ut eller gör oskarpt ett klipp för att Uproot, Tide, OxiClean,
+Ariel eller något annat märke syns. Butikshyllorna och kartongstapeln ligger kvar i alla 15. b5-C2 133,0–133,9 är
 temperaturvredet, sedan en övertoning. b5.1-C3 0–2,5 s är snurrande smuts, sedan en scen som detektorn missar.

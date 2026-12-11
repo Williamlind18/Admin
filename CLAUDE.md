@@ -27,6 +27,8 @@
     footage and skip the still. If the offer image would run into another image, cut it when the script moves
     on from the offer (e.g. at "Bättre pris än så här …") and return to the original clips (user, 2026-11-10).
   - Cut clips on the original's scene cuts: no slivers of another shot at the start or end of a clip.
+  - Don't swap or blur footage because a brand shows: Uproot's box, Tide, OxiClean, Ariel or any other packaging in the
+    footage is fine (user, 2026-12-11).
   - Deliver a preview in chat, full quality on GitHub and an .srt file.
 - For ad iterations (new versions, hooks or concepts from an existing ad, ad breakdowns, labeling
   winners, planning the next batch), use the `ad-iterations` skill for any brand. For Norrtvätt /

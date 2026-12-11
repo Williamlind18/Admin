@@ -439,13 +439,14 @@ line, and the rest of the parent (body, ending, offer, length, music) is untouch
   - b5.1-C3 141 and 201 show a box of tablet pouches; 0–2.5 s is the swirling grime, then a cut the detector misses.
   - The last clip must have footage to the end: with no closing still, a short final shot got slowed to 0.46.
   - b1-C3 128.73–130.6 is a stack of Tide, OxiClean and Affresh machine-cleaner boxes right after the crystal macro
-    (126.47–128.73). An in point of 128.0 ran straight into it in C5 and the first/last-frame QA sheet missed it.
-  - Store shelves: b5-C2 143.97–147.77 (Ariel and other detergents, readable from about 146) and b1-C3 118.9–121.5
-    (Target shelf with Bounce, Downy, Snuggle). Both are in the user's own live winners; batch 11 C5 blurs the
-    b5-C2 shelf (`gblur=sigma=30`) because the voice says "machine cleaners" over it.
+    (126.47–128.73). An in point of 128.0 runs straight into it, and the first/last-frame QA sheet misses it.
+  - Store shelves: b5-C2 143.97–147.77 (Ariel and other detergents) and b1-C3 118.9–121.5 (Target shelf with Bounce,
+    Downy, Snuggle).
+  - **Brands are fine** (user, 2026-12-11): don't swap or blur a shot because Uproot, Tide, OxiClean or any other brand
+    shows. Swap only for picture faults (fades, letterboxing, slivers, a shot that doesn't match the line).
 - **Check every shot, not every segment.** A segment can cross a source cut in the middle, so frames at 8 % and 92 %
   miss whole shots. `shots_sheet.py` splits each segment at the source cuts and shows one frame per distinct shot (201
-  for all 15 ads); look at that sheet for packaging. Tesseract OCR on the same frames found panel text and our own card
+  for all 15 ads); look at that sheet for picture faults. Tesseract OCR on the same frames found panel text and our own card
   but missed both Ariel and Bounce, so it is no substitute for looking.
 - **ElevenLabs status for many takes:** ask for 10+ session ids at once so the result is saved to a file, then read
   words and URLs from the file (`fetch_status.py`, matched on the prompt). Asking for a few puts everything in context.

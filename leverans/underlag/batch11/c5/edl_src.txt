@@ -5,9 +5,9 @@ H1.1 -0.28 C 114.65
 H2.0 -0.10 C 68.2
 H2.0 2.20 A 166
 H2.1 -0.28 C 112.2
-H3.0 -0.10 B 147.7
+H3.0 -0.10 C 144
 H3.0 1.80 B 126
-H3.1 -0.28 B 130.65
+H3.1 -0.28 B 128
 H3.2 -0.28 D 146
 =Jag är inte den som går på reklam | -0.30 C 112.2
 =Jag läser det finstilta | -0.28 A 9
@@ -65,7 +65,7 @@ H3.2 -0.28 D 146
 =Det tar kalk och tvålrester | -0.28 B 148
 =Det tar kalk och tvålrester | 1.90 A 115
 =Sen läste jag på paketet | -0.28 D 146
-=Där fanns aktivt syre | -0.28 B 130.65
+=Där fanns aktivt syre | -0.28 B 128
 =Men där fanns tre enzymer också | -0.28 B 173
 =Alfa-amylas | -0.24 B 211
 =Proteas bryter ner | -0.28 B 216

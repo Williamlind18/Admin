@@ -20,6 +20,7 @@ Se även `leverans/underlag/textfri_vinnare/` (de sju vinnarna, Vmake) och `leve
 | `textfri_13_b6c1h1.mp4` | `leverans/batch6_meta/C1_I1-b4C2_agaren/norrtvatt_maskinrent11_agaren_h1_sv.mp4` @ `main` | LaMa, band y 0,70–0,80 (2026-12-10) | Svenska slutkort: Maskinrent-förpackning 184–187 s, 50 % RABATT 190,7–192,9 s, 30 DAGARS PENGARNA TILLBAKA 192,9–196,4 s, 50 % RABATT + BESTÄLL NU 199,6 s–slut (`cards13.py` gör NO/DA-korten) |
 | `textfri_14_b6c1h2.mp4` | `…_agaren_h2_sv.mp4` @ `main` | Egen LaMa-rensad hook (bild 0–203) + 13:s rena film från 13-bild 243 (2026-12-10) | Samma slutkort som 13, 1,3 s tidigare |
 | `textfri_15_b6c1h3.mp4` | `…_agaren_h3_sv.mp4` @ `main` | Egen LaMa-rensad hook (bild 0–253) + 13:s rena film från 13-bild 243 (2026-12-10) | Samma slutkort som 13, 0,367 s senare |
+| `textfri_16_video32_slangar.mp4` | Två klipp ur `leverans/norrtvatt_maskinrent_video32_sv.mp4` @ `claude/inspiring-feynman-uo7z24`: 0–5,9 s och 28,1–33,15 s (de två slangarna bredvid varandra, vänster ljust vatten, höger mörkt slam), ihopsatta till 10,97 s | LaMa på svenska captions och skyltarna VANLIG TABLETT / MASKINRENT, masker per bildruta (`leverans/underlag/batch11/c5/hoses/masks.py`), 2026-12-11 | – (skyltarna sätts om; batch 11 C5 använder UTAN TABLETT / MED TABLETT) |
 
 Inte rensade här eftersom en textfri version redan finns:
 - 01 NASA (Maskinrent 3, `leverans/norrtvatt_maskinrent3_sv.mp4` @ `claude/gallant-planck-pw09eg`): release `video7` är textfri med samma tidslinje.

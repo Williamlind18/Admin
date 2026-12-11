@@ -198,8 +198,8 @@ The first 15 Swedish ads (in creation order) that had no Norwegian or Danish ver
 
 Five new concepts (C1–C5), not iterations. Everything is in `leverans/batch11/` on `claude/funny-rubin-truuco`. Read its
 README first: file list, build order, the user's decisions and the landing page for each concept.
-- **Status:** all five scripts are approved by the user. C1 H1 is delivered. Build order: C1 H2 and H3 (new hook only,
-  no new voice), then C3, C2, C5, C4.
+- **Status:** all 15 ads (C1–C5, H1–H3) are delivered (2026-12-10). C5 was rebuilt on 2026-12-11 with fewer repeated
+  b-rolls and the two drain hoses from `video32` side by side for the before/after water (UTAN / MED TABLETT).
 - **Voices** (eleven_v4, `sv`): C1–C3 `PLzKW5f9DmyCn5Vot26M`, C4 `LzJuwbGODHbc1VvzbMrf`, C5 `OvO33bxTqNfwQfoR6mVh`.
 - **No eleven_v4 audio tags.** They made the voice change tempo and almost shout. Measure every voice with
   `voice_stats.py` and `f0_windows.py` in `leverans/underlag/batch11/tools/` before building the picture.

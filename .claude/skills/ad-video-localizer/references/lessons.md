@@ -448,6 +448,14 @@ line, and the rest of the parent (body, ending, offer, length, music) is untouch
   miss whole shots. `shots_sheet.py` splits each segment at the source cuts and shows one frame per distinct shot (201
   for all 15 ads); look at that sheet for picture faults. Tesseract OCR on the same frames found panel text and our own card
   but missed both Ariel and Bounce, so it is no substitute for looking.
+- **Count repeated shots before rendering.** One edit list per concept reuses the same few shots (narrator, wife,
+  tablet) without anyone noticing until the user does. `edl_dry.py` (in `leverans/underlag/batch11/tools/`) computes the
+  segments, splits them at the source cuts and lists every shot shown twice or more; keep only deliberate callbacks,
+  far apart, and give each hook shots the body doesn't use. Batch 11 C5 went from 25 repeated shots to 3.
+- **Before/after drain water:** `video32` (A1 C5) has two drain hoses side by side, light water left and dark sludge
+  right, at 0–5.9 s and 28.1–33.15 s. A text-free copy is `leverans/underlag/textfri/textfri_16_video32_slangar.mp4`.
+  When the user remembers a clip "in one of the videos", search the finished deliveries on every branch too
+  (`git show origin/<branch>:leverans/<file>`); it was in a Norwegian launch-set ad, not in any text-free source.
 - **ElevenLabs status for many takes:** ask for 10+ session ids at once so the result is saved to a file, then read
   words and URLs from the file (`fetch_status.py`, matched on the prompt). Asking for a few puts everything in context.
 - **Re-takes rarely calm a voice.** One retake per hot take, keep the calmer; the level is mostly the voice's own. The

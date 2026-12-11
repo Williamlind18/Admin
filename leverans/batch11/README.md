@@ -15,7 +15,7 @@
 | `C4_barnens-klader/manus_b11_c4.txt` | C4-manuset, 657 ord med H1 (en mamma berättar; kvinnoröst 30–40) |
 | `C4_barnens-klader/nb11_C4_H1…H3_barnens-klader_sv.mp4` + `.srt` | C4 H1–H3, 4:09–4:11 (sju Higgsfield-klipp på bebiskläder) |
 | `C5_skeptikern/manus_b11_c5.txt` | C5-manuset, 599 ord med H1 (en skeptisk man testar; mansröst) |
-| `C5_skeptikern/nb11_C5_H1…H3_skeptikern_sv.mp4` + `.srt` | C5 H1–H3, 3:42–3:44 (slutar på film, ingen slutbild) |
+| `C5_skeptikern/nb11_C5_H1…H3_skeptikern_sv.mp4` + `.srt` | C5 H1–H3, version 2 (2026-12-11): färre upprepade b-rolls, slangarna bredvid varandra vid före/efter-vattnet; slutar på film |
 
 Alla 15 annonser är 1080x1920, cirka 90 MiB, −15,5 till −16,3 LUFS. Ads Manager: `ny batch 11 – C<n> H<n>`.
 Underlag för ombyggnad (tagningar, klipplistor, grafik, verktyg): `leverans/underlag/batch11/`.

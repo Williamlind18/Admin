@@ -94,3 +94,19 @@ visar en bild per scen i alla annonser, också scener som bara syns mitt i ett k
 **Märken får synas** (användaren, 2026-12-11): byt inte ut eller gör oskarpt ett klipp för att Uproot, Tide, OxiClean,
 Ariel eller något annat märke syns. Butikshyllorna och kartongstapeln ligger kvar i alla 15. b5-C2 133,0–133,9 är
 temperaturvredet, sedan en övertoning. b5.1-C3 0–2,5 s är snurrande smuts, sedan en scen som detektorn missar.
+
+## C5 version 2 (2026-12-11)
+
+Användaren tyckte att C5 visade samma b-rolls om och om igen, och ville se före/efter-vattnet med slangarna bredvid
+varandra.
+- **Upprepningar:** `tools/edl_dry.py DIR H` räknar ut klippen utan att rendera och listar varje källscen som visas mer
+  än en gång. C5 gick från 25 till 3 upprepade scener (berättaren, frun och hinken, minst 77 s isär). Hookarna
+  använder nu scener som inte finns i kroppen (H2: slangen i den rosa hinken A110,5 och mannen med glaset A160; H3:
+  butikshyllan B119, Affresh/OxiClean B121,5, skummet B136,4 och tablettasken B275,2).
+- **Slangarna:** klippet finns i `video32` (lanseringsseriens A1 C5), 0–5,9 s och 28,1–33,15 s. Captions och skyltarna
+  togs bort med LaMa (`c5/hoses/masks.py`, rensningen sparad som `leverans/underlag/textfri/textfri_16_video32_slangar.mp4`).
+  `c5/hoses/compose.sh` gör källa F i 1080x1920: 0–5,07 s båda slangarna (varje halva beskuren kring sin slang, vit
+  skiljelinje), 5,07–10,97 s vänster slang ensam. `c5/build_picture_med_F.py` läser F.
+- **Före/efter:** "Vattnet som kom ut såg ut som vatten" visar vänster slang ensam (skylt UTAN TABLETT); "Det här kom ut.
+  Brunt. Ur en maskin …" visar båda slangarna i 4,4 s med `gfx/lab_split.png` (UTAN TABLETT till vänster, MED TABLETT
+  till höger), sedan hinken med MED TABLETT.

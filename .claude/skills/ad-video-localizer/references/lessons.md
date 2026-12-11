@@ -448,6 +448,8 @@ line, and the rest of the parent (body, ending, offer, length, music) is untouch
   miss whole shots. `shots_sheet.py` splits each segment at the source cuts and shows one frame per distinct shot (201
   for all 15 ads); look at that sheet for picture faults. Tesseract OCR on the same frames found panel text and our own card
   but missed both Ariel and Bounce, so it is no substitute for looking.
+- **Own edits follow the `broll-selection` skill** (no repeats or loops, script shown in the picture, pacing, the
+  searchable library in `leverans/underlag/broll/`).
 - **Count repeated shots before rendering.** One edit list per concept reuses the same few shots (narrator, wife,
   tablet) without anyone noticing until the user does. `edl_dry.py` (in `leverans/underlag/batch11/tools/`) computes the
   segments, splits them at the source cuts and lists every shot shown twice or more; keep only deliberate callbacks,

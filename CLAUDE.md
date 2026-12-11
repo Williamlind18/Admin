@@ -29,6 +29,10 @@
   - Cut clips on the original's scene cuts: no slivers of another shot at the start or end of a clip.
   - Don't swap or blur footage because a brand shows: Uproot's box, Tide, OxiClean, Ariel or any other packaging in the
     footage is fine (user, 2026-12-11).
+  - When we cut our own video from existing footage (new concepts, new edits, new hooks), follow the `broll-selection`
+    skill in `.claude/skills/broll-selection/` (user, 2026-12-11): no shot twice and never the same frames twice ("on
+    repeat"), show everything the script names, quick cuts but not jumpy, and search the whole footage library
+    (`leverans/underlag/broll/`, all GitHub releases) so each ad gets fresh b-roll. Run `edl_dry.py` before rendering.
   - Deliver a preview in chat, full quality on GitHub and an .srt file.
 - For ad iterations (new versions, hooks or concepts from an existing ad, ad breakdowns, labeling
   winners, planning the next batch), use the `ad-iterations` skill for any brand. For Norrtvätt /

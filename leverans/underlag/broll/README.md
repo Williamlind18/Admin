@@ -3,6 +3,8 @@
 Byggd 2026-12-11 efter användarens önskemål: använd hela materialet på GitHub, så att varje egen video får nya
 b-rolls och visar det manuset säger. Reglerna står i skillen `.claude/skills/broll-selection/`.
 
+Innehåll (klart 2026-12-11): 94 källor, 9 495 scener, 10 595 sökbara bilder, cirka 5,1 timmar film.
+
 | Fil | Vad |
 |---|---|
 | `sources.tsv` | Alla källor: GitHub-releaserna (video1–video67, maskinrent2; dubbletterna video44, video58, video66 hoppas över), de textfria vinnarna, de textfria svenska annonserna och Higgsfield-klippen |

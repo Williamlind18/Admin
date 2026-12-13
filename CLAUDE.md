@@ -198,6 +198,18 @@ The first 15 Swedish ads (in creation order) that had no Norwegian or Danish ver
   `leverans/underlag/nodk_batch3/` and `leverans/underlag/sv_annonser_index.md`.
 - "Höstrea" became "salg" / "udsalg" (user, 2026-12-09).
 
+## NO/DK batch 4 (2026-12-13)
+
+The next 15 Swedish ads after batch 3 (b6 C2 H1–H3, b6 C3 H1–H2, b6 C4 H2–H3, b6 C5 H1–H3, b7 C1 H1–H3, b7 C2 H1–H2) are
+in both languages:
+- **Files:** `leverans/norge_batch4/Nordvask NO batch 4 - C1.mp4` to `C15.mp4` and `leverans/danmark_batch4/Nordvask DK batch 4 -
+  C1.mp4` to `C15.mp4` on `claude/funny-rubin-truuco`, each with an .srt; scripts in `manus/`. The READMEs map each file to its
+  Swedish source.
+- **Skipped:** the Black Friday ads (`leverans/blackfriday/`); they are Black Friday versions of winners that already exist in
+  NO/DK, and the offer has ended. The next batch starts with b7 C2 H3.
+- **Tools and lessons:** `leverans/underlag/nodk_batch4/` (frame-by-frame rebuild from clean sources, the video22 English text,
+  ffmpeg seek off by one frame, the batch 6 music loop).
+
 ## Batch 11: new concepts for audiences without pets (2026-12-10)
 
 Five new concepts (C1–C5), not iterations. Everything is in `leverans/batch11/` on `claude/funny-rubin-truuco`. Read its

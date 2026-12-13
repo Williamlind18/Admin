@@ -1,0 +1,31 @@
+Nordvask NO batch 4 - C14: b7 C2 H1 (ny batch 7 – C2 (I1 av b5 C5), problemet först), norsk version
+Svensk källa: leverans/batch7/C2_I1-b5C5_problemet-forst/nb7_C2_H1_I1-b5C5_sv.mp4 @ claude/funny-rubin-truuco
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Lukter klesvasken hund igjen bare dager etter maskinrensen?
+    (sv: Luktar tvätten hund igen bara dagar efter maskinrengöringen?)
+ 2. Alfa-amylase, protease og lipase.
+    (sv: Alfa-amylas, proteas och lipas.)
+ 3. Tre enzymer som de andre mangler.
+    (sv: Tre enzymer som de andra saknar.)
+ 4. Dyrehår, flass og fett danner et belegg som vanlige midler ikke klarer.
+    (sv: Djurhår, mjäll och fett bildar en beläggning som vanliga medel inte klarar.)
+ 5. Alle de store merkene bruker oksygenblekemiddel.
+    (sv: Alla stora märken använder syreblekmedel.)
+ 6. Uten kjæledyr virker det, men med kjæledyr kommer lukten tilbake.
+    (sv: Utan husdjur funkar det, men med husdjur kommer lukten tillbaka.)
+ 7. Maskinren er laget for protein fra kjæledyr.
+    (sv: Maskinrent är gjord för protein från husdjur.)
+ 8. Tre enzymer: alfa-amylase, protease og lipase.
+    (sv: Tre enzymer: alfa-amylas, proteas och lipas.)
+ 9. De bryter ned belegget som gir lukten.
+    (sv: De bryter ner beläggningen som ger lukten.)
+10. Flere kjæledyr eller en hund som røyter? Da er den laget for deg.
+    (sv: Flera husdjur eller en hund som fäller? Då är den gjord för dig.)
+11. Akkurat nå: kjøp to, få to på kjøpet, og gratis frakt.
+    (sv: Just nu: köp två, få två på köpet, och fri frakt.)
+12. Ni hundre og nittini kroner for fire års ren vask.
+    (sv: 999 kronor för fyra års ren tvätt.)
+13. Klikk på lenken og bestill nå.
+    (sv: Klicka på länken och beställ nu.)

@@ -1,0 +1,113 @@
+Nordvask DK batch 4 - C11: b7 C1 H1 (ny batch 7 – C1 (I1 av b5 C2), nya hooks på reparatören), dansk version
+Svensk källa: leverans/batch7/C1_I1-b5C2_nya-hooks/nb7_C1_H1_I1-b5C2_sv.mp4 @ claude/funny-rubin-truuco
+Röst: "dansk man 40-50 år" (Fc1E2eP0cRA7NC70Jdgt), ElevenLabs eleven_v4, språkkod da, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Bruger du maskinrens hver måned, og lugter vasketøjet alligevel?
+    (sv: Kör du maskinrengöring varje månad och luktar tvätten ändå?)
+ 2. Jeg har skilt over seks tusind vaskemaskiner ad, og jeg ved præcis hvorfor.
+    (sv: Jag har plockat isär över sextusen tvättmaskiner, och jag vet exakt varför.)
+ 3. Jeg kører rundt i min servicevogn, og næsten hvert opkald, jeg får, handler om det samme.
+    (sv: Jag åker runt i min servicebil, och nästan varje samtal jag får handlar om samma sak.)
+ 4. Nogens vasketøj lugter indelukket.
+    (sv: Någons tvätt luktar unket.)
+ 5. De har prøvet alt, og de vil vide, om der er noget galt med maskinen.
+    (sv: De har testat allt, och de vill veta om det är fel på maskinen.)
+ 6. Ni ud af ti gange fungerer maskinen fint.
+    (sv: Nio gånger av tio fungerar maskinen fint.)
+ 7. Ingen mekaniske fejl overhovedet.
+    (sv: Inga mekaniska fel alls.)
+ 8. Problemet er noget, de ikke kan se.
+    (sv: Problemet är något de inte ser.)
+ 9. Kan du se?
+    (sv: Ser du?)
+10. Der er et mellemrum mellem inder- og ydertromlen, som de fleste ikke engang kender til.
+    (sv: Det finns ett mellanrum mellan inner- och yttertrumman som de flesta inte ens vet om.)
+11. Det er et lukket rum.
+    (sv: Det är ett slutet utrymme.)
+12. Hver gang du vasker, bliver der vand stående derinde.
+    (sv: Varje gång du tvättar blir det vatten kvar där.)
+13. Det tørrer aldrig helt.
+    (sv: Det torkar aldrig helt.)
+14. Med tiden bygges der en belægning op på overfladerne, og den bliver bare værre.
+    (sv: Med tiden byggs en beläggning upp på ytorna, och den blir bara värre.)
+15. Det havde ikke gjort så meget, hvis den blev der. Men det gør den ikke.
+    (sv: Det hade inte gjort så mycket om den stannade där. Men det gör den inte.)
+16. Hver ny vask løber gennem det samme mellemrum, tager det med, der vokser der, og fører det ud på dit tøj, håndklæder, sengetøj, hele familiens tøj.
+    (sv: Varje ny tvätt rinner genom samma mellanrum, drar med sig det som växer där och för ut det på dina kläder, handdukar, lakan, hela familjens kläder.)
+17. Det er derfra, lugten kommer.
+    (sv: Det är därifrån lukten kommer.)
+18. Ikke fra vaskemidlet, ikke fra at vasketøjet har ligget for længe, men fra selve maskinen.
+    (sv: Inte från tvättmedlet, inte från att tvätten legat kvar för länge, utan från själva maskinen.)
+19. Alt det der. Eddiken, blegemidlet, rengøringsprogrammet.
+    (sv: Allt det där. Ättikan, blekmedlet, rengöringsprogrammet.)
+20. Vandet fører det derhen. Det når mellemrummet.
+    (sv: Vattnet för med sig det dit. Det når mellanrummet.)
+21. Men her er problemet.
+    (sv: Men här är problemet.)
+22. Intet af det er lavet til at nedbryde den slags belægning.
+    (sv: Inget av det är gjort för att bryta ner den sortens beläggning.)
+23. Det skyller bare hen over, belægningen bliver siddende, og lugten er tilbage efter en dag eller to, fordi intet blev rent.
+    (sv: Det sköljer bara över, beläggningen sitter kvar, och lukten är tillbaka efter en dag eller två, eftersom inget blev rent.)
+24. Du skyllede bare vand hen over det.
+    (sv: Du spolade bara vatten över det.)
+25. Og har du kæledyr, er det ærligt talt ti gange værre, fordi hundehår går i stykker i vasken.
+    (sv: Och har du husdjur är det ärligt talat tio gånger värre, eftersom hundhår går sönder i tvätten.)
+26. Olierne løsner sig, skællet slipper, og det hele trækkes ind, hvor vandet står.
+    (sv: Oljorna lossnar, mjället släpper, och allt dras in där vattnet står.)
+27. Det fodrer i princippet belægningen.
+    (sv: Det göder i princip beläggningen.)
+28. Derfor er de værste maskiner, jeg åbner, altid hos kæledyrsejere.
+    (sv: Därför finns de värsta maskinerna jag öppnar alltid hos husdjursägare.)
+29. En kvinde græd faktisk, fordi datterens skoletøj lugtede så slemt, at et andet barn sagde noget.
+    (sv: En kvinna grät faktiskt, eftersom dotterns skolkläder luktade så illa att ett annat barn sa något.)
+30. Og hun havde gjort alt rigtigt.
+    (sv: Och hon hade gjort allt rätt.)
+31. Eddike, blegemiddel, rengøringsprogram, alt.
+    (sv: Ättika, blekmedel, rengöringsprogram, allt.)
+32. Længe føltes det, som om jeg svigtede folk, for jeg vidste, hvad der forårsagede lugten.
+    (sv: Länge kändes det som att jag svek folk, för jag visste vad som orsakade lukten.)
+33. Jeg kunne vise dem det, men jeg havde ikke noget, der løste det.
+    (sv: Jag kunde visa dem, men jag hade inget som löste det.)
+34. For omkring et år siden ringede en kunde tilbage.
+    (sv: För ungefär ett år sedan ringde en kund tillbaka.)
+35. En kvinde med to store hunde og en frontbetjent maskine, der knap var tre år gammel.
+    (sv: En kvinna med två stora hundar och en frontmatad maskin som knappt var tre år gammal.)
+36. Jeg havde vist hende belægningen, givet de sædvanlige råd og tænkt, at det var det.
+    (sv: Jag hade visat henne beläggningen, gett de vanliga råden och tänkt att det var det.)
+37. Men da hun ringede, klagede hun ikke.
+    (sv: Men när hon ringde klagade hon inte.)
+38. Hun sagde, at lugten var helt væk.
+    (sv: Hon sa att lukten var helt borta.)
+39. Hun havde fundet en tablet på nettet, som med enzymer nedbryder belægningen derinde i stedet for bare at skylle hen over den som alt andet.
+    (sv: Hon hade hittat en tablett på nätet som med enzymer bryter ner beläggningen där inne, i stället för att bara skölja över den som allt annat.)
+40. Jeg var lidt skeptisk.
+    (sv: Jag var lite skeptisk.)
+41. Jeg har set hver eneste maskinrens i butikkerne, og de fleste gør det samme som rengøringsprogrammet.
+    (sv: Jag har sett varenda maskinrengöring i butikerna, och de flesta gör samma sak som rengöringsprogrammet.)
+42. Men hun sagde, at selv hundetæpperne kom ud og lugtede af ingenting.
+    (sv: Men hon sa att till och med hundfiltarna kom ut och luktade ingenting.)
+43. Jeg læste op på det, og videnskaben bag overraskede mig faktisk.
+    (sv: Jag läste på, och vetenskapen bakom överraskade mig faktiskt.)
+44. Tabletten når mellemrummene mellem tromlen og kabinettet, præcis der, hvor jeg har vist folk i årevis, og den er lavet til at nedbryde belægningen.
+    (sv: Tabletten når utrymmena mellan trumman och höljet, precis där jag har visat folk i åratal, och den är gjord för att bryta ner beläggningen.)
+45. Da jeg forstod, hvordan den virkede, begyndte jeg at anbefale den til hver eneste kunde.
+    (sv: När jag förstod hur den fungerade började jag rekommendera den till varje kund.)
+46. Det var for omkring et år siden, i øvrigt.
+    (sv: Det var för ungefär ett år sedan, förresten.)
+47. Siden da har jeg anbefalet den til sikkert over to hundrede kunder, måske flere.
+    (sv: Sedan dess har jag rekommenderat den till säkert över tvåhundra kunder, kanske fler.)
+48. Jeg har mistet tællingen på, hvor mange der har skrevet en uge senere og sagt præcis det samme.
+    (sv: Jag har tappat räkningen på hur många som hört av sig en vecka senare och sagt exakt samma sak.)
+49. Lugten er væk. Ikke lidt bedre. Ikke næsten væk. Væk.
+    (sv: Lukten är borta. Inte lite bättre. Inte nästan borta. Borta.)
+50. Produktet hedder Maskinren fra Nordvask, en lille virksomhed, der selv har hund og kun laver netop det her produkt.
+    (sv: Produkten heter Maskinrent från Norrtvätt, ett litet företag som själva har hund och bara gör just den här produkten.)
+51. Hvis dit tøj lugter indelukket, og du allerede har prøvet eddike, natron og rengøringsprogrammet, ved du, at intet af det hjælper.
+    (sv: Om dina kläder luktar unket och du redan testat ättika, bikarbonat och rengöringsprogrammet, vet du att inget av det hjälper.)
+52. Det her gør.
+    (sv: Det här gör det.)
+53. Lige nu sparer du op til halvtreds procent, med tredive dages pengene-tilbage-garanti.
+    (sv: Just nu sparar du upp till femtio procent, med trettio dagars pengarna-tillbaka-garanti.)
+54. Klik på linket nedenfor, og se selv.
+    (sv: Klicka på länken nedan och se själv.)

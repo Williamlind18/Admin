@@ -1,0 +1,113 @@
+Nordvask NO batch 4 - C11: b7 C1 H1 (ny batch 7 – C1 (I1 av b5 C2), nya hooks på reparatören), norsk version
+Svensk källa: leverans/batch7/C1_I1-b5C2_nya-hooks/nb7_C1_H1_I1-b5C2_sv.mp4 @ claude/funny-rubin-truuco
+Röst: "Norsk äldre man 55-60 år" (iWsqLB1KXhKYZqry79ma), ElevenLabs eleven_v4, språkkod no, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Kjører du maskinrens hver måned, og lukter klesvasken likevel?
+    (sv: Kör du maskinrengöring varje månad och luktar tvätten ändå?)
+ 2. Jeg har tatt fra hverandre over seks tusen vaskemaskiner, og jeg vet nøyaktig hvorfor.
+    (sv: Jag har plockat isär över sextusen tvättmaskiner, och jag vet exakt varför.)
+ 3. Jeg kjører rundt i servicebilen, og nesten hver telefon handler om det samme.
+    (sv: Jag åker runt i min servicebil, och nästan varje samtal jag får handlar om samma sak.)
+ 4. Noens vask lukter innestengt.
+    (sv: Någons tvätt luktar unket.)
+ 5. De har prøvd alt, og de vil vite om det er feil på maskinen.
+    (sv: De har testat allt, och de vill veta om det är fel på maskinen.)
+ 6. Ni av ti ganger er maskinen helt fin.
+    (sv: Nio gånger av tio fungerar maskinen fint.)
+ 7. Ingen mekaniske feil overhodet.
+    (sv: Inga mekaniska fel alls.)
+ 8. Problemet er noe de ikke ser.
+    (sv: Problemet är något de inte ser.)
+ 9. Ser du?
+    (sv: Ser du?)
+10. Det er et mellomrom mellom inner- og yttertrommelen som de fleste ikke vet om.
+    (sv: Det finns ett mellanrum mellan inner- och yttertrumman som de flesta inte ens vet om.)
+11. Det er et lukket rom.
+    (sv: Det är ett slutet utrymme.)
+12. Hver gang du vasker, blir det igjen vann der.
+    (sv: Varje gång du tvättar blir det vatten kvar där.)
+13. Det tørker aldri helt.
+    (sv: Det torkar aldrig helt.)
+14. Over tid bygges det opp et belegg på flatene, og det blir bare verre.
+    (sv: Med tiden byggs en beläggning upp på ytorna, och den blir bara värre.)
+15. Det hadde ikke gjort så mye om det ble der. Men det gjør det ikke.
+    (sv: Det hade inte gjort så mycket om den stannade där. Men det gör den inte.)
+16. Hver vask renner gjennom samme mellomrom, drar med seg det som vokser der og fører det ut på klærne, håndklærne, sengetøyet, hele familiens klær.
+    (sv: Varje ny tvätt rinner genom samma mellanrum, drar med sig det som växer där och för ut det på dina kläder, handdukar, lakan, hela familjens kläder.)
+17. Det er derfra lukten kommer.
+    (sv: Det är därifrån lukten kommer.)
+18. Ikke fra vaskemiddelet, ikke fra at vasken lå for lenge, men fra selve maskinen.
+    (sv: Inte från tvättmedlet, inte från att tvätten legat kvar för länge, utan från själva maskinen.)
+19. Alt det der. Eddiken, blekemiddelet, rengjøringsprogrammet.
+    (sv: Allt det där. Ättikan, blekmedlet, rengöringsprogrammet.)
+20. Vannet fører det dit. Det når mellomrommet.
+    (sv: Vattnet för med sig det dit. Det når mellanrummet.)
+21. Men her er problemet.
+    (sv: Men här är problemet.)
+22. Ingenting av det er laget for å bryte ned sånt belegg.
+    (sv: Inget av det är gjort för att bryta ner den sortens beläggning.)
+23. Det skyller bare over, belegget blir sittende, og lukten er tilbake etter en dag eller to, fordi ingenting ble rent.
+    (sv: Det sköljer bara över, beläggningen sitter kvar, och lukten är tillbaka efter en dag eller två, eftersom inget blev rent.)
+24. Du skylte bare vann over det.
+    (sv: Du spolade bara vatten över det.)
+25. Med kjæledyr er det ærlig talt ti ganger verre, fordi hundehår brytes ned i vasken.
+    (sv: Och har du husdjur är det ärligt talat tio gånger värre, eftersom hundhår går sönder i tvätten.)
+26. Oljene løsner, flasset slipper, og alt trekkes inn der vannet står.
+    (sv: Oljorna lossnar, mjället släpper, och allt dras in där vattnet står.)
+27. Det gjødsler i praksis belegget.
+    (sv: Det göder i princip beläggningen.)
+28. Derfor finner jeg de verste maskinene alltid hos dyreeiere.
+    (sv: Därför finns de värsta maskinerna jag öppnar alltid hos husdjursägare.)
+29. En kvinne gråt faktisk, fordi datterens skoleklær luktet så vondt at et annet barn sa noe.
+    (sv: En kvinna grät faktiskt, eftersom dotterns skolkläder luktade så illa att ett annat barn sa något.)
+30. Og hun hadde gjort alt riktig.
+    (sv: Och hon hade gjort allt rätt.)
+31. Eddik, blekemiddel, rengjøringsprogram, alt.
+    (sv: Ättika, blekmedel, rengöringsprogram, allt.)
+32. Lenge følte jeg at jeg sviktet folk, for jeg visste hva som ga lukten.
+    (sv: Länge kändes det som att jag svek folk, för jag visste vad som orsakade lukten.)
+33. Jeg kunne vise dem det, men hadde ingenting som løste det.
+    (sv: Jag kunde visa dem, men jag hade inget som löste det.)
+34. For omtrent et år siden ringte en kunde tilbake.
+    (sv: För ungefär ett år sedan ringde en kund tillbaka.)
+35. En kvinne med to store hunder og en frontmatet maskin som knapt var tre år.
+    (sv: En kvinna med två stora hundar och en frontmatad maskin som knappt var tre år gammal.)
+36. Jeg hadde vist henne belegget, gitt de vanlige rådene og trodde det var det.
+    (sv: Jag hade visat henne beläggningen, gett de vanliga råden och tänkt att det var det.)
+37. Men da hun ringte, klaget hun ikke.
+    (sv: Men när hon ringde klagade hon inte.)
+38. Hun sa at lukten var helt borte.
+    (sv: Hon sa att lukten var helt borta.)
+39. Hun hadde funnet en tablett på nettet som bryter ned belegget med enzymer, i stedet for å skylle over det som alt annet.
+    (sv: Hon hade hittat en tablett på nätet som med enzymer bryter ner beläggningen där inne, i stället för att bara skölja över den som allt annat.)
+40. Jeg var litt skeptisk.
+    (sv: Jag var lite skeptisk.)
+41. Jeg har sett alle maskinrensene i butikkene, og de fleste gjør det samme som rengjøringsprogrammet.
+    (sv: Jag har sett varenda maskinrengöring i butikerna, och de flesta gör samma sak som rengöringsprogrammet.)
+42. Men hun sa at selv hundeteppene kom ut og luktet ingenting.
+    (sv: Men hon sa att till och med hundfiltarna kom ut och luktade ingenting.)
+43. Jeg leste meg opp, og vitenskapen bak overrasket meg faktisk.
+    (sv: Jag läste på, och vetenskapen bakom överraskade mig faktiskt.)
+44. Tabletten når rommet mellom trommelen og kabinettet, der jeg har vist folk i årevis, og den er laget for å bryte ned belegget.
+    (sv: Tabletten når utrymmena mellan trumman och höljet, precis där jag har visat folk i åratal, och den är gjord för att bryta ner beläggningen.)
+45. Da jeg forsto hvordan den virket, begynte jeg å anbefale den til hver kunde.
+    (sv: När jag förstod hur den fungerade började jag rekommendera den till varje kund.)
+46. Det var for omtrent et år siden, forresten.
+    (sv: Det var för ungefär ett år sedan, förresten.)
+47. Siden har jeg anbefalt den til sikkert over to hundre kunder, kanskje flere.
+    (sv: Sedan dess har jag rekommenderat den till säkert över tvåhundra kunder, kanske fler.)
+48. Jeg har mistet tellingen på hvor mange som har meldt seg en uke senere og sagt det samme.
+    (sv: Jag har tappat räkningen på hur många som hört av sig en vecka senare och sagt exakt samma sak.)
+49. Lukten er borte. Ikke litt bedre. Ikke nesten borte. Borte.
+    (sv: Lukten är borta. Inte lite bättre. Inte nästan borta. Borta.)
+50. Produktet heter Maskinren fra Nordvask, et lite selskap som selv har hund og bare lager dette produktet.
+    (sv: Produkten heter Maskinrent från Norrtvätt, ett litet företag som själva har hund och bara gör just den här produkten.)
+51. Lukter klærne innestengt og har du allerede prøvd eddik, natron og rengjøringsprogrammet, vet du at ingenting av det hjelper.
+    (sv: Om dina kläder luktar unket och du redan testat ättika, bikarbonat och rengöringsprogrammet, vet du att inget av det hjälper.)
+52. Dette gjør det.
+    (sv: Det här gör det.)
+53. Akkurat nå sparer du opptil femti prosent, med tretti dagers pengene-tilbake-garanti.
+    (sv: Just nu sparar du upp till femtio procent, med trettio dagars pengarna-tillbaka-garanti.)
+54. Klikk på lenken nedenfor og se selv.
+    (sv: Klicka på länken nedan och se själv.)

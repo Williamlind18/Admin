@@ -124,3 +124,23 @@ ElevenLabs-flödet med alla NO/DA-tagningar för batch 3: `rkXxlkyuJSvNKXAvevoB`
 - Danska annonser använder den norska förpackningen (det finns ingen dansk).
 - `tools/endcard.py FONT PRODUKT UT.png no|da` ritar REA/SALG/UDSALG-slutkortet i samma layout som det svenska.
 - `tools/prodswap.py` och `tools/prodseq.py` byter den svenska produktbilden mot den norska, även när den zoomar.
+
+## De 15 svenska annonserna i NO/DK batch 4 (december 2026)
+
+Nästa 15 i skapelseordning efter batch 3. Black Friday-annonserna (`leverans/blackfriday/`) hoppades över: de är
+Black Friday-versioner av vinnare som redan finns på norska och danska, och erbjudandet har gått ut. NO/DK-leveranser:
+`leverans/norge_batch4/` och `leverans/danmark_batch4/` på `claude/funny-rubin-truuco` (C1–C15 i den här ordningen).
+Verktyg och lärdomar: `leverans/underlag/nodk_batch4/README.md`.
+
+| C | Svensk annons | Svensk fil (@ `claude/funny-rubin-truuco`) | Ren källa för bilden | Röst SV | Röst NO / DA | Musik | Caption y | Svenska kort |
+|---|---|---|---|---|---|---|---|---|
+| 1–3 | b6 C2 H1–H3 | `leverans/batch6/nb6_C2_H{1,2,3}_I2-b4C2_sv.mp4` | `textfri_b4-C2` + 123 LaMa-rensade rutor ur `video22` | OvO33… | iWsq… / Fc1E… | `nodk/music/13_b6c1_rebuilt.wav` från 0 s, efter 185 s från 85,0 s | 0.749 | c1, c5, c2, 30 DAGARS-pillret, c4 + BESTÄLL NU |
+| 4–5 | b6 C3 H1–H2 | `leverans/batch6/nb6_C3_H{1,2}_I1-b3.1C8_sv.mp4` (720x912) | `video16` | OvO33… | iWsq… / Fc1E… | som ovan | 0.749 | som ovan (4:5) |
+| 6–7 | b6 C4 H2–H3 | `leverans/batch6/nb6_C4_H{2,3}_I1-b3C3_sv.mp4` | `video11` | OvO33… | iWsq… / Fc1E… | som ovan | 0.749 | som ovan |
+| 8–10 | b6 C5 H1–H3 | `leverans/batch6/nb6_C5_H{1,2,3}_I1-b1C3_sv.mp4` | `textfri_b4-C2` + `video2` | OvO33… | iWsq… / Fc1E… | som ovan | 0.749 | som ovan |
+| 11–13 | b7 C1 H1–H3 | `leverans/batch7/C1_I1-b5C2_nya-hooks/nb7_C1_H{1,2,3}_I1-b5C2_sv.mp4` | `textfri_b5-C2` | äldre man 50–60 | iWsq… / Fc1E… | `musik_b5-C2` 1,07 s senare (H2 1,27 s) | 0.652 | Maskinrent-produktbilder på sex ställen + slutkort, FÖRE/EFTER |
+| 14–15 | b7 C2 H1–H2 | `leverans/batch7/C2_I1-b5C5_problemet-forst/nb7_C2_H{1,2}_I1-b5C5_sv.mp4` | `textfri_b5-C5` | äldre kvinna 60+ | wmWN… / B1bv… | `musik_b5-C5` (0,23 / 0,83 s) | 0.749 | inga |
+
+Varje koncept har samma kropp i alla hooks (H2/H3 är förskjutna). Kropparna i b6 C3, b6 C4, b7 C1 och b7 C2 är ordagrant
+samma meningar som i NO/DK batch 2 (b6 C3 H3, b6 C4 H1) och de danska vinnarna (b5 C2, b5 C5).
+ElevenLabs-flödet med alla NO/DA-tagningar: `Hi8akQQvFwQUVL7O9SMo` (cirka 17 500 krediter).

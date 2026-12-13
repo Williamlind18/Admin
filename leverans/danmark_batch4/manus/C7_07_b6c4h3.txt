@@ -1,0 +1,105 @@
+Nordvask DK batch 4 - C7: b6 C4 H3 (ny batch 6 – C4 (I1 av b3 C3), gummilisten), dansk version
+Svensk källa: leverans/batch6/nb6_C4_H3_I1-b3C3_sv.mp4 @ claude/funny-rubin-truuco
+Röst: "dansk man 40-50 år" (Fc1E2eP0cRA7NC70Jdgt), ElevenLabs eleven_v4, språkkod da, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Efter nitten år som reparatør siger jeg det samme i hvert hjem med hund: du langkoger tøjet i skimmel.
+    (sv: Efter nitton år som reparatör säger jag samma sak i varje hem med hund: du långkokar kläderna i mögel.)
+ 2. Se lige det her.
+    (sv: Titta på det här.)
+ 3. Det er ikke snavs, og det er ikke sæbe.
+    (sv: Det är inte smuts, och det är inte tvål.)
+ 4. Det er dyrehår, fedt og skæl, der er pakket ind bag tromlen i månedsvis.
+    (sv: Det är djurhår, fett och mjäll som packats in bakom trumman i månader.)
+ 5. Det var det, der gav lugten af våd hund, som min kunde aldrig blev af med.
+    (sv: Det var det som gav lukten av blöt hund som min kund aldrig blev av med.)
+ 6. Hver vask skyllede det lige tilbage i tøjet, med bakterier og skimmel.
+    (sv: Varje tvätt sköljde det rakt tillbaka in i kläderna, med bakterier och mögel.)
+ 7. I flere måneder var alt kommet ud indelukket: håndklæder, t-shirts, selv undertøjet.
+    (sv: I flera månader hade allt kommit ut unket: handdukar, t-shirts, till och med underkläderna.)
+ 8. Det værste var aldrig at vide, om andre kunne lugte det, når hun krammede nogen eller sad ved siden af en kollega.
+    (sv: Det värsta var att aldrig veta om andra kände lukten, när hon kramade någon eller satt bredvid en kollega.)
+ 9. Hun skiftede vaskemiddel to gange.
+    (sv: Hon bytte tvättmedel två gånger.)
+10. Så gav hun hunden skylden, for hvad ellers, når huset lugter af våd pels?
+    (sv: Sen skyllde hon på hunden, för vad annars när huset luktar blöt päls?)
+11. Hun prøvede ekstra skylning, eddike og klor.
+    (sv: Hon testade extra sköljning, ättika och klorin.)
+12. Hun kørte endda maskinrens hver måned.
+    (sv: Hon körde till och med maskinrengöring varje månad.)
+13. Lugten forsvandt en dag eller to og kom så tilbage.
+    (sv: Lukten försvann en dag eller två, och kom sen tillbaka.)
+14. Jeg spurgte først, om hun havde kæledyr.
+    (sv: Jag frågade först om hon hade husdjur.)
+15. Ja, en hund.
+    (sv: Ja, en hund.)
+16. Så langkoger du tøjet i skimmel, sagde jeg.
+    (sv: Då långkokar du kläderna i mögel, sa jag.)
+17. Hun troede, jeg lavede sjov.
+    (sv: Hon trodde att jag skämtade.)
+18. Så jeg trak gummilisten til side og viste, hvad der gemte sig nedenunder.
+    (sv: Så jag drog undan gummilisten och visade vad som gömde sig under.)
+19. Et tykt lag slimet, gråbrun belægning.
+    (sv: Ett tjockt lager slemmig, gråbrun beläggning.)
+20. Vaskemiddel, skyllemiddel og klumper af vådt hundehår.
+    (sv: Tvättmedel, sköljmedel och klumpar av blött hundhår.)
+21. Hun blev forfærdet, men jeg var ikke overrasket, for jeg ser det hver dag.
+    (sv: Hon blev förfärad, men jag var inte förvånad, för jag ser det varje dag.)
+22. Og det var kun en tredjedel.
+    (sv: Och det var bara en tredjedel.)
+23. Resten sad dybere: bag tromlen, i slangerne og i pumpen helt nede i bunden.
+    (sv: Resten satt djupare: bakom trumman, i slangarna och i pumpen längst ner.)
+24. Steder, du aldrig når, uanset hvor hårdt du skrubber.
+    (sv: Ställen du aldrig når, hur hårt du än skrubbar.)
+25. Og med kæledyr er det altid værst, for dyrehårene binder sig til resterne, og laget bare vokser.
+    (sv: Och med husdjur är det alltid värst, för djurhåren binder till resterna och lagret bara växer.)
+26. Så forklarede jeg, hvorfor intet havde virket.
+    (sv: Sen förklarade jag varför inget hade fungerat.)
+27. Eddike bliver så fortyndet i en hel vask, at den ikke trænger igennem noget som helst.
+    (sv: Ättika blir så utspädd i en hel tvätt att den inte tar sig igenom någonting.)
+28. Og næsten hver eneste maskinrens i butikken bygger på det samme: iltblegemiddel.
+    (sv: Och nästan varje maskinrengöring i butiken bygger på samma sak: syreblekmedel.)
+29. Det klarer sæbe og kalk, men ikke dyrehår eller fedtet fra skæl og hudfedt.
+    (sv: Det klarar tvål och kalk, men inte djurhår eller fettet från mjäll och hudfett.)
+30. Det rengør bare rundt om.
+    (sv: Det rengör bara runt omkring.)
+31. Så hver måned skrubbede hun overfladen og lod kilden være urørt.
+    (sv: Så varje månad skrubbade hon ytan och lämnade källan orörd.)
+32. Så tog jeg en lille tablet frem, smed den i tromlen og kørte et varmt program.
+    (sv: Sen tog jag fram en liten tablett, släppte den i trumman och körde ett varmt program.)
+33. Den skummede op i hele maskinen: bag tromlen, i gummilisten og ned i afløbet.
+    (sv: Den fräste upp skum i hela maskinen: bakom trumman, i gummilisten och ner i avloppet.)
+34. Det eneste, der rengør kilden, er enzymer.
+    (sv: Det enda som rengör källan är enzymer.)
+35. Og den her tablet har alle tre, der betyder noget.
+    (sv: Och den här tabletten har alla tre som spelar roll.)
+36. Alfa-amylase opløser hinden af vaskemiddel og skyllemiddel, så det nedenunder kommer frem.
+    (sv: Alfa-amylas löser upp hinnan av tvätt- och sköljmedel, så att det under kommer fram.)
+37. Protease nedbryder proteinet i dyrehårene, så de skylles ud i stedet for at blive i maskinen.
+    (sv: Proteas bryter ner proteinet i djurhåren, så att de spolas ut i stället för att stanna kvar.)
+38. Og lipase fjerner fedtlaget fra skæl, som lugtbakterierne lever af.
+    (sv: Och lipas tar bort fettlagret från mjäll som luktbakterierna lever av.)
+39. Uden fedt får lugten ingen næring.
+    (sv: Utan fett får lukten ingen näring.)
+40. Da programmet var færdigt, var det vandet, jeg viste i starten.
+    (sv: När programmet var klart var det vattnet jag visade i början.)
+41. Næste morgen ringede hun til mig, næsten chokeret.
+    (sv: Nästa morgon ringde hon mig, nästan chockad.)
+42. Ingen lugt overhovedet.
+    (sv: Ingen lukt alls.)
+43. Ingen lavendel, ingen havbrise, bare ingenting.
+    (sv: Ingen lavendel, ingen havsbris, bara ingenting.)
+44. Hun kørte hundens tæppe i næste vask, borede ansigtet ned i det og sagde, at det endelig var rent.
+    (sv: Hon körde hundens filt i nästa tvätt, borrade ner ansiktet i den och sa att den äntligen var ren.)
+45. Jeg sagde, hun skulle bruge én tablet om måneden, og det er den rutine, jeg giver alle hjem med kæledyr.
+    (sv: Jag sa åt henne att köra en tablett i månaden, och det är rutinen jag ger alla hem med husdjur.)
+46. Den hedder Maskinren, fra Nordvask, og er lavet til hjem med kæledyr.
+    (sv: Den heter Maskinrent, från svenska Norrtvätt, och är gjord för hem med husdjur.)
+47. Én pakke holder et helt år.
+    (sv: Ett paket räcker ett helt år.)
+48. Lige nu er der halvtreds procent rabat, og mærker du ingen forskel inden for tredive dage, får du pengene tilbage.
+    (sv: Just nu är det femtio procent rabatt, och märker du ingen skillnad inom trettio dagar får du pengarna tillbaka.)
+49. Så hold op med at langkoge tøjet.
+    (sv: Så sluta långkoka kläderna.)
+50. Klik på linket og bestil din nu.
+    (sv: Klicka på länken och beställ din nu.)

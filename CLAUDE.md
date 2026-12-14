@@ -233,9 +233,10 @@ README first: file list, build order, the user's decisions and the landing page 
 
 Five new concepts (C1–C5) built on who buys most and on that buyer's everyday life right now. Everything is in
 `leverans/batch12/` on `claude/funny-rubin-truuco`. Read its README first.
-- **Status:** the user approved all five scripts (2026-12-14). The user approved C1 H1; C1 H1–H3 are
-  delivered (`C1_hundfilten/`). C2, C5, C4 and C3 (three hooks each) are in production in that order. Voice, edit list and tools: `leverans/underlag/batch12/`.
-  C1's voice is `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"); its main footage is `video64`, cleaned as
+- **Status:** C1, C2, C4, C5 (H1–H3) and C3 H1 are delivered (2026-12-14); C3 H2–H3 are rendering. Each has an .srt, as
+  `leverans/batch12/C#_<name>/nb12_C#_H#_<name>_sv.mp4`. Voices (eleven_v4, `sv`): C1 and C3 `UPl4IVQHmNGPUn6Qs7Uf`, C2 and
+  C4 `PLzKW5f9DmyCn5Vot26M`, C5 `LzJuwbGODHbc1VvzbMrf`. No new Higgsfield clips. Voice, edit lists and tools:
+  `leverans/underlag/batch12/`. C1's voice is `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"); its main footage is `video64`, cleaned as
   `leverans/underlag/textfri/textfri_17_video64.mp4`.
 - **Core buyer:** a woman aged 55–64 with a dog, in a house in a small town or the countryside. Batch 11's concepts
   were untested when batch 12 was written, so batch 12 does not build on their results.

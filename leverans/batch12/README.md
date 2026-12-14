@@ -1,9 +1,13 @@
 # Batch 12: fem nya koncept utifrån kärnköparen
 
-**Status 2026-12-14:** användaren har godkänt alla fem manus. Användaren godkände C1 H1 ("storytelling är mitt
-vinnande format"). **C1 H1–H3 är levererade** (`C1_hundfilten/nb12_C1_H1..H3_hundfilten_sv.mp4`, med .srt). C2, C5, C4
-och C3 byggs i den ordningen, med tre hooks var. Verktyg, röst och klipplista:
-`leverans/underlag/batch12/README.md`.
+**Status 2026-12-14:** användaren har godkänt alla fem manus och C1 H1 ("storytelling är mitt vinnande format").
+**C1, C2, C4 och C5 (H1–H3) och C3 H1 är levererade**; C3 H2–H3 renderas. Alla har .srt i sin mapp: `C#_<namn>/nb12_C#_H#_<namn>_sv.mp4`.
+- **Röster** (eleven_v4, `sv`): C1 och C3 `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"; användaren valde den för C3
+  också). C2 och C4 `PLzKW5f9DmyCn5Vot26M`. C5 `LzJuwbGODHbc1VvzbMrf`.
+- **Bild:** inga nya Higgsfield-klipp. Allt är bibliotekets film.
+- **Verktyg, röst och klipplistor:** `leverans/underlag/batch12/README.md`.
+
+Frågorna nedan besvarades när manusen godkändes (2026-12-14). Röster enligt ovan, och inga nya klipp genererades.
 
 Batch 12 utgår från den som köper mest: en kvinna 55–64 med hund, i villa i en småort eller på landet. Batch 11 sökte
 nya målgrupper utan husdjur och är inte testad ännu.

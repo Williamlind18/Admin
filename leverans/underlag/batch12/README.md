@@ -50,7 +50,7 @@ python3 tools/finish.py DIR H2
 
 ## C2, C5 och C4: klipplistor ur kandidatlistor (2026-12-14)
 
-Byggordning C2 → C5 → C4. C3 väntar på att användaren väljer röst (kontot har ingen svensk kvinnoröst 45–55 år).
+Byggordning C2 → C5 → C4, sedan C3 (eget avsnitt nedan).
 
 - **Röster** (eleven_v4, `sv`, elva stycketagningar var, inga regi-taggar, cirka 2 000 krediter per koncept):
   C2 och C4 `PLzKW5f9DmyCn5Vot26M` (mannen från batch 11), C5 `LzJuwbGODHbc1VvzbMrf` ("kvinna 30-40 år skånsk - SE").
@@ -77,3 +77,30 @@ Byggordning C2 → C5 → C4. C3 väntar på att användaren väljer röst (kont
 - **Musik:** C2 b3 C3 från start, C5 b1 C3 från 40 s, C4 b3 C3 från 25 s (`bed_ss` i `finish.json`, stöd i
   `tools/finish.py`), så att ingen bädd börjar likadant som i ett annat koncept.
 - **Captions:** `tools/capsplit.py` föreslår delningar; de rättades för hand till 1–3 ord i `capfix12.json`.
+
+## C3 Lakanen (2026-12-14)
+
+- **Röst:** `UPl4IVQHmNGPUn6Qs7Uf`, samma som C1 (användarens val; kontot har ingen svensk kvinnoröst 45–55 år). Elva
+  tagningar, cirka 1 870 krediter. Tagningar och ordtider i `c3/`.
+- **Duplicerade noder i ElevenLabs-flödet** saknade `language_code: "sv"` tills det sattes uttryckligen i
+  `model_parameters`. Kontrollera det varje gång noder dupliceras.
+- **Spärrade klipp** (`!avoid` i `c3/plan.txt`):
+  - hundbilder (C3 handlar om lakan, inte hund): D 96.65, R1 3.65, R19 21.25;
+  - en svensk caption-pill i R9 243.55;
+  - skylten "PET BEDDING ONLY" i W 140.78;
+  - en nära hudbild i R10 111.75.
+- **Skyltar:** `tools/gfx_c3.py`. Hookskyltar, "TVÄTTERI I 22 ÅR", "DET VAR ALDRIG DIG DET VAR FEL PÅ", ALFA-AMYLAS,
+  PROTEAS och LIPAS.
+- **Musik:** b1 C3 från 50 s.
+- **Svaghet:** biblioteket har få bilder av sängar och lakan, så flera rader visar tvätt i allmänhet.
+
+## C5 H3 byggdes om (2026-12-14)
+
+Den första versionen öppnade på en tablettbild. Hooken öppnar nu på en ren handduk (video36, M 319.92) och en kvinna
+som luktar på en handduk (R12 36.20). Den patchade listan är `c5/edl_H3.txt`.
+
+## Köra renderingarna
+
+`tools/run_all.sh CONCEPT_DIR H1 H2 H3` kör bild, finish, QA och städning per hook. Hookar som redan har `build/done_H`
+hoppas över. Starta den frikopplad (`setsid nohup bash -c "..." &`), eftersom bakgrundsjobb annars stoppas efter 30
+minuter. `qa_final.py` skapar nu själv mappen `qa/` (C3 H1 fick ingen QA-bild utan den).

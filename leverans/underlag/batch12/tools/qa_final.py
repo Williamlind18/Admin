@@ -24,7 +24,7 @@ for t in ts:
     im = Image.open(BytesIO(r.stdout)).convert('RGB'); ImageDraw.Draw(im).text((4, 4), f'{t:.1f}s', fill='yellow'); ims.append(im)
 sh = Image.new('RGB', (270 * len(ims), ims[0].height), 'gray')
 for i, im in enumerate(ims): sh.paste(im, (270 * i, 0))
-sh.save(f'{W}/qa/final_{H}.jpg')
+import os; os.makedirs(f'{W}/qa', exist_ok=True); sh.save(f'{W}/qa/final_{H}.jpg')
 L = open(f'{B}/cap_{H}/captions.ass', encoding='utf-8').read().split('\n')
 def t2(x): h, m, s = x.split(':'); return int(h) * 3600 + int(m) * 60 + float(s)
 ev = [(t2(l.split(',')[1]), t2(l.split(',')[2])) for l in L if l.startswith('Dialogue:')]

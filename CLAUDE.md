@@ -38,6 +38,9 @@
   winners, planning the next batch), use the `ad-iterations` skill for any brand. For Norrtvätt /
   Maskinrent / Uproot Clean, also use `norrtvatt-iterations`, which holds the brand facts, the ad
   catalogue and the iteration backlog.
+- **Storytelling is the user's winning format** (user, 2026-12-14, after batch 12 C1): one person tells what happened in
+  first person, with a concrete case, the repairman's lines as dialogue, and the mechanism told inside the story. Write
+  new scripts that way, and give each line b-roll that shows exactly what it says.
 - Authority is a requirement in every ad (Spencer's rule, confirmed by the user on 2026-11-04). Every
   brief names who says it and what proves it. The Uproot grandpa is only an example of authority; don't
   fixate on it.
@@ -230,8 +233,8 @@ README first: file list, build order, the user's decisions and the landing page 
 
 Five new concepts (C1–C5) built on who buys most and on that buyer's everyday life right now. Everything is in
 `leverans/batch12/` on `claude/funny-rubin-truuco`. Read its README first.
-- **Status:** the user approved all five scripts (2026-12-14). C1 H1 is built (`C1_hundfilten/nb12_C1_H1_hundfilten_sv.mp4`)
-  and waits for the user's OK; then make C1 H2–H3 and C2–C5. Voice, edit list and tools: `leverans/underlag/batch12/`.
+- **Status:** the user approved all five scripts (2026-12-14). The user approved C1 H1; C1 H1–H3 are
+  delivered (`C1_hundfilten/`). C2, C5, C4 and C3 (three hooks each) are in production in that order. Voice, edit list and tools: `leverans/underlag/batch12/`.
   C1's voice is `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"); its main footage is `video64`, cleaned as
   `leverans/underlag/textfri/textfri_17_video64.mp4`.
 - **Core buyer:** a woman aged 55–64 with a dog, in a house in a small town or the countryside. Batch 11's concepts

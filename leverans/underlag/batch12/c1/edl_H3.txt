@@ -1,0 +1,124 @@
+0 -0.10 C 123.35    # två hundar i soffan
+0 1.30 E 48.25      # hunden
+1 -0.15 Z 80.5      # hundhår på tyget
+2 -0.77 A 187.95    # hundfiltar i maskinen
+2 0.43 D 77.35      # luckan med smutsigt vatten
+2 1.83 C 98.55      # trumman full med tvätt
+3 0.00 A 216.25     # prydlig tvättstuga
+3 1.85 E 107.85     # kvinna gör rent vid maskinen
+4 0.00 E 69.95          # valpen på mattan
+4 1.50 D 143.45         # kvinna med golden retriever
+5 0.00 R9 150.1          # hund i fåtöljen
+5 1.64 R10 243.45        # kvinna i soffan med hundarna
+6 0.00 T 305.05             # hundbädden
+6 1.60 V 6.58               # filten i soffan
+6 3.00 E 62.05              # kvinna med filt vid maskinen
+7 0.00 W 267.0            # golden retriever på mattan
+7 1.40 C 83.45            # hunden i närbild
+7 2.65 E 72.35            # hundtvätt som snurrar
+8 0.00 V 7.98            # hon skakar filten på altanen
+8 1.33 V 9.28            # vid maskinen, torkar ur trumman
+8 3.03 M 209.3           # trumman torkas ur
+9 0.00 V 29.70                # maskinen går
+10 0.00 R15 103.25         # linneskåpet
+10 1.14 C 150.65           # vitt lakan
+11 0.00 V 36.75          # hon grimaserar med handduken, hunden bredvid
+12 0.00 R10 47.15          # vita lakan i korgen
+12 1.60 R10 43.15          # golden retriever i soffan
+13 0.00 V 34.72        # hon luktar på handduken
+13 2.00 P 21.25        # blöt handduk
+14 0.00 E 59.45         # kvinna vid maskinen
+15 0.00 B 30.65       # tvätt som snurrar
+16 0.00 E 24.95             # kvinna luktar och grimaserar
+17 0.00 C 20.55         # kontrollpanelen
+17 1.05 C 18.95         # tom trumma fylls
+18 0.00 E 109.85           # ättika hälls i
+18 2.17 E 120.35           # butikens maskinrengörare
+19 0.00 E 205.35               # kvinna luktar vid maskinen
+20 0.00 E 73.85               # kvinna vid luckan
+21 0.00 V 32.30              # maskinen, handdukar tas ut
+22 0.00 C 129.65                 # kvinna i telefon
+23 0.00 C 7.25                  # servicebilen
+23 1.34 C 9.55                  # reparatören kommer in
+24 0.00 M 404.35     # han luktar på en handduk
+25 -0.48 E 3.95                # reparatören på knä, kvinnan står bredvid
+25 1.40 C 86.55                # hundpäls i handen
+26 -0.05 C 104.0            # kvinna nöjd med tvätten
+26 2.12 E 209.25           # glad kvinna
+27 0.00 E 29.75          # reparatören på knä
+28 0.00 A 10.05              # panelen skruvas loss
+28 1.26 A 37.75              # trumman lyfts ut
+29 0.00 A 39.95              # trumpaketet med beläggning
+30 0.00 V 20.55            # baksidan, biofilm
+30 1.96 A 57.65            # hinna, handen
+31 0.00 V 17.55              # hår i hinnan
+32 -0.58 R19 19.2             # hårtuss
+32 1.42 R19 28.65             # hårtuss
+33 0.00 R10 51.85       # kvinna skakar filt ute med hunden
+33 1.62 R6 198.65       # kvinna med grå filt
+34 0.00 A 11.25            # reparatören vid maskinen
+35 0.00 V 25.96                 # smutsigt vatten bakom luckan
+36 -0.50 V 12.95         # hinken med brunt vatten
+36 1.00 V 11.0           # gummilisten med smuts
+37 0.00 E 161.15         # man förklarar
+38 0.00 C 24.85          # genomskärningen
+39 1.38 A 46.45            # trumman lyft, utrymmet syns
+39 2.88 W 73.05            # trasa i trumman
+40 0.00 E 45.85          # tvättmedel hälls i
+40 1.25 C 63.25          # tvättmedelsfacket
+40 3.25 A 70.0           # kladdig hinna
+41 0.00 Z 113.9            # svart beläggning
+42 -0.53 K 186.0        # bakterier
+42 2.37 E 168.75        # bakterier, animation
+43 0.00 A 80.55            # vatten forsar i trumman
+44 0.00 J 66.25         # filt/lakan
+44 2.23 R9 274.8        # golden retriever sover i soffan
+45 0.00 A 31.55            # reparatören
+46 0.00 R12 38.27          # kvinna med hundfilt
+46 1.37 A 224.45           # filt i trumman
+46 2.67 C 100.95           # tvätthögar i tvättstugan
+47 0.00 C 16.75          # tom trumma
+47 2.14 A 214.15         # bara vatten och skum
+48 0.00 A 88.55               # ättika hälls i
+48 1.52 A 163.55              # vatten i trumman
+49 0.00 C 144.05 # butikshyllan
+49 1.51 A 101.75 # maskinrengörare ur paketet
+49 2.81 A 128.55 # pulver
+50 0.00 A 52.85                   # vit beläggning
+51 -0.38 A 155.75           # hårtuss
+51 2.69 V 23.42             # trumhålen
+52 0.00 V 38.98      # tabletten löses upp
+53 0.00 D 125.35          # tre enzymer över beläggningen
+54 0.00 V 45.0           # amylas löser hinnan (efter att engelska ordet försvunnit)
+55 0.00 V 49.45             # håret bryts ner
+55 2.10 D 101.0             # enzymmolekyl
+56 0.00 V 53.3              # fettet tas bort
+56 1.65 B 210.95            # enzymer i vattnet
+57 0.00 V 55.0        # enzymerna i trumman
+57 2.36 B 205.15      # enzymer löser beläggningen
+58 0.00 A 172.35       # reparatören sätter ihop maskinen
+58 3.33 V 59.33        # tabletten i trumman, varmt program
+59 0.00 V 61.66         # slangen med hår
+60 0.00 V 65.88             # hinken, brunt vatten
+60 1.33 A 167.05            # hinken med slangen
+61 0.00 A 62.55           # trasa över beläggningen
+61 1.41 A 170.65          # handen och hinken
+62 0.00 R9 33.05          # lakan i maskinen
+62 1.44 R8 11.1           # vitt tyg
+63 0.00 E 27.25             # kvinna luktar på tyget
+63 2.59 E 36.45             # kvinna luktar på handduk
+64 0.00 V 67.21           # hon med handduken mot ansiktet
+65 0.00 V 69.71          # hon ler med handduken
+65 2.70 A 68.35          # ren trumma
+66 0.00 R10 44.3       # kvinna kramar golden retriever
+66 1.19 E 221.25       # (kontrollera)
+67 0.00 R6 229.65   # tabletten hålls över trumman
+67 1.43 R10 23.05   # tabletten läggs i
+68 0.00 C 204.65    # Maskinrent-förpackningen
+69 0.00 Q 78.7                 # tvättstuga med många maskiner
+69 2.22 C 182.55               # nöjd kund
+69 3.62 B 233.5                # glad kvinna med handdukar
+70 -0.28 OFFER 0         # erbjudandebilden
+73 -0.18 R9 280.2             # golden retriever
+73 1.28 R19 77.25             # kvinna med nytvättad handduk
+73 3.48 W 281.55              # glad kvinna med handdukar

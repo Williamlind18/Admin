@@ -1,8 +1,8 @@
 # Batch 12: fem nya koncept utifrån kärnköparen
 
-**Status 2026-12-14:** användaren har godkänt alla fem manus. **C1 H1 är byggd**
-(`C1_hundfilten/nb12_C1_H1_hundfilten_sv.mp4`, 4:06, med .srt) och väntar på användarens godkännande. När den är
-godkänd görs resten: C1 H2–H3 och C2–C5 med tre hooks var. Verktyg, röst och klipplista:
+**Status 2026-12-14:** användaren har godkänt alla fem manus. Användaren godkände C1 H1 ("storytelling är mitt
+vinnande format"). **C1 H1–H3 är levererade** (`C1_hundfilten/nb12_C1_H1..H3_hundfilten_sv.mp4`, med .srt). C2, C5, C4
+och C3 byggs i den ordningen, med tre hooks var. Verktyg, röst och klipplista:
 `leverans/underlag/batch12/README.md`.
 
 Batch 12 utgår från den som köper mest: en kvinna 55–64 med hund, i villa i en småort eller på landet. Batch 11 sökte

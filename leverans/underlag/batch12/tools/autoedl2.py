@@ -109,6 +109,7 @@ def fill(D, cands, used, tag):
         sid = shot_id(s, tin)
         if sid in used or sid in BANNED or any(o[3] == sid for o in out): continue
         if PRIOR_COUNT.get(sid, 0) >= 2 and not forced: continue
+        if sid in RESERVED and not forced: continue
         r = row_of(s, tin) if s in SJ else None
         U = list(used_emb.get(id(used), [])) + [row_of(o[1], o[2]) for o in out if o[1] in SJ]
         U = [u for u in U if u is not None]
@@ -145,6 +146,7 @@ def fill(D, cands, used, tag):
         used_thumb.setdefault(id(used), []).extend(rows_of(o[1], o[2]))
     return [(d, s, t) for d, s, t, _ in out], warn
 load_prior()
+RESERVED = {shot_id(s, t) for k, o, sh, cm in lines for s, t, fo in sh if fo}
 out_body = []; out_hook = []; warns = []
 # body (shared): use H1 timing
 H = 'H1'; sent = sents[H]; vo_end = sent[-1]['end'] + 0.30

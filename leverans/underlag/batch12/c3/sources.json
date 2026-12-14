@@ -1,0 +1,150 @@
+{
+"V": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/b12c1/clean/video64_clean2.mp4",
+"cuts": "video64"
+},
+"A": {
+"path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b4-C2.mp4",
+"cuts": "textfri_b4-C2"
+},
+"B": {
+"path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b1-C3.mp4",
+"cuts": "textfri_b1-C3"
+},
+"C": {
+"path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b5-C2.mp4",
+"cuts": "textfri_b5-C2"
+},
+"D": {
+"path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b5.1-C3.mp4",
+"cuts": "textfri_b5.1-C3"
+},
+"E": {
+"path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b3-C3.mp4",
+"cuts": "textfri_b3-C3"
+},
+"P": {
+"path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b5-C5.mp4",
+"cuts": "textfri_b5-C5"
+},
+"T": {
+"path": "/home/user/Admin/leverans/underlag/textfri/textfri_11_video40.mp4",
+"cuts": "textfri_11_video40"
+},
+"M": {
+"path": "/home/user/Admin/leverans/underlag/textfri/textfri_08_mr10video37.mp4",
+"cuts": "textfri_08_mr10video37"
+},
+"W": {
+"path": "/home/user/Admin/leverans/underlag/textfri/textfri_03_vsltvattomat.mp4",
+"cuts": "textfri_03_vsltvattomat"
+},
+"Z": {
+"path": "/home/user/Admin/leverans/underlag/textfri/textfri_09_vslenzymer.mp4",
+"cuts": "textfri_09_vslenzymer"
+},
+"J": {
+"path": "/home/user/Admin/leverans/underlag/textfri/textfri_06_video34.mp4",
+"cuts": "textfri_06_video34"
+},
+"Q": {
+"path": "/home/user/Admin/leverans/underlag/textfri/textfri_05_mr9tvattstuga.mp4",
+"cuts": "textfri_05_mr9tvattstuga"
+},
+"G": {
+"path": "/home/user/Admin/leverans/underlag/textfri/textfri_10_video45.mp4",
+"cuts": "textfri_10_video45"
+},
+"K": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video7.mp4",
+"cuts": "video7"
+},
+"R10": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video10.mp4",
+"cuts": "video10"
+},
+"R9": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video9.mp4",
+"cuts": "video9"
+},
+"R15": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video15.mp4",
+"cuts": "video15"
+},
+"R19": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video19.mp4",
+"cuts": "video19"
+},
+"R6": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video6.mp4",
+"cuts": "video6"
+},
+"R8": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video8.mp4",
+"cuts": "video8"
+},
+"R12": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video12.mp4",
+"cuts": "video12"
+},
+"MR2": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/maskinrent2.mp4",
+"cuts": "maskinrent2"
+},
+"HE1": {
+"path": "/home/user/Admin/leverans/underlag/batch11/c4/higgsfield/E1.mp4",
+"cuts": "higgsfield_c4_E1"
+},
+"HE2": {
+"path": "/home/user/Admin/leverans/underlag/batch11/c4/higgsfield/E2.mp4",
+"cuts": "higgsfield_c4_E2"
+},
+"HE3": {
+"path": "/home/user/Admin/leverans/underlag/batch11/c4/higgsfield/E3.mp4",
+"cuts": "higgsfield_c4_E3"
+},
+"HE4": {
+"path": "/home/user/Admin/leverans/underlag/batch11/c4/higgsfield/E4.mp4",
+"cuts": "higgsfield_c4_E4"
+},
+"HE5": {
+"path": "/home/user/Admin/leverans/underlag/batch11/c4/higgsfield/E5.mp4",
+"cuts": "higgsfield_c4_E5"
+},
+"HE6": {
+"path": "/home/user/Admin/leverans/underlag/batch11/c4/higgsfield/E6.mp4",
+"cuts": "higgsfield_c4_E6"
+},
+"HE7": {
+"path": "/home/user/Admin/leverans/underlag/batch11/c4/higgsfield/E7.mp4",
+"cuts": "higgsfield_c4_E7"
+},
+"X7": {
+"path": "/home/user/Admin/leverans/underlag/textfri/textfri_07_video36.mp4",
+"cuts": "textfri_07_video36"
+},
+"X16": {
+"path": "/home/user/Admin/leverans/underlag/textfri/textfri_16_video32_slangar.mp4",
+"cuts": "textfri_16_video32_slangar"
+},
+"X4": {
+"path": "/home/user/Admin/leverans/underlag/textfri/textfri_04_video29.mp4",
+"cuts": "textfri_04_video29"
+},
+"R13": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video13.mp4",
+"cuts": "video13"
+},
+"R18": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video18.mp4",
+"cuts": "video18"
+},
+"R4": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video4.mp4",
+"cuts": "video4"
+},
+"R1": {
+"path": "/tmp/claude-0/s/088234394265/scratchpad/rel12/video1.mp4",
+"cuts": "video1"
+}
+}

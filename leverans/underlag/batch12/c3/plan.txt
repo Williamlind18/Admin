@@ -1,0 +1,93 @@
+# B12 C3 Lakanen. Candidate shots per line (autoedl2.py). PRIOR=b12c1,b12c2,b12c5,b12c4. Inga hundbilder.
+!same B 37.60, Q 97.20
+!same W 284.55, R19 77.25, D 174.10, R13 38.45
+!same X7 31.25, R9 40.10, B 34.55
+!same T 87.10, R19 50.10
+!same R1 29.65, R6 227.25, R6 226.05
+!same B 44.60, K 67.85
+!same Z 136.35, R1 103.85
+!same Z 179.85, X7 129.85
+!same X7 100.45, R4 100.25, R9 235.75
+!same B 22.75, R9 29.05
+!same C 53.95, T 34.05
+!same Q 127.80, W 302.68, R6 196.55
+!same J 72.95, R10 56.30
+!avoid R1 0.05, R1 1.65, R1 31.95, R1 33.55, R1 34.45, R1 53.85, R1 51.55, R1 52.95, R15 44.85, R15 45.95, R15 67.05, R15 68.45, R15 91.45, R15 92.75, R15 94.65, R15 96.35, M 233.00, A 137.15, R9 77.25, R9 150.10, R9 274.80, R9 270.55, R13 31.75, Z 88.25, R10 43.15, R10 44.30, R10 51.85, E 69.95, E 49.25, C 123.35, C 83.45, A 52.15, A 223.35, D 143.45, W 267.00, R15 35.35, R10 111.75, X7 86.32, X7 86.35, X7 91.25, X7 97.05, X7 112.52, X7 110.95, R19 59.12, R13 24.25, MR2 129.92, R1 3.65, R19 21.25, R9 243.55, W 140.78, K 0.05, R12 15.73, R6 162.90, D 109.15, Z 133.29, D 96.65, X7 34.70, X7 17.50, X7 0.05, X7 3.05, X7 3.95, X7 5.55
+H1.0 | C 13.05, Q 131.92, M 68.95, R8 4.98, ~Q 131.92, ~C 13.05                             # hand vid sängen, lakan
+H1.1 | R9 98.30, R6 58.05, X7 32.65, Z 93.45, R18 13.05, ~R6 198.65              # mörkt sovrum, luktar
+H1.2 | R6 124.80, R4 22.80, ~R6 124.80                                           # lakan i maskinen
+H2.0 | M 313.70, K 182.05, ~M 313.70                                             # natt, i sängen
+H2.1 | K 194.10, R4 22.80, R6 124.80, ~K 194.10                                  # mörkt, lakan i maskin
+H2.2 | W 55.75, W 57.80, W 194.25, ~W 55.75                                       # tvätteri
+H3.0 | W 55.75, W 68.10, W 98.60, W 71.40, W 230.90, W 66.80, B 42.95, ~W 55.75  # tvätteri
+H3.1 | R6 198.65, C 52.65, ~R6 198.65                                            # luktar, örngott
+H3.2 | A 59.95, A 78.85, ~A 59.95                                                # maskinen
+=Det började med nätterna | K 91.55, K 194.10                                    # mörkt sovrum
+=Jag vaknade genomsvettig | M 313.70, K 194.10, ~M 313.70                        # natt
+=På morgonen hängde jag täcket | R8 4.98, C 89.05, ~R8 4.98                      # bädden, tvätt
+=Det blev två maskiner lakan | R6 124.80, R4 22.80, A 182.55, ~R6 124.80        # lakan i maskinen
+=Jag tänkte att det får vara | C 89.70, C 89.05, Q 131.92, W 98.60, ~C 89.70     # tvätthög
+=Det jag inte räknade med | R6 198.65, R15 65.55, ~R6 198.65                     # luktar
+=Jag bäddade rent på kvällen | !HE7 0.10                                         # nybäddad säng
+=När jag la huvudet på kudden | R10 47.15, K 131.00, ~R10 47.15                  # kudde, lakan
+=Inte smutsigt, utan instängt | T 210.55, T 70.75, ~T 210.55                     # källare
+=Jag var säker på att det var jag | W 199.90, E 63.95, ~W 199.90                 # kvinna
+=Så jag tvättade oftare | R6 25.10, Z 163.15, Q 68.25, ~R6 25.10                 # program
+=Jag bytte tvättmedel | R6 31.85, R6 35.45, R6 85.50, ~R6 31.85                  # sköljmedel hälls i
+=Lukten försvann i några dagar | R9 98.30, R6 58.05, ~R9 98.30                   # luktar
+=Jag sa ingenting till någon | E 63.95, W 201.05, ~E 63.95                       # kvinna tiger
+=Man pratar inte om sånt | W 201.05, R1 40.75, ~W 201.05                         # kvinna
+=Jag köpte nya kuddar | C 153.80, Z 80.45, ~C 153.80                             # kuddar, tyg
+=Det hjälpte i en vecka | R6 108.90, ~R6 108.90                                  # vitt tyg
+=Sen kom min syster | T 299.40, ~T 299.40                                        # gästsäng
+=På morgonen frågade hon | MR2 120.60, W 260.52, ~MR2 120.60                     # kvinna
+=Varför luktar dina lakan | C 52.65, R10 47.15, ~C 52.65                         # fläckigt lakan
+=Min syster har arbetat på tvätteri | W 55.75, W 68.10, ~W 55.75                 # tvätteri
+=De tvättar lakan åt hotell | W 194.25, W 57.80, R15 1.95, ~W 194.25             # tvätteri
+=Jag berättade om nätterna | R1 40.75, B 22.75, ~R1 40.75                        # kvinna skäms
+=Hon skakade bara på huvudet | B 192.40, ~B 192.40                               # kvinna i tvätteriet
+=Det är inte du, sa hon | W 8.05, ~B 192.40                                      # kvinna
+=Hos oss kommer det in lakan | W 57.80, W 68.10, W 194.25, ~W 57.80              # tvätteri
+=Vet du vad skillnaden är | W 196.50, ~W 196.50                                  # teknikern i tvätteriet
+=Vi rengör maskinerna | A 62.95, A 120.45, A 126.95, ~A 62.95                    # teknikern
+=Hon förklarade det så här | W 143.00, ~W 143.00                                 # tvätteriet
+=Svett är inte bara vatten | X7 40.65, Z 109.45, ~Z 109.45                       # vatten
+=Det är protein och fett | Z 80.45, R1 93.55, ~Z 80.45                           # tyg, fibrer
+=Ju oftare du tvättar lakan | R4 22.80, A 182.55, ~R4 22.80                      # lakan i maskin
+=Bakom trumman du ser | A 116.95, A 118.75, B 46.30, ~A 116.95                   # yttertrumma
+=Där lägger sig tvättmedel | R6 162.90, R6 8.60, A 86.85, ~R6 162.90             # sköljmedel, hinna
+=I den fastnar fettet | Z 113.85, R1 68.75, Q 111.35, ~Q 111.35                  # beläggning, bakterier
+=Varje tvätt sköljer rakt igenom | R13 33.45, A 81.95, ~R13 33.45                # vatten
+=Det är därför det luktar | C 52.65, R10 47.15, ~C 52.65                         # lakan
+=Och allt du har gjort | R6 35.45, R6 85.50, ~R6 35.45                           # sköljmedel
+=Mer sköljmedel blir mer hinna | R6 8.60, A 90.05, ~A 90.05                      # hinna
+=Sextio grader med lakan | Q 68.25, R6 114.35, ~Q 68.25                          # program
+=Det var aldrig dig det var fel på | R18 34.65, Z 150.05, ~R18 34.65             # kvinna
+=Du har bara tvättat mer | C 89.05, C 89.70, X7 69.15, R10 53.50, ~C 89.70, ~X7 69.15 # tvätthögar
+=Jag frågade om jag skulle köpa | W 162.85, R9 126.90, R9 127.95, X7 50.65       # butikshylla
+=Läs på paketet först | !W 164.25, !W 164.95, M 156.28                           # paketen
+=De flesta bygger på syrebaserat | W 166.15, R15 49.35                           # Oxygen Bleach, etikett
+=Det tar kalk och tvålrester | A 105.45, R15 49.35, A 103.05                     # etikett, pulver
+=Det som tar det är enzymer | D 88.75, ~D 88.75                                  # enzymer
+=Alfa-amylas löser upp | D 113.95, D 119.75, ~D 113.95                           # enzymer (egen skylt)
+=Proteas bryter ner proteinet | !D 127.00, R4 89.35, D 119.75                    # enzymer (egna skyltar)
+=Ett blottar, ett förstör | R4 94.15, R4 89.35, R4 96.85, R4 91.05, R4 86.05, W 168.75 # enzymer
+=Nästa gång hon kom | MR2 113.68, Z 107.05, ~MR2 113.68                          # tabletter
+=Vi la en i tom maskin | W 73.05, R15 97.55, A 198.05, ~W 73.05                  # tablett i trumman
+=Jag stod och tittade genom luckan | M 189.50, W 96.20, ~M 189.50                # tittar in
+=Vattnet blev gråbrunt | R1 63.55, D 77.35, R9 145.85, ~R1 63.55                 # brunt vatten
+=I en maskin där jag hade tvättat | R4 22.80, C 153.80, W 98.60, ~R4 22.80, ~R6 124.80 # vita lakan
+=Min syster sa ingenting | B 192.40, ~B 192.40                                   # systern
+=Hon bara pekade | M 35.30, R10 212.70, R6 113.80, ~M 35.30                      # pekar
+=Samma kväll bäddade jag rent | T 48.58, Q 131.92, ~T 48.58                      # säng
+=Jag la huvudet på kudden | !K 182.05, K 131.00, ~K 182.05                       # kudde
+=Det luktade ingenting | !Z 150.05, R18 34.65                                    # nöjd
+=Ingen lavendel, ingen havsbris | M 402.70, R1 85.25, W 1.65, ~M 402.70          # nöjd
+=Jag vaknar fortfarande vid tre | K 194.10, ~K 91.55                             # natt
+=Men nu byter jag till lakan | C 153.80, T 48.58, C 52.65, Q 131.92, W 98.60, J 70.00, ~T 48.58 # rena lakan
+=Och jag skäms inte längre | !MR2 120.60, W 1.65, ~MR2 120.60                    # kvinna ler
+=Tabletten heter Maskinrent | !Z 179.85, !C 204.65                               # Maskinrent
+=Jag kör en i månaden | W 73.05, Z 164.55, R6 25.10, ~Z 164.55                   # tablett, program
+=Den passar alla tvättmaskiner | A 145.25, A 146.35, A 216.25, X7 12.65, Q 9.72, Z 4.85, X7 34.70, B 37.60, Q 40.65, Z 160.00, R15 102.15, A 140.75, ~R10 50.75 # maskiner
+=Just nu får du fyrtio |-0.10| OFFER 0                                           # erbjudandebilden
+=Klicka på länken |-0.10| !W 1.65, !M 402.70, Z 150.05, R18 34.65, ~W 1.65       # säng, nöjd

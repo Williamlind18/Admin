@@ -233,7 +233,7 @@ README first: file list, build order, the user's decisions and the landing page 
 
 Five new concepts (C1–C5) built on who buys most and on that buyer's everyday life right now. Everything is in
 `leverans/batch12/` on `claude/funny-rubin-truuco`. Read its README first.
-- **Status:** C1, C2, C4, C5 (H1–H3) and C3 H1 are delivered (2026-12-14); C3 H2–H3 are rendering. Each has an .srt, as
+- **Status:** all 15 ads (C1–C5, H1–H3) are delivered (2026-12-14), each with an .srt, as
   `leverans/batch12/C#_<name>/nb12_C#_H#_<name>_sv.mp4`. Voices (eleven_v4, `sv`): C1 and C3 `UPl4IVQHmNGPUn6Qs7Uf`, C2 and
   C4 `PLzKW5f9DmyCn5Vot26M`, C5 `LzJuwbGODHbc1VvzbMrf`. No new Higgsfield clips. Voice, edit lists and tools:
   `leverans/underlag/batch12/`. C1's voice is `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"); its main footage is `video64`, cleaned as

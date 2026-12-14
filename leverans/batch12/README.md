@@ -1,7 +1,7 @@
 # Batch 12: fem nya koncept utifrån kärnköparen
 
 **Status 2026-12-14:** användaren har godkänt alla fem manus och C1 H1 ("storytelling är mitt vinnande format").
-**C1, C2, C4 och C5 (H1–H3) och C3 H1 är levererade**; C3 H2–H3 renderas. Alla har .srt i sin mapp: `C#_<namn>/nb12_C#_H#_<namn>_sv.mp4`.
+**Alla 15 annonser är levererade**, C1–C5 med H1–H3, var och en med .srt i sin mapp: `C#_<namn>/nb12_C#_H#_<namn>_sv.mp4`.
 - **Röster** (eleven_v4, `sv`): C1 och C3 `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"; användaren valde den för C3
   också). C2 och C4 `PLzKW5f9DmyCn5Vot26M`. C5 `LzJuwbGODHbc1VvzbMrf`.
 - **Bild:** inga nya Higgsfield-klipp. Allt är bibliotekets film.

@@ -1,7 +1,9 @@
 # Batch 12: fem nya koncept utifrån kärnköparen
 
-**Status 2026-12-14: research och manus klara. Ingenting är producerat.** Ingen röst är inläst, inga klipp är
-genererade och ingen video är renderad. Användaren ska godkänna manusen innan något kostar krediter.
+**Status 2026-12-14:** användaren har godkänt alla fem manus. **C1 H1 är byggd**
+(`C1_hundfilten/nb12_C1_H1_hundfilten_sv.mp4`, 4:06, med .srt) och väntar på användarens godkännande. När den är
+godkänd görs resten: C1 H2–H3 och C2–C5 med tre hooks var. Verktyg, röst och klipplista:
+`leverans/underlag/batch12/README.md`.
 
 Batch 12 utgår från den som köper mest: en kvinna 55–64 med hund, i villa i en småort eller på landet. Batch 11 sökte
 nya målgrupper utan husdjur och är inte testad ännu.

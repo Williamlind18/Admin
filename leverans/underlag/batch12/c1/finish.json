@@ -1,0 +1,7 @@
+{"bed": "/home/user/Admin/leverans/underlag/musik_vinnare/musik_b1-C3.mp3", "bed_db": -23,
+ "overlays": [["gfx/lab_hook_{H}.png", 0, "hookend"],
+  ["gfx/lab_tre_ar.png", "Sigges hår, från|start|-0.2", "Sigges hår, från|end|0.2"],
+  ["gfx/lab_amylas.png", "Alfa-amylas löser upp|start|-0.15", "Alfa-amylas löser upp|end|0.15"],
+  ["gfx/lab_proteas.png", "Proteas bryter ner|start|-0.15", "Proteas bryter ner|end|0.15"],
+  ["gfx/lab_lipas.png", "Och lipas tar bort|start|-0.15", "Och lipas tar bort|end|0.15"],
+  ["gfx/lab_hink.png", "Ur en maskin som jag|start|-0.2", "Ur en maskin som jag|end|0.25"]]}

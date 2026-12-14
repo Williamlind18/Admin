@@ -1,0 +1,261 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Jag tvättade hundens filtar varje vecka, för att det inte skulle lukta hund hemma hos oss.",
+   "Det var precis det som fick våra egna lakan att lukta.",
+   "Och lösningen var inte att sluta tvätta dem.",
+   "Reparatören frågade inte om jag hade hund.",
+   "Han frågade hur ofta jag tvättade hundens saker.",
+   "Sen skruvade han loss panelen och visade mig varför.",
+   "Jag skaffade hund när jag var sextioett.",
+   "Alla varnade mig för håren i soffan.",
+   "Ingen sa något om vad han skulle göra med tvättmaskinen."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H2",
+   "H3",
+   "H3",
+   "H3"
+  ],
+  "prompt": "Jag tvättade hundens filtar varje vecka, för att det inte skulle lukta hund hemma hos oss. Det var precis det som fick våra egna lakan att lukta. Och lösningen var inte att sluta tvätta dem. Reparatören frågade inte om jag hade hund. Han frågade hur ofta jag tvättade hundens saker. Sen skruvade han loss panelen och visade mig varför. Jag skaffade hund när jag var sextioett. Alla varnade mig för håren i soffan. Ingen sa något om vad han skulle göra med tvättmaskinen."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag har alltid varit noga med att det ska vara rent hemma.",
+   "Så när Sigge flyttade in bestämde jag mig direkt.",
+   "Hemma hos oss skulle det inte lukta hund.",
+   "Hans bädd, filten i soffan och handdukarna i hallen tvättades varje vecka.",
+   "På vintern, när han var blöt efter varje promenad, blev det ännu oftare.",
+   "Jag skakade allt ute på altanen först och torkade ur trumman efteråt.",
+   "I tre år trodde jag att det räckte."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag har alltid varit noga med att det ska vara rent hemma. Så när Sigge flyttade in bestämde jag mig direkt. Hemma hos oss skulle det inte lukta hund. Hans bädd, filten i soffan och handdukarna i hallen tvättades varje vecka. På vintern, när han var blöt efter varje promenad, blev det ännu oftare. Jag skakade allt ute på altanen först och torkade ur trumman efteråt. I tre år trodde jag att det räckte."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "En dag tog jag fram ett rent lakan ur linneskåpet.",
+   "Det luktade blöt hund.",
+   "Ett lakan som Sigge aldrig hade legat på.",
+   "Handdukarna i badrummet luktade likadant så fort de blev fuktiga.",
+   "Så jag gjorde det enda jag kunde komma på.",
+   "Jag tvättade ännu oftare.",
+   "Och det blev värre för varje vecka."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "En dag tog jag fram ett rent lakan ur linneskåpet. Det luktade blöt hund. Ett lakan som Sigge aldrig hade legat på. Handdukarna i badrummet luktade likadant så fort de blev fuktiga. Så jag gjorde det enda jag kunde komma på. Jag tvättade ännu oftare. Och det blev värre för varje vecka."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Jag körde maskinen tom på nittio grader.",
+   "Jag hällde i ättika, och jag köpte maskinrengöring i butiken.",
+   "Lukten försvann i några dagar och kom sen tillbaka.",
+   "Till slut trodde jag att det var fel på maskinen.",
+   "Den var bara fyra år gammal.",
+   "Så jag ringde en reparatör."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag körde maskinen tom på nittio grader. Jag hällde i ättika, och jag köpte maskinrengöring i butiken. Lukten försvann i några dagar och kom sen tillbaka. Till slut trodde jag att det var fel på maskinen. Den var bara fyra år gammal. Så jag ringde en reparatör."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Han hade lagat tvättmaskiner i nitton år.",
+   "Han luktade på en handduk och nickade.",
+   "Sen frågade han hur ofta jag tvättade hundens saker.",
+   "Varje vecka, sa jag, och jag var nästan stolt.",
+   "Då vet jag vad det är, sa han.",
+   "Han skruvade loss panelen och lyfte ut trumman.",
+   "Titta här, sa han."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Han hade lagat tvättmaskiner i nitton år. Han luktade på en handduk och nickade. Sen frågade han hur ofta jag tvättade hundens saker. Varje vecka, sa jag, och jag var nästan stolt. Då vet jag vad det är, sa han. Han skruvade loss panelen och lyfte ut trumman. Titta här, sa han."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Baksidan av trumman var täckt av en gråbrun, slemmig hinna.",
+   "Och i hinnan satt det hår.",
+   "Sigges hår, från tre års tvättar.",
+   "Jag skakar ju filtarna först, sa jag.",
+   "Det som sitter löst, ja, sa han.",
+   "Resten lossnar först i vattnet.",
+   "Och allt åker inte ut med avloppet."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Baksidan av trumman var täckt av en gråbrun, slemmig hinna. Och i hinnan satt det hår. Sigges hår, från tre års tvättar. Jag skakar ju filtarna först, sa jag. Det som sitter löst, ja, sa han. Resten lossnar först i vattnet. Och allt åker inte ut med avloppet."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Han förklarade det så här.",
+   "Bakom trumman man ser finns en yttertrumma.",
+   "Utrymmet mellan dem är förseglat, och dit når ingen trasa.",
+   "Där lägger sig rester av tvättmedel och sköljmedel som en kladdig hinna.",
+   "I den fastnar håren och fettet från pälsen.",
+   "Sen kommer bakterierna, och de bygger ett eget skydd över sig.",
+   "Varje tvätt sköljer rakt igenom det där.",
+   "Det var därför lakanen luktade hund, fast hunden aldrig hade legat i dem."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Han förklarade det så här. Bakom trumman man ser finns en yttertrumma. Utrymmet mellan dem är förseglat, och dit når ingen trasa. Där lägger sig rester av tvättmedel och sköljmedel som en kladdig hinna. I den fastnar håren och fettet från pälsen. Sen kommer bakterierna, och de bygger ett eget skydd över sig. Varje tvätt sköljer rakt igenom det där. Det var därför lakanen luktade hund, fast hunden aldrig hade legat i dem."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Du har inte slarvat, sa han.",
+   "Du har tvättat hans saker så ofta att maskinen aldrig hann bli ren emellan.",
+   "Nittio grader med tom maskin är bara hett vatten.",
+   "Ättikan späds ut så fort vattnet rinner in.",
+   "Och maskinrengöringen i butiken är mest syrebaserat blekmedel.",
+   "Det tar kalk och tvålrester.",
+   "Men hår är protein, och det rår blekmedel inte på."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Du har inte slarvat, sa han. Du har tvättat hans saker så ofta att maskinen aldrig hann bli ren emellan. Nittio grader med tom maskin är bara hett vatten. Ättikan späds ut så fort vattnet rinner in. Och maskinrengöringen i butiken är mest syrebaserat blekmedel. Det tar kalk och tvålrester. Men hår är protein, och det rår blekmedel inte på."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Det som behövs är enzymer, sa han.",
+   "Tre stycken, med var sitt jobb.",
+   "Alfa-amylas löser upp hinnan som håller fast allt.",
+   "Proteas bryter ner håren, som är rent protein.",
+   "Och lipas tar bort fettet som bakterierna lever på.",
+   "Ett blottar, ett förstör och ett svälter ut resten.",
+   "Han satte ihop maskinen, la en tablett i den tomma trumman och startade ett varmt program."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Det som behövs är enzymer, sa han. Tre stycken, med var sitt jobb. Alfa-amylas löser upp hinnan som håller fast allt. Proteas bryter ner håren, som är rent protein. Och lipas tar bort fettet som bakterierna lever på. Ett blottar, ett förstör och ett svälter ut resten. Han satte ihop maskinen, la en tablett i den tomma trumman och startade ett varmt program."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Tömningsslangen la han i en hink, så att jag skulle få se.",
+   "Vattnet som kom ut var brunt, med hår i.",
+   "Ur en maskin som jag hade torkat ur varje vecka.",
+   "Dagen efter tvättade jag lakanen igen.",
+   "Jag luktade på dem när de var torra, och sen när de var fuktiga.",
+   "De luktade ingenting.",
+   "Ingen lavendel, ingen havsbris, bara ingenting."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Tömningsslangen la han i en hink, så att jag skulle få se. Vattnet som kom ut var brunt, med hår i. Ur en maskin som jag hade torkat ur varje vecka. Dagen efter tvättade jag lakanen igen. Jag luktade på dem när de var torra, och sen när de var fuktiga. De luktade ingenting. Ingen lavendel, ingen havsbris, bara ingenting."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Jag tvättar fortfarande Sigges filtar varje vecka.",
+   "Skillnaden är att maskinen får en tablett en gång i månaden.",
+   "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
+   "Den passar alla tvättmaskiner, och över femtontusen kunder använder den redan.",
+   "Just nu får du fyrtio procents rabatt när du köper två paket.",
+   "Då kostar båda sexhundranitton kronor, och de räcker i två hela år.",
+   "Märker du ingen skillnad får du pengarna tillbaka inom trettio dagar.",
+   "Klicka på länken och säkra erbjudandet medan det gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag tvättar fortfarande Sigges filtar varje vecka. Skillnaden är att maskinen får en tablett en gång i månaden. Tabletten heter Maskinrent och kommer från svenska Norrtvätt. Den passar alla tvättmaskiner, och över femtontusen kunder använder den redan. Just nu får du fyrtio procents rabatt när du köper två paket. Då kostar båda sexhundranitton kronor, och de räcker i två hela år. Märker du ingen skillnad får du pengarna tillbaka inom trettio dagar. Klicka på länken och säkra erbjudandet medan det gäller."
+ }
+]

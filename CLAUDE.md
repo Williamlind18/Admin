@@ -230,9 +230,10 @@ README first: file list, build order, the user's decisions and the landing page 
 
 Five new concepts (C1–C5) built on who buys most and on that buyer's everyday life right now. Everything is in
 `leverans/batch12/` on `claude/funny-rubin-truuco`. Read its README first.
-- **Status:** research and scripts only. Nothing is produced: no voice, no clips, no render. The user approves the
-  scripts first; the README lists what the user must answer before production (scripts, voice IDs, offer, new clips,
-  claims).
+- **Status:** the user approved all five scripts (2026-12-14). C1 H1 is built (`C1_hundfilten/nb12_C1_H1_hundfilten_sv.mp4`)
+  and waits for the user's OK; then make C1 H2–H3 and C2–C5. Voice, edit list and tools: `leverans/underlag/batch12/`.
+  C1's voice is `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"); its main footage is `video64`, cleaned as
+  `leverans/underlag/textfri/textfri_17_video64.mp4`.
 - **Core buyer:** a woman aged 55–64 with a dog, in a house in a small town or the countryside. Batch 11's concepts
   were untested when batch 12 was written, so batch 12 does not build on their results.
 - **Concepts:** C1 Hundfilten, C2 Torkställningen, C3 Lakanen, C4 Fjorton mil, C5 Näsblind. Build order C1, C2, C5,

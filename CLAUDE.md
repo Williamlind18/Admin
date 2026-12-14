@@ -225,3 +225,18 @@ README first: file list, build order, the user's decisions and the landing page 
   another session from `landningssidor_b11_brief.md`. Do not build or change store pages from here.
 - **Offer in all five:** two packs, "40 % rabatt", 619 kr, lasts two years (the user's decision; the real discount is
   about 38 %).
+
+## Batch 12: new concepts from the core buyer (2026-12-14)
+
+Five new concepts (C1–C5) built on who buys most and on that buyer's everyday life right now. Everything is in
+`leverans/batch12/` on `claude/funny-rubin-truuco`. Read its README first.
+- **Status:** research and scripts only. Nothing is produced: no voice, no clips, no render. The user approves the
+  scripts first; the README lists what the user must answer before production (scripts, voice IDs, offer, new clips,
+  claims).
+- **Core buyer:** a woman aged 55–64 with a dog, in a house in a small town or the countryside. Batch 11's concepts
+  were untested when batch 12 was written, so batch 12 does not build on their results.
+- **Concepts:** C1 Hundfilten, C2 Torkställningen, C3 Lakanen, C4 Fjorton mil, C5 Näsblind. Build order C1, C2, C5,
+  C4, C3; make C1 H1 first and let the user see it.
+- **Store data comes from Ark, not Shopify** (user, 2026-12-14): the store is hosted on Ark (subdomain `norrtvatt`).
+  Use the Ark connector for orders, visitors and sales, and Meta's breakdowns for age and gender. Never put customer
+  details from order exports in the repo; write only shares and direction, and keep figures in kronor in the chat.

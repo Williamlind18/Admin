@@ -1,0 +1,261 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Luktar tvätten surt innan den ens har hunnit torka?",
+   "Det är inte torkställningens fel.",
+   "Jag ska visa var lukten kommer ifrån, och du behöver inte börja torktumla igen.",
+   "Hon slutade torktumla för att spara el.",
+   "Efter en månad luktade varenda handduk surt.",
+   "Felet satt inte i tvättstugan, och jag löste det på ett enda program.",
+   "Forskare har hittat bakterien som får tvätt att lukta surt.",
+   "Den kommer inte från luften i tvättstugan.",
+   "Den följer med ut ur tvättmaskinen."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H2",
+   "H3",
+   "H3",
+   "H3"
+  ],
+  "prompt": "Luktar tvätten surt innan den ens har hunnit torka? Det är inte torkställningens fel. Jag ska visa var lukten kommer ifrån, och du behöver inte börja torktumla igen. Hon slutade torktumla för att spara el. Efter en månad luktade varenda handduk surt. Felet satt inte i tvättstugan, och jag löste det på ett enda program. Forskare har hittat bakterien som får tvätt att lukta surt. Den kommer inte från luften i tvättstugan. Den följer med ut ur tvättmaskinen."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.",
+   "Och varje vinter får jag samma samtal.",
+   "Det börjar när elen blir dyr och torktumlaren får stå.",
+   "Tvätten hängs på torkställning i tvättstugan eller i källaren.",
+   "Där tar den två dygn på sig att torka.",
+   "Och någon gång under de två dygnen börjar den lukta surt."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen. Och varje vinter får jag samma samtal. Det börjar när elen blir dyr och torktumlaren får stå. Tvätten hängs på torkställning i tvättstugan eller i källaren. Där tar den två dygn på sig att torka. Och någon gång under de två dygnen börjar den lukta surt."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Förra vintern ringde en kvinna som bor i en villa från sjuttiotalet.",
+   "Hon hade slutat torktumla när elräkningen kom.",
+   "Sen dess luktade tvätten surt, och värst var handdukarna.",
+   "Hon hade gjort allt som alla tipsar om.",
+   "Hon hängde glesare, ställde dit en fläkt och köpte en avfuktare.",
+   "Tvätten torkade fortare, men den luktade fortfarande.",
+   "När hon gav upp och torktumlade igen försvann lukten i några dagar.",
+   "Sen kom den tillbaka, så fort en handduk blev fuktig."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Förra vintern ringde en kvinna som bor i en villa från sjuttiotalet. Hon hade slutat torktumla när elräkningen kom. Sen dess luktade tvätten surt, och värst var handdukarna. Hon hade gjort allt som alla tipsar om. Hon hängde glesare, ställde dit en fläkt och köpte en avfuktare. Tvätten torkade fortare, men den luktade fortfarande. När hon gav upp och torktumlade igen försvann lukten i några dagar. Sen kom den tillbaka, så fort en handduk blev fuktig."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Och här är det som nästan ingen vet.",
+   "Riktigt ren tvätt luktar inte surt bara för att den torkar långsamt.",
+   "Lukten kommer från bakterier som redan sitter i tyget när du hänger upp det.",
+   "Forskare har pekat ut en av dem som den stora boven.",
+   "Den tål att torka, och den vaknar så fort tyget blir fuktigt igen.",
+   "Och den har hittats inne i tvättmaskiner.",
+   "Torkställningen ger den bara tid."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Och här är det som nästan ingen vet. Riktigt ren tvätt luktar inte surt bara för att den torkar långsamt. Lukten kommer från bakterier som redan sitter i tyget när du hänger upp det. Forskare har pekat ut en av dem som den stora boven. Den tål att torka, och den vaknar så fort tyget blir fuktigt igen. Och den har hittats inne i tvättmaskiner. Torkställningen ger den bara tid."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Så jag åkte dit och skruvade loss panelen.",
+   "Bakom trumman du ser finns en yttertrumma.",
+   "Utrymmet mellan dem är förseglat från fabriken, och dit når ingen trasa.",
+   "Titta på hennes.",
+   "En gråbrun, slemmig hinna över hela baksidan.",
+   "Maskinen var fem år gammal och blank inuti."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Så jag åkte dit och skruvade loss panelen. Bakom trumman du ser finns en yttertrumma. Utrymmet mellan dem är förseglat från fabriken, och dit når ingen trasa. Titta på hennes. En gråbrun, slemmig hinna över hela baksidan. Maskinen var fem år gammal och blank inuti."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Så här går det till.",
+   "Rester av tvättmedel och sköljmedel lägger sig som en kladdig hinna.",
+   "I den fastnar hudfett, svett och hår.",
+   "Har du hund eller katt går det ännu fortare.",
+   "Det är mat för bakterierna, och de bygger ett eget skydd över sig.",
+   "Varje tvätt sköljer rakt igenom det där.",
+   "Så när du hänger upp tvätten har den redan fått med sig det som luktar.",
+   "Sen får det två dygn på sig i fuktig luft."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Så här går det till. Rester av tvättmedel och sköljmedel lägger sig som en kladdig hinna. I den fastnar hudfett, svett och hår. Har du hund eller katt går det ännu fortare. Det är mat för bakterierna, och de bygger ett eget skydd över sig. Varje tvätt sköljer rakt igenom det där. Så när du hänger upp tvätten har den redan fått med sig det som luktar. Sen får det två dygn på sig i fuktig luft."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Därför hjälpte varken fläkten eller avfuktaren.",
+   "De får tvätten att torka fortare, men de tar inte bort det som följde med ur maskinen.",
+   "Torktumlaren fungerar på samma sätt.",
+   "Värmen hinner före lukten, men den kommer tillbaka när tyget blir fuktigt.",
+   "Och maskinrengöringen i butiken är mest syrebaserat blekmedel.",
+   "Det tar kalk och tvålrester, men inte fettet och proteinet som hinnan är byggd av.",
+   "Det var aldrig hennes fel, och det var aldrig torkställningens."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Därför hjälpte varken fläkten eller avfuktaren. De får tvätten att torka fortare, men de tar inte bort det som följde med ur maskinen. Torktumlaren fungerar på samma sätt. Värmen hinner före lukten, men den kommer tillbaka när tyget blir fuktigt. Och maskinrengöringen i butiken är mest syrebaserat blekmedel. Det tar kalk och tvålrester, men inte fettet och proteinet som hinnan är byggd av. Det var aldrig hennes fel, och det var aldrig torkställningens."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Det som löser upp hinnan är enzymer.",
+   "Tre stycken, med var sitt jobb.",
+   "Alfa-amylas löser upp resterna av tvätt- och sköljmedel som håller ihop allt.",
+   "Proteas bryter ner proteinet från hud, svett och hår.",
+   "Och lipas tar bort fettet som bakterierna lever på.",
+   "Ett blottar, ett förstör och ett svälter ut resten.",
+   "Jag satte ihop maskinen, la i en tablett och startade ett varmt program."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Det som löser upp hinnan är enzymer. Tre stycken, med var sitt jobb. Alfa-amylas löser upp resterna av tvätt- och sköljmedel som håller ihop allt. Proteas bryter ner proteinet från hud, svett och hår. Och lipas tar bort fettet som bakterierna lever på. Ett blottar, ett förstör och ett svälter ut resten. Jag satte ihop maskinen, la i en tablett och startade ett varmt program."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Tömningsslangen la jag i en hink, så att hon fick se.",
+   "Titta på vattnet som kom ut.",
+   "Brunt, ur en maskin som hon tvättade i flera gånger i veckan.",
+   "Två dagar senare ringde hon.",
+   "Handdukarna hade hängt på torkställningen i två dygn.",
+   "De luktade ingenting.",
+   "Ingen lavendel, ingen havsbris, bara ingenting."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Tömningsslangen la jag i en hink, så att hon fick se. Titta på vattnet som kom ut. Brunt, ur en maskin som hon tvättade i flera gånger i veckan. Två dagar senare ringde hon. Handdukarna hade hängt på torkställningen i två dygn. De luktade ingenting. Ingen lavendel, ingen havsbris, bara ingenting."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Du kan testa själv i kväll.",
+   "Ta en ren, torr handduk och blöt ett hörn i varmt vatten.",
+   "Luktar den disktrasa är det inte torkningen som är felet.",
+   "Då följde lukten med ur maskinen.",
+   "Du behöver inte börja torktumla igen.",
+   "Du behöver ingen avfuktare.",
+   "Du behöver rengöra maskinen en gång i månaden."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Du kan testa själv i kväll. Ta en ren, torr handduk och blöt ett hörn i varmt vatten. Luktar den disktrasa är det inte torkningen som är felet. Då följde lukten med ur maskinen. Du behöver inte börja torktumla igen. Du behöver ingen avfuktare. Du behöver rengöra maskinen en gång i månaden."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Tabletten jag använde heter Maskinrent och kommer från svenska Norrtvätt.",
+   "Den passar alla tvättmaskiner, och över femtontusen kunder använder den redan.",
+   "En tablett i månaden, i tom maskin på ett varmt program.",
+   "Just nu får du fyrtio procents rabatt när du köper två paket.",
+   "Då kostar båda sexhundranitton kronor, och de räcker i två hela år.",
+   "Det blir ungefär tjugosex kronor i månaden, och torktumlaren kan få stå.",
+   "Märker du ingen skillnad får du pengarna tillbaka inom trettio dagar.",
+   "Klicka på länken och säkra erbjudandet medan det gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Tabletten jag använde heter Maskinrent och kommer från svenska Norrtvätt. Den passar alla tvättmaskiner, och över femtontusen kunder använder den redan. En tablett i månaden, i tom maskin på ett varmt program. Just nu får du fyrtio procents rabatt när du köper två paket. Då kostar båda sexhundranitton kronor, och de räcker i två hela år. Det blir ungefär tjugosex kronor i månaden, och torktumlaren kan få stå. Märker du ingen skillnad får du pengarna tillbaka inom trettio dagar. Klicka på länken och säkra erbjudandet medan det gäller."
+ }
+]

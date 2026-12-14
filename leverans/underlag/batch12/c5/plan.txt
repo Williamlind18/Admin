@@ -1,0 +1,90 @@
+!same Q 127.80, W 302.68, R6 196.55
+!same J 72.95, R10 56.30
+!avoid R1 0.05, R1 1.65, R1 31.95, R1 33.55, R1 34.45, R1 53.85, R1 51.55, R1 52.95, R1 43.55, R1 45.65, R1 46.45, R1 47.55, R1 49.75, R1 50.95, R1 14.35, R1 14.95, R1 15.35
+# B12 C5 Näsblind. Candidate shots per line (autoedl2.py). PRIOR=b12c1,b12c2 blocks shots already used in two concepts.
+!same B 37.60, Q 97.20
+!same W 284.55, R19 77.25, D 174.10, R13 38.45
+!same X7 31.25, R9 40.10, B 34.55
+!same T 87.10, R19 50.10
+!same R1 29.65, R6 227.25, R6 226.05
+!same B 44.60, K 67.85
+!same Z 136.35, R1 103.85
+!same Z 179.85, X7 129.85
+!same X7 100.45, R4 100.25, R9 235.75
+!same B 22.75, R9 29.05
+!same C 53.95, T 34.05
+H1.0 | R12 36.20, R18 10.25, W 201.05, ~R12 36.20                                # kvinna luktar och tvekar
+H1.1 | !M 319.92, !R6 58.05                                 # handdukar
+H1.2 | R10 101.85, R1 91.05, R1 93.55, R10 241.90                                # näsa i närbild, fibrer
+H2.0 | M 13.90, T 316.75, B 138.40, ~M 13.90                                     # kvinna i soffan hemma
+H2.1 | R10 241.90, R10 101.85, Q 63.85, X7 65.55, R13 3.85, ~R10 101.85          # näsa, ansikte
+H2.2 | E 63.95, W 201.05, ~E 63.95                                               # kvinna som inte förstår
+H3.0 | HE4 0.10, Q 127.80, R13 57.35, ~HE4 0.10                                  # rena handdukar
+H3.1 | D 176.15, W 289.85, X7 70.35, ~W 289.85                                     # handduk
+H3.2 | R1 82.45, X7 32.65, ~R1 82.45                                             # kvinna luktar
+=Mamma är den renligaste | R15 103.25, R10 53.52, ~R15 103.25                    # linneskåp, vikning
+=Hon stryker örngott | HE4 0.10, W 290.97, ~HE4 0.10                             # vikta handdukar
+=Hon bor kvar i huset | R9 274.80, B 142.40, R9 150.10, ~B 142.40                # hunden i soffan
+=Varje gång vi kommer dit | HE7 0.10, R10 45.85, ~HE7 0.10                       # bäddad säng
+=Men de senaste åren | W 199.90, R6 58.05, R9 166.32, ~W 199.90                  # kvinna med armarna i kors, grimas
+=Inte smuts, utan något instängt | R9 270.55, T 210.55, B 260.85, ~R9 270.55     # hund ute, källare
+=Det sitter i handdukarna och i lakanen | R13 57.35, R9 33.05, R8 11.10, ~R9 33.05 # handduk, lakan
+=Jag sa ingenting | E 63.95, ~E 63.95                                            # kvinna tiger
+=Hur säger man en sån sak | B 22.75, R1 37.85, ~B 22.75                          # kvinna med händerna mot huvudet
+=Min man kände det också | C 53.95, M 406.10, ~C 53.95                           # man luktar på handduk
+=Barnen frågade varför | R6 196.55, R13 2.05, R15 8.30, ~R6 196.55               # luktar på handduk
+=Mamma märkte ingenting | Q 127.80, W 290.97, ~Q 127.80                          # viker handdukar
+=En gång luktade hon på handduken | R6 207.45, MR2 120.60, Z 150.05, ~R6 207.45  # luktar, ler
+=Sen läste jag varför | B 138.40, M 13.90, ~B 138.40                                       # kvinna med mobilen i soffan
+=Näsan vänjer sig | R10 101.85, R10 88.70, ~R10 101.85                           # näsa i närbild
+=Efter en stund slutar hjärnan | R10 241.90, W 310.10, ~R10 241.90              # ansikte
+=Det är därför du känner lukten | T 316.75, M 13.90, B 138.40, ~T 316.75         # kvinna hemma i soffan
+=Mamma var inte slarvig | R15 103.25, HE7 0.10, ~R15 103.25                      # ordning hemma
+=Hon var hemmablind | R10 88.70, ~R10 88.70                                      # ansikte
+=Och det kunde jag också vara | W 310.10, R6 196.55, ~W 310.10                   # kvinna
+=Så jag gjorde ett test | J 66.25, HE4 0.10, C 150.65, J 64.95                                      # handdukar
+=Jag tog med en av hennes | T 293.18, ~T 293.18                                  # handduk
+=Där blötte jag ett hörn | !D 176.15, R10 135.60, C 33.30                                 # vatten på handduken
+=Det luktade disktrasa | R18 9.15, R6 58.05, X7 32.65, ~R18 9.15                 # grimas
+=Sen gjorde jag samma sak | R15 58.35, G 47.85, ~R15 58.35                       # vatten ur kranen
+=Den luktade också, bara svagare | R15 8.30, R18 13.05, ~R15 8.30                # luktar
+=Jag hade inte heller känt något | W 201.05, E 63.95, ~W 201.05                  # kvinna
+=Jag ringde en reparatör | C 134.30, M 60.90, ~M 60.90                           # kvinna i telefon, tekniker
+=Han blev inte ens förvånad | M 60.90, R8 16.95, T 268.65                        # teknikern
+=Det sitter inte i handdukarna, sa han | R8 21.60, ~R8 21.60                     # tekniker luktar på handduk
+=Det sitter i maskinen, på ett ställe | Z 63.65, Z 69.25, M 181.35, ~Z 63.65      # beläggning bakom trumman
+=Bakom trumman finns en yttertrumma | B 44.60, B 46.30, C 24.85, T 76.15, ~B 46.30 # genomskärning
+=Där lägger sig tvättmedel | HE6 0.10, J 30.70, R6 171.75, ~J 30.70              # sköljmedel, fack
+=I den fastnar hår | Z 15.40, R19 19.20, R1 68.75, Q 111.35, ~Z 15.40             # hår, bakterier
+=Varje tvätt sköljer rakt igenom | R13 33.45, Z 109.45, B 30.65, ~R13 33.45      # vatten i trumman
+=Det byggs på så långsamt | R9 51.55, R9 53.10, Z 116.35, ~R9 53.10              # beläggning
+=Därför hjälper det inte att tvätta oftare | R13 47.85, R6 14.65, B 41.32, ~R13 47.85 # tvätt
+=Maskinrengöringen i butiken | T 126.00, R18 26.95, R9 126.90, X7 50.65         # butikshylla
+=Det tar kalk och tvålrester | R9 133.35, T 128.35                               # innehållsförteckning, SYREBASERAT BLEKMEDEL
+=Och så sa han en sak till | M 70.35, R8 16.95, ~M 70.35                         # teknikern
+=Säg till din mamma | M 70.35, R8 21.60, T 268.65, M 184.50, ~R8 21.60           # teknikern
+=Det som tar fett och protein | Z 21.35, R1 73.15, ~Z 21.35                      # enzymer
+=Alfa-amylas löser upp | R13 41.95, ~R13 41.95                                   # enzymer (egen skylt)
+=Proteas bryter ner | !Z 41.00                                                   # PROTEAS
+=Och lipas tar bort | !Z 61.20, !B 205.20                                        # LIPAS
+=Ett blottar, ett förstör | !D 101.20, !B 211.20, R1 76.25                       # enzymer
+=Jag beställde ett paket | Z 107.05, R13 22.85, ~Z 107.05                        # tablett i hand
+=Sen var det bara det svåra kvar | MR2 120.60, W 310.10, ~MR2 120.60             # kvinna
+=Jag åkte hem till mamma | R10 43.15, R9 270.55, ~R10 43.15                      # hunden hemma
+=Jag sa att jag hade läst | R9 45.70, R10 50.75, ~R9 45.70                       # tvättmaskiner
+=Jag sa att jag hade kört | Z 57.75, Z 38.35, R19 80.65, ~Z 57.75                # brunt vatten
+=Vi la en tablett i hennes maskin | R13 28.25, R13 29.35, R13 30.75, Z 164.55, ~R13 30.75 # tablett, program
+=Hon stod med armarna i kors | W 18.25, !M 189.50, Z 4.85                        # armarna i kors, ansikte genom luckan
+=Sen blev hon tyst | W 96.20, ~W 96.20                                           # tittar in i maskinen
+=Vattnet bakom glaset | R1 63.55, D 77.35, R9 145.85, ~R1 63.55                  # gråbrunt vatten
+=Men jag torkar ju ur den | T 103.45, W 73.05, Z 7.75, ~W 73.05               # torkar ur trumman
+=Jag vet, mamma | E 209.25, MR2 120.60, ~E 209.25                                # kvinna
+=Tre veckor senare | HE7 0.10, R10 45.85, R9 33.05, ~HE7 0.10                    # bädd
+=Handdukarna luktade ingenting | Z 150.05, R18 34.65, ~Z 150.05                  # kvinna med vit handduk
+=Ingen lavendel, ingen havsbris | R1 85.25, M 402.70, R18 11.25, ~R1 85.25       # nöjd
+=Och jag behövde aldrig säga | MR2 120.60, R18 34.65, ~MR2 120.60                # kvinna ler
+=Tabletten heter Maskinrent | Z 179.85, D 145.75, Z 136.35, M 221.05            # Maskinrent
+=Den passar alla tvättmaskiner | R9 45.70, R10 50.75, X7 121.55, Q 40.65, ~R10 50.75 # maskiner
+=Mamma kör en i månaden | R13 30.75, R8 50.28, R6 25.12, ~R13 30.75              # program
+=Just nu får du fyrtio |-0.10| OFFER 0                                           # erbjudandebilden
+=Klicka på länken |-0.10| R9 77.25, Z 88.25, B 142.40, ~R9 77.25                 # hund

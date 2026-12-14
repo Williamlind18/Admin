@@ -1,0 +1,5 @@
+{"bed": "/home/user/Admin/leverans/underlag/musik_vinnare/musik_b3-C3.mp3", "bed_db": -23,
+ "overlays": [["gfx/lab_hook_{H}.png", 0, "hookend"],
+  ["gfx/lab_forskare.png", "Forskare har pekat ut|start|-0.15", "Forskare har pekat ut|end|0.2"],
+  ["gfx/lab_hink.png", "Brunt, ur en maskin|start|-0.2", "Brunt, ur en maskin|end|0.25"],
+  ["gfx/lab_test.png", "Ta en ren, torr handduk|start|-0.2", "Luktar den disktrasa|start|-0.1"]]}

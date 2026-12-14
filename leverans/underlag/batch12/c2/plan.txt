@@ -1,0 +1,84 @@
+!same X7 100.45, R4 100.25, R9 235.75
+!same R1 29.65, R6 227.25, R6 226.05
+!same B 44.60, K 67.85
+!same Z 136.35, R1 103.85
+!same Z 179.85, X7 129.85
+!same B 37.60, Q 97.20
+!same W 284.55, R19 77.25, D 174.10, R13 38.45
+!same X7 31.25, R9 40.10, B 34.55
+!same T 87.10, R19 50.10
+# B12 C2 Torkställningen. Candidate shots per line, in order of preference (autoedl2.py picks until the line is covered).
+H1.0 | !R6 196.55, R12 36.20, R18 13.05, W 297.55, ~R6 196.55                     # kvinna luktar på handduk, grimas
+H1.1 | HE2 0.10, W 299.05                                                        # tvätt på lina vid maskinen, maskinen
+H1.2 | Z 69.25, Z 116.35, Z 71.55, Z 154.75, Z 156.05, ~Z 69.25                  # beläggning, hand tar bort beläggning
+H2.0 | R13 2.05, Z 163.15, Q 40.65, Z 4.85, ~R13 2.05                            # kvinna vid kombimaskin, panelen
+H2.1 | R12 36.20, R15 8.30, R18 13.05, ~R18 13.05                                # kvinnor luktar på tvätt
+H2.2 | Z 156.05, Z 154.75, Z 164.55, R1 61.05, Z 163.15, ~Z 156.05               # trumman lyfts ur med beläggning, panelen
+H3.0 | R6 152.20, Q 111.35, ~R6 152.20                                           # forskare i mikroskop, bakterier
+H3.1 | HE2 0.10, ~HE2 0.10                                                       # tvätt på lina, tvättstuga
+H3.2 | HE1 0.10, ~HE1 0.10                                                       # tvätt dras ut ur maskinen
+=Jag har lagat tvättmaskiner | T 57.05, T 65.15, Z 7.75, ~T 57.05                # man i keps i källaren, plockar isär
+=Och varje vinter får jag | C 134.00, ~C 133.60                                  # kvinna i telefon
+=Det börjar när elen | B 37.60, R1 61.05, X7 34.70                               # vit frontmatare, maskin
+=Tvätten hängs på torkställning | W 297.55, T 70.75, ~W 297.55                   # torkställning, källare
+=Där tar den två dygn | R1 27.35, R10 53.50, ~R1 27.35                           # tvätt hänger, tvättkorg
+=Och någon gång under de två dygnen | R9 30.45, R18 9.15, R18 10.25, ~R9 30.45   # luktar på tröja, grimas
+=Förra vintern ringde en kvinna | C 129.65, R10 243.45, Q 40.65, Z 160.00, ~C 129.65 # kvinna i telefon, tvättstuga
+=Hon hade slutat torktumla | Z 160.00, R1 61.05, Z 163.15, ~Z 160.00             # luckan öppnas, maskin
+=Sen dess luktade tvätten surt | R1 82.45, R6 207.45, ~R1 82.45                  # luktar på grå handduk, blå handduk
+=Hon hade gjort allt som alla | R1 37.85, ~R1 37.85                              # handduk över huvudet
+=Hon hängde glesare | W 289.85, X7 69.15, X7 14.45, ~W 289.85                    # kvinna med handduk, plagg, tvätthög
+=Tvätten torkade fortare | R1 29.65, Z 93.45, R6 58.05, ~R1 29.65                # luktar, grimas
+=När hon gav upp och torktumlade | R13 47.85, R18 11.25, R18 34.65, ~R13 47.85   # maskin, nöjd kvinna
+=Sen kom den tillbaka, så fort | R15 8.30, X7 31.25, ~R15 8.30                   # fuktig handduk
+=Och här är det som nästan ingen vet | X7 6.15, T 74.75, ~X7 6.15                # teknikern
+=Riktigt ren tvätt luktar inte surt | HE4 0.10, R18 34.65, ~HE4 0.10             # handduk, kvinna
+=Lukten kommer från bakterier som redan | R1 93.55, R1 54.95, ~R1 93.55          # fibrer, handduk med kolonier
+=Forskare har pekat ut | R6 88.95, X7 78.85, ~R6 88.95                           # labb, stavbakterier
+=Den tål att torka | R1 91.05, M 143.80, K 185.97, R1 71.95                      # fibrer i mikroskop, bakterier
+=Och den har hittats inne i tvättmaskiner | R9 81.10, R9 84.65, R9 53.10, ~R9 81.10 # beläggning i trumman
+=Torkställningen ger den bara tid | X7 69.15, Z 4.85, Q 40.65, ~X7 69.15         # tvätt
+=Så jag åkte dit och skruvade | R4 7.65, M 188.45, ~R4 7.65                      # tekniker
+=Bakom trumman du ser | B 44.60, B 46.30, ~B 44.60                               # genomskärning
+=Utrymmet mellan dem | T 76.15, T 103.45, Z 63.65, ~T 103.45                     # isärplockad maskin, handske torkar
+=Titta på hennes | !T 77.45, !T 84.95, T 81.95, ~T 81.95                         # beläggning
+=Maskinen var fem år gammal | Z 123.75, X7 123.70, ~Z 123.75                     # blank trumma
+=Så här går det till | HE6 0.10, R9 92.65, ~HE6 0.10                             # sköljmedel i facket, skum
+=I den fastnar hudfett | Z 113.85, T 100.95, Z 127.25, ~Z 113.85                 # slemmigt fack, gummilist
+=Har du hund eller katt | R13 31.75, R9 77.25, ~R13 31.75                        # hundar vid maskinen
+=Det är mat för bakterierna | R9 160.30, R1 68.75, ~R9 160.30                    # bakterier
+=Varje tvätt sköljer rakt igenom | X7 40.65, Z 27.55, Z 109.45, ~X7 40.65        # vatten i trumman
+=Så när du hänger upp tvätten | W 284.55, Z 48.65, R1 22.25, ~W 284.55           # kvinna med handduk, slang med beläggning
+=Sen får det två dygn på sig | T 87.10, T 88.35, ~T 87.10                        # beläggning
+=Därför hjälpte varken fläkten | R1 40.75, Z 154.75, Z 71.55, ~R1 40.75          # kvinna grimaserar
+=De får tvätten att torka fortare | R18 36.15, R9 122.95, R9 58.55, ~R18 36.15   # luktar på filt, beläggning
+=Torktumlaren fungerar | X7 12.65, X7 34.70, ~X7 12.65                           # maskin
+=Värmen hinner före lukten | R9 40.10, Z 133.25, ~R9 40.10                       # kvinnor luktar
+=Och maskinrengöringen i butiken | T 126.00, R18 26.95, R9 127.95, X7 50.65      # butikshylla, maskinrengörare
+=Det tar kalk och tvålrester | R9 133.35, T 128.35, ~R9 133.35                   # innehållsförteckning, SYREBASERAT BLEKMEDEL
+=Det var aldrig hennes fel | R9 26.05, X7 70.35, ~R9 26.05                       # kvinna
+=Det som löser upp hinnan är enzymer | R1 73.15, Z 21.35, ~R1 73.15              # blå enzymer i trumman
+=Tre stycken, med var sitt | R13 41.95, ~R13 41.95                               # bubblor
+=Alfa-amylas löser upp | X7 86.35, X7 89.55, Z 143.25, ~X7 86.35                 # ALFA-AMYLAS
+=Proteas bryter ner | !X7 91.25, X7 94.45, ~X7 94.45                             # PROTEAS
+=Och lipas tar bort fettet | !X7 97.05, ~X7 97.05                                # LIPAS
+=Ett blottar, ett förstör | !X7 100.45, !R1 76.25, ~R1 76.25                      # enzymer
+=Jag satte ihop maskinen | M 221.05, Z 164.55, R15 98.95, R1 99.95, ~M 221.05    # teknikern, tablett, program
+=Tömningsslangen la jag | X16 0.10, ~X16 0.10                                    # slangar
+=Titta på vattnet som kom ut | Z 57.75, Z 38.35, ~Z 57.75                        # brunt vatten
+=Brunt, ur en maskin | Z 83.95, R9 145.85, R19 80.65, Z 35.65, ~Z 83.95          # brunt vatten
+=Två dagar senare ringde hon | W 92.85, ~W 92.85                                 # kvinna i telefon
+=Handdukarna hade hängt | W 281.55, R13 57.35, ~W 281.55                         # kvinna med vit handduk
+=De luktade ingenting | Z 150.05, ~Z 150.05                                      # kvinna med vit handduk
+=Ingen lavendel, ingen havsbris | R1 85.25, R18 11.25, ~R1 85.25                 # kvinna vilar på handduken
+=Du kan testa själv i kväll | D 176.15, P 21.25, Z 35.65, ~D 176.15              # kvinna
+=Luktar den disktrasa | X7 32.65, R13 2.05, Z 93.45, R9 40.10, ~X7 32.65         # kvinna luktar på handduk
+=Då följde lukten med ur maskinen | !R9 120.05, ~R9 120.05                       # beläggning
+=Du behöver inte börja torktumla | R13 21.65, R13 22.85, Z 160.00, ~R13 21.65    # kvinna med tablett
+=Du behöver ingen avfuktare | Z 136.35, ~Z 136.35                                # tabletten löses upp
+=Du behöver rengöra maskinen | Z 107.05, R13 28.25, R1 103.85, ~Z 107.05         # tablett i hand, i trumman
+=Tabletten jag använde heter | Z 179.85, !C 204.65                     # Maskinrent
+=Den passar alla tvättmaskiner | !X7 121.55, Q 78.70, Z 160.00, R1 101.85        # tablett i frontmatare, maskiner
+=En tablett i månaden | R13 30.75, R13 55.85, R1 99.95, R1 103.85, R15 98.95, ~R13 30.75 # programknapp, trumman med vatten
+=Just nu får du fyrtio |-0.10| OFFER 0                                           # erbjudandebilden
+=Klicka på länken |-0.10| Z 88.25, R10 44.30, R9 280.20                          # golden retriever

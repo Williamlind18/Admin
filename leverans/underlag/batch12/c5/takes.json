@@ -1,0 +1,261 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Jag har aldrig vågat säga det till mamma.",
+   "Men hennes handdukar luktar.",
+   "Hon känner det inte själv, och det finns en förklaring till det.",
+   "Du känner inte hur ditt eget hem luktar.",
+   "Näsan stänger av lukter som den känner varje dag.",
+   "Det var därför mamma inte förstod vad jag pratade om.",
+   "Ta en ren handduk hemifrån och lukta på den någon annanstans.",
+   "Jag gjorde det med en av mammas.",
+   "Då förstod jag varför hon aldrig hade märkt något."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H2",
+   "H3",
+   "H3",
+   "H3"
+  ],
+  "prompt": "Jag har aldrig vågat säga det till mamma. Men hennes handdukar luktar. Hon känner det inte själv, och det finns en förklaring till det. Du känner inte hur ditt eget hem luktar. Näsan stänger av lukter som den känner varje dag. Det var därför mamma inte förstod vad jag pratade om. Ta en ren handduk hemifrån och lukta på den någon annanstans. Jag gjorde det med en av mammas. Då förstod jag varför hon aldrig hade märkt något."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Mamma är den renligaste människa jag vet.",
+   "Hon stryker örngott och viker handdukar i tre delar.",
+   "Hon bor kvar i huset där jag växte upp, tillsammans med hunden.",
+   "Varje gång vi kommer dit har hon bäddat rent åt oss.",
+   "Men de senaste åren har det luktat något.",
+   "Inte smuts, utan något instängt, som blöt hund och källare.",
+   "Det sitter i handdukarna och i lakanen."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Mamma är den renligaste människa jag vet. Hon stryker örngott och viker handdukar i tre delar. Hon bor kvar i huset där jag växte upp, tillsammans med hunden. Varje gång vi kommer dit har hon bäddat rent åt oss. Men de senaste åren har det luktat något. Inte smuts, utan något instängt, som blöt hund och källare. Det sitter i handdukarna och i lakanen."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Jag sa ingenting.",
+   "Hur säger man en sån sak till sin mamma?",
+   "Min man kände det också.",
+   "Barnen frågade varför mormors handdukar luktade konstigt, och jag hyssjade dem.",
+   "Mamma märkte ingenting.",
+   "En gång luktade hon på handduken, såg på mig och sa att den var nytvättad.",
+   "Och det var den."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag sa ingenting. Hur säger man en sån sak till sin mamma? Min man kände det också. Barnen frågade varför mormors handdukar luktade konstigt, och jag hyssjade dem. Mamma märkte ingenting. En gång luktade hon på handduken, såg på mig och sa att den var nytvättad. Och det var den."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Sen läste jag varför.",
+   "Näsan vänjer sig vid lukter som den känner hela tiden.",
+   "Efter en stund slutar hjärnan helt enkelt att rapportera dem.",
+   "Det är därför du känner lukten hemma hos andra, men aldrig hemma hos dig själv.",
+   "Mamma var inte slarvig.",
+   "Hon var hemmablind, fast med näsan.",
+   "Och det kunde jag också vara, utan att veta om det."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Sen läste jag varför. Näsan vänjer sig vid lukter som den känner hela tiden. Efter en stund slutar hjärnan helt enkelt att rapportera dem. Det är därför du känner lukten hemma hos andra, men aldrig hemma hos dig själv. Mamma var inte slarvig. Hon var hemmablind, fast med näsan. Och det kunde jag också vara, utan att veta om det."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Så jag gjorde ett test.",
+   "Jag tog med en av hennes rena handdukar hem till mig.",
+   "Där blötte jag ett hörn i varmt vatten och luktade.",
+   "Det luktade disktrasa.",
+   "Sen gjorde jag samma sak med en av mina egna, hemma hos henne.",
+   "Den luktade också, bara svagare.",
+   "Jag hade inte heller känt något."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Så jag gjorde ett test. Jag tog med en av hennes rena handdukar hem till mig. Där blötte jag ett hörn i varmt vatten och luktade. Det luktade disktrasa. Sen gjorde jag samma sak med en av mina egna, hemma hos henne. Den luktade också, bara svagare. Jag hade inte heller känt något."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Jag ringde en reparatör som har lagat tvättmaskiner i nitton år.",
+   "Han blev inte ens förvånad.",
+   "Det sitter inte i handdukarna, sa han.",
+   "Det sitter i maskinen, på ett ställe du inte ser.",
+   "Bakom trumman finns en yttertrumma, och utrymmet mellan dem är förseglat.",
+   "Där lägger sig tvättmedel och sköljmedel som en kladdig hinna.",
+   "I den fastnar hår, hudfett och svett, och där växer bakterierna som luktar."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag ringde en reparatör som har lagat tvättmaskiner i nitton år. Han blev inte ens förvånad. Det sitter inte i handdukarna, sa han. Det sitter i maskinen, på ett ställe du inte ser. Bakom trumman finns en yttertrumma, och utrymmet mellan dem är förseglat. Där lägger sig tvättmedel och sköljmedel som en kladdig hinna. I den fastnar hår, hudfett och svett, och där växer bakterierna som luktar."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Varje tvätt sköljer rakt igenom det där, sa han.",
+   "Det byggs på så långsamt att ingen märker när det börjar.",
+   "Därför hjälper det inte att tvätta oftare.",
+   "Maskinrengöringen i butiken är mest syrebaserat blekmedel.",
+   "Det tar kalk och tvålrester, men inte fett och protein.",
+   "Och så sa han en sak till.",
+   "Säg till din mamma att det inte är hennes fel."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Varje tvätt sköljer rakt igenom det där, sa han. Det byggs på så långsamt att ingen märker när det börjar. Därför hjälper det inte att tvätta oftare. Maskinrengöringen i butiken är mest syrebaserat blekmedel. Det tar kalk och tvålrester, men inte fett och protein. Och så sa han en sak till. Säg till din mamma att det inte är hennes fel."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Det som tar fett och protein är enzymer, sa han.",
+   "Alfa-amylas löser upp hinnan som håller ihop allt.",
+   "Proteas bryter ner hår och hudrester.",
+   "Och lipas tar bort fettet som bakterierna lever på.",
+   "Ett blottar, ett förstör och ett svälter ut resten.",
+   "Jag beställde ett paket tabletter samma kväll.",
+   "Sen var det bara det svåra kvar."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Det som tar fett och protein är enzymer, sa han. Alfa-amylas löser upp hinnan som håller ihop allt. Proteas bryter ner hår och hudrester. Och lipas tar bort fettet som bakterierna lever på. Ett blottar, ett förstör och ett svälter ut resten. Jag beställde ett paket tabletter samma kväll. Sen var det bara det svåra kvar."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Jag åkte hem till mamma en lördag.",
+   "Jag sa att jag hade läst om något som alla tvättmaskiner får.",
+   "Jag sa att jag hade kört en tablett i min, och att vattnet blev brunt.",
+   "Det var sant.",
+   "Vi la en tablett i hennes maskin, tom, på ett varmt program.",
+   "Hon stod med armarna i kors och tittade genom luckan.",
+   "Sen blev hon tyst."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Jag åkte hem till mamma en lördag. Jag sa att jag hade läst om något som alla tvättmaskiner får. Jag sa att jag hade kört en tablett i min, och att vattnet blev brunt. Det var sant. Vi la en tablett i hennes maskin, tom, på ett varmt program. Hon stod med armarna i kors och tittade genom luckan. Sen blev hon tyst."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Vattnet bakom glaset var gråbrunt.",
+   "Men jag torkar ju ur den varje vecka, sa hon.",
+   "Jag vet, mamma.",
+   "Tre veckor senare sov vi över igen.",
+   "Handdukarna luktade ingenting.",
+   "Ingen lavendel, ingen havsbris, bara ingenting.",
+   "Och jag behövde aldrig säga hur det hade luktat."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Vattnet bakom glaset var gråbrunt. Men jag torkar ju ur den varje vecka, sa hon. Jag vet, mamma. Tre veckor senare sov vi över igen. Handdukarna luktade ingenting. Ingen lavendel, ingen havsbris, bara ingenting. Och jag behövde aldrig säga hur det hade luktat."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
+   "Den passar alla tvättmaskiner, och över femtontusen kunder använder den redan.",
+   "Mamma kör en i månaden nu, och det gör jag också.",
+   "Just nu får du fyrtio procents rabatt när du köper två paket.",
+   "Då kostar båda sexhundranitton kronor.",
+   "Behåll båda, så räcker de i två hela år, eller ge det ena till någon du tycker om.",
+   "Märker du ingen skillnad får du pengarna tillbaka inom trettio dagar.",
+   "Klicka på länken och säkra erbjudandet medan det gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "prompt": "Tabletten heter Maskinrent och kommer från svenska Norrtvätt. Den passar alla tvättmaskiner, och över femtontusen kunder använder den redan. Mamma kör en i månaden nu, och det gör jag också. Just nu får du fyrtio procents rabatt när du köper två paket. Då kostar båda sexhundranitton kronor. Behåll båda, så räcker de i två hela år, eller ge det ena till någon du tycker om. Märker du ingen skillnad får du pengarna tillbaka inom trettio dagar. Klicka på länken och säkra erbjudandet medan det gäller."
+ }
+]

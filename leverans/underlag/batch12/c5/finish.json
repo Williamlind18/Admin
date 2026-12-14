@@ -1,0 +1,8 @@
+{"bed": "/home/user/Admin/leverans/underlag/musik_vinnare/musik_b1-C3.mp3", "bed_db": -23, "bed_ss": 40,
+ "overlays": [["gfx/lab_hook_{H}.png", 0, "hookend"],
+  ["gfx/lab_nasan.png", "Näsan vänjer sig|start|-0.15", "Näsan vänjer sig|end|0.2"],
+  ["gfx/lab_steg1.png", "Jag tog med en av hennes|start|-0.15", "Jag tog med en av hennes|end|0.2"],
+  ["gfx/lab_steg2.png", "Där blötte jag|start|-0.1", "Där blötte jag|end|-0.6"],
+  ["gfx/lab_steg3.png", "Där blötte jag|end|-0.6", "Det luktade disktrasa|end|0.15"],
+  ["gfx/lab_amylas.png", "Alfa-amylas löser upp|start|-0.15", "Alfa-amylas löser upp|end|0.15"],
+  ["gfx/lab_mamma.png", "Mamma kör en i månaden|start|-0.15", "Mamma kör en i månaden|end|0.1"]]}

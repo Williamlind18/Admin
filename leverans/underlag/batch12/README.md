@@ -47,3 +47,33 @@ python3 tools/edl_dry.py DIR H2       # LOOP = 0, inga SHORT/BUSY/SLOW
 NO_ENDCARD=1 END_STILL=1.6 python3 tools/build_picture.py H2
 python3 tools/finish.py DIR H2
 ```
+
+## C2, C5 och C4: klipplistor ur kandidatlistor (2026-12-14)
+
+Byggordning C2 → C5 → C4. C3 väntar på att användaren väljer röst (kontot har ingen svensk kvinnoröst 45–55 år).
+
+- **Röster** (eleven_v4, `sv`, elva stycketagningar var, inga regi-taggar, cirka 2 000 krediter per koncept):
+  C2 och C4 `PLzKW5f9DmyCn5Vot26M` (mannen från batch 11), C5 `LzJuwbGODHbc1VvzbMrf` ("kvinna 30-40 år skånsk - SE").
+  Tagningar och ordtider i `c2/`, `c4/`, `c5/` (`takes/`, `takes.json`).
+- **Inga nya Higgsfield-klipp.** Allt är bibliotekets film. Torkställning, fläkt, avfuktare, villa och barn saknas nästan
+  helt i biblioteket; raderna visar närmaste motiv (tvätt som hänger, tvättstuga, källare).
+- **`tools/autoedl2.py DIR`** skriver `edl_src.txt` ur `plan.txt`, där varje rad listar kandidatklipp i prioritetsordning:
+  - `=Början på meningen | A 12.3, E 44.1, ~A 12.3` och hookrader `H1.0 | ...`. Verktyget tar kandidater i tur och ordning
+    tills raden är täckt, aldrig förbi ett scenklipp, högst `CAP` s per klipp (3,6), kortast 0,95 s, och sträcker högst
+    till 0,88.
+  - `~SRC t` lägger till de 14 bildmässigt närmaste klippen ur biblioteket (CLIP-embedding) som reserv.
+  - `!SRC t` tvingar ett klipp (hoppar över likhetsspärrarna och minsta längd).
+  - Kroppen fylls först och delas av alla hooks; hookarna väljer sedan bland det som är kvar.
+  - Spärrar mot samma film två gånger: samma scenklipp, `!same A t, B t` (samma film i olika källfiler), CLIP-likhet över
+    0,93 och miniatyr-korrelation över 0,88 (`tools/thumbs.py` gör `broll_thumbs.npy` ur bibliotekets kontaktark).
+  - `!avoid SRC t, ...` spärrar klipp helt (till exempel aknebilderna i video1 och Uproots kundkollage i video15).
+  - `PRIOR=b12c1,b12c2` räknar klipp i tidigare koncept och spärrar de som redan finns i två (skillens regel).
+- **Granskning:** `edl_sheet.py` efter varje omgång. Det fångade bland annat: samma kvinna med grå handduk i två källor
+  (video1 29.6 = video6 226–227), samma frontmatare i b1 C3 och mr9 tvättstuga, video7 67.8 = b1 C3 44.6
+  (genomskärningen), en flaska märkt "Lipase" i video22 137 och engelska "ALPHA AMYLASE" i video37 233.
+- **Skyltar:** `tools/gfx_c2.py`, `gfx_c4.py`, `gfx_c5.py` (stil `gfx12lib.py`). C2 och C5 använder de svenska
+  enzymskyltarna som redan finns i `textfri_07_video36` (ALFA-AMYLAS 86.3, PROTEAS 91.2, LIPAS 97.0) och
+  `textfri_09_vslenzymer` (PROTEAS 41, LIPAS 61); C4 lägger egna skyltar på enzymfilmen ur video4.
+- **Musik:** C2 b3 C3 från start, C5 b1 C3 från 40 s, C4 b3 C3 från 25 s (`bed_ss` i `finish.json`, stöd i
+  `tools/finish.py`), så att ingen bädd börjar likadant som i ett annat koncept.
+- **Captions:** `tools/capsplit.py` föreslår delningar; de rättades för hand till 1–3 ord i `capfix12.json`.

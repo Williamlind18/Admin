@@ -33,7 +33,7 @@ ovs = [(os.path.join(W, p.replace('{H}', H)), resolve(a), resolve(b)) for p, a, 
 for p, a, b in ovs: print('overlay', os.path.basename(p), round(a, 2), round(b, 2))
 # 3. audio graph
 bed = cfg['bed']; bdb = cfg.get('bed_db', -23); FO = round(D - 2.2, 2)
-bed_in = (['-stream_loop', '-1'] if cfg.get('loop') else []) + ['-i', bed]
+bed_in = (['-stream_loop', '-1'] if cfg.get('loop') else []) + (['-ss', str(cfg['bed_ss'])] if cfg.get('bed_ss') else []) + ['-i', bed]
 amix = (f"[vo_in]aresample=48000,apad,atrim=0:{D}[vo];[bed_in]aresample=48000,atrim=0:{D},afade=t=out:st={FO}:d=2.2,"
         f"volume={bdb}dB[bed];[vo][bed]amix=inputs=2:duration=first:normalize=0")
 m = subprocess.run(['ffmpeg', '-v', 'info', '-i', f'{B}/vo_{H}.wav'] + bed_in + ['-filter_complex',

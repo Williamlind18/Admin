@@ -1,0 +1,9 @@
+{"bed": "/home/user/Admin/leverans/underlag/musik_vinnare/musik_b3-C3.mp3", "bed_db": -23, "bed_ss": 25,
+ "overlays": [["gfx/lab_hook_{H}.png", 0, "hookend"],
+  ["gfx/lab_k1.png", "Ett: dra undan|start|-0.15", "Ett: dra undan|end|0.2"],
+  ["gfx/lab_k2.png", "Två: dra ut|start|-0.15", "Två: dra ut|end|0.2"],
+  ["gfx/lab_k3.png", "Tre: blöt en ren|start|-0.15", "Tre: blöt en ren|end|0.2"],
+  ["gfx/lab_amylas.png", "Alfa-amylas löser upp|start|-0.15", "Alfa-amylas löser upp|end|0.15"],
+  ["gfx/lab_proteas.png", "Proteas bryter ner|start|-0.15", "Proteas bryter ner|end|0.15"],
+  ["gfx/lab_lipas.png", "Och lipas tar bort|start|-0.15", "Och lipas tar bort|end|0.15"],
+  ["gfx/lab_atta.png", "Åtta år, i ett enda|start|-0.15", "Hon tittade på hinken|end|0.1"]]}

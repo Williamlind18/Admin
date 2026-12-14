@@ -1,0 +1,92 @@
+# B12 C4 Fjorton mil. Candidate shots per line (autoedl2.py). PRIOR=b12c1,b12c2,b12c5.
+!same B 37.60, Q 97.20
+!same W 284.55, R19 77.25, D 174.10, R13 38.45
+!same X7 31.25, R9 40.10, B 34.55
+!same T 87.10, R19 50.10
+!same R1 29.65, R6 227.25, R6 226.05
+!same B 44.60, K 67.85
+!same Z 136.35, R1 103.85
+!same Z 179.85, X7 129.85
+!same X7 100.45, R4 100.25, R9 235.75
+!same B 22.75, R9 29.05
+!same C 53.95, T 34.05
+!same Q 127.80, W 302.68, R6 196.55
+!same J 72.95, R10 56.30
+!avoid R1 0.05, R1 1.65, R1 31.95, R1 33.55, R1 34.45, R1 53.85, R1 51.55, R1 52.95, R15 44.85, R15 45.95, R15 67.05, R15 68.45, R15 91.45, R15 92.75, R15 94.65, R15 96.35, M 233.00, M 232.98, A 137.15
+H1.0 | M 59.25, A 13.15, A 23.15, ~M 59.25                                      # teknikern vid bilen, mannen vid maskinen
+H1.1 | A 35.35, A 34.15, ~A 35.35                                                # reparatören jobbar
+H1.2 | M 221.05, R10 23.05, Z 107.05, R1 99.95, R15 41.65                        # gummilisten, tablett
+H2.0 | M 59.25, A 140.75, ~M 59.25                                               # teknikern vid bilen
+H2.1 | J 50.25, R12 10.98, R6 171.75, ~J 50.25                                   # gummilist, fack
+H2.2 | R9 20.22, A 132.05, M 60.90, ~R9 20.22                                    # tekniker
+H3.0 | !R15 0.05, !R15 1.95, D 25.25, R6 58.05, R15 102.15, Z 160.00, X7 34.70              # nya maskiner
+H3.1 | A 91.55, R8 16.95, ~A 91.55                                               # tekniker pratar
+H3.2 | R15 41.65, R15 37.75, ~R15 37.75                                          # gummilisten
+=Jag har lagat tvättmaskiner i nitton | A 23.15, A 13.15, ~A 23.15               # mannen vid maskinen
+=De flesta står i hus | A 140.75, A 142.15, ~A 140.75                            # maskinen utomhus, villa
+=Dit ut åker ingen reparatör | M 59.25, C 7.25, ~M 59.25                         # skåpbilen
+=Framkörningen kostar lika mycket | A 35.35, A 38.75, A 22.15, ~A 35.35          # reparatören jobbar
+=Och jag ska vara ärlig | A 91.55, ~A 91.55                                      # tekniker pratar
+=Många gånger när någon ringer | R15 65.55, R15 19.75, ~R15 65.55                # kvinna luktar vid maskinen
+=Förra vintern ringde en kvinna | W 92.85, C 129.65, ~W 92.85                    # kvinna i telefon
+=Maskinen var åtta år gammal | Q 40.65, R15 102.15, R6 207.45, ~R15 102.15       # maskin, luktar
+=Hon hade kört den tom på nittio | R6 114.35, Q 68.25, R4 44.25, ~R6 114.35      # panelen
+=Hon hade testat ättika | A 96.25, A 95.35, A 107.75, R4 34.55, ~A 96.25          # ättika, oxiclean, affresh
+=Lukten försvann i några dagar | R15 8.35, R12 36.20, ~R15 8.35                  # luktar
+=Nu valde hon mellan | C 133.60, R15 1.95, R10 50.75, ~R10 50.75                 # telefon, nya maskiner
+=Hon ringde mig | W 93.45, ~W 93.45                                              # telefon
+=Jag åkte dit, och jag hittade | A 13.15, A 27.85, ~A 27.85                      # reparatören vid maskinen
+=Det jag gjorde hade hon kunnat | A 123.45, A 130.65, ~A 123.45                  # tablett i handen
+=Så här är tre saker att kolla | A 132.05, M 60.90, ~A 132.05                    # teknikern
+=Ett: dra undan gummilisten | R15 41.65, A 19.35, R15 37.75, ~R15 41.65         # gummilisten
+=Två: dra ut tvättmedelsfacket | !R15 22.25, R6 171.75, R6 140.05, ~R15 22.25    # facket
+=Tre: blöt en ren handduk | M 319.92, T 293.18, X7 32.65, Q 127.80               # handduk
+=Är det svart i vecket | R15 39.85, R15 56.45, R15 65.55, ~R15 39.85             # svart, slem, luktar
+=Då är maskinen inte trasig | A 145.25, A 146.35, ~A 145.25                      # maskinen
+=Den är smutsig, på ett ställe | R15 17.95, A 55.55, ~R15 17.95                  # baksidan
+=Det du ser i gummilisten | Z 15.40, Z 113.85, R15 43.95, A 113.55, ~R15 41.65   # gummilisten
+=Bakom trumman finns en yttertrumma | A 38.75, A 116.95, ~A 116.95               # trumman lyfts, yttertrumma
+=Utrymmet mellan dem är förseglat | A 118.75, A 72.75, ~A 118.75                 # yttertrumma
+=Jag skruvade loss panelen | A 22.15, A 27.85, A 34.15, ~A 22.15                 # panelen av
+=Så här såg det ut efter åtta år | A 78.85, A 59.95, ~A 78.85                     # beläggning
+=En gråbrun, slemmig hinna | A 86.85, A 90.05, A 54.65, ~A 86.85                 # hinna
+=Den börjar med rester av tvättmedel | J 72.95, A 103.05, ~J 72.95               # tvättmedel
+=I den fastnar hår, hudfett | A 112.25, A 115.75, R15 56.45, ~A 115.75           # gummilist, slem
+=Har du hund eller katt | A 52.15, R15 35.35, E 69.95, ~E 69.95                  # hund
+=Sen kommer bakterierna | R9 160.30, R10 92.05, M 143.80                         # bakterier
+=Varje tvätt sköljer rakt igenom det | A 81.95, A 85.45, ~A 81.95                 # vatten
+=Det är det som luktar, inte maskinen | A 65.25, !R15 35.85, A 54.65             # luktar, beläggning
+=Nittio grader med tom maskin | A 149.45, A 163.55, R6 114.35, ~A 149.45         # hett vatten
+=Det är som att skölja en flottig | A 97.95, A 100.05, ~A 97.95                   # hand i smutsigt vatten
+=Ättikan späds ut | E 109.85, !A 88.55, A 85.45, Z 109.45                        # vätska hälls i
+=Och läs på maskinrengöringen | R15 47.75, A 101.75, ~R15 47.75                  # butikshylla
+=Nästan alla bygger på syrebaserat | R15 49.35, A 102.45, ~R15 49.35             # etiketten
+=Det tar kalk och tvålrester | A 105.45, A 103.05, R15 56.45, ~A 105.45          # pulver, slem
+=Det var inte hennes fel | A 223.35, Z 4.85, ~A 223.35                           # kvinna
+=Det som tar fett och protein är enzymer | R4 85.05, R4 86.05, R4 91.05          # enzymer
+=Tre stycken, med var sitt | R4 89.35, ~R4 89.35                                 # enzymer
+=Alfa-amylas löser upp | R4 94.15, R9 225.75, ~R4 94.15                          # enzymer (egen skylt)
+=Proteas bryter ner | R4 96.85, ~R4 96.85                                        # enzymer (egen skylt)
+=Och lipas tar bort fettet | R4 91.05, R1 76.25, ~R4 91.05                       # enzymer (egen skylt)
+=Ett blottar, ett förstör | R1 71.95, R4 100.25, ~R1 71.95                       # enzymer
+=Jag hade en tablett i bilen | A 130.65, R15 101.25, ~R15 101.25                 # tablett i handen
+=Tom maskin och ett varmt program | R15 97.55, A 198.05, ~R15 97.55              # tablett i trumman
+=Tömningsslangen la jag i en hink | A 110.45, R15 89.75, ~A 110.45               # slangen i hinken
+=Titta på det som kom ut | !A 108.85, A 164.95, A 110.45                         # brunt vatten
+=Åtta år, i ett enda program | A 158.85, A 160.05, ~A 158.85                     # mannen visar muggen
+=Hon tittade på hinken | R15 62.45, ~R15 62.45                                   # kvinna tittar
+=Har jag betalat nittonhundra | R15 10.85, R15 19.75, ~R15 10.85                 # kvinna
+=Ja, sa jag | A 91.55, A 132.05, M 60.90, ~M 60.90                               # tekniker
+=Hon ringde veckan efter | W 93.45, C 129.65, ~W 93.45                           # telefon
+=Handdukarna luktade ingenting | A 189.15, R18 34.65, M 402.70                   # kvinna med handduk
+=Ingen lavendel, ingen havsbris | Z 150.05, M 402.70, R1 85.25, ~M 402.70        # nöjd
+=Maskinen står kvar | A 216.25, A 146.35, ~A 216.25                              # maskinerna
+=Läcker din maskin | A 140.75, A 142.15, ~A 142.15                               # maskin
+=Men luktar den, gör de tre kollarna | R15 41.65, R15 22.25, ~R15 37.75          # gummilist, fack
+=Och kör en tablett | R15 97.55, A 198.05, ~A 198.05                             # tablett
+=Tabletten heter Maskinrent | !C 204.65, !Z 179.85                               # Maskinrent
+=Den kommer hem i brevlådan | R15 101.25, A 198.05, A 125.05, ~R15 101.25        # leverans
+=Den passar alla tvättmaskiner | A 216.25, R10 50.75, R9 45.70, A 145.25, A 146.35, X7 12.65, R15 102.15, Q 40.65, ~X7 12.65 # maskiner
+=En tablett i månaden håller | A 125.05, R15 98.95, ~A 125.05                    # tablett
+=Just nu får du fyrtio |-0.10| OFFER 0                                           # erbjudandebilden
+=Klicka på länken |-0.10| A 223.35, A 52.15, R9 77.25, ~A 223.35                 # kvinna med hund

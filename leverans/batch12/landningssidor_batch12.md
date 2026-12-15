@@ -1,0 +1,48 @@
+# Register: batch 12, koncept och landningssida
+
+Facit för vilket koncept som hör till vilken sida (enligt `landningssidor_b12_brief.md`, avsnitt 2, på grenen
+`claude/funny-rubin-truuco`). Uppdateras varje gång en sida skapas eller byter status. Adresserna ändras aldrig.
+
+| Koncept | Annonser (Ads Manager) | Adress | Märkning | Sid-id | Status |
+|---|---|---|---|---|---|
+| C1 Hundfilten | ny batch 12 – C1 H1, H2, H3 | `norrtvatt.se/pages/hundens-filtar` | `b12-c1` | Ark-utkasttema 7afefe75, `pages/pages/hundens-filtar.html` (commit 0845361a) | förhandsvisad |
+| C2 Torkställningen | ny batch 12 – C2 H1, H2, H3 | `norrtvatt.se/pages/sur-tvatt-pa-torkstallningen` | `b12-c2` | Ark-utkasttema 7afefe75, `pages/pages/sur-tvatt-pa-torkstallningen.html` (commit 0845361a) | godkänd av ägaren (därefter nya bilder) |
+| C3 Lakanen | ny batch 12 – C3 H1, H2, H3 | `norrtvatt.se/pages/unkna-lakan` | `b12-c3` | Ark-utkasttema 7afefe75, `pages/pages/unkna-lakan.html` (commit 0845361a) | förhandsvisad |
+| C4 Fjorton mil | ny batch 12 – C4 H1, H2, H3 | `norrtvatt.se/pages/innan-du-ringer-reparatoren` | `b12-c4` | Ark-utkasttema 7afefe75, `pages/pages/innan-du-ringer-reparatoren.html` (commit 0845361a) | förhandsvisad |
+| C5 Näsblind | ny batch 12 – C5 H1, H2, H3 | `norrtvatt.se/pages/kanner-du-lukten-sjalv` | `b12-c5` | Ark-utkasttema 7afefe75, `pages/pages/kanner-du-lukten-sjalv.html` (commit 0845361a) | förhandsvisad |
+
+Tills en sida är publicerad går konceptets annonser till `norrtvatt.se/pages/darfor-luktar-tvatten`.
+
+Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publicerad*.
+
+## Så är sidorna byggda
+
+- Samma sätt som batch 11 (se `leverans/batch11/landningssidor_batch11.md`): en sida är en fil i temat,
+  `pages/pages/<adress>.html` plus `templates/pages/<adress>.json` (`base` = `/pages/darfor-luktar-tvatten`,
+  `title` = sidtiteln + " – NORRTVÄTT"). Det finns inget Shopify-sid-id.
+- Utkasttemat är **7afefe75** ("Batch 12: landningssidor (kopia av live 15 dec)"), en färsk kopia av det skarpa temat
+  2026-12-15. Kopian jämfördes mot norrtvatt.se samma dag: startsidan, husdjurssidan, de fem batch 11-sidorna, om oss
+  och de tre produktsidorna har samma text, bilder och länkar. Inget annat utkast följer med.
+- Stommen är batch 11-sidan `skoljmedel-och-sur-tvatt.html` (allt utanför `.ntlp`, stilarna och de gemensamma blocken
+  ordagrant). Texten per koncept kommer ordagrant ur briefen.
+- Varje sida är märkt: en kommentar `<!-- BATCH 12 · Cx … -->` först i sidans innehåll och `data-koncept="b12-cx"` på
+  `.ntlp`. Sidorna visas bara på svenska, som batch 11-sidorna (samma skript i `.ntlp`).
+- Bilderna: de elva stillbilderna ur annonserna är återskapade skarpare med Higgsfield Nano Banana Pro (ägarens önskan
+  2026-12-15), med originalet som referens och samma motiv och utsnitt, 1080 x 1080 px. De ligger i butikens egen
+  bildlagring i Ark, inte på GitHub. Hinkbilden (`b12_c1_hinken.jpg`) används inte: en AI-bild av smutsvatten efter en
+  rengöring skulle se ut som ett bevis på effekten, och C1-sidan fungerar utan den.
+- Ägaren lät mig välja (2026-12-15): C4 har raden utan siffra ("Ringa någon, och betala för framkörningen innan arbetet
+  ens har börjat."), briefens eget alternativ, eftersom summan bara bygger på forumexempel.
+- Inga sidor ligger i menyn och inga omdirigeringar är skapade.
+- Publicering av utkastet ersätter det skarpa temat på alla marknader. Kontrollera före publicering att det skarpa
+  temat inte har ändrats sedan kopian gjordes (2026-12-15 15:07).
+
+## Historik
+
+- 2026-12-15: Utkast 7afefe75 skapat som kopia av det skarpa temat och kontrollerat mot live. Tolv bilder uppladdade.
+- 2026-12-15: C2 byggd, kontrollerad enligt briefens avsnitt 8 och förhandsvisad. Husdjurssidan och batch 11-sidorna är
+  oförändrade i utkastet.
+- 2026-12-15: Ägaren godkände C2 och bad om skarpare bilder. Elva bilder återskapade med Nano Banana Pro och uppladdade;
+  C2 fick de nya bilderna. C5, C4, C3 och C1 byggda i samma utkast (ägaren lät mig välja upplägg), kontrollerade enligt
+  avsnitt 8 och förhandsvisade (commit 0845361a). Husdjurssidan, de fem batch 11-sidorna, startsidan och om oss är
+  oförändrade i utkastet.

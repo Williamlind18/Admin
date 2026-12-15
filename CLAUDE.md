@@ -238,6 +238,10 @@ Five new concepts (C1–C5) built on who buys most and on that buyer's everyday 
   C4 `PLzKW5f9DmyCn5Vot26M`, C5 `LzJuwbGODHbc1VvzbMrf`. No new Higgsfield clips. Voice, edit lists and tools:
   `leverans/underlag/batch12/`. C1's voice is `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"); its main footage is `video64`, cleaned as
   `leverans/underlag/textfri/textfri_17_video64.mp4`.
+- **Ad copy and landing pages (2026-12-15):** `annonstexter_b12.md` has one primary text and the headlines per concept.
+  `landningssidor_b12_brief.md` is the build brief for one landing page per concept (C1 too), with stills in
+  `landningssidor/bilder/`. The pages are built in another session, on Ark, like the five live batch 11 pages. Do not
+  build or change store pages from here.
 - **Core buyer:** a woman aged 55–64 with a dog, in a house in a small town or the countryside. Batch 11's concepts
   were untested when batch 12 was written, so batch 12 does not build on their results.
 - **Concepts:** C1 Hundfilten, C2 Torkställningen, C3 Lakanen, C4 Fjorton mil, C5 Näsblind. Build order C1, C2, C5,

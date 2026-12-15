@@ -17,6 +17,9 @@ nya målgrupper utan husdjur och är inte testad ännu.
 | Fil | Innehåll |
 |---|---|
 | `koncept_b12.md` | Vem som köper mest, hennes vardag just nu (med källor), de fem koncepten med hooks, idéer som väntar, risker |
+| `annonstexter_b12.md` | Primärtext, rubriker, beskrivning och länk per koncept, och hur annonserna läggs upp (2026-12-15) |
+| `landningssidor_b12_brief.md` | Byggbrief för en egen landningssida per koncept, med all sidtext. Ges till sessionen som bygger i butiken (2026-12-15) |
+| `landningssidor/bilder/` | Tolv kvadratiska stillbilder ur annonserna till landningssidorna, utan text och ansikten |
 | `C1_hundfilten/manus_b12_c1.txt` | "Jag tvättade hundens filtar varje vecka." Kvinna 60+ berättar. 645 ord med H1 |
 | `C2_torkstallningen/manus_b12_c2.txt` | Sur tvätt på torkställningen i vinter. Reparatören berättar. 683 ord |
 | `C3_lakanen/manus_b12_c3.txt` | Nattsvett och lakan. Kvinna runt 50 berättar, systern på tvätteri är auktoriteten. 610 ord |
@@ -39,8 +42,9 @@ ATT KÄNNA TILL och RÖSTREGI.
    krediter: fråga först, som för b11 C4. C1 klarar sig på biblioteket.
 5. **Påståenden.** Systern på tvätteriet (ny persona), "nittonhundra kronor" i C4, "kommer hem i brevlådan" i C4 och
    reparatörens rad om ren tvätt i C2. Alternativ står under PÅSTÅENDEN i respektive manus.
-6. **Landningssidor.** C1 går till `/pages/darfor-luktar-tvatten`. Rubrikförslag för C2–C5 står i `koncept_b12.md`.
-   Sidorna byggs i en annan session. Bygg eller ändra inga butikssidor härifrån.
+6. **Landningssidor.** Varje koncept får en egen sida, även C1 (2026-12-15). Adresser och all text står i
+   `landningssidor_b12_brief.md`. Tills en sida är publicerad går konceptets annonser till
+   `/pages/darfor-luktar-tvatten`. Sidorna byggs i en annan session. Bygg eller ändra inga butikssidor härifrån.
 
 ## Byggordning
 

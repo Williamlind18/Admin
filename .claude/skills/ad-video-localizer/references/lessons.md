@@ -253,3 +253,8 @@
   the leftover edge into white blocks. Pad titles ~20 px beyond the letters and check each title at full size after LaMa.
 - `lama_inpaint.py` crashed on the first frame: H = 900 is not divisible by 8, and a crop that reaches the bottom edge
   gave LaMa an odd size. The crop now grows the other way (`_fit8`). The script is now in this skill's `scripts/`.
+- Number words are swapped for digits in the .ass after `make_captions.py` ("fyrtio procent rabatt" → "40% rabatt"), but
+  its `{\fsNN}` shrink was sized for the long words, so the short caption came out small. Drop the override on any line
+  whose text is now ≤ 14 characters.
+- A new offer can make the Swedish lines shorter than the original's: with tempo at 0.95 and gaps at 0.42 the next line still
+  comes ~0.9 s early. Accept it if the title then appears while its key words are spoken, or lengthen the line a little.

@@ -389,19 +389,21 @@ Source: release video76 (Uproot Clean, "A public apology to every pet owner who 
 script `leverans/manus_norrtvatt_video76.txt`, text-free footage `leverans/textfria/norrtvatt_video76_textfri.mp4`. No parent.
 - Made 1:1: same shots, cuts, structure, tone and length; 22 Swedish sentences in the original's order, each placed where the
   original's sentence sits (mean 0.6 s off). "Maskinrent har enzymerna" lands on the tablet, "syrebleke har noll" on the
-  oxygen-bleach packs, the offer lines on the Swedish titles ("Köp två askar" ~1.5 s after its title).
+  oxygen-bleach packs, the offer lines on the Swedish titles ("Köp två paket" ~1.3 s after its title, "trettio dagars"
+  ~0.9 s before its title).
 - Voice eR9HJY3EXJtrm8a31OD2 ("Kvinna 30-35 år SE ny röst 4"), eleven_v4 sv, 3 paragraph takes (1-8, 9-15, 16-22), atempo
-  0.99-1.07 (1-18 up to 1.07, the offer at most 1.05), heard pauses 0.14-0.42 s (mean 0.20), voice ends before the end card.
+  0.95-1.07 (1-18 up to 1.07, the offer 0.95-1.0), heard pauses 0.14-0.44 s (mean 0.23), voice ends before the end card.
   Take means 203/219/207 Hz and an even MFCC timbre: one speaker. New ElevenLabs music bed (upbeat pop, 112 BPM, 81 s) at -19 dB.
 - Text removed with LaMa (Vmake: credit_required). `caption_glyphs.py` found every caption frame (two-line boxes at the bottom,
   y 766-850); the five glowing offer titles were masked from their cyan/yellow pixels. Swedish captions at y 0.898 and the titles
-  KÖP 2 ASKAR / VI SKICKAR 4, FRI FRAKT, 4 ASKAR / FRI FRAKT, UNDER 250 KR / PER ASK, 30 DAGARS / PENGARNA TILLBAKA as white
-  boxes where the English ones sat; our end card (logo, pack, KÖP 2 FÅ 2 GRATIS, 4,8/5 · 15 000+, HANDLA NU).
+  KÖP 2 PAKET / FÅ 40% RABATT, 40% RABATT, 2 PAKET / 40% RABATT, UNDER 300 KR / PER PAKET, 30 DAGARS / PENGARNA TILLBAKA
+  as white boxes where the English ones sat; our end card (logo, pack, KÖP 2 FÅ 40% RABATT, 4,8/5 · 15 000+, HANDLA NU).
 - Swaps: Uproot → Maskinrent (från Norrtvätt), Afresh/OxiClean → "de vanliga tabletterna med syrebleke" (the OxiClean packs stay
-  in the footage), free mystery gift / one surprise → fri frakt, $9.99 a box → under 250 kr per ask, 60 → 30 days money back.
-  The user approved the script and the claims (sold out and back in stock, "vårt största erbjudande nånsin" in that wording,
-  fri frakt instead of a gift). After approval line 17 was shortened to "De ångrar att de väntade" and "Och" dropped from line 18
-  so the offer lands on its titles.
+  in the footage), the offer (buy two, get four + a mystery gift, $9.99 a box) → köp 2 paket och få 40 % rabatt,
+  "under trehundra kronor styck" (shop price 499 kr: 2 × 499 − 40 % = 598,80 kr), 60 → 30 days money back. The user asked
+  for the 40 % offer after the first delivery (that one said köp 2 få 2 med fri frakt, under 250 kr per ask). The user
+  approved the script and the claims (sold out and back in stock, "vårt största erbjudande nånsin" in that wording). After
+  approval line 17 was shortened to "De ångrar att de väntade" and "Och" dropped from line 18 so the offer lands on its titles.
 - Components: angle "public apology: you couldn't get it, now it's back"; avatar pet owner who wanted it; desire a washer and
   towels that smell of nothing; mechanism enzymes break down protein, oxygen bleach can't; authority brand voice + demand +
   "pet owners who switched say the same"; awareness product aware; positioning enzymes vs the store tablets' oxygen bleach;

@@ -49,7 +49,10 @@ flag the story-type ones once:
   misleading marketing under marknadsföringslagen. The user decides.
 - Health stories (orbital cellulitis, staphylococci, "my doctor said").
 - Don't name competitors (Affresh, Tide, OxiClean, Uproot). Maskinrent 7 named three; newer scripts
-  don't.
+  don't. Exception (user, 2026-12-16, B17): where an Uproot original names Affresh/OxiClean/Tide, name big
+  Swedish-market brands instead; the user takes the risk and their lawyer reviews. Only name a brand whose
+  product the claim fits (checked: ICA Tvättmaskinsrengöring 5-15 % and Dr. Beckmann Tvättmaskinsrengöring
+  15-30 % syrebaserade blekmedel; Clas Ohlson's is sulfamic acid, so "samma kemikalie" does not fit it).
 
 ## Ad catalogue
 Full component cards: `references/ad-catalogue.md`. Scripts and deliveries are in `leverans/`. The
@@ -73,6 +76,7 @@ source videos are GitHub releases on this repo, named by tag.
 | B14 | Uproot video57 1:1, Danny stopped recommending shelf cleaners | video57 | Shelf cleaners are oxygen bleach; enzymes break down protein | Repairman 19 yrs + techs' Facebook group + customer stories | Solution |
 | B15 | Uproot video63 1:1, three hacks that don't work | video63 | Vinegar, bleach and scrubbing fail; one tablet works | Grandpa who fixed washers (3rd person) | Solution |
 | B16 | B14 with a new voice (voice test) | video66 = video57 | Same as B14 | Same as B14 | Solution |
+| B17 | Uproot video72 1:1, the pet sitter and the repair tech | video72 | Biofilm colony; oxygen bleach (named brands) vs three enzymes | Pet sitter + repair tech teardown + blanket story | Problem |
 
 Norwegian versions of B03-B06 exist (`nordvask_maskinren*_no.mp4`). Name them `B03-NO` and so on.
 Per CLAUDE.md, only Maskinrent 3-6 get Norwegian versions unless the user names others.

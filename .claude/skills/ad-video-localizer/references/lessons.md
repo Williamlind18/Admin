@@ -398,3 +398,39 @@ defaults to cut_off.
     the source frame in the overlay.
 - **A slower voice:** "Man mörk röst - SE" spoke ~6.5 % slower than B14's voice, which needed a tempo
   ceiling of 1.15 (mean 1.09) to keep sentences within 0.46 s of the original.
+
+## A sped-up original, a slow voice and moving phone screens (video72, B17)
+- **Measure the original's density before writing.** Uproot's voice in video72 ran at ~28 characters per
+  second (B13 ~19). A word-for-word Swedish script needed atempo ~1.65. Tighter wording that kept every
+  sentence and claim brought it to ~1.32 at the same length. The user chose atempo ~1.25 plus footage
+  played 1.17x slower (4:04 became 4:46).
+- **Rate-test the voice on the first paragraph.** "Kvinna 30-35 år SE ny röst 4" read ~16 characters per
+  second, 8 % slower than assumed, which moved the trade-off. Generate paragraph 1 alone, measure, then
+  give the user the real numbers with two short audio samples (e.g. 1.2x and 1.3x) to pick from.
+- **Slowing the footage:** `-itsscale 1.17` on the clean video, trim before the end card, keep the same
+  frames at 23.976/1.17 = 20.49 fps (no frame blending, no duplicates), then append our end card at the
+  same rate. Multiply the reference sentence starts by the same factor before planning.
+- **`plan_lsq.py` tempo flip-flop:** with a high minimum tempo the plan jumped between `--tmin` and
+  `--tmax` from sentence to sentence. `--tcenter 1.24 --smooth 2000` (new options) keeps neighbouring
+  sentences within ~0.01 of each other (mean 1.25, max 1.32, 0.45 s mean deviation).
+- **Plain white captions without a box** (soft drop shadow) for LaMa: per frame, white pixels in the
+  caption rows, column clusters within 40 px of each other near the centre, confirmed by tesseract at
+  8 fps. Pad 12-16 px for the shadow. Run tesseract with `OMP_THREAD_LIMIT=1`: eight parallel default
+  processes oversubscribed four cores (35 s per crop instead of 0.09 s).
+- **Cyan-rimmed graphic texts** (enzyme names, offer lines): their animation makes per-frame colour
+  bounding boxes unreliable. Use one fixed rectangle per text from the fully shown frame, over its whole
+  frame range. Re-set in Roboto Condensed Bold (Google Fonts CSS, not GitHub raw, which the proxy
+  refuses), white fill with a cyan stroke ~11 % of the cap height, typed in letter by letter or faded
+  in line by line like the original.
+- **Phone screens that move** (booking app, text message):
+  - Rectify the screen with an affine, measure each line's left baseline and tilt on a 3x zoom with a
+    grid, and erase the old text by TELEA-inpainting only the dark text pixels inside each line's
+    rotated box.
+  - Draw Inter text, warp back with premultiplied alpha (no dark fringes), and track each frame with
+    SIFT + RANSAC against the reference frame. Require ≥ 40 inliers and skip the frame otherwise, so
+    nothing is drawn after the cut.
+  - Per line, match the camera's blur (Gaussian sigma that best fits the old text) and exposure
+    (median gain). The AI footage has a pressed-row highlight and focus that differ line by line.
+  - Skip skin pixels so the thumb stays on top.
+  - A message bubble that pops in: rescale and shift the patch to the bubble's grey bounding box in
+    phone coordinates.

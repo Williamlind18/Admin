@@ -252,6 +252,46 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
 - Use it as a voice test against B14: same ad, different voice.
 - Box: ? Learning: –
 
+## B17 – Uproot video72 1:1, the pet sitter and the repair tech (2026-12-16)
+- Files: `manus_video72_djurvakt.txt`, `norrtvatt_video72_djurvakt_sv.mp4` (+ .srt), on branch
+  `claude/ecstatic-thompson-it7k4c`. Text-free footage (LaMa, no audio):
+  `leverans/underlag/textfri/textfri_video72.mp4`. Source tag: video72. Original 4:04, ours 4:46, 720x1280.
+- Made 1:1: the same footage, cuts and story, all 99 sentences in order, all claims kept.
+- The original voice is sped up (~28 characters/s, B13 had ~19), so the Swedish lines are worded tighter
+  (every claim kept) and, at the user's choice (option B), the voice runs at atempo ~1.25 while the
+  footage plays 1.17x slower (4:04 becomes 4:46).
+- Swaps:
+  - Affresh / OxiClean / Tide become named Swedish-market brands at the user's request (their lawyer
+    checks it): "Dr. Beckmann-tablett", "Dr. Beckmann-kartongen", "Dr. Beckmanns eller ICA:s
+    maskinrengöring … samma kemikalie i båda. Syreblekmedel." Both list oxygen bleach (ICA
+    Tvättmaskinsrengöring 5-15 % syrebaserade blekmedel, Dr. Beckmann 15-30 %). Clas Ohlson's is
+    sulfamic acid, so it is not named. Their boxes in the footage stay US brands.
+  - "Walmart" becomes "butiken". The Florida company "behind the famous pet hair tools" becomes "ett
+    litet svenskt företag". 2,092,051 households become "över femtontusen kunder". $9.99 a box becomes
+    "runt tvåhundrafemtio kronor paketet".
+- Picture:
+  - Captions removed with LaMa (Vmake had no credits).
+  - The cyan graphic texts are re-set in the same style (white Roboto Condensed Bold, cyan rim):
+    ALFA/AMYLAS, PROTEAS, LIPAS, KÖP 2 / FÅ 2 / GRATIS, FRI / FRAKT, 30 DAGARS / PENGARNA / TILLBAKA.
+  - The booking app ("Ny bokning", Bokningsinfo, Datum, Tid, Adress, Acceptera/Avböj) and the text
+    message ("Hon ville ha tillbaka / den. Tack.") are re-set in Swedish and tracked to the moving phone.
+  - Uproot's end card is replaced with ours.
+- Hook: "Något lever i din tvättmaskin just nu, och inget medel från butiken biter på det."
+- Angle: the smell is a biofilm colony behind the drum; shelf cleaners are oxygen bleach and can't break
+  protein or fat; three enzymes can (NASA, hospitals, industrial laundries).
+- Avatar: pet owners whose fresh laundry smells of wet dog.
+- Authority: a pet sitter (six years, two huskies) who watched a repair tech take the machine apart,
+  plus the daughter's blanket story.
+- Awareness: problem aware. Emotion: disgust, then relief. Positioning: enzymes vs oxygen bleach,
+  named brands. Urgency: the offer.
+- Format: long-form first-person story with B-roll, Uproot box shots kept.
+- Production:
+  - Voice `eR9HJY3EXJtrm8a31OD2` ("Kvinna 30-35 år SE ny röst 4"), eleven_v4 sv, 14 paragraph takes
+    (~2 800 credits).
+  - atempo mean 1.25 (max 1.32), planned with `plan_lsq.py --tcenter 1.24 --smooth 2000`.
+  - New music bed (130 s, looped; 975 credits).
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

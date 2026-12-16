@@ -13,7 +13,9 @@ sentence); the first sentence starts at its REF start. --pin 3:40,97:10 gives ke
 (a name on its shot, the product name) a higher weight w_i.
 
 Usage: plan_lsq.py WORK/sent WORK/ref.txt --T VIDEO_DUR [--mu 50 --nu 10 --tmin 0.96 --tmax 1.12
-       --gmax 0.4 --pin 3:40] [--dry]
+       --gmax 0.4 --pin 3:40] [--tcenter 1.24 --smooth 300] [--dry]
+--tcenter moves the tempo the mu term pulls towards (for a voice that must run fast throughout);
+--smooth penalises tempo jumps between neighbouring sentences (otherwise they flip between the bounds).
 Writes WORK/sent/plan.json in the format build_voiceover.py reads.
 """
 import json, sys, os, numpy as np
@@ -28,6 +30,8 @@ ap.add_argument('--g0',type=float,default=0.22); ap.add_argument('--mu',type=flo
 ap.add_argument('--nu',type=float,default=5); ap.add_argument('--wend',type=float,default=0.0)
 ap.add_argument('--dry',action='store_true')
 ap.add_argument('--pin',default='',help='id:weight,...')
+ap.add_argument('--tcenter',type=float,default=1.0,help='tempo the mu term pulls towards (1.0 = no speed-up)')
+ap.add_argument('--smooth',type=float,default=0.0,help='weight on tempo changes between neighbouring sentences')
 a=ap.parse_args()
 F=json.load(open(os.path.join(a.sent,'fused.json')))
 F=F if isinstance(F,list) else F['sentences']
@@ -43,7 +47,10 @@ for i in range(1,n):
     w=np.sqrt(PIN.get(i+1,1.0))
     r=np.zeros(m); r[:i]=1; r[n:n+i]=1; rows.append(r*w); b.append((S[i]-s0)*w)
 for i in range(n):
-    r=np.zeros(m); r[i]=np.sqrt(a.mu)/d[i]; rows.append(r); b.append(np.sqrt(a.mu))
+    r=np.zeros(m); r[i]=np.sqrt(a.mu)/d[i]; rows.append(r); b.append(np.sqrt(a.mu)/a.tcenter)
+if a.smooth>0:
+    for i in range(n-1):  # neighbouring sentences at similar speed
+        r=np.zeros(m); r[i]=np.sqrt(a.smooth)/d[i]; r[i+1]=-np.sqrt(a.smooth)/d[i+1]; rows.append(r); b.append(0.0)
 for i in range(n-1):
     r=np.zeros(m); r[n+i]=np.sqrt(a.nu); rows.append(r); b.append(np.sqrt(a.nu)*a.g0)
 if a.wend>0:

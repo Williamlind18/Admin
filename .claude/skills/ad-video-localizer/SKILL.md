@@ -100,6 +100,10 @@ Show the user the complete numbered script and get approval before spending cred
 compliance flags once in that same message.
 
 ### 4. Generate the voice
+**eleven_v4 paragraph takes (the standing default, CLAUDE.md):** save the run status JSON(s) and run
+`python3 $SK/v4_takes.py WORK/sent STATUS.json [...]`. It cuts the takes into `NN.mp3` with v4's own word
+timings and writes `fused.json`, so skip the iso reference below and all of step 5 (lessons.md, video 73).
+The rest of this step is the older eleven_v3 one-take route.
 Follow `references/elevenlabs.md`. You need:
 - **one** `eleven_v3` take of the **whole script** (the lines of `script.txt` joined with spaces,
   `generations_count: 1`), saved as `WORK/take.mp3`,

@@ -550,3 +550,38 @@ defaults to cut_off.
 - **4:5 closing still:** re-lay the 9:16 card (`v64/endcard.png`) in bands: logo x0.85, product tile 520 px,
   offer block x0.92, top 75 px, bottom 84 px.
 
+
+## A 5-minute 1:1 Uproot ad with a tracked Facebook post (video 73 / B16, 2026-12-16)
+- **`v4_takes.py` replaces the iso reference take.** eleven_v4 returns per-word timings for every take, so the
+  takes are cut and fused.json is written straight from them. No iso.mp3, `tighten_pauses.py` or
+  `align_words.py` (they would shift the clips). 80 sentences in 12 takes: ~2 500 credits instead of ~8 300.
+- **When Swedish can't fit, slow the start of the footage, not the voice.** The first 98 s needed x1.14-1.21
+  even after tightening. Slowing footage 0-97.77 s by 5 % (`setpts=1.05*PTS`; no audio from the original is
+  used) plus tightening lines 1-34 gave x1.0695. Map every original time through it: t' = 1.05 t before
+  97.77 s, else t + 4.8885. The ad is 4.9 s longer than the original (308.85 s); tell the user.
+- **Fewer anchors with wider windows.** 18 anchors on the key visuals, `--anchor-gap 0.2`; the first try with
+  tight windows on every scene gave x1.11-1.40.
+- **Titles with a 3D shadow: generous `rect` specs.** A rect that cuts the shadow or the last letter makes LaMa
+  rebuild the cut letters as coloured blocks (BUY 2 GET 2, ALPHA AMYLASE). Add ~15 px beyond the shadow; the
+  Swedish title covers the soft fill.
+- **A scrolling, zooming screen recording (Facebook post + comments):** render the Swedish patches with PIL in
+  Inter at 3x on a reference frame, track each patch with SIFT + RANSAC `estimateAffinePartial2D` (similarity,
+  not homography: homography flipped "behind" in the zooms), reject jumps, interpolate gaps up to 6 frames and
+  hold the last good transform over a static zoom. Split a patch whose parts scroll differently (the post's
+  bottom bar) into its own tracked patch. The tracker is `scripts/track_patch.py`.
+- **Watch for a re-wrap.** At 121.9 s the recording switches to a narrower font, so the same post wraps into
+  longer lines and the English ran out past the Swedish box. Give each layout its own reference frame, patch
+  and track, and switch between them on the cut frame.
+- **Clip patches to the card.** A light-pixel mask (min channel > 215 at 1/4 size, closed, external contours
+  filled, scaled back up) multiplied into the patch alpha keeps boxes off the dark background: a comment row
+  that hangs below the card, a bar above a zoomed card whose top is cropped. Skip the mask when more than
+  55 % of the frame is light (the big zooms), or text touching the frame edge cuts holes into it.
+- **Premultiply before warping.** `warpPerspective` on straight RGBA next to transparent black gives every
+  box a thin dark outline; warp RGB x alpha and add it to frame x (1 - alpha).
+- **The captions LaMa is CPU bound** (~1.05 s per 720x1280 frame on 4 cores, 2.5 h for 5 minutes). Running
+  trackers and tests next to it triples the time; start it first and keep the rest light.
+- **Music for a 5-minute ad:** one 150 s ElevenLabs bed, looped on a matched point (onset and band-energy
+  correlation: 136.5 s → 40.503 s) with 0.4 s crossfades from separate wav pieces. An `asplit` + `acrossfade`
+  graph from one input stopped early at 124 s.
+- **Text-free footage** (new rule): `src_clean.mp4` at the original's timing and size, cut before the
+  competitor's end card, no audio, two-pass, as `leverans/underlag/textfri/textfri_video73.mp4`.

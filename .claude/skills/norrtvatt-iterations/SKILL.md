@@ -72,6 +72,7 @@ source videos are GitHub releases on this repo, named by tag.
 | B13 | Video 51, "biofilm in two weeks" (1:1 Uproot) | video51 | Pet homes' machines are already contaminated; three enzymes | Technician 15+ yrs + teardown footage | Problem |
 | B14 | Video 64, "what hides behind the drum" (1:1 Uproot) | video64 | Pet hair stuck in the biofilm behind the drum is the smell; three enzymes in order | None in the original (teardown footage, "proffsen kallar det biofilm"); none added (1:1 brief) | Problem |
 | B15 | Video 67, "the host whose guests notice" (1:1 Uproot, 4:5) | video67 | A pet owner who hosts every week; guests comment on fresh linens; three enzymes store tablets can't touch | The host's own experience (UGC testimonial, kept from the original) | Solution |
+| B16 | Video 73, "the laundromat owner with 22 machines" (1:1 Uproot, 5:09) | video73 | Pet hair and buildup make machines musty; store cleaners fail; three enzymes from NASA research; names Dr. Beckmann | The owner's trade (22 machines) + technician teardown + NASA claim, all from the original | Problem |
 
 Norwegian versions of B03-B06 exist (`nordvask_maskinren*_no.mp4`). Name them `B03-NO` and so on.
 Per CLAUDE.md, only Maskinrent 3-6 get Norwegian versions unless the user names others.

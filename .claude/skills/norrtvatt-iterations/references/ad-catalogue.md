@@ -232,6 +232,35 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   navy outline and cyan 3D shadow; new music bed (ElevenLabs, 30 s).
 - Box: ? Learning: –
 
+## B16 – Video 73, the laundromat owner with 22 machines (1:1 Uproot, 2026-12-16)
+- Files: `leverans/manus_video73.txt`, `leverans/norrtvatt_video73_sv.mp4` (+ .srt), text-free footage
+  `leverans/underlag/textfri/textfri_video73.mp4`. Source tag: video73 (Uproot Clean UGC ad, 5:04, 720x1280 →
+  delivered 1080x1920, 5:09). Made 1:1 after the brief of 2026-11-23; 80 sentences, same order and claims.
+- Hook: "En tekniker fick plocka isär en maskin för att få bort djurhår och beläggning från bara två månader."
+- Angle: a laundromat owner (22 machines) explains the musty smell: pet hair, sebum and detergent film in the
+  closed space behind the drum. Store cleaners are oxygen bleach, which can't break down protein, and pet hair
+  is protein. In a private Facebook group for laundromat owners, an owner's teardown post (60 days of buildup)
+  had three owners recommending an enzyme tablet "från NASA:s forskning" (alfa-amylas, proteas, lipas). Then the
+  coffee-brown water test, two customer stories (the labradors, the daughter's blanket) and the offer.
+- Avatar: pet owners with a musty machine. Desire: laundry that smells clean, no repair bill.
+- Authority: the owner's own trade (22 machines, morning to night) plus the technician teardown and the NASA
+  research claim, all kept from the original.
+- Awareness: problem-aware → solution. Emotion: relief.
+- Offer/urgency: "köp två, få fyrtio procent rabatt", "två paket, tjugofyra tabletter", "runt trehundratio
+  kronor paketet" (619 kr for 2, user 2026-12-16), 30-day money-back guarantee, "över 15 000 kunder … 4,8 av 5".
+- Competitor named (user's call 2026-12-16, their lawyer reviews it): line 75 "Billigare per gång än Doktor
+  Beckmanns maskinrengöring, som gör kanske tjugo procent av jobbet" (Uproot compared with a US brand).
+  Price check: Maskinrent ≈ 26 kr per use vs Dr. Beckmann 36-49 kr per use (Apohem, Mathem, Coop, ICA).
+- Changes from the original: the offer; lines 1-34 tightened (from Maskinrent 7's approved wording) and the
+  first 97.77 s of footage slowed 5 % so the Swedish fits without passing x1.07; Uproot's end card → the
+  Norrtvätt closing still (from video 64). All clips kept, incl. the Uproot boxes.
+- Edit: eleven_v4, voice FAQ8lxyreC5FfoumCEKX (woman 30-40), 12 paragraph takes cut with `v4_takes.py`,
+  max tempo x1.0695; boxed captions removed with LaMa; enzyme and offer titles removed (LaMa rect) and set in
+  Montserrat ExtraBold in the original's colours; the Facebook post, comments and SMS bubble re-set in Swedish
+  (Inter) and tracked onto the scrolling and zooming screen recording; the NASA "NTRS" page left in English
+  (it looks fabricated, record 20250012345: flag to the user); new music bed (ElevenLabs, 150 s looped).
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

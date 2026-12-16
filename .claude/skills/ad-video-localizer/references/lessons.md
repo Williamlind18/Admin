@@ -240,3 +240,14 @@
   `bridge_masks.py masks.json --width W --height H --out masks_bridged.json` before LaMa and inpaint with the bridged file.
   To patch an already cleaned video: `--only-gaps` and run `lama_inpaint.py` on the cleaned file (179 frames, ~10 min).
   Also check 3-4 frames of the text-free file at caption changes before overlay and render.
+
+## Two-line captions at the bottom edge (video76, Dec 2026)
+- `burned_captions.py detect` found 1 179 of ~1 950 caption frames (two-line boxes at y 766-850 of 900, bright footage),
+  and `--box-h 84` / `--box-h 42` did no better. `caption_glyphs.py src.mp4 out.json --band 735-880` finds the text
+  itself (black next to white, closed into lines) and found every caption frame with no false hits. Check it with
+  boxes drawn on ~18 frames, then add title masks and run `bridge_masks.py`.
+- Coloured offer titles (cyan/yellow glow, "BUY 2 BOXES / WE'LL SEND 4"): find each title's frames from cyan
+  (B, G > 200, R < 130) or yellow (R, G > 215, B < 110) pixels in a fixed box per title, dilate by 3 frames, and mask
+  the box including the white line above it. Drop hits on footage that only looks cyan (the teal packs).
+- `lama_inpaint.py` crashed on the first frame: H = 900 is not divisible by 8, and a crop that reaches the bottom edge
+  gave LaMa an odd size. The crop now grows the other way (`_fit8`). The script is now in this skill's `scripts/`.

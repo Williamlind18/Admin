@@ -73,6 +73,7 @@ source videos are GitHub releases on this repo, named by tag.
 | B14 | Maskinrent 14, husband fixed washers (1:1 of Uproot) | video58 | Husband who fixed washers as a hobby shows the real buildup and the enzyme fix | Husband (washer hobby repairer, 3rd person) + mechanism | Problem |
 | B15 | Maskinrent 15, repairman 19 years, biofilm (1:1 of Uproot) | video60 | The smell is a living biofilm colony behind the drum that nothing on the shelf breaks | Technician 19 yrs + NASA/hospitals + case stories | Solution |
 | B16 | Maskinrent 16, she wanted to scrap a good washer (1:1 of Uproot) | video65 | A 3-year-old "smelly" washer was fine: the biofilm behind the drum was the problem | Technician 19 yrs + teardown + before/after test | Problem |
+| B17 | Maskinrent 17, she almost returned a 4-month-old washer (1:1 of Uproot) | video69 | A brand-new "smelly" washer was never broken: pet hair buildup behind the drum, sump and drain lines | Technician ~20 yrs + teardown + enzyme foam, dark drain water | Problem |
 
 Norwegian versions of B03-B06 exist (`nordvask_maskinren*_no.mp4`). Name them `B03-NO` and so on.
 Per CLAUDE.md, only Maskinrent 3-6 get Norwegian versions unless the user names others.

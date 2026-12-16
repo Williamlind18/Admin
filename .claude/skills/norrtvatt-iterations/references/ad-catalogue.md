@@ -353,3 +353,32 @@ saved her $700", 3:45). Delivery on branch claude/inspiring-feynman-uo7z24: `lev
   with drain water; awareness problem aware; format whispered hook + teardown story; urgency offer + "ta din nu".
 Box: ? (label after 7 days live).
 
+## B17 – Maskinrent 17, she almost returned a 4-month-old washer (made 2026-12-16, 1:1 of an Uproot ad)
+Source: release video69 (Uproot Clean, "She almost returned a washing machine that was never actually broken", 4:45, 720x900).
+Delivery on branch claude/inspiring-feynman-uo7z24: `leverans/norrtvatt_maskinrent_video69_sv.mp4` + `.srt`, script
+`leverans/manus_norrtvatt_video69.txt`, text-free footage `leverans/textfria/norrtvatt_video69_textfri.mp4`. No parent.
+- Made 1:1: same shots, cuts, structure, story, tone and length; 68 Swedish sentences in the original's order (two runs of
+  one-to-three-word lines merged), each placed where the original's sentence sits (mean 0.6 s off; the yellow lab / shepherd
+  shots, ALFA-AMYLAS, PROTEAS, LIPAS, the tablet and the offer on the right picture). The original speaker reads ~21
+  characters/s, so the Swedish is shorter (4 659 characters) but keeps every claim.
+- Voice uVv6SyOwvbkNKQNgoTER ("Man 35-40 år SE ny röst 4", the technician), eleven_v4 sv, 9 paragraph takes, atempo
+  0.95-1.05 (the dense opening 1-12 up to 1.07), heard pauses 0.18-0.45 s (mean 0.33). The voice is expressive (sentence
+  medians 112-201 Hz) but one speaker: the MFCC timbre is even and the pitch floor is 100-128 Hz in every sentence. New
+  ElevenLabs music bed (calm documentary, ~100 BPM, E minor) at -19 dB.
+- Text removed with LaMa (Vmake: credit_required again); the text-free footage is saved for reuse (the user's standing
+  request from 2026-12-16). Swedish captions at the original's height (y 0.709), ALFA-AMYLAS / PROTEAS / LIPAS as white boxes
+  where the glowing English titles sat, Uproot's English review screenshots (4:14-4:17) blurred under a card "★★★★★ 4,8 av 5,
+  15 000+ nöjda kunder", our end card in the original's layout (logo, pack, KÖP 2 FÅ 2 GRATIS, 4,8/5 · 15 000+, HANDLA NU).
+- Swaps: Afresh/OxiClean → "de stora märkenas maskinrengörare" / "maskinrengörare och fläckmedel" (packs and the circled
+  "Sodium Percarbonate (Oxygen Bleach)" labels stay in the footage), "a couple thousand dollars" → "tjugotusen kronor", every
+  two weeks → "en tablett i månaden", Uproot/Florida → "Maskinrent, från Norrtvätt, ett litet svenskt företag", "the people
+  behind those famous pet hair removal tools" → "Över femtontusen nöjda kunder och betyget fyra komma åtta av fem", 60 → 30
+  days money back. The user approved the script and all claims (technician ~20 years, hospitals clean medical equipment with
+  enzymes, "the only one I've found with the three enzymes").
+- Components: angle "a brand-new machine smells too: it's not broken, the pet-hair buildup lives where you can't reach";
+  avatar pet owner (two big shedders) about to return a new washer; desire keep the machine, fresh towels; mechanism three
+  enzymes (amylase film, protease keratin, lipase grease → bacteria starve); authority technician ~20 years + teardown + van
+  story; awareness problem aware; positioning "oxygen bleach since the early 1900s cleans around it"; urgency offer + "medan
+  erbjudandet gäller".
+Box: ? (label after 7 days live).
+

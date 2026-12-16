@@ -214,3 +214,23 @@
   per-boundary cap `--gmax-range k-k=(target - extra)` (target ~0.42 s, 0.47 s where the Swedish runs short). Result: one
   0.50 s pause (the reveal before "Det är enzymer"), mean 0.31 s, and the key timings unchanged.
 
+
+## Fast original, colon pauses and 4:5 footage (video69, B17, Dec 2026)
+- `split_takes.py` DP picked a colon or comma pause instead of the sentence end in 4 of 9 takes ("kryptonit:", "glömt:",
+  "Maskinrent,"). Check every cut against the v4 word timings (sentence-final word end vs next word start; the audio sits
+  ~0.1-0.25 s earlier than the reported times) and use the matching `--gaps` entry in `--cuts`. A `CHECK` line is not
+  always printed when a cut is wrong, so compare all takes.
+- The aligner sometimes sets a clip's bound at 0.0 although speech starts 0.25 s in, which adds that silence to the heard
+  pause (0.57-0.59 s). Fix: compare each clip's bounds with its first/last frame over -45 dBFS, trim the extra edge with
+  ffmpeg (keep 0.04 s before, 0.06 s after), rerun `align_words.py` and the plan. Don't rerun `tighten_pauses.py`
+  afterwards: it restores the clips from `sent/raw`.
+- Glowing title text without a box ("Alpha-amylase") is not found by `burned_captions.py detect`. Find it from the share of
+  near-white pixels in the title band per frame, add it as manual LaMa masks (the glow needs ~15 px padding) and put the
+  Swedish title back as a white box. `detect` also misses captions on bright frames: all 12 of its "no box" gaps had a
+  caption, so mask each gap at the usual caption position.
+- A screen of English review screenshots under a line we replace: blur the frame (Gaussian 16 + a light white wash) and
+  put a white card with our confirmed proof (★★★★★, 4,8 av 5, 15 000+ nöjda kunder) on top while the voice says it.
+- A dense opening (the original reads ~21 characters/s) can need a little more speed only there: `plan_ref_w.py
+  --tmax-range 1-12=1.07` kept the rest at ≤1.05 and put the dog lines on the dog shots.
+- A session restart kills detached processes too (`setsid nohup` did not survive). Run LaMa as a tracked background task
+  and expect to restart it.

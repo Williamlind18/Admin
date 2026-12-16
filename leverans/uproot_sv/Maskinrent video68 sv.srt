@@ -1,127 +1,99 @@
 1
-00:00:00,000 --> 00:00:02,269
+00:00:00,000 --> 00:00:02,556
 Förstör Maskinrent ett enskilt avlopp?
 
 2
-00:00:02,428 --> 00:00:06,640
-Nej, de skadar inte de goda bakterierna och sätter inte igen röret.
+00:00:02,741 --> 00:00:03,185
+Nej.
 
 3
-00:00:06,797 --> 00:00:09,056
-Enzymerna bryter ju ner djurhår och fett.
+00:00:03,333 --> 00:00:07,889
+Tabletterna skadar inte de goda bakterierna, och de sätter inte igen röret.
 
 4
-00:00:09,216 --> 00:00:11,246
-Så vad händer när de når avloppet?
+00:00:08,074 --> 00:00:12,593
+Men om enzymerna bryter ner djurhår och fett, vad gör de då i avloppet?
 
 5
-00:00:11,637 --> 00:00:13,202
-Men titta vad de bryter ner.
+00:00:12,731 --> 00:00:14,880
+Svaret ligger i vad de bryter ner.
 
 6
-00:00:13,322 --> 00:00:16,701
-Bakom trumman finns ett slutet utrymme dit vattnet forsar.
+00:00:15,102 --> 00:00:17,472
+Bakom trumman finns ett slutet utrymme.
 
 7
-00:00:16,849 --> 00:00:18,349
-Du kan inte se eller nå det.
+00:00:17,843 --> 00:00:23,102
+Där bildar tvätt- och sköljmedel en kladdig hinna, och i den fastnar djurhår och hudfett.
 
 8
-00:00:18,506 --> 00:00:21,182
-Tvätt- och sköljmedel lämnar en kladdig hinna där.
+00:00:23,472 --> 00:00:25,102
+Sen flyttar bakterierna in.
 
 9
-00:00:21,423 --> 00:00:23,247
-Djurhår fastnar och sitter kvar.
+00:00:25,324 --> 00:00:29,028
+Det är beläggningen som luktar, och det är den enzymerna bryter ner.
 
 10
-00:00:23,496 --> 00:00:25,237
-Mjäll och hudfett lägger sig på.
+00:00:29,139 --> 00:00:33,173
+Här är det viktiga för avloppet: enzymer dödar ingenting.
 
 11
-00:00:25,394 --> 00:00:26,644
-Sen kommer bakterierna.
+00:00:33,361 --> 00:00:39,242
+Amylas bryter ner tvättmedelshinnan, proteas bryter ner hår och lipas bryter ner fett.
 
 12
-00:00:26,773 --> 00:00:27,755
-För dem är det mat.
+00:00:39,393 --> 00:00:40,599
+Det är allt de gör.
 
 13
-00:00:27,912 --> 00:00:30,801
-Det är lukten i tvätten, och det som spelar roll för avloppet.
+00:00:40,670 --> 00:00:43,451
+Och ja, vattnet hamnar i avloppet.
 
 14
-00:00:30,921 --> 00:00:32,871
-Enzymer dödar ingenting.
+00:00:43,641 --> 00:00:45,698
+Där bryter bakterier ner avfallet.
 
 15
-00:00:32,991 --> 00:00:35,157
-Amylas bryter ner tvättmedelshinnan.
+00:00:45,851 --> 00:00:47,374
+Enzymerna skadar inte dem.
 
 16
-00:00:35,305 --> 00:00:36,870
-Proteas bryter ner hår.
+00:00:47,527 --> 00:00:50,612
+Tvärtom hjälper de till att bryta ner fett och protein.
 
 17
-00:00:37,036 --> 00:00:38,536
-Lipas bryter ner fett.
+00:00:50,803 --> 00:00:53,812
+Så avloppets goda bakterier klarar sig utmärkt.
 
 18
-00:00:38,693 --> 00:00:41,175
-Utan beläggning kommer lukten inte tillbaka.
+00:00:54,003 --> 00:00:58,955
+Dessutom löses beläggningen upp och spolas ut, så inga hårtussar sätter igen röret.
 
 19
-00:00:41,295 --> 00:00:43,341
-Och ja, det hamnar i avloppet.
-
-20
-00:00:43,498 --> 00:00:45,572
-Där bryter bakterierna ner avfallet.
-
-21
-00:00:45,692 --> 00:00:47,044
-Enzymerna rör inte dem.
-
-22
-00:00:47,204 --> 00:00:51,474
-Möter de samma fett och protein där, hjälper de bara bakterierna med deras jobb.
-
-23
-00:00:51,920 --> 00:00:54,631
-Därför skadar de inte avloppets goda bakterier.
-
-24
-00:00:54,897 --> 00:00:58,470
-Och beläggningen spolas ut, så inga hårtussar åker ner i röret.
-
-25
-00:00:59,090 --> 00:01:02,640
+00:00:59,100 --> 00:01:02,641
 En kund med eget avlopp hade aldrig vågat testa enzymer.
 
-26
-00:01:03,370 --> 00:01:06,640
+20
+00:01:02,831 --> 00:01:06,372
 Så jag körde en tablett, och handdukarna luktade ingenting.
 
-27
-00:01:07,057 --> 00:01:09,539
-Avloppet mår bra, och nu kör hon en i månaden.
+21
+00:01:06,563 --> 00:01:10,066
+Avloppet har inte krånglat, och nu kör hon en i månaden.
 
-28
-00:01:09,689 --> 00:01:12,429
-Jag kör dem överallt, även med eget avlopp.
+22
+00:01:10,104 --> 00:01:12,502
+Själv kör jag dem i varje maskin jag servar.
 
-29
-00:01:13,310 --> 00:01:17,329
-Säkra för enskilda avlopp, och funkar i toppmatare och frontmatare.
+23
+00:01:12,600 --> 00:01:17,100
+De är säkra för enskilt avlopp och funkar i toppmatare och frontmatare.
 
-30
-00:01:17,486 --> 00:01:20,884
-Köp två, få två på köpet, runt tvåhundrafemtio kronor styck.
+24
+00:01:17,292 --> 00:01:21,869
+Just nu är det köp två, få två på köpet, och trettio dagars garanti.
 
-31
-00:01:21,050 --> 00:01:22,911
-Och pengarna tillbaka i trettio dagar.
-
-32
-00:01:23,071 --> 00:01:24,901
+25
+00:01:22,062 --> 00:01:24,292
 Klicka på länken, så slipper du ringa mig.

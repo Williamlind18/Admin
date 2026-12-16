@@ -5,32 +5,36 @@ from PIL import ImageFont
 S='/tmp/claude-0/s/088234394265/scratchpad/v68/'
 F=ImageFont.truetype('/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-ExtraBold.ttf',61)
 FUNC=set('de det den och att i på för med en ett som är så till av om när vad har inte ju där dit du jag'.split())
-w=json.load(open(S+'words_cap.json'))
+import os
+TAG=os.environ.get('CAPTAG','')
+w=json.load(open(S+f'words_cap{TAG}.json'))
 def clean(t): return re.sub(r'[.,;:!]+$','',t)
 sents={}
 for x in w: sents.setdefault(x['sent'],[]).append(x)
 OVR={'Förstör Maskinrent ett enskilt avlopp?':[1,1,3],
- 'Nej, de skadar inte de goda bakterierna och sätter inte igen röret.':[1,3,3,2,3],
- 'Enzymerna bryter ju ner djurhår och fett.':[2,2,3],
- 'Men titta vad de bryter ner.':[3,3],
- 'Bakom trumman finns ett slutet utrymme dit vattnet forsar.':[2,3,1,3],
- 'Du kan inte se eller nå det.':[3,1,3],
- 'Tvätt- och sköljmedel lämnar en kladdig hinna där.':[3,1,3,1],
- 'Mjäll och hudfett lägger sig på.':[3,3],
- 'För dem är det mat.':[2,3],
- 'Det är lukten i tvätten, och det som spelar roll för avloppet.':[3,2,3,2,2],
- 'Amylas bryter ner tvättmedelshinnan.':[3,1],
- 'Proteas bryter ner hår.':[3,1],
- 'Där bryter bakterierna ner avfallet.':[3,2],
- 'Möter de samma fett och protein där, hjälper de bara bakterierna med deras jobb.':[2,2,2,1,3,1,3],
- 'Därför skadar de inte avloppets goda bakterier.':[3,2,2],
+ 'Tabletterna skadar inte de goda bakterierna, och de sätter inte igen röret.':[1,2,2,1,3,3],
+ 'Men om enzymerna bryter ner djurhår och fett, vad gör de då i avloppet?':[2,1,2,3,3,3],
+ 'Svaret ligger i vad de bryter ner.':[2,3,2],
+ 'Bakom trumman finns ett slutet utrymme.':[2,2,2],
+ 'Där bildar tvätt- och sköljmedel en kladdig hinna, och i den fastnar djurhår och hudfett.':[2,3,3,3,1,3],
+ 'Sen flyttar bakterierna in.':[2,2],
+ 'Det är beläggningen som luktar, och det är den enzymerna bryter ner.':[2,1,2,3,2,2],
+ 'Här är det viktiga för avloppet: enzymer dödar ingenting.':[3,3,2,1],
+ 'Amylas bryter ner tvättmedelshinnan, proteas bryter ner hår och lipas bryter ner fett.':[1,2,1,1,3,2,3],
+ 'Det är allt de gör.':[2,3],
+ 'Och ja, vattnet hamnar i avloppet.':[2,2,2],
+ 'Där bryter bakterier ner avfallet.':[3,2],
+ 'Enzymerna skadar inte dem.':[1,3],
+ 'Tvärtom hjälper de till att bryta ner fett och protein.':[1,3,3,3],
+ 'Så avloppets goda bakterier klarar sig utmärkt.':[2,2,3],
+ 'Dessutom löses beläggningen upp och spolas ut, så inga hårtussar sätter igen röret.':[2,2,3,3,3],
  'En kund med eget avlopp hade aldrig vågat testa enzymer.':[2,3,2,3],
  'Så jag körde en tablett, och handdukarna luktade ingenting.':[3,2,2,2],
- 'Avloppet mår bra, och nu kör hon en i månaden.':[3,2,2,3],
- 'Jag kör dem överallt, även med eget avlopp.':[3,1,2,2],
- 'Säkra för enskilda avlopp, och funkar i toppmatare och frontmatare.':[1,3,2,2,2],
- 'Köp två, få två på köpet, runt tvåhundrafemtio kronor styck.':[2,2,2,2,2],
- 'Och pengarna tillbaka i trettio dagar.':[3,3]}
+ 'Avloppet har inte krånglat, och nu kör hon en i månaden.':[1,3,2,2,3],
+ 'Själv kör jag dem i varje maskin jag servar.':[3,1,3,2],
+ 'De är säkra för enskilt avlopp och funkar i toppmatare och frontmatare.':[3,3,3,1,2],
+ 'Just nu är det köp två, få två på köpet, och trettio dagars garanti.':[2,2,2,2,2,3,1],
+ 'Klicka på länken, så slipper du ringa mig.':[3,3,2]}
 chunks=[]
 for k in sorted(sents):
     ws=sents[k]; txt=' '.join(x['w'] for x in ws)
@@ -65,7 +69,7 @@ for j,c in enumerate(chunks):
     t=' '.join(clean(x['w']) for x in c)
     b=F.getbbox(t); wpx=b[2]-b[0]; fs='' if wpx<=640 else f'{{\\fs{int(61*640/wpx)}}}'
     lines.append(f'Dialogue: 0,{ts(st)},{ts(en)},Cap,,0,0,0,,{{\\pos(360,867)\\fad(40,0)}}{fs}{t}')
-open(S+'cap/captions68.ass','w').write(ass+'\n'.join(lines)+'\n')
+open(S+f'cap/captions68{TAG}.ass','w').write(ass+'\n'.join(lines)+'\n')
 print(len(chunks),'chunks; max words',max(len(c) for c in chunks))
 print(' | '.join(' '.join(clean(x['w']) for x in c) for c in chunks))
 # srt per sentence
@@ -73,4 +77,4 @@ def st2(t): return f'{int(t//3600):02d}:{int(t%3600//60):02d}:{int(t%60):02d},{i
 out=[]
 for n,k in enumerate(sorted(sents),1):
     ws=sents[k]; out.append(f"{n}\n{st2(ws[0]['start'])} --> {st2(ws[-1]['end'])}\n{' '.join(x['w'] for x in ws)}\n")
-open(S+'cap/subtitles68.srt','w').write('\n'.join(out))
+open(S+f'cap/subtitles68{TAG}.srt','w').write('\n'.join(out))

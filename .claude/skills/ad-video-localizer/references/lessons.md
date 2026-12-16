@@ -389,6 +389,17 @@ defaults to cut_off.
 - **`lama_inpaint.py` needs sides that are multiples of 8.** 720x900 crashed at the bottom edge; the script now pads by
   reflection.
 - **Caption ASS for a 4:5 video:** set `PlayResY` to the real height (900), or libass scales every caption down.
+- **A slow voice: rewrite the script, don't squeeze the pauses (video68, 2026-12-16).** Voice `PhAdmkknsdMDdo2lTaGt`
+  speaks about 4.2 syllables/s with its natural pauses. Version 2 fitted the 87 s video by cutting the pauses inside
+  sentences to 0.10 s, trimming sentence edges and dropping short connecting lines. The user heard the voice "hacka" and
+  could not follow the jumps between sentences. Version 3 was rewritten paragraph by paragraph with connectors and about
+  4.3 syllables per second of video, and each paragraph take was placed whole with one atempo (1.04-1.08) and no cuts
+  inside (`leverans/underlag/uproot_sv/v68/vo_build3.py`). Check each paragraph's take length against the time to the
+  next key visual before you generate, and move a take's start a few tenths of a second when that puts a named graphic
+  under its word.
+- **Check every frame for the original's text graphics, not a 1 fps sheet.** video68's "30 DAY MONEY BACK GUARANTEE"
+  was on screen for 0.8 s (a short shot between two sampled frames) and stayed in English in version 2. Scan the
+  cleaned video at full frame rate around every offer and CTA shot, or with a detector for the original's text colour.
 
 ## New visual hooks on a winner (batch 10, December 2026)
 Each hook gets a new opening: a new line in the parent's voice over new footage from the GitHub releases, a Swedish

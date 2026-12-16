@@ -1,0 +1,1119 @@
+{
+"T01": [
+{
+"text": "Förstör",
+"start": 0.0,
+"end": 0.48
+},
+{
+"text": "Maskinrent",
+"start": 0.6,
+"end": 1.28
+},
+{
+"text": "ett",
+"start": 1.36,
+"end": 1.44
+},
+{
+"text": "enskilt",
+"start": 1.56,
+"end": 1.92
+},
+{
+"text": "avlopp?",
+"start": 2.0,
+"end": 2.76
+},
+{
+"text": "Nej.",
+"start": 2.96,
+"end": 3.44
+},
+{
+"text": "Tabletterna",
+"start": 3.6,
+"end": 4.16
+},
+{
+"text": "skadar",
+"start": 4.24,
+"end": 4.64
+},
+{
+"text": "inte",
+"start": 4.72,
+"end": 5.04
+},
+{
+"text": "de",
+"start": 5.12,
+"end": 5.2
+},
+{
+"text": "goda",
+"start": 5.28,
+"end": 5.52
+},
+{
+"text": "bakterierna,",
+"start": 5.6,
+"end": 6.4
+},
+{
+"text": "och",
+"start": 6.48,
+"end": 6.533
+},
+{
+"text": "de",
+"start": 6.587,
+"end": 6.64
+},
+{
+"text": "sätter",
+"start": 6.68,
+"end": 7.04
+},
+{
+"text": "inte",
+"start": 7.2,
+"end": 7.36
+},
+{
+"text": "igen",
+"start": 7.44,
+"end": 7.76
+},
+{
+"text": "röret.",
+"start": 7.84,
+"end": 8.52
+},
+{
+"text": "Men",
+"start": 8.72,
+"end": 8.96
+},
+{
+"text": "om",
+"start": 9.12,
+"end": 9.2
+},
+{
+"text": "enzymerna",
+"start": 9.28,
+"end": 9.84
+},
+{
+"text": "bryter",
+"start": 9.88,
+"end": 10.16
+},
+{
+"text": "ner",
+"start": 10.28,
+"end": 10.4
+},
+{
+"text": "djurhår",
+"start": 10.48,
+"end": 10.96
+},
+{
+"text": "och",
+"start": 11.04,
+"end": 11.2
+},
+{
+"text": "fett,",
+"start": 11.24,
+"end": 11.92
+},
+{
+"text": "vad",
+"start": 11.96,
+"end": 12.08
+},
+{
+"text": "gör",
+"start": 12.12,
+"end": 12.24
+},
+{
+"text": "de",
+"start": 12.32,
+"end": 12.4
+},
+{
+"text": "då",
+"start": 12.44,
+"end": 12.64
+},
+{
+"text": "i",
+"start": 12.68,
+"end": 12.72
+},
+{
+"text": "avloppet?",
+"start": 12.8,
+"end": 13.6
+}
+],
+"T02": [
+{
+"text": "Svaret",
+"start": 0.0,
+"end": 0.48
+},
+{
+"text": "ligger",
+"start": 0.56,
+"end": 0.8
+},
+{
+"text": "i",
+"start": 0.88,
+"end": 0.96
+},
+{
+"text": "vad",
+"start": 1.0,
+"end": 1.08
+},
+{
+"text": "de",
+"start": 1.12,
+"end": 1.2
+},
+{
+"text": "bryter",
+"start": 1.28,
+"end": 1.6
+},
+{
+"text": "ner.",
+"start": 1.68,
+"end": 2.32
+},
+{
+"text": "Bakom",
+"start": 2.56,
+"end": 2.96
+},
+{
+"text": "trumman",
+"start": 3.04,
+"end": 3.44
+},
+{
+"text": "finns",
+"start": 3.52,
+"end": 3.68
+},
+{
+"text": "ett",
+"start": 3.76,
+"end": 3.84
+},
+{
+"text": "slutet",
+"start": 3.92,
+"end": 4.4
+},
+{
+"text": "utrymme.",
+"start": 4.48,
+"end": 5.12
+},
+{
+"text": "Där",
+"start": 5.52,
+"end": 5.68
+},
+{
+"text": "bildar",
+"start": 5.76,
+"end": 6.08
+},
+{
+"text": "tvätt-",
+"start": 6.16,
+"end": 6.507
+},
+{
+"text": "och",
+"start": 6.533,
+"end": 6.56
+},
+{
+"text": "sköljmedel",
+"start": 6.64,
+"end": 7.2
+},
+{
+"text": "en",
+"start": 7.28,
+"end": 7.44
+},
+{
+"text": "kladdig",
+"start": 7.52,
+"end": 7.92
+},
+{
+"text": "hinna,",
+"start": 8.0,
+"end": 8.72
+},
+{
+"text": "och",
+"start": 8.76,
+"end": 8.8
+},
+{
+"text": "i",
+"start": 8.84,
+"end": 8.88
+},
+{
+"text": "den",
+"start": 8.96,
+"end": 9.2
+},
+{
+"text": "fastnar",
+"start": 9.28,
+"end": 9.68
+},
+{
+"text": "djurhår",
+"start": 9.76,
+"end": 10.32
+},
+{
+"text": "och",
+"start": 10.4,
+"end": 10.48
+},
+{
+"text": "hudfett.",
+"start": 10.64,
+"end": 11.2
+},
+{
+"text": "Sen",
+"start": 11.6,
+"end": 11.84
+},
+{
+"text": "flyttar",
+"start": 11.92,
+"end": 12.16
+},
+{
+"text": "bakterierna",
+"start": 12.2,
+"end": 12.8
+},
+{
+"text": "in.",
+"start": 12.88,
+"end": 13.36
+},
+{
+"text": "Det",
+"start": 13.6,
+"end": 13.68
+},
+{
+"text": "är",
+"start": 13.72,
+"end": 13.76
+},
+{
+"text": "beläggningen",
+"start": 13.88,
+"end": 14.48
+},
+{
+"text": "som",
+"start": 14.56,
+"end": 14.64
+},
+{
+"text": "luktar,",
+"start": 14.72,
+"end": 15.44
+},
+{
+"text": "och",
+"start": 15.48,
+"end": 15.52
+},
+{
+"text": "det",
+"start": 15.56,
+"end": 15.6
+},
+{
+"text": "är",
+"start": 15.68,
+"end": 15.76
+},
+{
+"text": "den",
+"start": 15.92,
+"end": 16.08
+},
+{
+"text": "enzymerna",
+"start": 16.24,
+"end": 16.72
+},
+{
+"text": "bryter",
+"start": 16.747,
+"end": 17.04
+},
+{
+"text": "ner.",
+"start": 17.2,
+"end": 17.6
+}
+],
+"T03": [
+{
+"text": "Här",
+"start": 0.0,
+"end": 0.24
+},
+{
+"text": "är",
+"start": 0.32,
+"end": 0.4
+},
+{
+"text": "det",
+"start": 0.48,
+"end": 0.56
+},
+{
+"text": "viktiga",
+"start": 0.64,
+"end": 0.96
+},
+{
+"text": "för",
+"start": 1.04,
+"end": 1.12
+},
+{
+"text": "avloppet:",
+"start": 1.2,
+"end": 2.08
+},
+{
+"text": "enzymer",
+"start": 2.2,
+"end": 2.72
+},
+{
+"text": "dödar",
+"start": 2.88,
+"end": 3.28
+},
+{
+"text": "ingenting.",
+"start": 3.44,
+"end": 4.28
+},
+{
+"text": "Amylas",
+"start": 4.48,
+"end": 5.12
+},
+{
+"text": "bryter",
+"start": 5.16,
+"end": 5.44
+},
+{
+"text": "ner",
+"start": 5.52,
+"end": 5.6
+},
+{
+"text": "tvättmedelshinnan,",
+"start": 5.68,
+"end": 7.04
+},
+{
+"text": "proteas",
+"start": 7.12,
+"end": 7.76
+},
+{
+"text": "bryter",
+"start": 7.84,
+"end": 8.08
+},
+{
+"text": "ner",
+"start": 8.16,
+"end": 8.24
+},
+{
+"text": "hår",
+"start": 8.32,
+"end": 8.64
+},
+{
+"text": "och",
+"start": 8.88,
+"end": 8.96
+},
+{
+"text": "lipas",
+"start": 9.08,
+"end": 9.52
+},
+{
+"text": "bryter",
+"start": 9.6,
+"end": 9.84
+},
+{
+"text": "ner",
+"start": 9.92,
+"end": 10.0
+},
+{
+"text": "fett.",
+"start": 10.16,
+"end": 10.72
+},
+{
+"text": "Det",
+"start": 10.88,
+"end": 10.96
+},
+{
+"text": "är",
+"start": 11.04,
+"end": 11.12
+},
+{
+"text": "allt",
+"start": 11.2,
+"end": 11.36
+},
+{
+"text": "de",
+"start": 11.44,
+"end": 11.52
+},
+{
+"text": "gör.",
+"start": 11.6,
+"end": 12.16
+}
+],
+"T04": [
+{
+"text": "Och",
+"start": 0.0,
+"end": 0.24
+},
+{
+"text": "ja,",
+"start": 0.48,
+"end": 0.96
+},
+{
+"text": "vattnet",
+"start": 1.04,
+"end": 1.52
+},
+{
+"text": "hamnar",
+"start": 1.6,
+"end": 1.92
+},
+{
+"text": "i",
+"start": 1.96,
+"end": 2.0
+},
+{
+"text": "avloppet.",
+"start": 2.08,
+"end": 2.92
+},
+{
+"text": "Där",
+"start": 3.12,
+"end": 3.28
+},
+{
+"text": "bryter",
+"start": 3.36,
+"end": 3.6
+},
+{
+"text": "bakterier",
+"start": 3.68,
+"end": 4.24
+},
+{
+"text": "ner",
+"start": 4.36,
+"end": 4.48
+},
+{
+"text": "avfallet.",
+"start": 4.6,
+"end": 5.28
+},
+{
+"text": "Enzymerna",
+"start": 5.44,
+"end": 6.0
+},
+{
+"text": "skadar",
+"start": 6.08,
+"end": 6.4
+},
+{
+"text": "inte",
+"start": 6.52,
+"end": 6.64
+},
+{
+"text": "dem.",
+"start": 6.76,
+"end": 7.04
+},
+{
+"text": "Tvärtom",
+"start": 7.2,
+"end": 7.76
+},
+{
+"text": "hjälper",
+"start": 7.84,
+"end": 8.16
+},
+{
+"text": "de",
+"start": 8.24,
+"end": 8.32
+},
+{
+"text": "till",
+"start": 8.4,
+"end": 8.64
+},
+{
+"text": "att",
+"start": 8.68,
+"end": 8.72
+},
+{
+"text": "bryta",
+"start": 8.8,
+"end": 9.04
+},
+{
+"text": "ner",
+"start": 9.16,
+"end": 9.28
+},
+{
+"text": "fett",
+"start": 9.32,
+"end": 9.6
+},
+{
+"text": "och",
+"start": 9.64,
+"end": 9.68
+},
+{
+"text": "protein.",
+"start": 9.96,
+"end": 10.44
+},
+{
+"text": "Så",
+"start": 10.64,
+"end": 10.76
+},
+{
+"text": "avloppets",
+"start": 10.8,
+"end": 11.36
+},
+{
+"text": "goda",
+"start": 11.44,
+"end": 11.68
+},
+{
+"text": "bakterier",
+"start": 11.72,
+"end": 12.32
+},
+{
+"text": "klarar",
+"start": 12.36,
+"end": 12.64
+},
+{
+"text": "sig",
+"start": 12.76,
+"end": 12.88
+},
+{
+"text": "utmärkt.",
+"start": 12.96,
+"end": 13.8
+},
+{
+"text": "Dessutom",
+"start": 14.0,
+"end": 14.56
+},
+{
+"text": "löses",
+"start": 14.64,
+"end": 14.96
+},
+{
+"text": "beläggningen",
+"start": 15.04,
+"end": 15.52
+},
+{
+"text": "upp",
+"start": 15.64,
+"end": 15.76
+},
+{
+"text": "och",
+"start": 15.8,
+"end": 15.84
+},
+{
+"text": "spolas",
+"start": 15.92,
+"end": 16.32
+},
+{
+"text": "ut,",
+"start": 16.44,
+"end": 16.8
+},
+{
+"text": "så",
+"start": 16.84,
+"end": 16.96
+},
+{
+"text": "inga",
+"start": 17.04,
+"end": 17.32
+},
+{
+"text": "hårtussar",
+"start": 17.36,
+"end": 17.92
+},
+{
+"text": "sätter",
+"start": 18.0,
+"end": 18.24
+},
+{
+"text": "igen",
+"start": 18.36,
+"end": 18.48
+},
+{
+"text": "röret.",
+"start": 18.56,
+"end": 19.2
+}
+],
+"T05": [
+{
+"text": "En",
+"start": 0.0,
+"end": 0.16
+},
+{
+"text": "kund",
+"start": 0.2,
+"end": 0.48
+},
+{
+"text": "med",
+"start": 0.56,
+"end": 0.64
+},
+{
+"text": "eget",
+"start": 0.72,
+"end": 0.96
+},
+{
+"text": "avlopp",
+"start": 1.04,
+"end": 1.52
+},
+{
+"text": "hade",
+"start": 1.56,
+"end": 1.84
+},
+{
+"text": "aldrig",
+"start": 1.96,
+"end": 2.24
+},
+{
+"text": "vågat",
+"start": 2.28,
+"end": 2.56
+},
+{
+"text": "testa",
+"start": 2.68,
+"end": 2.88
+},
+{
+"text": "enzymer.",
+"start": 2.96,
+"end": 3.72
+},
+{
+"text": "Så",
+"start": 3.92,
+"end": 4.0
+},
+{
+"text": "jag",
+"start": 4.027,
+"end": 4.08
+},
+{
+"text": "körde",
+"start": 4.16,
+"end": 4.4
+},
+{
+"text": "en",
+"start": 4.48,
+"end": 4.64
+},
+{
+"text": "tablett,",
+"start": 4.72,
+"end": 5.44
+},
+{
+"text": "och",
+"start": 5.48,
+"end": 5.52
+},
+{
+"text": "handdukarna",
+"start": 5.6,
+"end": 6.16
+},
+{
+"text": "luktade",
+"start": 6.24,
+"end": 6.72
+},
+{
+"text": "ingenting.",
+"start": 6.84,
+"end": 7.64
+},
+{
+"text": "Avloppet",
+"start": 7.84,
+"end": 8.32
+},
+{
+"text": "har",
+"start": 8.4,
+"end": 8.48
+},
+{
+"text": "inte",
+"start": 8.64,
+"end": 8.8
+},
+{
+"text": "krånglat,",
+"start": 8.88,
+"end": 9.6
+},
+{
+"text": "och",
+"start": 9.64,
+"end": 9.68
+},
+{
+"text": "nu",
+"start": 9.76,
+"end": 9.84
+},
+{
+"text": "kör",
+"start": 9.92,
+"end": 10.08
+},
+{
+"text": "hon",
+"start": 10.2,
+"end": 10.32
+},
+{
+"text": "en",
+"start": 10.44,
+"end": 10.56
+},
+{
+"text": "i",
+"start": 10.6,
+"end": 10.64
+},
+{
+"text": "månaden.",
+"start": 10.68,
+"end": 11.52
+},
+{
+"text": "Själv",
+"start": 11.56,
+"end": 11.84
+},
+{
+"text": "kör",
+"start": 11.88,
+"end": 12.0
+},
+{
+"text": "jag",
+"start": 12.04,
+"end": 12.12
+},
+{
+"text": "dem",
+"start": 12.16,
+"end": 12.32
+},
+{
+"text": "i",
+"start": 12.4,
+"end": 12.48
+},
+{
+"text": "varje",
+"start": 12.56,
+"end": 12.8
+},
+{
+"text": "maskin",
+"start": 12.88,
+"end": 13.2
+},
+{
+"text": "jag",
+"start": 13.253,
+"end": 13.36
+},
+{
+"text": "servar.",
+"start": 13.48,
+"end": 14.08
+}
+],
+"T06": [
+{
+"text": "De",
+"start": 0.0,
+"end": 0.08
+},
+{
+"text": "är",
+"start": 0.16,
+"end": 0.24
+},
+{
+"text": "säkra",
+"start": 0.28,
+"end": 0.64
+},
+{
+"text": "för",
+"start": 0.72,
+"end": 0.88
+},
+{
+"text": "enskilt",
+"start": 1.0,
+"end": 1.36
+},
+{
+"text": "avlopp",
+"start": 1.48,
+"end": 1.84
+},
+{
+"text": "och",
+"start": 1.92,
+"end": 2.0
+},
+{
+"text": "funkar",
+"start": 2.04,
+"end": 2.32
+},
+{
+"text": "i",
+"start": 2.4,
+"end": 2.48
+},
+{
+"text": "toppmatare",
+"start": 2.56,
+"end": 3.36
+},
+{
+"text": "och",
+"start": 3.48,
+"end": 3.6
+},
+{
+"text": "frontmatare.",
+"start": 3.68,
+"end": 4.68
+},
+{
+"text": "Just",
+"start": 4.88,
+"end": 5.12
+},
+{
+"text": "nu",
+"start": 5.24,
+"end": 5.36
+},
+{
+"text": "är",
+"start": 5.44,
+"end": 5.493
+},
+{
+"text": "det",
+"start": 5.547,
+"end": 5.6
+},
+{
+"text": "köp",
+"start": 5.68,
+"end": 5.92
+},
+{
+"text": "två,",
+"start": 6.0,
+"end": 6.4
+},
+{
+"text": "få",
+"start": 6.48,
+"end": 6.64
+},
+{
+"text": "två",
+"start": 6.72,
+"end": 6.96
+},
+{
+"text": "på",
+"start": 7.0,
+"end": 7.12
+},
+{
+"text": "köpet,",
+"start": 7.2,
+"end": 7.76
+},
+{
+"text": "och",
+"start": 7.88,
+"end": 8.0
+},
+{
+"text": "trettio",
+"start": 8.16,
+"end": 8.48
+},
+{
+"text": "dagars",
+"start": 8.56,
+"end": 8.88
+},
+{
+"text": "garanti.",
+"start": 8.96,
+"end": 9.64
+},
+{
+"text": "Klicka",
+"start": 9.84,
+"end": 10.16
+},
+{
+"text": "på",
+"start": 10.187,
+"end": 10.24
+},
+{
+"text": "länken,",
+"start": 10.32,
+"end": 10.88
+},
+{
+"text": "så",
+"start": 10.907,
+"end": 10.96
+},
+{
+"text": "slipper",
+"start": 11.04,
+"end": 11.28
+},
+{
+"text": "du",
+"start": 11.32,
+"end": 11.36
+},
+{
+"text": "ringa",
+"start": 11.48,
+"end": 11.68
+},
+{
+"text": "mig.",
+"start": 11.72,
+"end": 12.16
+}
+]
+}

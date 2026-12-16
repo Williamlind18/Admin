@@ -54,9 +54,15 @@ def buy():
     f=F(FX,76); return stroke_lines(['KÖP 2','FÅ 2','PÅ KÖPET'],f,358,172,22,(255,255,255,255),CY+(255,),7)
 def ship():
     f=F(FX,86); return stroke_lines(['FRI','FRAKT'],f,362,660,24,(255,255,255,255),CY+(255,),8)
+# 6 30 DAGARS / PENGARNA / TILLBAKA over the inpainted guarantee shot (English was x112-615, y484-717)
+def g30():
+    sz=84
+    while max(F(FX,sz).getbbox(t)[2] for t in ['30 DAGARS','PENGARNA','TILLBAKA'])>520: sz-=2
+    f=F(FX,sz); cap=f.getbbox('H')[3]-f.getbbox('H')[1]; gap=20; hb=3*cap+2*gap
+    return stroke_lines(['30 DAGARS','PENGARNA','TILLBAKA'],f,360,600-hb/2,gap,(255,255,255,255),CY+(255,),7)
 G=[('nej',nej(),56,79,'pop'),('bub',bubble(),143,161,'pop2'),
    ('amy',enz(['ALFA-','AMYLAS'],80),800,841,'fade'),('pro',enz(['PROTEAS'],84),848,872,'fade'),('lip',enz(['LIPAS'],90),884,911,'fade'),
-   ('tf',topfront(),1803,1852,'cut'),('buy',buy(),1856,1896,'pop'),('ship',ship(),1858,1896,'pop')]
+   ('tf',topfront(),1803,1852,'cut'),('buy',buy(),1856,1896,'pop'),('ship',ship(),1858,1896,'pop'),('g30',g30(),1935,1952,'pop')]
 for n,im,*_ in G: im.save(V+f'gfx/{n}.png')
 END=Image.open(V+'gfx/endcard.png').convert('RGB').resize((W,H),Image.LANCZOS)
 def tf(im,scale,alpha):
@@ -75,12 +81,15 @@ def state(kind,f,a,b):
     return 1.0,1.0
 only=None
 if '--frames' in sys.argv: only=set(int(x) for x in sys.argv[sys.argv.index('--frames')+1].split(','))
+P30=subprocess.Popen(['ffmpeg','-v','error','-i',V+'patch30.mp4','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE); P30A,P30B=1930,1952
 dec=subprocess.Popen(['ffmpeg','-v','error','-i',V+'clean_0_2027.mp4','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE)
 out=sys.argv[1]
 enc=None if only else subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',FPS,'-i','-','-c:v','libx264','-crf','14','-preset','medium','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
 for f in range(NTOT):
     if f<NCLEAN:
-        b=dec.stdout.read(W*H*3); fr=Image.frombytes('RGB',(W,H),b)
+        b=dec.stdout.read(W*H*3)
+        if P30A<=f<=P30B: b=P30.stdout.read(W*H*3)
+        fr=Image.frombytes('RGB',(W,H),b)
     else: fr=END.copy()
     for n,im,a,bb,kind in G:
         if a<=f<=bb:

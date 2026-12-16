@@ -1,0 +1,6 @@
+T01 anchor   0.00 start   0.00 end  12.48 lag +0.00 tempo 1.080 rå 13.48s
+T02 anchor  11.90 start  12.73 end  28.89 lag +0.83 tempo 1.080 rå 17.45s
+T03 anchor  29.10 start  29.14 end  40.42 lag +0.04 tempo 1.061 rå 11.97s
+T04 anchor  40.67 start  40.67 end  58.85 lag +0.00 tempo 1.050 rå 19.09s
+T05 anchor  59.10 start  59.10 end  72.35 lag +0.00 tempo 1.051 rå 13.92s
+T06 anchor  72.60 start  72.60 end  84.14 lag +0.00 tempo 1.040 rå 12.00s

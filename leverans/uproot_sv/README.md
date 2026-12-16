@@ -70,15 +70,25 @@ engelska original under.
 - **video68 (2026-12-16), enskilt avlopp:**
   - Uproots fråga "Do Uproot enzyme tablets destroy septic systems?" blir "Förstör Maskinrent ett enskilt avlopp?". Septic
     tank heter "avloppet" och "enskilt avlopp" genom hela manuset; "well and septic" är "eget avlopp".
-  - "EWG rated" är borttaget (ingen svensk motsvarighet). Erbjudandet är köp två, få två på köpet, runt 250 kr styck
-    (4-paketet för 999 kr) och 30 dagars pengarna tillbaka.
-  - **Rösten `PhAdmkknsdMDdo2lTaGt` är långsam** (cirka 4,9 stavelser/s). Första inläsningen av hela manuset blev 120 s mot
-    videons 85 s. Användaren valde ett kortare manus med samma röst (2026-12-16). Pauser inne i meningarna kortades till
-    0,10 s, tempot är 1,00–1,08 med atempo, och tre korta meningar togs bort ur inläsningen ("Klart du undrar", "Varje
-    enzym har ett jobb", "Jag har dem alltid i bilen"). Rösten ligger som mest 1,5 s efter originalet. Planera för den
-    här rösten med cirka 4,9 stavelser/s.
+  - "EWG rated" är borttaget (ingen svensk motsvarighet). Erbjudandet är köp två, få två på köpet och 30 dagars pengarna
+    tillbaka. Priset per kartong är inte med i version 3.
+  - **Rösten `PhAdmkknsdMDdo2lTaGt` är långsam** (cirka 4,9 stavelser/s när den pratar, cirka 4,2 med naturliga pauser).
+    Första inläsningen av hela manuset blev 120 s mot videons 85 s. Planera för den här rösten med cirka 4,2 stavelser/s.
+  - **Version 3 (2026-12-16) är den som gäller.** Användaren tyckte att version 2 hackade och var svår att hänga med i
+    (t.ex. "Så vad händer när dom når avloppet? Men titta vad dom bryter ner."). Två lärdomar:
+    - **Rösten hackade** för att version 2 klippte pauserna inne i meningarna till 0,10 s och trimmade meningarnas kanter.
+      Version 3 lägger varje stycke (en tagning) helt, med ett atempo per tagning (1,04–1,08) och inga klipp inuti
+      (`vo_build3.py`). Mellan tagningarna är det minst 0,25 s.
+    - **Manuset hängde inte ihop** när meningar kortades var för sig. Version 3 är omskriven stycke för stycke med
+      bindeord ("Svaret ligger i vad de bryter ner.", "Här är det viktiga för avloppet: enzymer dödar ingenting.") och
+      har 377 stavelser, så att den ryms utan att pauserna kapas.
+    - Tagningarnas starttider är flyttade så att ALFA-AMYLAS, PROTEAS och LIPAS, toppmatare/frontmatare, köp två och
+      30 dagar sägs medan skylten syns (`plan_v3.txt`).
+  - Röstkostnad: tre inläsningar, cirka 2 270 ElevenLabs-krediter.
   - Skyltar på svenska i originalets stil: NEJ i den turkosa rutan, pratbubblan "”Sätter de igen röret?”", ALFA-AMYLAS,
-    PROTEAS och LIPAS, "Toppmatare + Frontmatare", KÖP 2 / FÅ 2 / PÅ KÖPET och FRI / FRAKT.
+    PROTEAS och LIPAS, "Toppmatare + Frontmatare", KÖP 2 / FÅ 2 / PÅ KÖPET, FRI / FRAKT och 30 DAGARS / PENGARNA /
+    TILLBAKA. Den sista missades i version 2, där "30 DAY MONEY BACK GUARANTEE" stod kvar på engelska (bild 1933–1952);
+    den är rensad med LaMa och ersatt i version 3.
   - Uproots slutbild (från 84,6 s) är ersatt med vår slutbild. Den sista textremsan ligger i det fria bandet.
   - Texten är borttagen med LaMa direkt på originalet. Den textfria filmen är sparad som
     `leverans/underlag/textfri/textfri_18_video68.mp4`. Masker, klipplista för rösten och skript i

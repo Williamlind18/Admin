@@ -1,6 +1,6 @@
 # Uproot-annonser gjorda 1:1 på svenska (Maskinrent)
 
-Gjorda 2026-11-23 (`video48`, `video49`, `video50`, `video56`), 2026-12-04 (`video59`) och 2026-12-16 (`video68`, `video74`). Sju nya Uproot Clean-annonser
+Gjorda 2026-11-23 (`video48`, `video49`, `video50`, `video56`), 2026-12-04 (`video59`) och 2026-12-16 (`video68`, `video74`, `video75`). Åtta nya Uproot Clean-annonser
 (GitHub-releaser) gjorda om till svenska Maskinrent-annonser. Det är inga iterationer: samma film, klipp, berättelse, ton och längd som Uproots original.
 Auktoritet finns bara där originalet har den.
 
@@ -13,6 +13,7 @@ Auktoritet finns bara där originalet har den.
 | `Maskinrent video59 sv.mp4` | release `video59` (720x1280) | 4:26 | `PLzKW5f9DmyCn5Vot26M` | B17 |
 | `Maskinrent video68 sv.mp4` | release `video68` (720x1280) | 1:27 | `PhAdmkknsdMDdo2lTaGt` | B18 |
 | `Maskinrent video74 sv.mp4` | release `video74` (720x1280, 30 fps) | 3:45 | `20vOoQhzNneE4yoJdpNP` | B19 |
+| `Maskinrent video75 sv.mp4` | release `video75` (720x1280, 30 fps) | 2:11 | `PQvVIWozeyA7r1KLyqAe` | B20 |
 
 Varje film har en .srt med samma namn och ett manus i `manus/`. Manuset har den svenska meningen med starttid och Uproots
 engelska original under.
@@ -116,6 +117,30 @@ engelska original under.
     filmen är `leverans/underlag/textfri/textfri_19_video74.mp4` (bild 0–6610). Uproots slutbild med erbjudandet
     (220,4 s till slutet) är ersatt med vår slutbild, där sista meningarna läses.
   - Musiken är samma bädd som i video56, video59 och video68. Röstkostnad cirka 1 870 ElevenLabs-krediter.
+
+- **video75 (2026-12-16), vattnet från två maskiner (viskad inledning):**
+  - **Viskningen.** Originalet viskar de två första meningarna (0–7 s, ingen tonande röst alls, mätt med pyin) och byter till
+    vanlig röst vid "We took two identical washers". Användaren ville att vår version viskar exakt lika långt. ElevenLabs
+    `[whispers]` före varje mening gav bara halvviskning (tonande röst i cirka 50 % av rutorna i båda varianterna), så
+    tagningen är omsyntetiserad med WORLD-vocodern med f0 = 0 och aperiodicitet 1 (`whisperize.py`): 0 % tonande röst genom
+    "…ur samma maskin", som originalet. Nivån är satt 1,4 dB under den vanliga rösten (originalet: 1,5 dB). `voicing.py`
+    mäter andelen tonande ramar per sekund.
+  - **Konkurrenten nämns inte.** "Afresh" heter "en vanlig maskinrengöring" (varumärkesfilen); Affresh-kartongerna i bilden
+    står kvar. "Half the price of Afresh" och $20-skylten är borttagna. Uproot → Maskinrent/Norrtvätt, 9,99 dollar →
+    runt 250 kr per kartong, 60 → 30 dagar.
+  - **EWG VERIFIED-märket** är ersatt av ett eget grönt märke, "PASSAR ALLA TVÄTTMASKINER", som följer ringens position och
+    storlek bild för bild (`ewg_boxes.json`). Vi har ingen EWG-certifiering.
+  - **Skyltar på svenska** (`v75_compose.py`): UPPFUNNET 1904, RENGÖR BARA 20 %, KROSSAR DE ANDRA 80 %, ALFA-AMYLAS,
+    PROTEAS och LIPAS (de två sista förlängda så att de syns när ordet sägs), 2 DAGAR / 2 MÅNADER +, KÖP 2 FÅ 2 PÅ KÖPET,
+    CA 250 KR PER KARTONG + FRI FRAKT och 30 DAGARS / PENGARNA / TILLBAKA. Uproots kartong i den delade bilden, i
+    80 %-grafiken och i erbjudandet är bytt mot Maskinrent-kartongen (`prodimg/box_cut.png`). Källklippets egen undertext
+    ("to make sure that", 1:39) är borttagen.
+  - **Rösten "Kvinna 30-35 år SE ny röst 3"** läste 4,0–4,7 stavelser/s beroende på stycke. Stycke 2 blev 32 s mot 26 s och
+    lästes in igen stramare ("Det var allt." bort, "lite grått och lite skummigt" → "bara grumligt"). "Därför håller
+    resultatet." togs bort ur stycke 5 vid sina pauser. Tempo 1,06–1,08 per tagning, inga klipp i pauserna (`plan75.py`).
+  - Uproot har själva suddat ett band bakom sina textrutor (y cirka 795–890); det bandet finns kvar, som i originalet.
+  - Den textfria filmen: `leverans/underlag/textfri/textfri_20_video75.mp4` (bild 0–3849). Uproots slutbild (128,3 s →)
+    är ersatt med vår slutbild. Röstkostnad cirka 1 390 ElevenLabs-krediter.
 
 ## Att tänka på
 - Uproots, Affresh, Tide och OxiClean kartonger syns i filmen, som i originalet.

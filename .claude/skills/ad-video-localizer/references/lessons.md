@@ -403,6 +403,11 @@ defaults to cut_off.
   paragraph at that rate times the time to its next shot, at most about 1.04, because takes still come back about 5 %
   long. When they overrun anyway, drop whole sentences at their pauses (`drop_sent.py` in
   `leverans/underlag/uproot_sv/v74/`, keep at least 0.38 s of pause) instead of shortening the pauses inside the takes.
+- **Whispering (video75, 2026-12-16).** eleven_v4's `[whispers]` tag (even before every sentence) gave only a breathy
+  half-whisper: pyin found voiced frames in about half of each take, against 0 % in Uproot's whispered opening. Resynthesize
+  the take with the WORLD vocoder with f0 = 0 and aperiodicity 1 (`whisperize.py` in `leverans/underlag/uproot_sv/v75/`):
+  the timing and words stay, and `voicing.py` then measures 0 % voiced frames, so the whisper cannot stop early. Match its
+  level to the original's whisper-to-voice ratio (here 1.5 dB below the normal voice).
 - **Check every frame for the original's text graphics, not a 1 fps sheet.** video68's "30 DAY MONEY BACK GUARANTEE"
   was on screen for 0.8 s (a short shot between two sampled frames) and stayed in English in version 2. Scan the
   cleaned video at full frame rate around every offer and CTA shot, or with a detector for the original's text colour.

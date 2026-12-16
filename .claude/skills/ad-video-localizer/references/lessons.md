@@ -506,3 +506,7 @@ defaults to cut_off.
   card and a dark pill with a cyan rim for HANDLA NU.
 - **Save the text-free footage** (captions and graphic text gone, before any Swedish text) as
   `leverans/underlag/textfri/textfri_<videoNN>.mp4`, no audio, under 100 MB, for every video.
+- **A background job is stopped after 2 hours.** LaMa caption removal runs ~0.75-0.9 s per frame here, so a
+  5:30 video (~10 000 frames) needs ~2.3 h and got cut off at frame 8 971. Run it in parts with `--end F` /
+  `--start F` (each well under 2 h, ~7 000 frames), then join them with a `trim`+`concat` re-encode at crf 14.
+  The cut-off part is still a valid mp4, so restart from a little before its last frame instead of redoing it.

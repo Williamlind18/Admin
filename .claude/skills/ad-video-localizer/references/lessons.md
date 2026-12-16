@@ -248,6 +248,8 @@
   boxes drawn on ~18 frames, then add title masks and run `bridge_masks.py`.
 - Coloured offer titles (cyan/yellow glow, "BUY 2 BOXES / WE'LL SEND 4"): find each title's frames from cyan
   (B, G > 200, R < 130) or yellow (R, G > 215, B < 110) pixels in a fixed box per title, dilate by 3 frames, and mask
-  the box including the white line above it. Drop hits on footage that only looks cyan (the teal packs).
+  the box including the white line above it. Drop hits on footage that only looks cyan (the teal packs). Measure the white
+  line's top too: the "FREE" mask started at y 552 while the letters began at 550 with ~10 px of dark glow above, and LaMa grew
+  the leftover edge into white blocks. Pad titles ~20 px beyond the letters and check each title at full size after LaMa.
 - `lama_inpaint.py` crashed on the first frame: H = 900 is not divisible by 8, and a crop that reaches the bottom edge
   gave LaMa an odd size. The crop now grows the other way (`_fit8`). The script is now in this skill's `scripts/`.

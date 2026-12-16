@@ -193,6 +193,9 @@ the check frames at the anchor times with Read, and confirm that the caption sho
 Follow `references/delivery.md`:
 - Send the preview, the .srt and the script via the chat file tool (30 MB limit).
 - Commit and push the full-quality mp4 to the working branch and link it.
+- Also commit the text-free footage (every burned-in caption, title and graphic removed, before the new
+  text goes on; no audio; no competitor end card; two-pass under ~95 MB) as
+  `leverans/underlag/textfri/textfri_<video>.mp4`. The user wants it for every video (2026-12-16).
 - Report what changed, any timing trade-offs, warnings, and the credits used.
 
 ## When things go wrong

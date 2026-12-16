@@ -120,18 +120,24 @@ engelska original under.
 
 - **video75 (2026-12-16), vattnet från två maskiner (viskad inledning):**
   - **Viskningen.** Originalet viskar de två första meningarna (0–7 s, ingen tonande röst alls, mätt med pyin) och byter till
-    vanlig röst vid "We took two identical washers". Användaren ville att vår version viskar exakt lika långt. ElevenLabs
-    `[whispers]` före varje mening gav bara halvviskning (tonande röst i cirka 50 % av rutorna i båda varianterna), så
-    tagningen är omsyntetiserad med WORLD-vocodern med f0 = 0 och aperiodicitet 1 (`whisperize.py`): 0 % tonande röst genom
-    "…ur samma maskin", som originalet. Nivån är satt 1,4 dB under den vanliga rösten (originalet: 1,5 dB). `voicing.py`
-    mäter andelen tonande ramar per sekund.
+    vanlig röst vid "We took two identical washers". Användaren ville att vår version viskar exakt lika långt.
+    - Röstklonen håller bara en viskning i 1–2 s efter varje start och glider sedan över i halvviskning. Det gäller
+      `[whispers]`, `[whispering] [softly]`, taggar mitt i meningen och eleven_v3 (sex tagningar, 46–79 % tonande).
+    - Första leveransen gjorde om en sådan tagning tonlös med WORLD-vocodern. Användaren hörde det som skrovligt och
+      halvviskande, eftersom de tonande delarna blev hesa. Gör inte så.
+    - Nu är viskningen inläst i fyra korta fraser ("Till vänster är vattnet" / "…en vanlig maskinrengöring fick ut." /
+      "Till höger är det Maskinrent" / "…drog ut ur samma maskin."), var och en med `[whispers]`. Alla valda fraser mäter
+      0 % tonande röst. De är jämnade till samma nivå och ihopfogade med pauser på 0,05 / 0,24 / 0,05 s
+      (`join_whisper.py`). Viskning saknar tonhöjd, så skarvarna hörs inte som när vanlig röst klipps.
+    - Viskningen är 8,7 s (atempo 1,08 → 8,05 s), alltså cirka 1 s längre än originalets. Resten av rösten börjar
+      därför vid 8,4 s. Nivån ligger 1,5 dB under den vanliga rösten, som i originalet.
   - **Konkurrenten nämns inte.** "Afresh" heter "en vanlig maskinrengöring" (varumärkesfilen); Affresh-kartongerna i bilden
     står kvar. "Half the price of Afresh" och $20-skylten är borttagna. Uproot → Maskinrent/Norrtvätt, 9,99 dollar →
     runt 250 kr per kartong, 60 → 30 dagar.
   - **EWG VERIFIED-märket** är ersatt av ett eget grönt märke, "PASSAR ALLA TVÄTTMASKINER", som följer ringens position och
     storlek bild för bild (`ewg_boxes.json`). Vi har ingen EWG-certifiering.
   - **Skyltar på svenska** (`v75_compose.py`): UPPFUNNET 1904, RENGÖR BARA 20 %, KROSSAR DE ANDRA 80 %, ALFA-AMYLAS,
-    PROTEAS och LIPAS (de två sista förlängda så att de syns när ordet sägs), 2 DAGAR / 2 MÅNADER +, KÖP 2 FÅ 2 PÅ KÖPET,
+    PROTEAS och LIPAS (förlängda så att de syns när ordet sägs), 2 DAGAR / 2 MÅNADER +, KÖP 2 FÅ 2 PÅ KÖPET,
     CA 250 KR PER KARTONG + FRI FRAKT och 30 DAGARS / PENGARNA / TILLBAKA. Uproots kartong i den delade bilden, i
     80 %-grafiken och i erbjudandet är bytt mot Maskinrent-kartongen (`prodimg/box_cut.png`). Källklippets egen undertext
     ("to make sure that", 1:39) är borttagen.
@@ -140,7 +146,7 @@ engelska original under.
     resultatet." togs bort ur stycke 5 vid sina pauser. Tempo 1,06–1,08 per tagning, inga klipp i pauserna (`plan75.py`).
   - Uproot har själva suddat ett band bakom sina textrutor (y cirka 795–890); det bandet finns kvar, som i originalet.
   - Den textfria filmen: `leverans/underlag/textfri/textfri_20_video75.mp4` (bild 0–3849). Uproots slutbild (128,3 s →)
-    är ersatt med vår slutbild. Röstkostnad cirka 1 390 ElevenLabs-krediter.
+    är ersatt med vår slutbild. Röstkostnad cirka 2 000 ElevenLabs-krediter, varav cirka 640 för viskningsförsöken.
 
 ## Att tänka på
 - Uproots, Affresh, Tide och OxiClean kartonger syns i filmen, som i originalet.

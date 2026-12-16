@@ -1,43 +1,43 @@
 Maskinrent video75 sv: svensk 1:1-version av Uproot video75 (vattnet från två maskiner). Röst PQvVIWozeyA7r1KLyqAe ("Kvinna 30-35 år SE ny röst 3").
-De två första meningarna viskas, som i originalet: [whispers]-taggen i ElevenLabs gav bara halvviskning, så tagningen är omsyntetiserad helt tonlös (WORLD, f0 = 0).
+De två första meningarna viskas, som i originalet. Rösten håller bara en viskning i 1–2 s efter varje start, så viskningen är inläst i fyra korta fraser (alla helt viskade) och ihopfogad.
 "Det var allt." och "Därför håller resultatet." är borttagna för att rösten ska hinna med bilden; stycke 2 är inläst i en stramare version.
 Tid = där den svenska meningen börjar i den färdiga annonsen, mm:ss.
 
 ## Viskat: vattnet till vänster och till höger
-00:00.03  Till vänster är vattnet en vanlig maskinrengöring fick ut.
-00:03.79  Till höger är det Maskinrent drog ut ur samma maskin.
+00:00.04  Till vänster är vattnet en vanlig maskinrengöring fick ut.
+00:04.44  Till höger är det Maskinrent drog ut ur samma maskin.
 
 ## Testet med två maskiner
-00:07.30  Vi tog två likadana tvättmaskiner från samma hem med husdjur, båda med unken lukt.
-00:13.00  I den ena la vi en vanlig maskinrengöring, i den andra Maskinrent, och körde samma varma program.
-00:19.30  Vattnet från den vanliga blev bara grumligt.
-00:22.09  Men vattnet från Maskinrent kom ut nästan svart, fullt av djurhår, fett och slam som legat där i månader.
-00:29.19  Två likadana maskiner, och bara en tablett fick ut problemet.
+00:08.42  Vi tog två likadana tvättmaskiner från samma hem med husdjur, båda med unken lukt.
+00:14.01  I den ena la vi en vanlig maskinrengöring, i den andra Maskinrent, och körde samma varma program.
+00:20.20  Vattnet från den vanliga blev bara grumligt.
+00:22.94  Men vattnet från Maskinrent kom ut nästan svart, fullt av djurhår, fett och slam som legat där i månader.
+00:29.90  Två likadana maskiner, och bara en tablett fick ut problemet.
 
 ## Varför vanlig maskinrengöring inte räcker
-00:33.11  Här är varför.
-00:34.59  Vanlig maskinrengöring bygger på syreblekmedel, uppfunnet redan nittonhundrafyra.
-00:39.92  De stora märkena använder det av en enkel anledning: det är billigast.
-00:44.29  Det löser upp tvålrester och kalk, men det är bara tjugo procent av smutsen i maskinen.
-00:49.37  Djurhår, mjäll och fetthinnan bakterierna lever på är de andra åttio, och syreblekmedel sköljer bara över dem.
+00:33.75  Här är varför.
+00:35.23  Vanlig maskinrengöring bygger på syreblekmedel, uppfunnet redan nittonhundrafyra.
+00:40.57  De stora märkena använder det av en enkel anledning: det är billigast.
+00:44.94  Det löser upp tvålrester och kalk, men det är bara tjugo procent av smutsen i maskinen.
+00:50.01  Djurhår, mjäll och fetthinnan bakterierna lever på är de andra åttio, och syreblekmedel sköljer bara över dem.
 
 ## Enzymerna
-00:56.27  Maskinrent fungerar för att den inte bygger på det alls.
-00:59.61  Den använder enzymer: samma sorts enzymer som NASA tog fram för att bryta ner biologiskt avfall i slutna rymdsystem, där inget starkt fick användas.
-01:08.64  Alfa-amylas löser upp hinnan som håller fast allt mot trumman.
-01:12.38  Proteas bryter ner proteinet i djurhår, den största källan till den unkna lukten.
-01:17.48  Och lipas tar bort fettet som luktbakterierna lever på.
-01:20.83  Det spolar ut all dold beläggning, och lukten följer med.
+00:56.92  Maskinrent fungerar för att den inte bygger på det alls.
+01:00.25  Den använder enzymer: samma sorts enzymer som NASA tog fram för att bryta ner biologiskt avfall i slutna rymdsystem, där inget starkt fick användas.
+01:09.29  Alfa-amylas löser upp hinnan som håller fast allt mot trumman.
+01:13.03  Proteas bryter ner proteinet i djurhår, den största källan till den unkna lukten.
+01:18.13  Och lipas tar bort fettet som luktbakterierna lever på.
+01:21.48  Det spolar ut all dold beläggning, och lukten följer med.
 
 ## Resultatet
-01:24.34  Och trots att de är så starka mot beläggningen är de säkra för alla sorters tvättmaskiner.
-01:29.70  Redan efter första tvätten luktar tvätten fräscht igen, och folk runt dig märker skillnaden.
-01:34.94  Maskinen går till och med tystare och tömmer snabbare när beläggningen inte stryper den.
-01:39.53  Maskinen med den vanliga tabletten luktade bättre i två dagar.
-01:43.39  Maskinrent-maskinen har varit luktfri i två månader.
+01:24.98  Och trots att de är så starka mot beläggningen är de säkra för alla sorters tvättmaskiner.
+01:30.35  Redan efter första tvätten luktar tvätten fräscht igen, och folk runt dig märker skillnaden.
+01:35.58  Maskinen går till och med tystare och tömmer snabbare när beläggningen inte stryper den.
+01:40.18  Maskinen med den vanliga tabletten luktade bättre i två dagar.
+01:44.03  Maskinrent-maskinen har varit luktfri i två månader.
 
 ## Erbjudandet
-01:46.86  Just nu kör Norrtvätt köp två, få två på köpet med fri frakt, vilket blir runt tvåhundrafemtio kronor per kartong, för en tablett som faktiskt når de åttio procent som vanlig maskinrengöring lämnar kvar.
-01:58.46  Och allt har trettio dagars pengarna tillbaka, så funkar den inte för dig betalar du inget.
-02:03.27  Du har sett vattnet och du har sett vetenskapen, så du vet redan vilken din maskin behöver.
-02:08.29  Klicka nedan medan erbjudandet gäller.
+01:47.51  Just nu kör Norrtvätt köp två, få två på köpet med fri frakt, vilket blir runt tvåhundrafemtio kronor per kartong, för en tablett som faktiskt når de åttio procent som vanlig maskinrengöring lämnar kvar.
+01:59.10  Och allt har trettio dagars pengarna tillbaka, så funkar den inte för dig betalar du inget.
+02:03.92  Du har sett vattnet och du har sett vetenskapen, så du vet redan vilken din maskin behöver.
+02:08.94  Klicka nedan medan erbjudandet gäller.

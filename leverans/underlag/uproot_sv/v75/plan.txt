@@ -1,6 +1,6 @@
-T01 target   0.00 start   0.00 end   7.02 lag +0.00 tempo 1.080 raw 7.58
-T02 target   7.30 start   7.30 end  32.86 lag +0.00 tempo 1.060 raw 27.09
-T03 target  33.00 start  33.11 end  56.02 lag +0.11 tempo 1.080 raw 24.75
-T04 target  56.00 start  56.27 end  84.09 lag +0.27 tempo 1.080 raw 30.04
-T05 target  83.90 start  84.34 end 106.61 lag +0.44 tempo 1.070 raw 23.83
-T06 target 106.80 start 106.86 end 130.26 lag +0.06 tempo 1.060 raw 24.81
+T01 target   0.00 start   0.00 end   8.17 lag +0.00 tempo 1.080 raw 8.82
+T02 target   8.42 start   8.42 end  33.50 lag +0.00 tempo 1.080 raw 27.09
+T03 target  33.40 start  33.75 end  56.67 lag +0.35 tempo 1.080 raw 24.75
+T04 target  56.30 start  56.92 end  84.73 lag +0.62 tempo 1.080 raw 30.04
+T05 target  84.20 start  84.98 end 107.26 lag +0.78 tempo 1.070 raw 23.83
+T06 target 106.90 start 107.51 end 130.91 lag +0.61 tempo 1.060 raw 24.81

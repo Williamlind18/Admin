@@ -85,7 +85,7 @@ def g_30():
     return Image.alpha_composite(Image.alpha_composite(top, im), bot)
 G = [('split1', g_split(), 140, 199, 'pop'), ('split2', g_split(), 878, 1016, 'pop'), ('1904', g_1904(), 1116, 1194, 'pop'),
      ('p20', g_20(), 1396, 1467, 'pop'), ('p80', g_80(), 1469, 1601, 'pop'),
-     ('amy', g_amy(), 2034, 2082, 'fade'), ('pro', g_pro(), 2135, 2192, 'fade'), ('lip', g_lip(), 2252, 2334, 'fade'),
+     ('amy', g_amy(), 2034, 2120, 'fade'), ('pro', g_pro(), 2135, 2198, 'fade'), ('lip', g_lip(), 2252, 2355, 'fade'),
      ('days', g_days(), 3068, 3193, 'pop'), ('months', g_months(), 3141, 3193, 'pop'), ('buy', g_buy(), 3244, 3299, 'pop'),
      ('price', g_price(), 3312, 3385, 'pop'), ('d30', g_30(), 3562, 3683, 'pop')]
 for n, im, *_ in G: im.save(V + f'gfx/{n}.png')

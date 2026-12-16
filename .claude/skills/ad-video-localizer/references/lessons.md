@@ -403,11 +403,16 @@ defaults to cut_off.
   paragraph at that rate times the time to its next shot, at most about 1.04, because takes still come back about 5 %
   long. When they overrun anyway, drop whole sentences at their pauses (`drop_sent.py` in
   `leverans/underlag/uproot_sv/v74/`, keep at least 0.38 s of pause) instead of shortening the pauses inside the takes.
-- **Whispering (video75, 2026-12-16).** eleven_v4's `[whispers]` tag (even before every sentence) gave only a breathy
-  half-whisper: pyin found voiced frames in about half of each take, against 0 % in Uproot's whispered opening. Resynthesize
-  the take with the WORLD vocoder with f0 = 0 and aperiodicity 1 (`whisperize.py` in `leverans/underlag/uproot_sv/v75/`):
-  the timing and words stay, and `voicing.py` then measures 0 % voiced frames, so the whisper cannot stop early. Match its
-  level to the original's whisper-to-voice ratio (here 1.5 dB below the normal voice).
+- **Whispering (video75, 2026-12-16).** A cloned voice may hold a whisper for only 1-2 s after each start and then
+  slide into a breathy half-voice. Here that happened with `[whispers]`, `[whispering] [softly]`, mid-sentence tags and
+  eleven_v3 alike (pyin: 46-79 % voiced frames against 0 % in the original).
+  - Don't resynthesize such a take unvoiced: WORLD with f0 = 0 measured 0 % voiced, but the user heard it as raspy
+    half-whispering.
+  - Instead generate the whisper as short phrases of at most about 2 s, each with its own `[whispers]` tag. Take 3
+    variants, keep only those that measure 0 % voiced (`voicing.py`), level them and join them with short gaps
+    (`join_whisper.py` in `leverans/underlag/uproot_sv/v75/`). Whispers have no pitch, so the joins are not audible.
+  - Whispered phrases run slower than speech, and "…" in the prompt stretches the last word, so budget extra time.
+  - Match the original's whisper-to-voice level (here 1.5 dB below the normal voice).
 - **Check every frame for the original's text graphics, not a 1 fps sheet.** video68's "30 DAY MONEY BACK GUARANTEE"
   was on screen for 0.8 s (a short shot between two sampled frames) and stayed in English in version 2. Scan the
   cleaned video at full frame rate around every offer and CTA shot, or with a detector for the original's text colour.

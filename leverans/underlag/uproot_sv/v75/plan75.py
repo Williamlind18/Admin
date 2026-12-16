@@ -5,8 +5,8 @@ import json, sys, subprocess, numpy as np
 S = '/tmp/claude-0/s/088234394265/scratchpad/v75/'
 SR = 48000; GAP = 0.25
 W = json.load(open(S + 'takes_ed/words.json'))
-TGT = [0.0, 7.3, 33.0, 56.0, 83.9, 106.8]
-TFIX = {0: 1.08, 1: 1.06, 2: 1.08, 3: 1.08, 4: 1.07, 5: 1.06}
+TGT = [0.0, 8.42, 33.4, 56.3, 84.2, 106.9]
+TFIX = {0: 1.08, 1: 1.08, 2: 1.08, 3: 1.08, 4: 1.07, 5: 1.06}
 TMAX = [1.08] * 6
 END = float(sys.argv[1]) if len(sys.argv) > 1 else 225.3
 def load(p):

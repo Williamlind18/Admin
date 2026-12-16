@@ -274,3 +274,22 @@ defaults to cut_off.
   per take, only energy-silent runs over 0.40 s shortened to 0.28 s with crossfades), places it where its first
   sentence starts in the original and retimes the footage per paragraph. Captions come straight from the v4 word
   timestamps (1:1 with the script tokens). Video71 became 4:50.
+
+## AI-animated dialogue with several characters (video78, December 2026)
+- **One voice, many characters.** eleven_v4 tags change one voice convincingly enough: [nervous], [high voice],
+  [shouting] [excited], [deep voice] [raspy] [mischievously], [angry], [sarcastic]. A chorus = the same line in three
+  tag variants, layered 30-55 ms apart. Tags come back as words in the timestamps ("[deep", "voice]"): drop every
+  token from "[" to "]" before matching words to the script.
+- **A brighter cartoon voice:** the Swedish voice library has almost only narrators. ElevenLabs voice design
+  (`creative_design_voice`, eleven_ttv_v4) made three Swedish previews from the user's own words; measure their F0
+  against the original characters and let the user pick (the tool requires it), then save it.
+- **Dialogue placement:** one take per character turn, laid in whole with `place_takes.py --allow-drift` (tempo never
+  over 1.08; a turn that doesn't fit runs on into the next block and that block's footage is slowed to catch up) and
+  `--post-filter` for the echo (applied after placement so the tail rings into the pause).
+- **Static shot with on-screen labels under moving overlays:** LaMa one reference frame into a clean plate, draw the
+  Swedish labels on it, and per frame fit a colour model (gray/chroma/offset) on an untouched area so desaturation
+  follows. Keep the real pixels wherever the frame differs from the reference (peeling rolls), and for a white text
+  overlay with a dark shadow ("1904") estimate its white and black alpha per pixel and lay it over the new labels.
+- **Narrow caption masks:** take the widest mask of each OCR caption segment (`ocr/segments.json`) for all its
+  frames, then scan for pill+text left (white > 45 % and dark > 4 % inside the mask). Captions whose every frame had a
+  narrow mask still need a hand-set rectangle.

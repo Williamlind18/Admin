@@ -112,6 +112,11 @@ def main():
     ap.add_argument("--lead", type=float, default=0.05)
     ap.add_argument("--tail", type=float, default=1.6)
     ap.add_argument("--gap", type=float, default=0.25, help="pause between two paragraphs")
+    ap.add_argument("--post-filter", help="JSON {take number: ffmpeg audio filter}, applied after placing the take, "
+                                          "e.g. an echo whose tail may ring into the next pause")
+    ap.add_argument("--allow-drift", action="store_true",
+                    help="never speed a take beyond --tempo: a block that still does not fit runs on into the next "
+                         "block (dialogue with many short lines), and the next block's footage is slowed to catch up")
     a = ap.parse_args()
     W = a.work
     paras = json.load(open(f"{W}/paras.json"))
@@ -123,6 +128,7 @@ def main():
         c = min(cuts, key=lambda c: abs(c - t)) if cuts else t
         return c if abs(c - t) <= 0.9 else t
     A = [0.0] + [snap(o[p["ids"][0]]) for p in paras[1:]] + [a.end_card]
+    post = json.load(open(a.post_filter)) if a.post_filter else {}
     takes = []
     for i, p in enumerate(paras):
         y, _ = librosa.load(f"{W}/takes/P{i + 1:02d}.mp3", sr=SR, mono=True)
@@ -148,14 +154,24 @@ def main():
         L = A[k + 1] - A[k]
         need = len(y) / SR + (a.lead if k == 0 else a.gap)
         last = k == len(takes) - 1
-        s = min(a.smax, max(1.0, need / (a.tempo * L)))
+        start = max(t_new + (a.lead if k == 0 else 0.0), prev_end + a.gap if k else 0.0)
+        late = max(0.0, start - t_new) if a.allow_drift else 0.0
+        s = min(a.smax, max(1.0, (late + need) / (a.tempo * L)))
         f = 1.0 if last and need <= L * s + 20 else max(1.0, min(a.tempo, need / (L * s)))
         if not last:
-            f = max(1.0, need / (L * s))
-        start = max(t_new + (a.lead if k == 0 else 0.0), prev_end + a.gap if k else 0.0)
+            f = max(1.0, (late + need) / (L * s))
+            if a.allow_drift:
+                f = min(a.tempo, f)
         z = atempo(y, f)
         o0 = int(start * SR)
-        track[o0:o0 + len(z)] += z
+        zz = z
+        if post.get(str(k + 1)):
+            tin, tout = "/tmp/_pt_pf_in.wav", "/tmp/_pt_pf_out.wav"
+            sf.write(tin, np.r_[z, np.zeros(int(0.8 * SR))], SR)
+            subprocess.run([FF, "-v", "error", "-y", "-i", tin, "-af", post[str(k + 1)], tout], check=True)
+            zz, _ = sf.read(tout)
+            zz = zz if zz.ndim == 1 else zz.mean(1)
+        track[o0:o0 + len(zz)] += zz
         for w in words:
             words_out.append({"w": w["text"], "start": round(start + w["start"] / f, 3),
                               "end": round(start + w["end"] / f, 3), "sent": w["sent"]})

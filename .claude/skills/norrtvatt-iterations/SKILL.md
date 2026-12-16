@@ -72,6 +72,7 @@ source videos are GitHub releases on this repo, named by tag.
 | B13 | Uproot 1:1, label comparison (video54) | video54 | Read the labels: same bleach, plus three enzymes | Side-by-side test + drained water | Solution |
 | B14 | Uproot 1:1, technician scrapes (video62, text-only) | video62 | A year of buildup scraped out; technician costs 500-4 500 kr, a cycle ~20 kr | Technician + putty-knife demonstration | Problem |
 | B15 | Uproot 1:1, technician and the dog owner (video71) | video71 | Musty "wet dog" laundry: buildup behind the drum, bleach cleaners miss it, three enzymes fix it | Technician 19 yrs + teardown and drained water | Problem |
+| B16 | Uproot 1:1, AI animation: cleaners vs bacteria (video78) | video78 | Vinegar, hot water and tablets fail; the bacteria explains its home, food and armour; enzymes take both away | Technician + teardown (enters as the plot twist) | Problem |
 
 Norwegian versions of B03-B06 exist (`nordvask_maskinren*_no.mp4`). Name them `B03-NO` and so on.
 Per CLAUDE.md, only Maskinrent 3-6 get Norwegian versions unless the user names others.

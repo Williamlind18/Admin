@@ -211,6 +211,28 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   the Norrtvätt offer still (from 4:46). New ElevenLabs music (lo-fi groove, 117 BPM like the original), looped.
 - Box: ? Learning: –
 
+## B16 – Uproot 1:1, AI-animated: the cleaners meet the bacteria (video78, made 2026-12-16)
+- Files: `leverans/norrtvatt_video78_bakterien_sv.mp4` (+ .srt), `leverans/manus_video78_bakterien.txt` (lines per
+  character). Source tag: video78 (Uproot, 2:55, Pixar-style AI animation). Text-free footage:
+  `leverans/underlag/textfri_uproot/textfri_video78.mp4`.
+- Story: vinegar, hot water and the monthly tablet shout that they can clean, then find they can't; the bacteria
+  explains its home (soap film) and food (pet hair = protein, dander = fat), its biofilm armour and why oxygen-bleach
+  boxes are "on its side"; plot twist: the technician brings enzymes (amylase, protease, lipase; NASA, hospitals),
+  his worst case (two German Shepherds and a Great Dane), offer. Authority: the technician + the teardown.
+- Voices: one designed voice for every cartoon character, "Tecknad figur ljus SE" `smIQZvfDH3tMd9PTF1ej` (ElevenLabs
+  voice design, the user picked preview 3 of 3), varied with eleven_v4 tags: cleaners [nervous]/[high voice], chorus
+  = three takes layered, bacteria [deep voice] [raspy] [mischievously]/[angry]; technician `OvO33bxTqNfwQfoR6mVh`.
+  Light washing-machine echo on all. Silence under the cleaners, mysterious music from the bacteria, happy music from
+  the technician (two ElevenLabs tracks).
+- Competitors named like the original with Swedish brands (user OK, their lawyer checks): Affresh/OxiClean/Tide →
+  Dr. Beckmann/Electrolux/ICA. The shelf still shows the US boxes. "Same people who make the pet hair tools" →
+  "Gjord för hem med husdjur"; "2 million pet households" → "över femtontusen kunder"; 60 → 30 days.
+- On-screen Swedish: "1 ETT HEM", "2 MAT", box labels "syre-/blekmedel" (kept under the peeling rolls and "1904");
+  "PROTEASE"/"LIPASE" bubble letters kept. Uproot end card → Norrtvätt offer still.
+- Length 3:30 instead of 2:55: the Swedish dialogue is longer; tempo ≤ 1.08, footage slowed ≤ 1.2 per block, and
+  the offer lines run on over the end still (~18 s).
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

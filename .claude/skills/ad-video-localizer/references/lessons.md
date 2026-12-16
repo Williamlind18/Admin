@@ -584,6 +584,15 @@ defaults to cut_off.
   1-17 frames before the mask widened ("into a d…r tablet"). Masks for the missed ones: captions are centred,
   so take the rightmost black text column right of the card's own text and mirror it around x = 360; for the
   remnants, the OCR rect widened to the box edges + 26 px. One extra `lama_inpaint.py` pass on ~600 frames.
+- **On a white UI card LaMa invents scribbles** where the caption box hid blank card or small UI text ("Most
+  relevant [scribble]", "187 [scribble] comments"). Cover them in the Swedish patch instead: widen the
+  "Mest relevanta" box across the empty row and redraw the chevron; blank the reaction row's middle and paste
+  the icons + count back, warped into reference coordinates from a frame where the caption leaves them free.
+  Apply that patch without the light mask, which breaks up while the card slides in.
+- **Test renders that start with `-ss` can be one frame off.** A `compose.py --from` test showed every
+  tracked patch ~10 px off during a zoom; the decoder had landed one frame later than assumed. The full run
+  from frame 0 was aligned. Check the frame before re-tracking: compare the test frame with source frames
+  n-1, n, n+1.
 - **The captions LaMa is CPU bound** (~1.05 s per 720x1280 frame on 4 cores, 2.5 h for 5 minutes). Running
   trackers and tests next to it triples the time; start it first and keep the rest light.
 - **Music for a 5-minute ad:** one 150 s ElevenLabs bed, looped on a matched point (onset and band-energy

@@ -28,6 +28,9 @@
     on from the offer (e.g. at "Bättre pris än så här …") and return to the original clips (user, 2026-11-10).
   - Cut clips on the original's scene cuts: no slivers of another shot at the start or end of a clip.
   - Deliver a preview in chat, full quality on GitHub and an .srt file.
+  - **Always save the text-free footage** once the burned-in text is removed (Vmake or local), in
+    `leverans/underlag/textfri/textfri_<video>.mp4`, no audio, under 95 MB, committed with the delivery.
+    Future versions start from it (user, 2026-12-16: "detta ska nu mera alltid göras").
 - For ad iterations (new versions, hooks or concepts from an existing ad, ad breakdowns, labeling
   winners, planning the next batch), use the `ad-iterations` skill for any brand. For Norrtvätt /
   Maskinrent / Uproot Clean, also use `norrtvatt-iterations`, which holds the brand facts, the ad

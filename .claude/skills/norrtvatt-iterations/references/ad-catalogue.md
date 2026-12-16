@@ -201,13 +201,14 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   after, one tablet a month. Authority: the technician + the drained water/teardown footage.
 - Voice "Man 40-50 år SE ny röst 2 (favorit)" `PhAdmkknsdMDdo2lTaGt`, eleven_v4 sv, 12 paragraph takes. It reads
   ~15 chars/s in paragraphs (16.8 in a short test), so the Swedish ran ~16 % longer than the original even after
-  tightening. Kept all content: tempo ≤ 1.08 and the footage slowed per block (×1.0-1.17, cut at scene cuts), so the
-  ad is 4:57 instead of 4:33.
+  tightening. Kept all content: each paragraph take laid in whole (no sentence cuts, the first render's cuts made the
+  voice stutter), tempo ≤ 1.08 and the footage slowed per paragraph (×1.0-1.16, at scene cuts), so the ad is 4:50
+  instead of 4:33.
 - Competitors named like the original, with Swedish brands (user, 2026-12-16, their lawyer checks): Affresh →
   "Doktor Beckmann", Target/Walmart → "ICA eller Coop". "No bleach" → "inget klorin" (Maskinrent has oxygen bleach).
   Dosing "every two weeks" → "en tablett i månaden"; "2 092 051 pet homes" → "över femtontusen kunder".
 - Offer: köp två för 40 % rabatt, fri frakt, 30 dagars pengarna-tillbaka-garanti. Uproot's blue end card replaced by
-  the Norrtvätt offer still (from 4:52). New ElevenLabs music (lo-fi groove, 117 BPM like the original), looped.
+  the Norrtvätt offer still (from 4:46). New ElevenLabs music (lo-fi groove, 117 BPM like the original), looped.
 - Box: ? Learning: –
 
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)

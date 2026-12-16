@@ -6,7 +6,7 @@ our end still, which holds until the voice is done (+1.6 s). Nothing is cut from
 Needs WORK/sent/fused.json, WORK/orig_starts.json ({"1": 0.0, "2": 4.21, ...} original sentence starts, e.g.
 from ocr_captions.py) and WORK/paras.json ([{"ids": [1..7]}, ...]) and WORK/analysis/info.json (scene cuts).
 Writes WORK/sent/plan.json (for build_voiceover.py) and WORK/timemap.json (for retime_compose.py).
-Usage: retime_plan.py WORK --end-card 270.0 [--tempo 1.08] [--smax 1.2] [--blocks 1-7,8-15,...]
+Usage (sentence clips; prefer place_takes.py for eleven_v4 paragraph takes): retime_plan.py WORK --end-card 270.0 [--tempo 1.08] [--smax 1.2] [--blocks 1-7,8-15,...]
 Put the offer lines in their own last block: they may run on over the end still."""
 import json, sys
 W = sys.argv[1]

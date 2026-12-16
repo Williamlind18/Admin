@@ -267,3 +267,10 @@ defaults to cut_off.
   `uptime` shows the restart. Check that they still run when the turn resumes, and restart them from the masks.
 - **Original end card:** find it in the contact sheets, not from scene cuts alone. In video71 the warehouse shots with
   the pallet of boxes ran to 270.0 s; the card only filled the last 3 s.
+- **"Rösten hackar" = sentence cuts inside words.** The first video71 render cut the 12 eleven_v4 paragraph takes
+  into 83 sentence clips (`scribe_split.py`, v4 word timestamps). Where the voice ran two sentences together, 8 cuts
+  landed mid-word, and the user heard the voice stutter. Check: every sentence clip must start and end at least
+  ~20 dB under its own level. The fix that shipped: `place_takes.py` lays each paragraph take in whole (one atempo
+  per take, only energy-silent runs over 0.40 s shortened to 0.28 s with crossfades), places it where its first
+  sentence starts in the original and retimes the footage per paragraph. Captions come straight from the v4 word
+  timestamps (1:1 with the script tokens). Video71 became 4:50.

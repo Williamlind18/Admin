@@ -397,6 +397,12 @@ defaults to cut_off.
   inside (`leverans/underlag/uproot_sv/v68/vo_build3.py`). Check each paragraph's take length against the time to the
   next key visual before you generate, and move a take's start a few tenths of a second when that puts a named graphic
   under its word.
+- **Measure a new voice before you size the script (video74, 2026-12-16).** Read one short paragraph you will keep
+  (about 120 credits) and take syllables per second including pauses from its word timings; voice
+  `20vOoQhzNneE4yoJdpNP` read 4.6. Fast English Uproot ads need about 30 % fewer syllables in Swedish. Budget each
+  paragraph at that rate times the time to its next shot, at most about 1.04, because takes still come back about 5 %
+  long. When they overrun anyway, drop whole sentences at their pauses (`drop_sent.py` in
+  `leverans/underlag/uproot_sv/v74/`, keep at least 0.38 s of pause) instead of shortening the pauses inside the takes.
 - **Check every frame for the original's text graphics, not a 1 fps sheet.** video68's "30 DAY MONEY BACK GUARANTEE"
   was on screen for 0.8 s (a short shot between two sampled frames) and stayed in English in version 2. Scan the
   cleaned video at full frame rate around every offer and CTA shot, or with a detector for the original's text colour.

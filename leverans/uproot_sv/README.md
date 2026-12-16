@@ -1,6 +1,6 @@
 # Uproot-annonser gjorda 1:1 på svenska (Maskinrent)
 
-Gjorda 2026-11-23 (`video48`, `video49`, `video50`, `video56`), 2026-12-04 (`video59`) och 2026-12-16 (`video68`). Sex nya Uproot Clean-annonser
+Gjorda 2026-11-23 (`video48`, `video49`, `video50`, `video56`), 2026-12-04 (`video59`) och 2026-12-16 (`video68`, `video74`). Sju nya Uproot Clean-annonser
 (GitHub-releaser) gjorda om till svenska Maskinrent-annonser. Det är inga iterationer: samma film, klipp, berättelse, ton och längd som Uproots original.
 Auktoritet finns bara där originalet har den.
 
@@ -12,6 +12,7 @@ Auktoritet finns bara där originalet har den.
 | `Maskinrent video56 sv.mp4` | release `video56` (4:5, 720x900) | 4:45 | `PLzKW5f9DmyCn5Vot26M` | B16 |
 | `Maskinrent video59 sv.mp4` | release `video59` (720x1280) | 4:26 | `PLzKW5f9DmyCn5Vot26M` | B17 |
 | `Maskinrent video68 sv.mp4` | release `video68` (720x1280) | 1:27 | `PhAdmkknsdMDdo2lTaGt` | B18 |
+| `Maskinrent video74 sv.mp4` | release `video74` (720x1280, 30 fps) | 3:45 | `20vOoQhzNneE4yoJdpNP` | B19 |
 
 Varje film har en .srt med samma namn och ett manus i `manus/`. Manuset har den svenska meningen med starttid och Uproots
 engelska original under.
@@ -94,6 +95,27 @@ engelska original under.
     `leverans/underlag/textfri/textfri_18_video68.mp4`. Masker, klipplista för rösten och skript i
     `leverans/underlag/uproot_sv/v68/`.
   - Musiken är samma bädd som i video56 och video59.
+
+- **video74 (2026-12-16), teknikern och biofilmen:**
+  - Uproots tekniker Danny (19 år) heter Daniel. Uproot → Norrtvätt, 60 → 30 dagars pengarna tillbaka, 9,99 dollar → runt
+    250 kr per kartong. NASA, 1904 och "122 år" står kvar som i originalet. "Skonsam i maskinen" och "säker för enskilt
+    avlopp" finns med (användaren godkände manuset).
+  - **Rösten "Man 35-40 år SE ny röst 3" (`20vOoQhzNneE4yoJdpNP`) pratar cirka 4,6 stavelser/s med sina pauser.** Den
+    engelska rösten är snabb: en ordagrann översättning hade krävt cirka 7 stavelser/s. Manuset kortades stycke för
+    stycke till cirka 1 080 stavelser och mättes först med en provinläsning av ett stycke (som sedan användes).
+  - Tio tagningar, en per stycke, lagda hela med ett atempo per tagning (1,01–1,08, `plan74.py`). Pauserna inne i
+    tagningarna är orörda. Inläsningarna blev ändå 243 s mot 225 s, så tre hela meningar togs bort vid sina pauser
+    (`drop_sent.py`, minst 0,38 s paus kvar): "Så jag visade henne.", "Så rengör man en tvättmaskin år tjugotjugosex."
+    och "Lukten var borta, för källan var borta." Utan dem hamnade orden upp till 5 s efter bilderna.
+  - Starttiderna följer originalets klipp (`cuts.txt`): Daniel på teknikern, innertrumman på den genomskinliga maskinen,
+    ALFA-AMYLAS, PROTEAS och LIPAS på sina bilder, NASA och sjukhusen på sina, tabletten på tabletten och erbjudandet på
+    kartongerna. Rösten slutar 224,75 s.
+  - Textningen är originalets vita piller med svart Montserrat ExtraBold (storlek 38, pillret 46 px högt, y 982,
+    `pill_captions74.py` med `WSCALE=0.78 PILLH=46`), 1–3 ord per ruta.
+  - Uproots egna textpiller (y cirka 960–1005) är borttagna med LaMa (`pills2.py` + `masks_v74.json`). Den textfria
+    filmen är `leverans/underlag/textfri/textfri_19_video74.mp4` (bild 0–6610). Uproots slutbild med erbjudandet
+    (220,4 s till slutet) är ersatt med vår slutbild, där sista meningarna läses.
+  - Musiken är samma bädd som i video56, video59 och video68. Röstkostnad cirka 1 870 ElevenLabs-krediter.
 
 ## Att tänka på
 - Uproots, Affresh, Tide och OxiClean kartonger syns i filmen, som i originalet.

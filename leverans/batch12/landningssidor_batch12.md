@@ -34,6 +34,10 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
 - Ägaren lät mig välja (2026-12-15): C4 har raden utan siffra ("Ringa någon, och betala för framkörningen innan arbetet
   ens har börjat."), briefens eget alternativ, eftersom summan bara bygger på forumexempel.
 - Inga sidor ligger i menyn och inga omdirigeringar är skapade.
+- Utkastet har också en ändring utanför sidorna (ägarens beslut 2026-12-16, commit cfa73785): kontaktformulärets
+  telefonfält hade formatkravet `pattern="[0-9\-]*"`, som stoppade nummer med + eller mellanslag ("Använd det begärda
+  formatet"). Därför kom inga norska ärenden in. Ett block sist i `assets/theme.js` (`NT-TEL-FORMAT`) tar bort kravet på
+  alla marknader. E-postfältets kontroll är kvar. Ändringen går live när utkastet publiceras.
 - Publicering av utkastet ersätter det skarpa temat på alla marknader. Kontrollera före publicering att det skarpa
   temat inte har ändrats sedan kopian gjordes (2026-12-15 15:07).
 
@@ -46,3 +50,7 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
   C2 fick de nya bilderna. C5, C4, C3 och C1 byggda i samma utkast (ägaren lät mig välja upplägg), kontrollerade enligt
   avsnitt 8 och förhandsvisade (commit 0845361a). Husdjurssidan, de fem batch 11-sidorna, startsidan och om oss är
   oförändrade i utkastet.
+- 2026-12-16: Formatkravet på kontaktformulärets telefonfält borttaget i utkastet (commit cfa73785, bara
+  `assets/theme.js`). Kontrollerat i förhandsvisningen för SE, NO och DK: +47 912 34 567, +46…, 12 34 56 78, 0725636184
+  och tomt fält godtas, en ogiltig e-post stoppas fortfarande, inga JS-fel. Startsidan, produktsidan och två batch
+  12-sidor laddar utan JS-fel. Det skarpa temat är oförändrat tills utkastet publiceras.

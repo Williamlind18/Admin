@@ -205,8 +205,8 @@
 - Vmake can fail with `credit_required`; nothing is charged and the task must not be re-run. LaMa is then the clean option:
   `burned_captions.py detect --box-h 48` (measure the box) found 6 037 of 6 748 frames; the whole-height pass found the top
   hook captions, and four short manual ranges covered the rest (white backgrounds). Pad the boxes 8 px sideways and 10 px
-  up/down, bridge gaps of up to 3 frames, then `lama_inpaint.py` with 4 threads in one process: ~0.6 s per frame (about an
-  hour for 6 500 frames), and the captions vanish without a smudge.
+  up/down, fill holes of up to 45 frames with `bridge_masks.py` (see video69 below), then `lama_inpaint.py` with
+  4 threads in one process: ~0.6 s per frame (about an hour for 6 500 frames), and the captions vanish without a smudge.
 - `ocr_captions.py` (cc mode) found only 490 of 6 748 frames on this footage; `burned_captions.py detect` worked far better.
 - A planned gap is not the heard pause: soft tails at a clip's edge add up to ~0.26 s (mean 0.04 s), so planned gaps of
   0.40-0.48 s gave 12 pauses of 0.50-0.66 s in the render QA. Fix: after a first `build_voiceover.py`, measure the silence at
@@ -234,3 +234,9 @@
   --tmax-range 1-12=1.07` kept the rest at ≤1.05 and put the dog lines on the dog shots.
 - A session restart kills detached processes too (`setsid nohup` did not survive). Run LaMa as a tracked background task
   and expect to restart it.
+- Short holes in the LaMa mask were the bigger miss: 42 holes of 1-15 frames between masked frames (caption changes, and a
+  caption over an ingredient label full of small print) all held an English caption, so LaMa left it there. Our caption
+  hid most of it, but the text-free copy and the edges ("…ate" beside "De bygger på") showed it. Always run
+  `bridge_masks.py masks.json --width W --height H --out masks_bridged.json` before LaMa and inpaint with the bridged file.
+  To patch an already cleaned video: `--only-gaps` and run `lama_inpaint.py` on the cleaned file (179 frames, ~10 min).
+  Also check 3-4 frames of the text-free file at caption changes before overlay and render.

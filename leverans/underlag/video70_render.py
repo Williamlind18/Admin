@@ -15,6 +15,7 @@ ap.add_argument("--src", default="src.mp4")
 ap.add_argument("--start", type=int, default=0); ap.add_argument("--end", type=int, default=9976)
 ap.add_argument("--png", default=""); ap.add_argument("--crf", default="14")
 ap.add_argument("--endcard", default="endcard70.png")
+ap.add_argument("--map", default="map70.mp4", help="our Sweden map shot with the Uppsala label (frames 5433-5508)")
 a = ap.parse_args(sys.argv[1:] if __name__ == "__main__" else ["x", "y", "--endcard", ""])
 W, H, NF = 720, 1280, 9976
 PNG = {int(x) for x in a.png.split(",") if x}
@@ -90,8 +91,8 @@ BLOCKS = [
     block([("LIPAS", 42, 562, "yel_t", "yel"), ("TAR BORT FETTET", 33, 614, "yel_s", None)], 6014, 8, 6103),
     block([("ÖVER 15 000 KUNDER", 34, 817, "white", None), ("HAR GJORT BYTET", 40, 858, "cyan", None)], 8472, 12, 8542),
     block([("BETYG 4,8/5", 50, 842, "white", None)], 8544, 3, 8571),
-    block([("KÖP 2 FÅ 2", 45, 254, "white", None), ("PÅ KÖPET", 45, 312, "cyan", None)], 9085, 8, 9132),
-    block([("FÖR CA", 43, 297, "white", None), ("250 KR/PAKET", 62, 355, "yellow", None)], 9165, 10, 9224),
+    block([("KÖP 2 OCH FÅ", 45, 254, "white", None), ("40 % RABATT", 45, 312, "cyan", None)], 9085, 8, 9132),
+    block([("FÖR CA", 43, 297, "white", None), ("300 KR/PAKET", 62, 355, "yellow", None)], 9165, 10, 9224),
     block([("30 DAGARS", 55, 575, "white", None), ("PENGARNA-TILLBAKA-GARANTI", 30, 645, "yellow", None)], 9257, 5, 9300),
     block([("FUNKAR DET INTE?", 48, 251, "white", None), ("SKICKA TILLBAKA.", 52, 304, "cyan", None)], 9302, 12, 9349),
 ]
@@ -140,10 +141,14 @@ END = np.asarray(Image.open(a.endcard).convert("RGB")) if a.endcard else None
 END0 = 9786
 
 def reader(path, start):
+    """Raw frames from frame `start` on. -ss T drops every frame before T, so seeking to (s + 0.25) / 30 starts at
+    frame s + 1; from frame 0, read without -ss (seeking to 0.25 frames dropped frame 0 and shifted everything)."""
+    if start == 0:
+        return subprocess.Popen(["ffmpeg", "-v", "error", "-i", path, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     s = max(0, start - 3)
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{(s + 0.25) / 30:.5f}", "-i", path, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                          stdout=subprocess.PIPE)
-    for _ in range(start - s):
+    for _ in range(start - s - 1):
         p.stdout.read(W * H * 3)
     return p
 
@@ -151,6 +156,11 @@ def reader(path, start):
 if __name__ != "__main__":
     raise SystemExit
 n = W * H * 3
+MAP0, MAP = 5433, None
+if a.map:
+    _mb = subprocess.run(["ffmpeg", "-v", "error", "-i", a.map, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+    MAP = np.frombuffer(_mb, np.uint8).reshape(-1, H, W, 3)
+    assert len(MAP) == 76, len(MAP)
 bp, sp = reader(a.base, a.start), reader(a.src, a.start)
 enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "-",
                         "-c:v", "libx264", "-crf", a.crf, "-preset", "medium", "-pix_fmt", "yuv420p", a.out], stdin=subprocess.PIPE)
@@ -159,6 +169,8 @@ for f in range(a.start, min(a.end, NF)):
     if len(bb) < n:
         break
     img = np.frombuffer(bb, np.uint8).reshape(H, W, 3).copy()
+    if MAP is not None and MAP0 <= f < MAP0 + len(MAP):
+        img = MAP[f - MAP0].copy()
     s = np.frombuffer(sb, np.uint8).reshape(H, W, 3)
     for b in BLOCKS:
         if b["f_in"] <= f <= b["f_out"]:

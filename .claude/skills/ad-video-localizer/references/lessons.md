@@ -510,3 +510,15 @@ defaults to cut_off.
   5:30 video (~10 000 frames) needs ~2.3 h and got cut off at frame 8 971. Run it in parts with `--end F` /
   `--start F` (each well under 2 h, ~7 000 frames), then join them with a `trim`+`concat` re-encode at crf 14.
   The cut-off part is still a valid mp4, so restart from a little before its last frame instead of redoing it.
+- **A frame reader that seeks with `-ss (s + 0.25) / fps` starts one frame late.** ffmpeg drops every frame
+  before the seek time, so the first frame out is s + 1, not s. Skip `start - s - 1` frames after it, and read
+  from frame 0 without `-ss`. The old pattern (video65_render.py and the first video70 render) lost frame 0 and
+  shifted the whole picture one frame early (9 975 frames out of 9 976): invisible on its own, but a spliced
+  shot landed one frame off. Check a splice against a sequential decode (`cv2.VideoCapture`, frame by frame).
+- **Swap a foreign map for our own** (video70: the US map with Florida red became Sweden with Uppsala county red):
+  NASA Blue Marble Next Generation from NASA GIBS WMS in EPSG:3857 (public domain, no key) as the satellite view,
+  the Blue Marble bathymetry layer as a water mask so the sea can be graded deep navy like the original, and
+  Natural Earth 10m admin-1 counties (public domain) for the white borders and the red fill. Grade the land per
+  channel towards the original's green (keep snow neutral), copy the original's camera move (zoom in for ~1 s,
+  borders and fill at ~1 s, label at ~1.3 s) and time the label to the word that names the place.
+  `leverans/underlag/video70_map.py` + `video70_fetch_mapdata.py`.

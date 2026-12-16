@@ -240,17 +240,23 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   (sodium percarbonate), Cleanosan and Clas Ohlson = descaling acids, so the line is "syrebaserat blekmedel
   eller kalklösande syror", not "the same chemical in all three". Maskinrent itself contains sodium
   percarbonate besides the enzymes (norrtvatt.se), so the script says "blekmedel ensamt fungerade aldrig".
-- Urgency: köp två, få två på köpet, ~250 kr/paket, 30 days money back, "innan rean tar slut".
+- Urgency: köp två och få 40 % rabatt, ~300 kr/paket (499 kr × 0.6), 30 days money back, "innan rean tar slut".
+  The first delivery said köp två, få två på köpet (~250 kr/paket); the user changed the offer the same day and
+  only the last paragraph take (G12, 206 credits) was re-voiced.
 - Edit: all clips kept (Uproot packaging included), captions removed with local LaMa (no Vmake), Swedish
   captions at the old height (y 0.688). The original's graphics redone in Swedish in the same style: the
   three glowing enzyme titles (ALFA-AMYLAS / PROTEAS / LIPAS + what each does), ÖVER 15 000 KUNDER / HAR GJORT
   BYTET (was 2 MILLION PET HOMES MADE THE SWITCH), BETYG 4,8/5 (was THIS YEAR ALONE), the message bubble, KÖP 2
-  FÅ 2 / PÅ KÖPET, FÖR CA 250 KR/PAKET, 30 DAGARS PENGARNA-TILLBAKA-GARANTI, FUNKAR DET INTE? SKICKA TILLBAKA.
+  OCH FÅ / 40 % RABATT, FÖR CA 300 KR/PAKET, 30 DAGARS PENGARNA-TILLBAKA-GARANTI, FUNKAR DET INTE? SKICKA TILLBAKA.
   No burned captions while the 15 000 sign and the bubble are on screen, like the original. Uproot's workshop
   end card replaced with ours in the same style (blurred workshop, cyan/white headline, product card, HANDLA
-  NU). Text-free footage saved as `leverans/underlag/textfri/textfri_video70.mp4`.
+  NU). The original's US map ("a company out of Florida", 3:01-3:04) replaced with our own Sweden map in the
+  same style: NASA Blue Marble satellite view zooming from all of Sweden to Mälardalen, white county borders,
+  Uppsala county red, "Uppsala / Sverige" at the city (the company is in Uppsala). Text-free footage saved as
+  `leverans/underlag/textfri/textfri_video70.mp4` (with the Sweden map, borders and red county but no label).
 - Voice: 20vOoQhzNneE4yoJdpNP ("Man 35-40 år SE ny röst 3"), eleven_v4, 12 paragraph takes + re-takes of
-  G01-G06 and G09 after trims (4,200 credits), placed on the original's sentence starts; music 1,050 credits.
+  G01-G06 and G09 after trims (4,200 credits), placed on the original's sentence starts; music 1,050 credits;
+  G12 re-voiced for the 40 % offer (206 credits).
 - Box: ? Learning: –
 
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)

@@ -35,6 +35,8 @@ the grandpa original and the grandpa/status iteration. Details: `references/upro
 - **Offer in the live "ny batch 4" ads** (B11; confirmed by the user 2026-11-04 for B12): 50 % rabatt,
   one pack (12 tablets) lasts a whole year, 30 days money back. Shop price 499 kr. Ask which offer to use
   when a new ad is made.
+- **Offer in B16, video70** (the user's choice, 2026-12-16): köp 2 och få 40 % rabatt. With the shop price of
+  499 kr that is 598,80 kr for two, about 300 kr per pack. Still ask which offer a new ad should use.
 - **Numbers in TTS:** write them as words ("niohundranittionio kronor", "trettio dagar").
 
 ## Claims that need the user's OK before reuse

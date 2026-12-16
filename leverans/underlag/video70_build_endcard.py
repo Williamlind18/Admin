@@ -1,6 +1,6 @@
 """Closing still for video70 (replaces Uproot's workshop end card from frame 9786), in the original's style:
 the same workshop backdrop (Uproot boxes, headline and SHOP NOW removed with LaMa, then softly blurred and darkened),
-a cyan/white-italic KÖP 2 FÅ 2 / PÅ KÖPET headline like BUY 2 GET 2 / FREE DEAL, the NORRTVÄTT logo (asset, never
+a cyan/white-italic KÖP 2 OCH FÅ / 40 % RABATT headline like BUY 2 GET 2 / FREE DEAL, the NORRTVÄTT logo (asset, never
 redrawn) on a white pill, the Maskinrent product photo as a rounded card, a dark HANDLA NU pill with a cyan rim like
 SHOP NOW, the rating row and norrtvatt.se. Everything sits inside the Meta 4:5 crop (y 190-1090).
 Usage: video70_build_endcard.py END_FRAME.png OUT.png"""
@@ -79,8 +79,11 @@ img.alpha_composite(logo, ((W - lw) // 2, py + 15))
 CYAN = ((165, 250, 255), (20, 192, 230))
 WHITE = ((255, 255, 255), (222, 216, 204))
 hy = py + ph + 22
-img.alpha_composite(text_layer("KÖP 2 FÅ 2", font("bl", 76), hy, CYAN))
-img.alpha_composite(text_layer("PÅ KÖPET", font("bl", 76), hy + 74, WHITE, italic=True))
+H1, H2 = "KÖP 2 OCH FÅ", "40 % RABATT"   # the offer (user, 2026-12-16); was KÖP 2 FÅ 2 / PÅ KÖPET
+hs = 76
+while max(font("bl", hs).getlength(H1), font("bl", hs).getlength(H2)) > 600: hs -= 1   # same size, inside 600 px
+img.alpha_composite(text_layer(H1, font("bl", hs), hy, CYAN))
+img.alpha_composite(text_layer(H2, font("bl", hs), hy + 74, WHITE, italic=True))
 
 # --- product card -------------------------------------------------------------------------------------------------
 ps = 392

@@ -1,0 +1,92 @@
+Norrtvätt Maskinrent – video69 (svenska), B17: Uproot-annons "Hon tänkte lämna tillbaka en tvättmaskin som aldrig var trasig" gjord 1:1
+Källa: GitHub-release video69 (Uproot Clean: "She almost returned a washing machine that was never actually broken ..."), 4:45, 720x900.
+Samma bild, klipp, struktur, berättelse, ton och längd som originalet. 68 svenska meningar i originalets ordning med samma
+  påståenden (kortare formulerade, originalets talare pratar ca 21 tecken/s); "Brand new front loader. Top of the line. Maybe four
+  months old." och "Her roommates." är ihopslagna (inga ensamma ett-två-ordsrepliker). Varje mening ligger där originalets mening
+  ligger i bilden (i snitt 0.6 s ifrån; labrador/schäfer, enzymrubrikerna, tabletten och erbjudandet träffar rätt bild).
+Röst: ElevenLabs eleven_v4, language_code sv, voice ID uVv6SyOwvbkNKQNgoTER ("Man 35-40 år SE ny röst 4"). 9 tagningar
+  (1–8, 9–16, 17–24, 25–32, 33–40, 41–47, 48–54, 55–61, 62–68), atempo x0,95–1,05 (öppningen 1–12 upp till x1,07),
+  hörbara pauser 0,18–0,45 s (snitt 0,33 s).
+Musik: ny instrumental ElevenLabs Music v2.5 i originalets stil (lugn dokumentärstil, ca 100 BPM, e-moll), loopad, ca 19 dB under rösten.
+Text i bild: all inbränd text borttagen med LaMa (Vmake-kontot saknade krediter); den textfria versionen sparas som
+  leverans/textfria/norrtvatt_video69_textfri.mp4. Svenska undertexter på originalets plats (1–3 ord, Montserrat ExtraBold),
+  rubrikerna ALFA-AMYLAS, PROTEAS och LIPAS som vita rutor där de engelska satt, Uproots engelska recensioner (4:14–4:17)
+  suddade under ett kort med ★★★★★ 4,8 av 5 och 15 000+ nöjda kunder.
+Utbytt: Afresh/OxiClean -> "de stora märkenas maskinrengörare" / "maskinrengörare och fläckmedel", "a couple thousand dollars" ->
+  "tjugotusen kronor", "every two weeks" -> "en tablett i månaden", "Uproot Washing Machine Cleaner Pro, a small company out of
+  Florida" -> "Maskinrent, från Norrtvätt, ett litet svenskt företag", "the same people behind those famous pet hair removal tools"
+  -> "Över femtontusen nöjda kunder och betyget fyra komma åtta av fem", 60 -> 30 dagars pengarna-tillbaka-garanti. Inga
+  konkurrenter nämns. Användaren har godkänt manuset och påståendena (2026-12-16).
+Bild: alla klipp behålls (konkurrenternas förpackningar och Uproots kartonger står kvar som i tidigare annonser). Slutbilden
+  (Uproot-logga, kartonger, Buy 2 Get 2 FREE, SHOP NOW) är bytt mot vår i samma layout: NORRTVÄTT-loggan, Maskinrent-paketet,
+  KÖP 2 FÅ 2 GRATIS, 4,8/5 · 15 000+ nöjda kunder, HANDLA NU.
+
+SVENSKT MANUS (start - slut i videon | originalets start | original)
+01  0:00.00-0:03.08  |0:00.00|  Hon tänkte lämna tillbaka en tvättmaskin som aldrig var trasig.  (She almost returned a washing machine that was never actually broken.)
+02  0:03.25-0:04.27  |0:03.00|  Så här låg det till.  (Here's what was really going on.)
+03  0:04.45-0:08.30  |0:04.00|  På nästan tjugo år som reparatör har jag sett saker som ger mardrömmar.  (In almost 20 years of fixing washers, I've seen things that would give you nightmares.)
+04  0:08.48-0:10.89  |0:08.00|  Men den här maskinen överraskade till och med mig.  (But this customer's washer surprised even me.)
+05  0:11.07-0:14.30  |0:10.00|  Helt ny frontmatare i toppklass, runt fyra månader gammal.  (Brand new front loader. Top of the line. Maybe four months old.)
+06  0:14.48-0:16.65  |0:13.00|  Och ett av årets värsta fall.  (And it was one of the worst cases I saw all year.)
+07  0:16.83-0:19.43  |0:15.00|  Hon köpte den just för att den gamla hade börjat lukta.  (She'd actually bought that machine specifically because her old one had started smelling.)
+08  0:19.61-0:22.20  |0:19.00|  Hon trodde att en nyare, bättre maskin skulle lösa det.  (Figured a newer, better washer would just solve it outright.)
+09  0:22.38-0:25.33  |0:22.30|  Men en sak hade hon glömt: sina rumskamrater.  (But here's what she didn't account for. Her roommates.)
+10  0:25.51-0:27.47  |0:24.80|  En gul labrador och en schäferblandning.  (A yellow lab and a shepherd mix.)
+11  0:27.65-0:29.73  |0:26.60|  Båda fäller som om det vore deras jobb.  (both shed like it's their job.)
+12  0:29.91-0:33.20  |0:28.10|  Inom några månader luktade nya maskinen precis som den gamla.  (And within a few months, the new machine was doing the exact same thing the old one did.)
+13  0:33.38-0:37.74  |0:31.00|  Hon trodde att hon fått ett måndagsexemplar och ringde tillverkaren, som bara la skulden ifrån sig.  (She thought maybe she'd gotten a lemon, so she called the manufacturer, who told her nothing useful of course, deflected any blame.)
+14  0:37.92-0:42.29  |0:37.47|  När hon ringde mig trodde hon att hon slängt tjugotusen kronor på en trasig maskin.  (And by the time she called me up, she was convinced she'd wasted a couple thousand dollars on a defective machine.)
+15  0:42.64-0:43.86  |0:42.70|  Men den var inte trasig.  (But it wasn't defective.)
+16  0:44.10-0:45.72  |0:44.03|  Mekaniskt var den felfri.  (Mechanically, it was perfectly fine.)
+17  0:46.09-0:51.34  |0:46.00|  Men en svaghet fanns, för de flesta nya maskiner har samma kryptonit: djurhår.  (That's not to say there wasn't a design flaw, because most new machines have one very specific kryptonite, pet hair.)
+18  0:51.74-0:59.09  |0:52.00|  Varje frontmatare, ny som gammal, billig som dyr, har ett förseglat utrymme bakom trumman där vatten rinner varje tvätt.  (Every front loader, new or old, cheap or expensive, has that same sealed space behind the drum where water runs every cycle.)
+19  0:59.27-1:05.05  |0:59.00|  I ett hem med husdjur fylls det med tvättmedelsrester, djurhår och hudfett, oavsett prislapp.  (And in a pet home, that space fills with detergent residue and pet hair and skin oil no matter what the sticker price was.)
+20  1:05.47-1:11.08  |1:05.00|  Hon var noggrannare än de flesta och körde rengöringsprogrammet varje vecka, precis som manualen sa.  (She'd actually been more careful than most people, ran the self-clean cycle religiously every single week, just like the manual advised.)
+21  1:11.50-1:16.08  |1:12.00|  Men det programmet är bara hett vatten genom samma vägar där beläggningen redan sitter.  (But the self-clean cycle is just hot water running through the same pathways the build-up is already sitting in.)
+22  1:16.48-1:18.58  |1:17.00|  Värme ensam rubbar den aldrig.  (Heat alone was never going to move it.)
+23  1:18.76-1:21.23  |1:18.54|  När jag öppnade luckan höll jag på att kräkas.  (When I opened the door on that unit, I did my best not to gag.)
+24  1:21.41-1:23.97  |1:21.18|  Den unkna lukten slog emot mig som en vägg.  (The musty smell wafting out of that thing kicked like a mule.)
+25  1:24.32-1:29.74  |1:24.00|  Jag vek undan tätningen och visade en gråbrun hinna jag brukar se i tre gånger så gamla maskiner.  (I pulled the gasket back and showed her the gray-brown film I'm used to seeing in machines three times the age of hers.)
+26  1:30.13-1:33.08  |1:30.48|  Hoptovat hundhår och tvättmedel i varje veck.  (Matted dog hair and detergent residue packed into every fold.)
+27  1:33.38-1:39.41  |1:33.64|  Sen sa jag att det kanske var en tredjedel av problemet, resten satt bakom trumman, i avloppet och i pumphuset.  (Then I told her this was maybe just a third of the problem, that the rest was behind the drum, down in the drain lines, and in the sump.)
+28  1:39.59-1:42.55  |1:39.53|  Ställen du bara når om du plockar isär halva maskinen.  (Spots you'd need to take the machine half apart to actually get to.)
+29  1:42.73-1:45.49  |1:42.46|  Hon frågade hur det var möjligt på en så ny maskin.  (She kept asking how this was possible on a machine that new.)
+30  1:45.90-1:48.46  |1:46.00|  Jag sa att det inte handlar om pris eller ålder.  (I told her it's not about how new or how much you paid.)
+31  1:48.69-1:52.38  |1:48.00|  Utan om att just den här beläggningen fäster där som inget annat.  (It's that this particular kind of buildup takes hold in those spaces like nothing else.)
+32  1:52.78-1:57.60  |1:53.00|  För djurhår är proteinet keratin, täckt av klibbig talg från talgkörtlarna.  (Because pet hair is made of keratin protein and coated in sticky sebum oil from the sebaceous glands.)
+33  1:58.02-2:00.48  |1:58.00|  Sen berättar hon vad hon testat innan hon ringde.  (Then she tells me the other things she tried before she called me.)
+34  2:00.89-2:04.69  |2:01.00|  Ättika, bikarbonat, maskinrengörare och fläckmedel.  (Vinegar, baking soda, a fresh, oxyclean.)
+35  2:04.88-2:09.56  |2:04.00|  Men när de så kallade lösningarna når beläggningen är de för utspädda för att göra skillnad.  (But by the time all those so-called fixes actually reach the buildup, they're too diluted, too weak to make any real difference.)
+36  2:09.98-2:13.63  |2:10.00|  Och de stora märkenas maskinrengörare har nästan samma recept.  (And things like Afresh and OxiClean are almost identical recipes.)
+37  2:14.02-2:18.91  |2:13.55|  De bygger på syrebaserat blekmedel, branschens standard sedan början av nittonhundratalet.  (They run on oxygen bleach, which has been the industry default since it was created in the early 1900s.)
+38  2:19.18-2:23.65  |2:18.89|  Det klarar tvålrester, men biter inte på proteinet och fettet i djurhår.  (It's decent enough at cutting through soap scum, but completely useless against the protein and grease in pet hair.)
+39  2:24.03-2:28.86  |2:23.76|  Så det rengör runt omkring, och parfymen ger sken av en ren maskin i en dag eller två.  (So it just cleans around it, and the fragrance they pack into it gives the illusion of a clean machine for maybe a day or two.)
+40  2:29.25-2:30.97  |2:29.01|  Sen är lukten snabbt tillbaka.  (Then that smell is back before you know it.)
+41  2:31.38-2:35.21  |2:31.23|  För några år sen hade jag plockat isär maskinen här, men nu vet jag bättre.  (A few years ago, this is where I'd have taken her machine apart, but now I know better.)
+42  2:35.63-2:40.86  |2:35.68|  Jag tar fram en liten tablett ur väskan, lägger i den, kör ett varmt program och ser det skumma.  (I reach into my bag and pull out a small blue tablet, dropped it in, ran a hot cycle, and watched it start to foam.)
+43  2:41.28-2:48.93  |2:41.40|  Jag förklarade att det enda som bryter ner beläggningen är en särskild uppsättning enzymer, samma som sjukhus rengör medicinsk utrustning med.  (I explained to her that the only thing that actually breaks this kind of buildup down is a specific set of enzymes, the same stuff they use in hospitals to clean medical equipment.)
+44  2:49.32-2:53.71  |2:49.40|  Och tabletten är den enda jag hittat med de tre enzymer som betyder mest.  (And that little tablet is the only one I'd found with the three enzymes that matter most.)
+45  2:54.13-2:59.10  |2:54.30|  Alfa-amylas löser upp hinnan som håller fast hår och fett mot trumman och tätningen.  (Alpha amylase dissolves the detergent film, holding the hair and grease against the drum and seal.)
+46  2:59.50-3:05.23  |2:59.50|  Proteas bryter ner keratinet i djurhåret, så att det äntligen spolas ut i stället för att ruttna kvar.  (Protease breaks down the keratin protein in the pet hair itself, so instead of sitting there decomposing, it finally flushes out,)
+47  3:05.48-3:11.47  |3:05.50|  Och lipas tar bort fettet som luktbakterierna lever av, så lukten stoppas vid källan i stället för att döljas.  (and lipase strips the greasy layer the odor bacteria feed on, cutting off the smell at the source instead of just masking it.)
+48  3:11.65-3:17.64  |3:11.08|  Utan mat svälter bakterierna, och lukten försvinner på riktigt i stället för att komma tillbaka efter tre dagar.  (Without a food source, the bacteria starves, and the smell actually goes away for good, instead of coming back three days later.)
+49  3:17.82-3:23.02  |3:17.80|  Skummet tog sig överallt: bakom trumman, genom tätningen och ner i avloppet.  (That enzyme foam went everywhere, behind the drum, through the gasket, and down through the drain lines.)
+50  3:23.20-3:27.44  |3:22.39|  Vattnet som rann ut var mörkt, och det på en fyra månader gammal maskin.  (The water that drained out of her machine was dark, on a four-month-old machine, mind you.)
+51  3:27.86-3:30.97  |3:27.00|  Det tar mig fortfarande varje gång, och jag ser det ofta.  (That part still gets me every time I see it, and I see it a lot.)
+52  3:31.37-3:33.05  |3:31.00|  Man såg att hon blev lite rörd.  (You could see she was a little emotional.)
+53  3:33.46-3:37.18  |3:33.00|  Hon hade försökt lämna tillbaka den, en maskin som fungerade utmärkt.  (She told me how she'd tried returning it, a machine that, in the end, worked perfectly fine.)
+54  3:37.59-3:39.86  |3:37.00|  Jag hör den historien nästan varje vecka.  (I hear some version of that story almost every week.)
+55  3:40.27-3:44.11  |3:39.00|  Folk tror att maskinen är problemet, utan att veta vad som lever i den.  (People assuming the machine's the problem, completely unaware of what's living inside of it.)
+56  3:44.53-3:47.22  |3:44.00|  Därför bor tabletterna numera i min servicebil.  (It's exactly why these tablets live in my van these days.)
+57  3:47.62-3:52.22  |3:46.00|  Jag tar med två in i varje hem med husdjur, en som rensar och en att lämna kvar.  (And I bring two with me into every pet home, one to clean the buildup and one to leave behind.)
+58  3:52.62-3:56.29  |3:51.00|  Så att de ser hur enkelt det är att sköta maskinen med rätt verktyg.  (So they can see just how easy it is to maintain these machines once you have the proper tool.)
+59  3:56.71-3:58.82  |3:55.00|  Nu kör hon bara en tablett i månaden.  (Now she just runs one tablet every two weeks.)
+60  3:59.24-4:02.96  |3:58.00|  Och trots att hundarna fäller mycket räcker det för att hålla lukten borta.  (And even with her serious shedders, that's enough to keep that smell from ever coming back.)
+61  4:03.38-4:09.41  |4:02.00|  Handdukarna håller sig fräscha i flera dagar i stället för att bli unkna direkt, och hon tvivlar inte längre på sin maskin.  (Her towels stay fresh for days instead of going stale after a single use, and she's no longer second-guessing her perfectly good washing machine.)
+62  4:09.83-4:13.82  |4:10.80|  Den heter Maskinrent, från Norrtvätt, ett litet svenskt företag.  (It's called the Uproot Washing Machine Cleaner Pro, built by a small company out of Florida.)
+63  4:14.24-4:18.14  |4:15.20|  Över femtontusen nöjda kunder och betyget fyra komma åtta av fem.  (The same people behind those famous pet hair removal tools.)
+64  4:18.32-4:26.23  |4:17.60|  Och just nu kör de köp två, få två: köper du två paket får du två till helt gratis, med trettio dagars pengarna-tillbaka-garanti.  (And right now, they've got them going for a huge discount, where when you buy two boxes, they send you two more absolutely free, all with a 60-day money-back guarantee.)
+65  4:26.65-4:31.57  |4:26.00|  Så innan du byter ut din tvättmaskin, kom ihåg: det spelar ingen roll hur ny eller dyr den är.  (So before you go thinking about replacing your washer, remember, it doesn't matter how new or how expensive your washer is.)
+66  4:32.00-4:35.19  |4:32.16|  Toppmatad eller frontmatad, vilken maskin du än har.  (Top loaders, front loaders, HE, whatever you've got.)
+67  4:35.62-4:39.07  |4:35.00|  Har du så mycket som ett husdjur hemma behöver du de här enzymerna.  (If you've got even one pet in the home, you need these enzymes.)
+68  4:39.47-4:42.71  |4:39.60|  Klicka på länken nedanför och ta din medan erbjudandet gäller.  (Tap that link below and get yours while they're still on sale.)

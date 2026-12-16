@@ -1,0 +1,47 @@
+Norrtvätt Maskinrent – video76 (svenska), B18: Uproot-annons "En offentlig ursäkt till alla djurägare – slutsålt" gjord 1:1
+Källa: GitHub-release video76 (Uproot Clean: "A public apology to every pet owner who tried to order ... and found us sold out"), 1:21, 720x900.
+Samma bild, klipp, struktur, berättelse, ton och längd som originalet. 22 svenska meningar i originalets ordning med samma
+  påståenden. Varje mening ligger där originalets mening ligger i bilden (i snitt 0,6 s ifrån; "Maskinrent har enzymerna" på
+  tabletten, "syrebleke har noll" på syreblekprodukterna, erbjudandet på de svenska titlarna; "Köp två askar" kommer ca 1,5 s efter
+  sin titel).
+Röst: ElevenLabs eleven_v4, language_code sv, voice ID eR9HJY3EXJtrm8a31OD2 ("Kvinna 30-35 år SE ny röst 4"). 3 tagningar
+  (1–8, 9–15, 16–22), atempo x0,99–1,07 (meningarna 1–18 upp till x1,07, erbjudandet högst x1,05), hörbara pauser 0,14–0,42 s
+  (snitt 0,20 s), rösten slutar innan slutbilden.
+Musik: ny instrumental ElevenLabs Music v2.5 (glad modern pop, ca 112 BPM), 81 s, ca 19 dB under rösten.
+Text i bild: alla engelska undertexter och de fem erbjudandetitlarna borttagna med LaMa (Vmake-kontot saknade krediter); den
+  textfria versionen sparas som leverans/textfria/norrtvatt_video76_textfri.mp4. Svenska undertexter på originalets plats
+  (1–3 ord, Montserrat ExtraBold, längst ner) och titlarna KÖP 2 ASKAR / VI SKICKAR 4, FRI FRAKT, 4 ASKAR / FRI FRAKT,
+  UNDER 250 KR / PER ASK och 30 DAGARS / PENGARNA TILLBAKA som vita rutor där de engelska satt.
+Utbytt: Uproot -> Maskinrent (från Norrtvätt), Afresh/OxiClean -> "de vanliga tabletterna med syrebleke", "free mystery gift" /
+  "one surprise" -> fri frakt, "$9.99 a box" -> under 250 kr per ask (4 för 999 kr), 60 -> 30 dagars pengarna tillbaka.
+  Inga konkurrenter nämns. Användaren har godkänt manuset och påståendena (slutsålt/tillbaka i lager, "största erbjudande
+  nånsin", fri frakt i stället för present) 2026-12-16. Efter godkännandet kortades rad 17 ("De kan inte fatta att de väntade så
+  länge" -> "De ångrar att de väntade") och "Och" ströks i rad 18, för att erbjudandet skulle hamna på sina bilder.
+Bild: alla klipp behålls (Uproots kartonger och OxiClean-askarna står kvar som i tidigare annonser). Slutbilden (Uproot-logga,
+  kartong, SHOP NOW) är bytt mot vår: NORRTVÄTT-loggan, Maskinrent-paketet, KÖP 2 FÅ 2 GRATIS, 4,8/5 · 15 000+ nöjda kunder,
+  HANDLA NU.
+
+SVENSKT MANUS (start - slut i videon | originalets start | original)
+
+01  0:00.00-0:05.21  |0:00.00|  En offentlig ursäkt till alla djurägare som försökt köpa Maskinrent och mötts av slutsålt.  (A public apology to every pet owner who tried to order uproot tablets and found us sold out.)
+02  0:05.38-0:08.15  |0:04.70|  Vi underskattade er, och nu ställer vi det till rätta.  (We underestimated you, and we're here to make things right.)
+03  0:08.32-0:13.15  |0:07.40|  Har du jagat Maskinrent från Norrtvätt och bara sett slutsålt, ber vi om ursäkt.  (If you've been trying to get your hands on uproot washing machine cleaner and kept getting a sold out screen, we owe you an apology.)
+04  0:13.32-0:17.73  |0:12.30|  Vi anade inte hur många djurägare som hade samma problem, och vi hann inte med.  (We didn't anticipate how many pet owners were dealing with the same problem, and we couldn't keep up with demand.)
+05  0:17.90-0:20.38  |0:17.90|  Nu är den tillbaka i lager, och det här ska du veta:  (So here's what we want you to know now that we have it back in stock.)
+06  0:20.55-0:23.98  |0:20.57|  En tablett löser upp djurhår och fett som byggts upp bakom trumman.  (One tablet dissolves the pet hair and grease built up behind your drum.)
+07  0:24.15-0:26.21  |0:23.90|  Det är källan till lukten av blöt hund.  (The actual source of the musty, wet dog smell)
+08  0:26.38-0:29.84  |0:26.30|  Den kommer tillbaka hur mycket tvättmedel eller ättika du än häller i.  (that comes back no matter how much detergent or vinegar you throw at it.)
+09  0:30.01-0:34.63  |0:29.40|  Protein bryts bara ner av enzymer, inte av syrebleket i vanliga tabletter.  (Protein can only be broken down by enzymes, not the oxygen bleach every store tablet uses.)
+10  0:34.80-0:36.38  |0:34.40|  Maskinrent har enzymerna.  (Uproot has the enzymes.)
+11  0:36.55-0:39.07  |0:36.30|  De vanliga tabletterna med syrebleke har noll.  (Oxygen bleach-based products like Afresh or OxiClean have zero.)
+12  0:39.24-0:43.32  |0:39.60|  Efter en enzymkörning öppnar du luckan till doften av absolut ingenting.  (After one enzyme cycle, you'll open the door to the smell of absolutely nothing.)
+13  0:43.49-0:45.60  |0:44.30|  Ingen lavendel, ingen havsbris.  (No lavender or ocean breeze.)
+14  0:45.77-0:47.72  |0:46.00|  Handdukarna luktar som frisk luft.  (Your towels smell like fresh air.)
+15  0:47.88-0:52.36  |0:47.60|  Hundens filt luktar och känns ren, för första gången sen du köpte den.  (Your dog's blanket smells and feels actually clean since the first time you bought it.)
+16  0:52.53-0:55.35  |0:51.50|  Djurägare som har bytt säger alla samma sak.  (Pet owners who've made the switch keep saying the same thing.)
+17  0:55.52-0:57.50  |0:54.30|  De ångrar att de väntade.  (They can't believe they waited this long.)
+18  0:57.67-1:00.50  |0:56.00|  Just nu kör vi vårt största erbjudande nånsin.  (And right now, we're running the biggest deal we've ever offered.)
+19  1:00.67-1:03.90  |0:59.10|  Köp två askar så skickar vi fyra, med fri frakt.  (Buy two boxes and we'll send you four and a free mystery gift at checkout.)
+20  1:04.07-1:07.38  |1:03.10|  Fyra askar, för under tvåhundrafemtio kronor per ask.  (That's four boxes, one surprise, all for just $9.99 a box.)
+21  1:07.79-1:12.23  |1:07.80|  Och med trettio dagars pengarna tillbaka har du inget att förlora, utom kanske lukten.  (And with a 60-day money-back guarantee, you have nothing to lose, except maybe that smell.)
+22  1:12.41-1:15.75  |1:12.50|  Så tryck nedan och säkra erbjudandet, innan det tar slut igen.  (So tap below to claim this special deal before we sell out again.)

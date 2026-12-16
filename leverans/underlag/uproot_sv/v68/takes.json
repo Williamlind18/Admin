@@ -1,0 +1,120 @@
+[
+ {
+  "take": 1,
+  "prompt": "Förstör Maskinrent ett enskilt avlopp? Nej, de skadar inte de goda bakterierna och sätter inte igen röret. Klart du undrar. Enzymerna bryter ju ner djurhår och fett. Så vad händer när de når avloppet? Men titta vad de bryter ner.",
+  "sentences": [
+   "Förstör Maskinrent ett enskilt avlopp?",
+   "Nej, de skadar inte de goda bakterierna och sätter inte igen röret.",
+   "Klart du undrar.",
+   "Enzymerna bryter ju ner djurhår och fett.",
+   "Så vad händer när de når avloppet?",
+   "Men titta vad de bryter ner."
+  ],
+  "starts": [
+   0.0,
+   2.34,
+   5.71,
+   6.76,
+   9.05,
+   11.9
+  ]
+ },
+ {
+  "take": 2,
+  "prompt": "Bakom trumman finns ett slutet utrymme dit vattnet forsar. Du kan inte se eller nå det. Tvätt- och sköljmedel lämnar en kladdig hinna där. Djurhår fastnar och sitter kvar. Mjäll och hudfett lägger sig på. Sen kommer bakterierna. För dem är det mat. Det är lukten i tvätten, och det som spelar roll för avloppet.",
+  "sentences": [
+   "Bakom trumman finns ett slutet utrymme dit vattnet forsar.",
+   "Du kan inte se eller nå det.",
+   "Tvätt- och sköljmedel lämnar en kladdig hinna där.",
+   "Djurhår fastnar och sitter kvar.",
+   "Mjäll och hudfett lägger sig på.",
+   "Sen kommer bakterierna.",
+   "För dem är det mat.",
+   "Det är lukten i tvätten, och det som spelar roll för avloppet."
+  ],
+  "starts": [
+   13.26,
+   16.35,
+   17.93,
+   20.69,
+   22.31,
+   23.94,
+   25.23,
+   26.94
+  ]
+ },
+ {
+  "take": 3,
+  "prompt": "Enzymer dödar ingenting. Varje enzym har ett jobb. Amylas bryter ner tvättmedelshinnan. Proteas bryter ner hår. Lipas bryter ner fett. Utan beläggning kommer lukten inte tillbaka.",
+  "sentences": [
+   "Enzymer dödar ingenting.",
+   "Varje enzym har ett jobb.",
+   "Amylas bryter ner tvättmedelshinnan.",
+   "Proteas bryter ner hår.",
+   "Lipas bryter ner fett.",
+   "Utan beläggning kommer lukten inte tillbaka."
+  ],
+  "starts": [
+   29.5,
+   31.95,
+   33.2,
+   35.12,
+   36.41,
+   38.04
+  ]
+ },
+ {
+  "take": 4,
+  "prompt": "Och ja, det hamnar i avloppet. Där bryter bakterierna ner avfallet. Enzymerna rör inte dem. Möter de samma fett och protein där, hjälper de bara bakterierna med deras jobb. Därför skadar de inte avloppets goda bakterier. Och beläggningen spolas ut, så inga hårtussar åker ner i röret.",
+  "sentences": [
+   "Och ja, det hamnar i avloppet.",
+   "Där bryter bakterierna ner avfallet.",
+   "Enzymerna rör inte dem.",
+   "Möter de samma fett och protein där, hjälper de bara bakterierna med deras jobb.",
+   "Därför skadar de inte avloppets goda bakterier.",
+   "Och beläggningen spolas ut, så inga hårtussar åker ner i röret."
+  ],
+  "starts": [
+   40.67,
+   42.29,
+   44.5,
+   46.13,
+   52.18,
+   54.85
+  ]
+ },
+ {
+  "take": 5,
+  "prompt": "En kund med eget avlopp hade aldrig vågat testa enzymer. Så jag körde en tablett, och handdukarna luktade ingenting. Avloppet mår bra, och nu kör hon en i månaden. Jag kör dem överallt, även med eget avlopp. Jag har dem alltid i bilen.",
+  "sentences": [
+   "En kund med eget avlopp hade aldrig vågat testa enzymer.",
+   "Så jag körde en tablett, och handdukarna luktade ingenting.",
+   "Avloppet mår bra, och nu kör hon en i månaden.",
+   "Jag kör dem överallt, även med eget avlopp.",
+   "Jag har dem alltid i bilen."
+  ],
+  "starts": [
+   59.39,
+   63.65,
+   67.32,
+   69.44,
+   72.61
+  ]
+ },
+ {
+  "take": 6,
+  "prompt": "Säkra för enskilda avlopp, och funkar i toppmatare och frontmatare. Köp två, få två på köpet, runt tvåhundrafemtio kronor styck. Och pengarna tillbaka i trettio dagar. Klicka på länken, så slipper du ringa mig.",
+  "sentences": [
+   "Säkra för enskilda avlopp, och funkar i toppmatare och frontmatare.",
+   "Köp två, få två på köpet, runt tvåhundrafemtio kronor styck.",
+   "Och pengarna tillbaka i trettio dagar.",
+   "Klicka på länken, så slipper du ringa mig."
+  ],
+  "starts": [
+   73.61,
+   77.0,
+   79.9,
+   82.71
+  ]
+ }
+]

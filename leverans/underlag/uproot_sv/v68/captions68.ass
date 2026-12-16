@@ -1,0 +1,117 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,61,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5.6,2.3,5,36,36,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.53,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Förstör
+Dialogue: 0,0:00:00.53,0:00:01.16,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Maskinrent
+Dialogue: 0,0:00:01.16,0:00:02.43,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}ett enskilt avlopp?
+Dialogue: 0,0:00:02.43,0:00:02.93,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Nej
+Dialogue: 0,0:00:02.93,0:00:03.79,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}de skadar inte
+Dialogue: 0,0:00:03.79,0:00:04.89,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}{\fs59}de goda bakterierna
+Dialogue: 0,0:00:04.89,0:00:05.55,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}och sätter
+Dialogue: 0,0:00:05.55,0:00:06.80,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}inte igen röret
+Dialogue: 0,0:00:06.80,0:00:07.65,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Enzymerna bryter
+Dialogue: 0,0:00:07.65,0:00:08.06,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}ju ner
+Dialogue: 0,0:00:08.06,0:00:09.22,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}djurhår och fett
+Dialogue: 0,0:00:09.22,0:00:10.02,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Så vad händer
+Dialogue: 0,0:00:10.02,0:00:10.62,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}när de når
+Dialogue: 0,0:00:10.62,0:00:11.60,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}avloppet?
+Dialogue: 0,0:00:11.64,0:00:12.47,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Men titta vad
+Dialogue: 0,0:00:12.47,0:00:13.32,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}de bryter ner
+Dialogue: 0,0:00:13.32,0:00:14.21,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Bakom trumman
+Dialogue: 0,0:00:14.21,0:00:15.14,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}finns ett slutet
+Dialogue: 0,0:00:15.14,0:00:15.65,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}utrymme
+Dialogue: 0,0:00:15.65,0:00:16.85,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}dit vattnet forsar
+Dialogue: 0,0:00:16.85,0:00:17.37,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Du kan inte
+Dialogue: 0,0:00:17.37,0:00:17.74,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}se
+Dialogue: 0,0:00:17.74,0:00:18.51,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}eller nå det
+Dialogue: 0,0:00:18.51,0:00:19.69,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}{\fs55}Tvätt- och sköljmedel
+Dialogue: 0,0:00:19.69,0:00:19.99,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}lämnar
+Dialogue: 0,0:00:19.99,0:00:20.91,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}en kladdig hinna
+Dialogue: 0,0:00:20.91,0:00:21.42,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}där
+Dialogue: 0,0:00:21.42,0:00:22.53,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Djurhår fastnar
+Dialogue: 0,0:00:22.53,0:00:23.50,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}och sitter kvar
+Dialogue: 0,0:00:23.50,0:00:24.61,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Mjäll och hudfett
+Dialogue: 0,0:00:24.61,0:00:25.39,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}lägger sig på
+Dialogue: 0,0:00:25.39,0:00:26.11,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Sen kommer
+Dialogue: 0,0:00:26.11,0:00:26.77,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}bakterierna
+Dialogue: 0,0:00:26.77,0:00:27.29,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}För dem
+Dialogue: 0,0:00:27.29,0:00:27.91,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}är det mat
+Dialogue: 0,0:00:27.91,0:00:28.54,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Det är lukten
+Dialogue: 0,0:00:28.54,0:00:29.15,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}i tvätten
+Dialogue: 0,0:00:29.15,0:00:29.67,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}och det som
+Dialogue: 0,0:00:29.67,0:00:30.19,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}spelar roll
+Dialogue: 0,0:00:30.19,0:00:30.92,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}för avloppet
+Dialogue: 0,0:00:30.92,0:00:32.28,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Enzymer dödar
+Dialogue: 0,0:00:32.28,0:00:32.99,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}ingenting
+Dialogue: 0,0:00:32.99,0:00:34.21,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Amylas bryter ner
+Dialogue: 0,0:00:34.21,0:00:35.30,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}tvättmedelshinnan
+Dialogue: 0,0:00:35.30,0:00:36.49,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Proteas bryter ner
+Dialogue: 0,0:00:36.49,0:00:37.04,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}hår
+Dialogue: 0,0:00:37.04,0:00:38.15,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Lipas bryter ner
+Dialogue: 0,0:00:38.15,0:00:38.69,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}fett
+Dialogue: 0,0:00:38.69,0:00:39.58,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Utan beläggning
+Dialogue: 0,0:00:39.58,0:00:40.25,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}kommer lukten
+Dialogue: 0,0:00:40.25,0:00:41.30,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}inte tillbaka
+Dialogue: 0,0:00:41.30,0:00:42.16,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Och ja
+Dialogue: 0,0:00:42.16,0:00:42.64,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}det hamnar
+Dialogue: 0,0:00:42.64,0:00:43.50,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}i avloppet
+Dialogue: 0,0:00:43.50,0:00:44.68,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}{\fs53}Där bryter bakterierna
+Dialogue: 0,0:00:44.68,0:00:45.69,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}ner avfallet
+Dialogue: 0,0:00:45.69,0:00:46.68,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Enzymerna rör
+Dialogue: 0,0:00:46.68,0:00:47.20,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}inte dem
+Dialogue: 0,0:00:47.20,0:00:47.68,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Möter de
+Dialogue: 0,0:00:47.68,0:00:48.36,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}samma fett
+Dialogue: 0,0:00:48.36,0:00:48.92,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}och protein
+Dialogue: 0,0:00:48.92,0:00:49.36,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}där
+Dialogue: 0,0:00:49.36,0:00:50.08,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}hjälper de bara
+Dialogue: 0,0:00:50.08,0:00:50.68,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}bakterierna
+Dialogue: 0,0:00:50.68,0:00:51.82,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}med deras jobb
+Dialogue: 0,0:00:51.92,0:00:52.87,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Därför skadar de
+Dialogue: 0,0:00:52.87,0:00:53.71,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}inte avloppets
+Dialogue: 0,0:00:53.71,0:00:54.90,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}goda bakterier
+Dialogue: 0,0:00:54.90,0:00:55.59,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Och beläggningen
+Dialogue: 0,0:00:55.59,0:00:56.39,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}spolas ut
+Dialogue: 0,0:00:56.39,0:00:56.95,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}så inga
+Dialogue: 0,0:00:56.95,0:00:57.87,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}hårtussar åker
+Dialogue: 0,0:00:57.87,0:00:58.82,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}ner i röret
+Dialogue: 0,0:00:59.09,0:00:59.65,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}En kund
+Dialogue: 0,0:00:59.65,0:01:00.65,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}med eget avlopp
+Dialogue: 0,0:01:00.65,0:01:01.40,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}hade aldrig
+Dialogue: 0,0:01:01.40,0:01:02.99,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}{\fs58}vågat testa enzymer
+Dialogue: 0,0:01:03.37,0:01:04.05,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Så jag körde
+Dialogue: 0,0:01:04.05,0:01:04.79,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}en tablett
+Dialogue: 0,0:01:04.79,0:01:05.47,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}och handdukarna
+Dialogue: 0,0:01:05.47,0:01:06.99,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}luktade ingenting
+Dialogue: 0,0:01:07.06,0:01:08.05,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Avloppet mår bra
+Dialogue: 0,0:01:08.05,0:01:08.34,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}och nu
+Dialogue: 0,0:01:08.34,0:01:08.83,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}kör hon
+Dialogue: 0,0:01:08.83,0:01:09.69,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}en i månaden
+Dialogue: 0,0:01:09.69,0:01:10.33,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Jag kör dem
+Dialogue: 0,0:01:10.33,0:01:11.13,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}överallt
+Dialogue: 0,0:01:11.13,0:01:11.65,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}även med
+Dialogue: 0,0:01:11.65,0:01:12.78,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}eget avlopp
+Dialogue: 0,0:01:13.31,0:01:13.83,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Säkra
+Dialogue: 0,0:01:13.83,0:01:15.18,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}för enskilda avlopp
+Dialogue: 0,0:01:15.18,0:01:15.66,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}och funkar
+Dialogue: 0,0:01:15.66,0:01:16.51,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}i toppmatare
+Dialogue: 0,0:01:16.51,0:01:17.49,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}och frontmatare
+Dialogue: 0,0:01:17.49,0:01:18.26,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Köp två
+Dialogue: 0,0:01:18.26,0:01:18.75,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}få två
+Dialogue: 0,0:01:18.75,0:01:19.44,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}på köpet
+Dialogue: 0,0:01:19.44,0:01:20.44,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}{\fs55}runt tvåhundrafemtio
+Dialogue: 0,0:01:20.44,0:01:21.05,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}kronor styck
+Dialogue: 0,0:01:21.05,0:01:22.01,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}{\fs53}Och pengarna tillbaka
+Dialogue: 0,0:01:22.01,0:01:23.07,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}i trettio dagar
+Dialogue: 0,0:01:23.07,0:01:23.96,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}Klicka på länken
+Dialogue: 0,0:01:23.96,0:01:24.37,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}så slipper
+Dialogue: 0,0:01:24.37,0:01:25.25,Cap,,0,0,0,,{\pos(360,867)\fad(40,0)}du ringa mig

@@ -1,0 +1,32 @@
+ 0 en   0.00 sv   0.00-  2.27 lag +0.00 tempo 1.080 cut 0.00  Förstör Maskinrent ett enskilt avlopp?
+ 1 en   2.34 sv   2.39-  6.64 lag +0.05 tempo 1.021 cut 0.13  Nej, de skadar inte de goda bakterierna och sätter inte
+ 2 en   6.76 sv   6.76-  9.06 lag -0.00 tempo 1.080 cut 0.07  Enzymerna bryter ju ner djurhår och fett.
+ 3 en   9.05 sv   9.18- 11.25 lag +0.13 tempo 1.000 cut 0.00  Så vad händer när de når avloppet?
+ 4 en  11.90 sv  11.60- 13.20 lag -0.30 tempo 1.080 cut 0.10  Men titta vad de bryter ner.
+ 5 en  13.26 sv  13.32- 16.70 lag +0.06 tempo 1.080 cut 0.00  Bakom trumman finns ett slutet utrymme dit vattnet fors
+ 6 en  16.35 sv  16.82- 18.35 lag +0.47 tempo 1.080 cut 0.00  Du kan inte se eller nå det.
+ 7 en  17.93 sv  18.47- 21.27 lag +0.54 tempo 1.080 cut 0.31  Tvätt- och sköljmedel lämnar en kladdig hinna där.
+ 8 en  20.69 sv  21.39- 23.34 lag +0.70 tempo 1.080 cut 0.27  Djurhår fastnar och sitter kvar.
+ 9 en  22.31 sv  23.46- 25.24 lag +1.15 tempo 1.080 cut 0.00  Mjäll och hudfett lägger sig på.
+10 en  23.94 sv  25.36- 26.64 lag +1.42 tempo 1.080 cut 0.00  Sen kommer bakterierna.
+11 en  25.23 sv  26.76- 27.75 lag +1.53 tempo 1.080 cut 0.00  För dem är det mat.
+12 en  26.94 sv  27.87- 30.80 lag +0.93 tempo 1.080 cut 0.18  Det är lukten i tvätten, och det som spelar roll för av
+13 en  29.50 sv  30.92- 32.87 lag +1.42 tempo 1.000 cut 0.00  Enzymer dödar ingenting.
+14 en  33.20 sv  32.99- 35.16 lag -0.21 tempo 1.080 cut 0.00  Amylas bryter ner tvättmedelshinnan.
+15 en  35.12 sv  35.28- 36.87 lag +0.16 tempo 1.080 cut 0.00  Proteas bryter ner hår.
+16 en  36.41 sv  36.99- 38.54 lag +0.58 tempo 1.080 cut 0.06  Lipas bryter ner fett.
+17 en  38.04 sv  38.66- 41.17 lag +0.62 tempo 1.080 cut 0.00  Utan beläggning kommer lukten inte tillbaka.
+18 en  40.67 sv  41.29- 43.34 lag +0.62 tempo 1.080 cut 0.11  Och ja, det hamnar i avloppet.
+19 en  42.29 sv  43.46- 45.57 lag +1.17 tempo 1.080 cut 0.00  Där bryter bakterierna ner avfallet.
+20 en  44.50 sv  45.69- 47.04 lag +1.19 tempo 1.080 cut 0.00  Enzymerna rör inte dem.
+21 en  46.13 sv  47.16- 51.47 lag +1.03 tempo 1.000 cut 0.08  Möter de samma fett och protein där, hjälper de bara ba
+22 en  52.18 sv  51.88- 54.73 lag -0.30 tempo 1.007 cut 0.23  Därför skadar de inte avloppets goda bakterier.
+23 en  54.85 sv  54.85- 58.47 lag +0.00 tempo 1.000 cut 0.12  Och beläggningen spolas ut, så inga hårtussar åker ner 
+24 en  59.39 sv  59.09- 62.64 lag -0.30 tempo 1.000 cut 0.05  En kund med eget avlopp hade aldrig vågat testa enzymer
+25 en  63.65 sv  63.35- 66.64 lag -0.30 tempo 1.000 cut 0.14  Så jag körde en tablett, och handdukarna luktade ingent
+26 en  67.32 sv  67.02- 69.54 lag -0.30 tempo 1.080 cut 0.21  Avloppet mår bra, och nu kör hon en i månaden.
+27 en  69.44 sv  69.66- 72.43 lag +0.22 tempo 1.000 cut 0.08  Jag kör dem överallt, även med eget avlopp.
+28 en  73.61 sv  73.31- 77.33 lag -0.30 tempo 1.080 cut 0.18  Säkra för enskilda avlopp, och funkar i toppmatare och 
+29 en  77.00 sv  77.45- 80.88 lag +0.45 tempo 1.080 cut 0.09  Köp två, få två på köpet, runt tvåhundrafemtio kronor s
+30 en  79.90 sv  81.00- 82.91 lag +1.10 tempo 1.080 cut 0.00  Och pengarna tillbaka i trettio dagar.
+31 en  82.71 sv  83.03- 84.90 lag +0.32 tempo 1.000 cut 0.18  Klicka på länken, så slipper du ringa mig.

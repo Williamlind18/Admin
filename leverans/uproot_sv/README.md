@@ -1,6 +1,6 @@
 # Uproot-annonser gjorda 1:1 på svenska (Maskinrent)
 
-Gjorda 2026-11-23 (`video48`, `video49`, `video50`, `video56`) och 2026-12-04 (`video59`). Fem nya Uproot Clean-annonser
+Gjorda 2026-11-23 (`video48`, `video49`, `video50`, `video56`), 2026-12-04 (`video59`) och 2026-12-16 (`video68`). Sex nya Uproot Clean-annonser
 (GitHub-releaser) gjorda om till svenska Maskinrent-annonser. Det är inga iterationer: samma film, klipp, berättelse, ton och längd som Uproots original.
 Auktoritet finns bara där originalet har den.
 
@@ -11,6 +11,7 @@ Auktoritet finns bara där originalet har den.
 | `Maskinrent video50 sv.mp4` | release `video50` | 1:58 | `LzJuwbGODHbc1VvzbMrf` | B15 |
 | `Maskinrent video56 sv.mp4` | release `video56` (4:5, 720x900) | 4:45 | `PLzKW5f9DmyCn5Vot26M` | B16 |
 | `Maskinrent video59 sv.mp4` | release `video59` (720x1280) | 4:26 | `PLzKW5f9DmyCn5Vot26M` | B17 |
+| `Maskinrent video68 sv.mp4` | release `video68` (720x1280) | 1:27 | `PhAdmkknsdMDdo2lTaGt` | B18 |
 
 Varje film har en .srt med samma namn och ett manus i `manus/`. Manuset har den svenska meningen med starttid och Uproots
 engelska original under.
@@ -65,6 +66,24 @@ engelska original under.
     som hör till filmen (trycket "WARRIOR" på en tröja blev en svart fläck, text på en Borax-kartong och en skylt).
     Maskerna för textremsorna kommer från var Vmake ändrade textbandet (`v59_diffmask.py`), utvidgade till pillrets kant.
   - Musiken är samma bädd som i video56.
+
+- **video68 (2026-12-16), enskilt avlopp:**
+  - Uproots fråga "Do Uproot enzyme tablets destroy septic systems?" blir "Förstör Maskinrent ett enskilt avlopp?". Septic
+    tank heter "avloppet" och "enskilt avlopp" genom hela manuset; "well and septic" är "eget avlopp".
+  - "EWG rated" är borttaget (ingen svensk motsvarighet). Erbjudandet är köp två, få två på köpet, runt 250 kr styck
+    (4-paketet för 999 kr) och 30 dagars pengarna tillbaka.
+  - **Rösten `PhAdmkknsdMDdo2lTaGt` är långsam** (cirka 4,9 stavelser/s). Första inläsningen av hela manuset blev 120 s mot
+    videons 85 s. Användaren valde ett kortare manus med samma röst (2026-12-16). Pauser inne i meningarna kortades till
+    0,10 s, tempot är 1,00–1,08 med atempo, och tre korta meningar togs bort ur inläsningen ("Klart du undrar", "Varje
+    enzym har ett jobb", "Jag har dem alltid i bilen"). Rösten ligger som mest 1,5 s efter originalet. Planera för den
+    här rösten med cirka 4,9 stavelser/s.
+  - Skyltar på svenska i originalets stil: NEJ i den turkosa rutan, pratbubblan "”Sätter de igen röret?”", ALFA-AMYLAS,
+    PROTEAS och LIPAS, "Toppmatare + Frontmatare", KÖP 2 / FÅ 2 / PÅ KÖPET och FRI / FRAKT.
+  - Uproots slutbild (från 84,6 s) är ersatt med vår slutbild. Den sista textremsan ligger i det fria bandet.
+  - Texten är borttagen med LaMa direkt på originalet. Den textfria filmen är sparad som
+    `leverans/underlag/textfri/textfri_18_video68.mp4`. Masker, klipplista för rösten och skript i
+    `leverans/underlag/uproot_sv/v68/`.
+  - Musiken är samma bädd som i video56 och video59.
 
 ## Att tänka på
 - Uproots, Affresh, Tide och OxiClean kartonger syns i filmen, som i originalet.

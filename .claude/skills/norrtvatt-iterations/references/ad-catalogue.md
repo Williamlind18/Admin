@@ -219,18 +219,24 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   explains its home (soap film) and food (pet hair = protein, dander = fat), its biofilm armour and why oxygen-bleach
   boxes are "on its side"; plot twist: the technician brings enzymes (amylase, protease, lipase; NASA, hospitals),
   his worst case (two German Shepherds and a Great Dane), offer. Authority: the technician + the teardown.
-- Voices: one designed voice for every cartoon character, "Tecknad figur ljus SE" `smIQZvfDH3tMd9PTF1ej` (ElevenLabs
-  voice design, the user picked preview 3 of 3), varied with eleven_v4 tags: cleaners [nervous]/[high voice], chorus
-  = three takes layered, bacteria [deep voice] [raspy] [mischievously]/[angry]; technician `OvO33bxTqNfwQfoR6mVh`.
-  Light washing-machine echo on all. Silence under the cleaners, mysterious music from the bacteria, happy music from
-  the technician (two ElevenLabs tracks).
+- Voices (v2, after the user's notes on v1): one designed male voice for every cartoon character, "Tecknad figur man SE"
+  `5zpslzKSomgREan02WYP` (voice design, the user picked male preview 3 of 3), like the original's one male voice.
+  Cleaners [high voice] [nervous] (160-210 Hz), chorus = three tag variants layered; bacteria [menacing] [deep voice]
+  with [angry]/[shouting] peaks and [evil laugh], 3 dB louder. Technician `OvO33bxTqNfwQfoR6mVh`. v1 used a female
+  cartoon voice (`smIQZvfDH3tMd9PTF1ej`): the user wanted a man like the original.
+- Sound (v2): drum reverb from a synthetic drum IR (v1's echo "didn't sound real"), footsteps on the drum and the
+  bacteria's hand dragged over the drum (ElevenLabs SFX at the original moments). Silence under the cleaners; a slow,
+  evil drone bed from the bacteria's first line (v1's "mysterious" track was too happy); happy music from "Enzymer".
+- "Enzymer" (v2): the bacteria ends on "…så länge ingen berättar om…" and the technician says "Enzymer" as his own
+  line, starting when his mouth moves and the bacteria looks back (orig 111.38 s). In v1 the bacteria said it, 3.7 s late.
 - Competitors named like the original with Swedish brands (user OK, their lawyer checks): Affresh/OxiClean/Tide →
   Dr. Beckmann/Electrolux/ICA. The shelf still shows the US boxes. "Same people who make the pet hair tools" →
   "Gjord för hem med husdjur"; "2 million pet households" → "över femtontusen kunder"; 60 → 30 days.
 - On-screen Swedish: "1 ETT HEM", "2 MAT", box labels "syre-/blekmedel" (kept under the peeling rolls and "1904");
   "PROTEASE"/"LIPASE" bubble letters kept. Uproot end card → Norrtvätt offer still.
-- Length 3:30 instead of 2:55: the Swedish dialogue is longer; tempo ≤ 1.08, footage slowed ≤ 1.2 per block, and
-  the offer lines run on over the end still (~18 s).
+- Length 3:32 instead of 2:55: the Swedish dialogue is longer; tempo ≤ 1.08. In v2 every character's line starts on
+  its own shot (footage slowed per block, up to 1.57 on the deck chair), key words are pinned to their picture with
+  `anchor_blocks.py` (the shelf, the peeling labels, the armour), and the offer runs on over the end still (~13 s).
 - Box: ? Learning: –
 
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)

@@ -283,9 +283,27 @@ defaults to cut_off.
 - **A brighter cartoon voice:** the Swedish voice library has almost only narrators. ElevenLabs voice design
   (`creative_design_voice`, eleven_ttv_v4) made three Swedish previews from the user's own words; measure their F0
   against the original characters and let the user pick (the tool requires it), then save it.
-- **Dialogue placement:** one take per character turn, laid in whole with `place_takes.py --allow-drift` (tempo never
-  over 1.08; a turn that doesn't fit runs on into the next block and that block's footage is slowed to catch up) and
-  `--post-filter` for the echo (applied after placement so the tail rings into the pause).
+- **Dialogue placement:** one take per character turn, laid in whole with `place_takes.py --allow-drift` and
+  `--post-filter` for the echo (applied after placement so the tail rings into the pause). v1 used `--smax 1.2`, so
+  long turns ran on into the next character's shot and the technician's "Enzymer" came 3.7 s after his mouth moved
+  (user: wrong). v2 uses `--smax 2.5 --allow-drift`: every turn starts on its own shot (within 0.03 s), and
+  `--smax-blocks 21:1.2` keeps the offer running on over the end still. Then `anchor_blocks.py WORK anchors.json`
+  pins key words inside long turns to their picture ("Läs etiketterna" on the peeling labels, "Och det är precis vad
+  mitt pansar" on the armour shot), so the slow-down lands on the still shelf shots instead of everywhere.
+- **Hit the mouth:** find the original line's onset by pitch (the technician ~120 Hz against the bacteria ~200-300 Hz)
+  and use that time, not the caption's, as the block start. "Enzymes" started at 111.38 s, the caption only at 112.
+- **Male cartoon voice (v2):** the user wanted a man for the cleaners, like the original. Voice design gave three male
+  previews; the plain takes came out darker than the original (124-154 Hz against 180-280 Hz), so cleaners and bacteria
+  sounded alike. Adding [high voice] to every cleaner line lifted them to 160-210 Hz; the bacteria keeps [deep voice]
+  [menacing] (100-170 Hz) with [angry]/[shouting] and [evil laugh] lines, 3 dB louder.
+- **Level the takes:** takes from different voices differ a lot (the technician's came out ~8 dB under the cartoon
+  voice). Normalize each take's active-speech RMS before the echo, then add per-character gain on purpose.
+- **Echo that sounds like a drum:** ffmpeg `aecho` sounds like a canyon. Convolve with a short synthetic drum IR
+  instead (`--post-filter` spec `ir:PATH:WET_DB[:GAIN_DB]`): early reflections 2-23 ms, metallic resonances 0.6-4.5 kHz,
+  RT60 ~0.4 s, matched to the original's decay, wet about -6 dB; a softer room IR (-16 dB) for the technician.
+- **Sound effects and music:** footsteps on the drum and the hand dragged over the drum (ElevenLabs SFX) are placed at
+  their original times through `timemap.json` and get the same drum IR. "Mysterious" music must be asked for as slow,
+  dark and evil (low drones, no melody); the first track was too happy (spectral centroid 736 Hz, the evil one 206 Hz).
 - **Static shot with on-screen labels under moving overlays:** LaMa one reference frame into a clean plate, draw the
   Swedish labels on it, and per frame fit a colour model (gray/chroma/offset) on an untouched area so desaturation
   follows. Keep the real pixels wherever the frame differs from the reference (peeling rolls), and for a white text

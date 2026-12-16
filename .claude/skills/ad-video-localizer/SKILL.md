@@ -59,7 +59,8 @@ Ask in **one** message for whatever is missing:
 - **The original voiceover text.** You cannot transcribe audio here (Scribe via the ElevenLabs connector can,
   for credits). If the video has burned-in captions, `scripts/ocr_captions.py` reads them with timestamps
   instead (see `references/lessons.md`, "Removing burned-in captions"; `scripts/lama_inpaint.py` removes
-  them from the picture), or read them yourself with `caption_sheets.py` (step 2).
+  them from the picture; afterwards run `scripts/rem_scan.py` on the result, since OCR misses boxed captions on
+  white backgrounds and the frames where a wider caption comes in), or read them yourself with `caption_sheets.py` (step 2).
 - **Target language**, and whether to translate directly or adapt.
 - **The ElevenLabs voice ID.** Check that the ElevenLabs connector tools are available; see
   `references/elevenlabs.md`.

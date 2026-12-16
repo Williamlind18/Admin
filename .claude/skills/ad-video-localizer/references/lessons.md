@@ -578,10 +578,16 @@ defaults to cut_off.
   55 % of the frame is light (the big zooms), or text touching the frame edge cuts holes into it.
 - **Premultiply before warping.** `warpPerspective` on straight RGBA next to transparent black gives every
   box a thin dark outline; warp RGB x alpha and add it to frame x (1 - alpha).
+- **Scan for caption remnants after the captions LaMa, before compose** (`scripts/rem_scan.py clean.mp4`).
+  OCR missed every boxed caption that sat on a white background (the Facebook card 106-123 s, the NASA page,
+  two small captions over a white comment zoom), and at ~10 caption changes the new, wider caption showed for
+  1-17 frames before the mask widened ("into a d…r tablet"). Masks for the missed ones: captions are centred,
+  so take the rightmost black text column right of the card's own text and mirror it around x = 360; for the
+  remnants, the OCR rect widened to the box edges + 26 px. One extra `lama_inpaint.py` pass on ~600 frames.
 - **The captions LaMa is CPU bound** (~1.05 s per 720x1280 frame on 4 cores, 2.5 h for 5 minutes). Running
   trackers and tests next to it triples the time; start it first and keep the rest light.
 - **Music for a 5-minute ad:** one 150 s ElevenLabs bed, looped on a matched point (onset and band-energy
   correlation: 136.5 s → 40.503 s) with 0.4 s crossfades from separate wav pieces. An `asplit` + `acrossfade`
   graph from one input stopped early at 124 s.
-- **Text-free footage** (new rule): `src_clean.mp4` at the original's timing and size, cut before the
+- **Text-free footage** (new rule): the clean source (`src_clean2.mp4`) at the original's timing and size, cut before the
   competitor's end card, no audio, two-pass, as `leverans/underlag/textfri/textfri_video73.mp4`.

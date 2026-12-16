@@ -27,6 +27,9 @@
     footage and skip the still. If the offer image would run into another image, cut it when the script moves
     on from the offer (e.g. at "Bättre pris än så här …") and return to the original clips (user, 2026-11-10).
   - Cut clips on the original's scene cuts: no slivers of another shot at the start or end of a clip.
+  - Save the text-free footage for every video, always (user, 2026-12-16): as soon as the burned-in text
+    (captions and the original's English graphic text) is removed, and before any new text goes on, save it as
+    `leverans/underlag/textfri/textfri_<videoNN>.mp4` (no audio, under 100 MB) so later versions can reuse it.
   - Deliver a preview in chat, full quality on GitHub and an .srt file.
 - For ad iterations (new versions, hooks or concepts from an existing ad, ad breakdowns, labeling
   winners, planning the next batch), use the `ad-iterations` skill for any brand. For Norrtvätt /

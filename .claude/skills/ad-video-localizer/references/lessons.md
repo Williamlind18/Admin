@@ -479,3 +479,30 @@ defaults to cut_off.
   spoken word on a title card) and check the shifted ones against the shots.
 - **Hide burned captions where the original hides them:** the original showed no captions while the text
   messages, offer pills and price were on screen (they carry the words). Keep those lines in the .srt.
+
+## Brand names, wide text signs and a moving end card (video70, 5:33 Uproot warranty-inspector ad, 2026-12-16)
+- **eleven_v4 results carry word times.** `creative_get_flow_run_status` returns `words` for each v4 take in
+  `media[]`, so no Scribe node is needed for splitting. The status JSON is only in the tool result: parse the
+  session transcript (`~/.claude/projects/<project>/<session>.jsonl`) for it, match each take's prompt to its
+  paragraph, download the master URL and write `stt/GNN.json` (`grab_takes.py` pattern).
+- **Naming Swedish competitor brands** (the user's call, reviewed by their lawyer): check every claim against
+  the product's safety data sheet before writing it. Dr. Beckmann's washing-machine cleaner is oxygen bleach,
+  but Cleanosan and Clas Ohlson's are descaling acids, so the original's "the same chemical in all three" was
+  rewritten as "syrebaserat blekmedel eller kalklösande syror". Maskinrent itself contains sodium percarbonate
+  (active oxygen) besides its enzymes (product page), so never write that it has no bleach; "blekmedel ensamt"
+  is the true contrast.
+- **Trim the script to the footage before voicing it.** After the first takes the first 40 sentences ran ~15 %
+  long (tempo stuck at 1.08). Cutting 21 sentences by 211 characters and re-voicing six paragraphs fixed it;
+  a sentence that then lands early (gap > 1 s) gets a few words back and one paragraph re-voiced.
+- **LaMa redraws printed letters** when a large rectangle covers a packshot ("CLEANER" became a row of E's). Make
+  the Swedish sign as wide as the original lines (pick wording that fills the width at the original's cap
+  height: "ÖVER 15 000 KUNDER" at cap 34 = 555 px, like "2 MILLION PET HOMES") and Gaussian-blur the inpainted
+  area under it (σ 3.5, feathered mask) so no letter texture shows between the new letters.
+- **An end card can keep moving.** The original's end shot zoomed in for ~4 s before it stood still; clean its
+  text with LaMa on every frame until the motion stops (frame difference < 0.1), then reuse one clean frame.
+- **Our end card in a dark original style:** the original's own backdrop with the product and text inpainted
+  away, blurred (σ 6) and darkened (×0.72 + vignette), then the logo on a white pill, the headline in the
+  original's colours (cyan gradient / white faux-italic via an affine shear), the product photo as a rounded
+  card and a dark pill with a cyan rim for HANDLA NU.
+- **Save the text-free footage** (captions and graphic text gone, before any Swedish text) as
+  `leverans/underlag/textfri/textfri_<videoNN>.mp4`, no audio, under 100 MB, for every video.

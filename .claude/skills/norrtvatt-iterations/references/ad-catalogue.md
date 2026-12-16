@@ -220,6 +220,39 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   credits) placed on the original's sentence starts (OCR of its captions); music 2,100 credits.
 - Box: ? Learning: –
 
+## B16 – video70, Bobby the warranty inspector, 1:1 Uproot (2026-12-16)
+- Files: `manus_video70_bobby_garanti.txt`, `norrtvatt_video70_bobby_garanti_sv.mp4` (+ .srt). Source tag:
+  video70. A 1:1 Swedish version of a 5:33 Uproot ad, not an iteration: same footage, cuts, story, tone and
+  length, 79 sentences translated in order. No parent.
+- Hook: "Alla som ringer svär på att maskinen är trasig." + "Efter tio år av inspektioner har jag lärt mig att
+  frukta dem jag ser i djurhem."
+- Story: Bobby inspects machines for warranty claims; pet homes always complain of a mold smell and itchy skin.
+  He had to deny a mother with two German shepherds and a golden retriever (the machine worked, a teardown was
+  too expensive). He explains the sealed space behind the drum and biofilm, why vinegar, baking soda, the hot
+  clean cycle and the shop cleaners fail, then enzymes (NASA → hospitals → a small Swedish company). One hot
+  cycle turns the water black; he brings a box to the woman he denied. Ending: a customer's daughter sleeps
+  with her blanket again ("hon ville ha tillbaka den. Tack.").
+- Angle: the machine isn't broken, it's a biofilm colony a warranty can't fix. Avatar: pet home (dogs) that
+  lives with the smell. Authority: warranty inspector 10 years + the black drained water on camera + NASA
+  enzymes. Awareness: problem aware. Emotion: resignation, disgust, relief.
+- Competitors named by brand at the user's request (2026-12-16, their lawyer reviews it): Dr. Beckmann,
+  Cleanosan, Clas Ohlson. Wording checked against the safety data sheets: Dr. Beckmann = oxygen bleach
+  (sodium percarbonate), Cleanosan and Clas Ohlson = descaling acids, so the line is "syrebaserat blekmedel
+  eller kalklösande syror", not "the same chemical in all three". Maskinrent itself contains sodium
+  percarbonate besides the enzymes (norrtvatt.se), so the script says "blekmedel ensamt fungerade aldrig".
+- Urgency: köp två, få två på köpet, ~250 kr/paket, 30 days money back, "innan rean tar slut".
+- Edit: all clips kept (Uproot packaging included), captions removed with local LaMa (no Vmake), Swedish
+  captions at the old height (y 0.688). The original's graphics redone in Swedish in the same style: the
+  three glowing enzyme titles (ALFA-AMYLAS / PROTEAS / LIPAS + what each does), ÖVER 15 000 KUNDER / HAR GJORT
+  BYTET (was 2 MILLION PET HOMES MADE THE SWITCH), BETYG 4,8/5 (was THIS YEAR ALONE), the message bubble, KÖP 2
+  FÅ 2 / PÅ KÖPET, FÖR CA 250 KR/PAKET, 30 DAGARS PENGARNA-TILLBAKA-GARANTI, FUNKAR DET INTE? SKICKA TILLBAKA.
+  No burned captions while the 15 000 sign and the bubble are on screen, like the original. Uproot's workshop
+  end card replaced with ours in the same style (blurred workshop, cyan/white headline, product card, HANDLA
+  NU). Text-free footage saved as `leverans/underlag/textfri/textfri_video70.mp4`.
+- Voice: 20vOoQhzNneE4yoJdpNP ("Man 35-40 år SE ny röst 3"), eleven_v4, 12 paragraph takes + re-takes of
+  G01-G06 and G09 after trims (4,200 credits), placed on the original's sentence starts; music 1,050 credits.
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

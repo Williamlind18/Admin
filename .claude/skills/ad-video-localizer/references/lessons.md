@@ -434,3 +434,26 @@ defaults to cut_off.
   - Skip skin pixels so the thumb stays on top.
   - A message bubble that pops in: rescale and shift the patch to the bubble's grey bounding box in
     phone coordinates.
+
+## A 30 s offer ad: pills, a branded van and leftover caption boxes (video77, B18)
+- **Small white caption boxes with LaMa:** `ocr_captions.py --band 0.25-0.80 --box-h 0.018-0.05 --fill 0.38`
+  masked 767 of 914 frames, but many boxes were missed or masked too narrow. Three clean-up passes fixed it,
+  ~5 min in all:
+  1. Run `boxcap_resid` on the cleaned video: white rows above and below dark text, searched only in the
+     caption rows. Make the mask symmetric around the centre (captions are centred), ±40 px wider than the
+     text.
+  2. Repeat until it finds nothing.
+  3. Remove thin white bars (box edges outside the first masks): long white runs that are clearly brighter
+     than the rows 5 px above and below.
+  Both detector scripts are in the scratchpad tools of that session. The method is the part to reuse.
+- **A big branded sticker over people** (Uproot's "FREE SHIPPING" van over the woman's body) cannot be
+  removed: LaMa left a grey smear and ghost tyres. Re-brand it instead:
+  - Inpaint only the text pixels inside each text box. Bright text on blue needs the red channel
+    (> 105), not "white" (the text was light grey).
+  - Draw "FRI FRAKT" in Roboto Condensed Bold and the NORRTVÄTT logo, recoloured from the PNG's darkness
+    as alpha.
+  - Track the sticker with SIFT, falling back to a scale+shift from its blue bounding box.
+- **Animated red offer pills:** read each frame's red bounding box and draw our pill with the same centre and
+  height. On motion-blurred drop-in frames, put it at the bottom of the streak.
+- **`render.py` cuts the video at the audio length:** pad the voice track (`apad=whole_dur=`) to the full
+  video length, or the end card is cut short.

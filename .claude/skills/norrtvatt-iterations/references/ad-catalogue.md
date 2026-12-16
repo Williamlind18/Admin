@@ -292,6 +292,30 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   - New music bed (130 s, looped; 975 credits).
 - Box: ? Learning: –
 
+## B18 – Uproot video77 1:1, overstock sale (2026-12-16)
+- Files: `manus_video77_rensar_lagret.txt`, `norrtvatt_video77_rensar_lagret_sv.mp4` (+ .srt), on branch
+  `claude/ecstatic-thompson-it7k4c`. Text-free footage (LaMa, no audio):
+  `leverans/underlag/textfri/textfri_video77.mp4`. Source tag: video77. 0:30, 720x1280.
+- Made 1:1: same footage and length, 8 sentences in order. Lines 1-2 kept exactly at the user's request
+  ("Vi gjorde för många tvättmaskinstabletter …", "Det är den enda tvättmaskinstabletten som är gjord
+  för hem med husdjur").
+- Offer (user, 2026-12-16): köp 2 och få 40 % rabatt, 2 paket för 619 kr (ordinary 2 × 499 kr), fri frakt,
+  30 dagars pengarna-tillbaka-garanti, "endast under en begränsad tid". "Labor Day" removed (no holiday
+  names).
+- Picture:
+  - Red pills re-set in the same style and drop-in animation: "KÖP 2 – FÅ 40 % RABATT", "+ FRI FRAKT".
+  - Uproot's "FREE SHIPPING" delivery van re-branded: NORRTVÄTT logo on the back and side, "FRI FRAKT" on
+    the side, tracked through its pop-in.
+  - Uproot's end card is replaced with ours (KÖP 2 – 40 % RABATT, 2 paket för 619 kr, begränsad tid).
+- Hook: "Vi gjorde för många tvättmaskinstabletter, och nu måste de bara bort."
+- Angle: overstock clearance; three enzymes for pet homes. Avatar: pet owners with musty laundry.
+- Authority: the brand speaking ("we"), plus the mechanism (three enzymes) and the guarantee.
+- Awareness: product/most aware. Emotion: urgency. Urgency: limited time, stock clearing.
+- Format: 30 s BOF offer ad with B-roll.
+- Production: voice `FAQ8lxyreC5FfoumCEKX` ("Kvinna 30-40 år SE ny röst 1"), eleven_v4 sv, one take
+  (278 credits); atempo mean 1.17 (max 1.20); new music (240 credits).
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

@@ -35,6 +35,8 @@ the grandpa original and the grandpa/status iteration. Details: `references/upro
 - **Offer in the live "ny batch 4" ads** (B11; confirmed by the user 2026-11-04 for B12): 50 % rabatt,
   one pack (12 tablets) lasts a whole year, 30 days money back. Shop price 499 kr. Ask which offer to use
   when a new ad is made.
+- **Offer in B18** (user, 2026-12-16): köp 2 och få 40 % rabatt = 2 paket för 619 kr (ordinary price 499 kr
+  per pack), fri frakt, 30 dagars pengarna-tillbaka-garanti, "endast under en begränsad tid".
 - **Numbers in TTS:** write them as words ("niohundranittionio kronor", "trettio dagar").
 
 ## Claims that need the user's OK before reuse
@@ -77,6 +79,7 @@ source videos are GitHub releases on this repo, named by tag.
 | B15 | Uproot video63 1:1, three hacks that don't work | video63 | Vinegar, bleach and scrubbing fail; one tablet works | Grandpa who fixed washers (3rd person) | Solution |
 | B16 | B14 with a new voice (voice test) | video66 = video57 | Same as B14 | Same as B14 | Solution |
 | B17 | Uproot video72 1:1, the pet sitter and the repair tech | video72 | Biofilm colony; oxygen bleach (named brands) vs three enzymes | Pet sitter + repair tech teardown + blanket story | Problem |
+| B18 | Uproot video77 1:1, overstock sale (köp 2, 40 % rabatt) | video77 | Too many made, must go; the only tablet for pet homes | The brand + three enzymes + guarantee | Most aware |
 
 Norwegian versions of B03-B06 exist (`nordvask_maskinren*_no.mp4`). Name them `B03-NO` and so on.
 Per CLAUDE.md, only Maskinrent 3-6 get Norwegian versions unless the user names others.

@@ -25,6 +25,12 @@ reliable channel is the GitHub repo attached to the session.
   script, push it, and give the user the GitHub link to the file. They download it with the download
   button on that page.
 - Never commit secrets. The repo may be public.
+- **Always save the text-free video** (standing request from the user, 2026-12-16): once Vmake or LaMa has
+  removed the burned-in captions and text, and before any of our labels, captions, end card or voice go on,
+  re-encode it under 100 MB (`ffmpeg -c:v libx264 -crf 20-24 -preset slow -an`, keep the source size and
+  frame rate) and commit it as `leverans/textfria/norrtvatt_<tag>_textfri.mp4`, e.g.
+  `norrtvatt_video69_textfri.mp4`. Mention its link in the final report. It is the starting point for later
+  versions (a new voice, another language, a new hook) without paying for text removal again.
 
 ## Final report to the user (write it in their language; Swedish example)
 Keep it short and concrete:

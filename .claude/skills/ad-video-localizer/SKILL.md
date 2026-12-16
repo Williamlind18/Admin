@@ -169,6 +169,8 @@ the check frames at the anchor times with Read, and confirm that the caption sho
 Follow `references/delivery.md`:
 - Send the preview, the .srt and the script via the chat file tool (30 MB limit).
 - Commit and push the full-quality mp4 to the working branch and link it.
+- Always also commit the text-free video (after Vmake/LaMa, before our labels, captions and voice) as
+  `leverans/textfria/norrtvatt_<tag>_textfri.mp4`, under 100 MB, so it can be reused (the user's standing request).
 - Report what changed, any timing trade-offs, warnings, and the credits used.
 
 ## When things go wrong

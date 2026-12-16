@@ -26,6 +26,10 @@
   - Never remove content the user wants to keep.
   - Captions are 1-3 words in Montserrat ExtraBold.
   - Deliver a preview in chat, full quality on GitHub and an .srt file.
+  - Always save the text-free video (the footage after the burned-in captions and text are removed with
+    Vmake or LaMa, before our labels, captions, end card or voice go on) so it can be reused later. Commit it
+    as `leverans/textfria/norrtvatt_<tag>_textfri.mp4` (re-encode to under 100 MB) and list it in the
+    delivery. The user asked for this on 2026-12-16 for every ad from then on.
 - This repo is public. Never commit API keys or other secrets.
 
 ## Norwegian versions ("gör alla annonser på norska") in this session

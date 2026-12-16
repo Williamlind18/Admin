@@ -193,6 +193,23 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   is replaced by the Norrtvätt offer still from 59.0 s. All clips are kept.
 - Box: ? Learning: –
 
+## B15 – Uproot 1:1, technician and the pet owner's wet-dog smell (video71, made 2026-12-16)
+- Files: `leverans/norrtvatt_video71_hundlukt_sv.mp4` (+ .srt), `leverans/manus_video71_hundlukt.txt`. Source tag: video71
+  (Uproot, 4:33). Text-free footage: `leverans/underlag/textfri_uproot/textfri_video71.mp4`.
+- Story, 83 sentences 1:1: a technician (19 years) tells how a dog owner's laundry smelled musty, what hid under the
+  gasket and behind the drum, why vinegar and oxygen-bleach cleaners fail, the three enzymes (NASA), the morning
+  after, one tablet a month. Authority: the technician + the drained water/teardown footage.
+- Voice "Man 40-50 år SE ny röst 2 (favorit)" `PhAdmkknsdMDdo2lTaGt`, eleven_v4 sv, 12 paragraph takes. It reads
+  ~15 chars/s in paragraphs (16.8 in a short test), so the Swedish ran ~16 % longer than the original even after
+  tightening. Kept all content: tempo ≤ 1.08 and the footage slowed per block (×1.0-1.17, cut at scene cuts), so the
+  ad is 4:57 instead of 4:33.
+- Competitors named like the original, with Swedish brands (user, 2026-12-16, their lawyer checks): Affresh →
+  "Doktor Beckmann", Target/Walmart → "ICA eller Coop". "No bleach" → "inget klorin" (Maskinrent has oxygen bleach).
+  Dosing "every two weeks" → "en tablett i månaden"; "2 092 051 pet homes" → "över femtontusen kunder".
+- Offer: köp två för 40 % rabatt, fri frakt, 30 dagars pengarna-tillbaka-garanti. Uproot's blue end card replaced by
+  the Norrtvätt offer still (from 4:52). New ElevenLabs music (lo-fi groove, 117 BPM like the original), looped.
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

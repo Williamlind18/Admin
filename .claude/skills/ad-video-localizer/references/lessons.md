@@ -248,3 +248,22 @@ defaults to cut_off.
   pale band. Copy that band from a clean frame just before the bars, shifted by `cv2.phaseCorrelate` on an untouched
   strip of the same frame. Pick a frame with no faint start of the bars in it.
 
+
+## Long Uproot 1:1 with a slower voice (video71, December 2026)
+- **A short rate test overestimates the speed.** "Man 40-50 år SE ny röst 2 (favorit)" read 16.8 chars/s in a
+  5-sentence test but only ~15.1 chars/s in 12 paragraph takes. Budget the script with the paragraph rate (or
+  multiply a test rate by ~0.9) before showing it to the user.
+- **English 1:1 → Swedish runs long.** A fast English speaker (~20 chars/s) needed three tightening passes, from
+  6 500 to 4 635 characters, and the voice still ran ~16 % over the 270 s of original speech. Cutting further would
+  have removed content, so the picture was retimed instead: `retime_plan.py` (each paragraph block starts where its
+  first original sentence starts, at a scene cut; the block's footage is slowed ≤ 1.2× where the voice needs it,
+  tempo ≤ 1.08; offer lines in their own block run on over our end still) and `retime_compose.py` (applies it to
+  the text-free footage and appends the end still). Result: 4:57 instead of 4:33, with every clip kept. Tell the user
+  the new length and offer a tighter script as the alternative.
+- **Hand-chunk the captions** with `chunks2ass.py` when `make_captions.py` splits mid-phrase. Swap spoken numbers for
+  digits first (nitton → 19, femtontusen → 15 000, fyrtio procents → 40 %), and move the captions to the top while
+  the end still is up.
+- **The container can restart while it waits for the user's reply.** Background jobs (LaMa) die with it, and
+  `uptime` shows the restart. Check that they still run when the turn resumes, and restart them from the masks.
+- **Original end card:** find it in the contact sheets, not from scene cuts alone. In video71 the warehouse shots with
+  the pallet of boxes ran to 270.0 s; the card only filled the last 3 s.

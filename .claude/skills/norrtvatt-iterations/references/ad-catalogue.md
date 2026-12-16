@@ -402,7 +402,8 @@ script `leverans/manus_norrtvatt_video76.txt`, text-free footage `leverans/textf
   in the footage), the offer (buy two, get four + a mystery gift, $9.99 a box) → köp 2 paket och få 40 % rabatt,
   "under trehundra kronor styck" (shop price 499 kr: 2 × 499 − 40 % = 598,80 kr), 60 → 30 days money back. The user asked
   for the 40 % offer after the first delivery (that one said köp 2 få 2 med fri frakt, under 250 kr per ask). The user
-  approved the script and the claims (sold out and back in stock, "vårt största erbjudande nånsin" in that wording). After
+  approved the script and the claims (sold out and back in stock, "vårt största erbjudande nånsin" in that wording, kept with
+  the 40 % offer although an earlier sale was 50 %: the user's choice on 2026-12-16). After
   approval line 17 was shortened to "De ångrar att de väntade" and "Och" dropped from line 18 so the offer lands on its titles.
 - Components: angle "public apology: you couldn't get it, now it's back"; avatar pet owner who wanted it; desire a washer and
   towels that smell of nothing; mechanism enzymes break down protein, oxygen bleach can't; authority brand voice + demand +

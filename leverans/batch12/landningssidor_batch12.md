@@ -52,6 +52,8 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
     `assets/theme.js`, commit 7b8de17a). Arks äldre korgskript tar annars över varje knapp vars text innehåller
     "handlekurv", "legg i" eller "kjøp" och öppnar sin egen korg med svensk titel och 1 förpackning. Den norska
     knappen "LEGG I HANDLEKURVEN" träffade det; den svenska och den danska gjorde det inte. Sverige är oförändrat.
+  - Korgraden "Antal:" visas som "Antall:" i NO (commit 79b189bd, `NT-CART-OPTNAME` och ordet `opt_antal` i
+    `sections/nt-cart-words.html`). Alternativnamnet kommer från produktdatan och översätts inte av marknadstexterna.
   - Erbjudandet efter köp för Tvättrent (14aef684) gäller bara SE i dag. Ägaren vill öppna det för NO/DK när
     utkastet publiceras.
 - **Bilder med norsk/dansk förpackning är live redan nu** (2026-12-17), inte bara i utkastet. Ark byter en bild per
@@ -89,3 +91,9 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
   temats korg i NO, DK och SE. Med MASKINREN i korgen visas tilläggskorten i NO och DK, och VASKEREN läggs i från
   kortet. 30 länkar per land klickade i förhandsvisningen, både via nord-vask.no/shopnordvask.dk och byark.app: alla
   stannar i rätt marknad och i utkastet.
+- 2026-12-17: Språkgranskning av de norska och danska sidorna (två granskare). Rättat i utkastets översättningar:
+  nb 13 texter (bl.a. "energisnåle" → "energieffektive", "muffe" → "innestengte", "kladder" → "klisser",
+  "hylster" → "vegg", "topplastet" → "toppmatet") och da 17 texter (bl.a. "gummilist" → "gummiliste",
+  "husdyrejere" → "kæledyrsejere", "muggne" → "mugne", "kasse" → "æske", "op til 60 vask" → "op til 60 vaske").
+  "Vaskemiddelskuffen" fick ett mjukt bindestreck så rubriken bryts rätt på mobil. Kontrollerat i
+  förhandsvisningen: de gamla orden finns inte kvar. Stilval, recensionernas ordval och påståenden är inte ändrade.

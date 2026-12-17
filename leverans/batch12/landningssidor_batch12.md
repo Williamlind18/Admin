@@ -78,3 +78,5 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
   norsk/dansk förpackning satta per marknad och live direkt; kontrollerat i serverns HTML på nord-vask.no,
   shopnordvask.dk och förhandsvisningen (startsidan och de tre produktsidorna): ingen av de 46 svenska bilderna finns
   kvar där bytet gäller. Recensionsnamnen bytta (se `recensionsnamn_no_dk.md`), flaggat för ägarens advokat.
+- 2026-12-17: Ägaren bekräftade att erbjudandet två paket för 619 kr och julreamärket gäller även den dag utkastet
+  publiceras. Inget i sidorna behöver ändras för det.

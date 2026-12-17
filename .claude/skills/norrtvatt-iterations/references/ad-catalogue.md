@@ -259,6 +259,26 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   G12 re-voiced for the 40 % offer (206 credits).
 - Box: ? Learning: –
 
+## B17 – video80, the tablet character, AI-generated Uproot ad (2026-12-17)
+- Files: `manus_video80_tablettfiguren.txt`, `norrtvatt_video80_tablettfiguren_sv.mp4` (+ .srt). Source tag:
+  video80. A fully AI-generated 70 s Uproot ad with music and sound effects and almost no speech. The user wanted
+  everything kept (every scene, all music and effects) and only two changes: the woman's opening line in Swedish
+  with a female voice, and our box in place of Uproot's at the end. No parent.
+- Story: a woman throws her old cleaners (Affresh, Tide) in the bin, muttering about the stinking machine. A
+  little green tablet character escapes the bin, sneaks into the machine and, with an army of tablets, scrubs
+  out the drum and hoses; the drained water runs black. The family smells clean laundry, the woman relaxes in
+  the garden, "What if your laundry smelled like... nothing at all?", then the offer card.
+- Hook: the opening line "Jäkla stinkande tvättmaskin!" + the bin scene. Angle: the old cleaners failed, the
+  tablet gets in where they can't. Avatar: tired household with pets. Authority: none named; the visual
+  mechanism (tablet army cleaning the hidden parts, black water) carries it, so check this ad against the
+  authority rule before scaling it. Awareness: problem aware. Emotion: frustration → relief.
+- Edit: opening line swapped with Demucs (music + effects kept under it), voice VmYmVM6k8weiAb4x4Ub7 ("Kvinna
+  30-40 år SE ny röst 2"); end text and the serif question redone in Swedish in the same style; Maskinrent box
+  composited and tracked into the end shot with a new counter reflection. Offer: köp 2 och få 40 % rabatt,
+  30 dagars pengarna-tillbaka-garanti. Text-free footage (our box, no text, no audio):
+  `leverans/underlag/textfri/textfri_video80.mp4`.
+- Credits: about 86 (two short line takes of 2 variations each). Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

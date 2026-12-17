@@ -1,0 +1,30 @@
+VIDEO80 – Tablettfiguren (helt AI-genererad Uproot-annons, B17). 70 s, 720x1280, 24 fps.
+Användarens uppdrag (2026-12-17): ta inte bort något ljud, musik eller ljudeffekter, och behåll alla scener.
+Byt bara kvinnans engelska replik i början mot en svensk kvinnoröst och byt kartongen i slutet mot vår.
+Sluttexten blev svensk med vårt erbjudande (användarens val). Den engelska frågan före slutscenen gjordes också
+på svenska, i samma stil (stående regel: utländsk text i bild blir svensk).
+
+REPLIK (0,08–2,40 s)
+Original: "That damn stinking washing machine."
+Svenska:  "Jäkla stinkande tvättmaskin!"  (åtta stavelser som originalet; "Den där jäkla stinkande
+          tvättmaskinen" blev 0,9 s längre och hamnade under smällen när soptunnelocket slås igen vid 1,8–2,3 s)
+Röst: VmYmVM6k8weiAb4x4Ub7 ("Kvinna 30-40 år SE ny röst 2"), eleven_v4, sv, [annoyed], tempo 1,08 (atempo),
+      +2 dB över originalrösten. Under repliken används Demucs-spåret utan röst (musik + effekter),
+      smällen sänks 4 dB under sista stavelsen, och originalmixen tonas tillbaka 2,62–2,86 s.
+      Allt ljud efter 2,9 s är identiskt med originalet.
+
+TEXT I BILD
+65,3–66,9  "Tänk om din tvätt / luktade… ingenting alls?" (var "What if your laundry / smelled like... nothing
+           at all?"), Playfair Display, krämvit, samma plats, storlek och intoning som originalet.
+66,9–slut  "Köp 2 och få / 40 % rabatt / 30 dagars pengarna-tillbaka-garanti" (var "Buy 2 Get 2 Free / + Free
+           Shipping / 60-Day Money-Back Guarantee"), Open Sans ExtraBold, vit + gul, cyan glöd, glitter och samma
+           inzoomning med studs som originalet.
+
+KARTONGEN (66,9–slut)
+Uproot-kartongen ersatt med Maskinrent (butikens podiebild, framsidan uträtad), följd bildruta för bildruta
+(SIFT-homografi), färgad efter scenens ljus, med egen spegelbild i den blanka bänkskivan. Den gamla
+spegelbilden är borttagen. Den lösa tabletten och figurens fingrar ligger kvar framför kartongen.
+Kartongen har sina riktiga proportioner: lika bred som Uproots, cirka 15 % högre.
+
+KVAR FRÅN ORIGINALET
+Alla scener, all musik och alla ljudeffekter. Kvinnan slänger Affresh- och Tide-förpackningar i början (scenen).

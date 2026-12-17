@@ -522,3 +522,23 @@ defaults to cut_off.
   channel towards the original's green (keep snow neutral), copy the original's camera move (zoom in for ~1 s,
   borders and fill at ~1 s, label at ~1.3 s) and time the label to the word that names the place.
   `leverans/underlag/video70_map.py` + `video70_fetch_mapdata.py`.
+
+## Keep the soundtrack, swap one line, swap the product (video80, AI-generated Uproot ad, 2026-12-17)
+- **Replace one spoken line under music and effects with Demucs.** `htdemucs` splits the track into vocals and
+  the rest; use the rest only for the line's window, put the new voice on top, and crossfade back to the
+  untouched original right after (`leverans/underlag/video80_audio.py`). Everything else stays bit-identical.
+  Demucs runs without torchaudio here: `pip install --no-deps demucs` plus its small deps and an import stub
+  `torchaudio/__init__.py` on a private `PYTHONPATH`, passing tensors in memory. faster-whisper (small) on the
+  vocal stem confirms which parts are speech and which are sighs or effects.
+- **Fit a translated line to the original's syllables, not just its length.** "Den där jäkla stinkande
+  tvättmaskinen" ran 0.9 s past the English line and landed under a loud bin-lid slam; "Jäkla stinkande
+  tvättmaskin!" has the original's eight syllables and finishes before it. Check the effects stem's level
+  under the new line, and dip a hit by a few dB only under the last syllable if it still masks.
+- **Swap a product box in a shot:** rectify our box front from a shop photo, track the old box with SIFT +
+  RANSAC homographies (hundreds of inliers even on AI footage), keep our real proportions (same width, taller),
+  grade it with a plane fitted to the old box's white areas, keep things in front (a loose tablet, fingers) with
+  colour mattes inside small tracked zones, and on a glossy surface replace the reflection too: a LaMa clean
+  plate of the counter warped per frame, then our box mirrored about its bottom edge, compressed like the
+  original's reflection (x0.63 here), blurred and fading (`video80_box.py`).
+- **Look for every burned-in text, not only the obvious one.** A 2 s contact sheet missed a serif question in the
+  shot before the end card; OCR every 0.25 s (tesseract, psm 11) and look at the frames with real words.

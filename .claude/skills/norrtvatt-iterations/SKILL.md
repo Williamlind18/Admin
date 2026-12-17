@@ -75,6 +75,7 @@ source videos are GitHub releases on this repo, named by tag.
 | B14 | video61, three cleaners (no parent) | video61 | Vinegar and shop tablets fail, one Maskinrent cycle clears it | The demonstration (text only after a 6 s hook) | Problem |
 | B15 | video65, grandpa, Emma and Cooper (no parent) | video65 | Don't blame the dog: the smell lives in the machine | Grandpa repairman 40 yrs, gasket + drained water, NASA enzymes | Problem |
 | B16 | video70, Bobby the warranty inspector (no parent) | video70 | The machine isn't broken: a biofilm colony no warranty fixes | Warranty inspector 10 yrs, black drained water, NASA enzymes | Problem |
+| B17 | video80, the tablet character (AI-generated, no parent) | video80 | Throw the old cleaner out; a tablet sneaks in and cleans the machine | The visual story itself (no person as authority) | Problem |
 
 Norwegian versions of B03-B06 exist (`nordvask_maskinren*_no.mp4`). Name them `B03-NO` and so on.
 Per CLAUDE.md, only Maskinrent 3-6 get Norwegian versions unless the user names others.

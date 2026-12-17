@@ -371,3 +371,12 @@ wanted the AI scenes "exactly the same, but with our own AI videos in Higgsfield
   match the voice; under the voice only where the picture shows it.
 - **Burned-in bubble letters** (ALPHA AMYLASE / PROTEASE / LIPASE): find them per frame by colour (blue minus red),
   dilate, LaMa with pixel masks, then lay our Swedish word in a similar bubble style with the same fade.
+
+## A competitor ad that reuses most of an earlier one (video81 = video78 with a new opening, December 2026)
+- Match every frame of the new source against the old one (24x32 grey thumbnails, correlation): one long run at
+  similarity 1.0 with a constant offset shows exactly where the shared part starts (here 17.9 s -> 25.0 s).
+- Make only the new part, then append the finished Swedish version of the old ad from the same moment. Re-burn its
+  captions from the caption-free picture (`pt/pic.mp4`) shifted to the cut, dropping lines said before the cut: a
+  caption stays up until the next one starts, so cutting the burned-in delivery flashed the previous line.
+- Match the new part's loudness to the old ad's dialogue (ebur128 on a voice-only stretch). Single-pass loudnorm
+  undershot by 2 dB; use a gentle compressor + fixed gain instead.

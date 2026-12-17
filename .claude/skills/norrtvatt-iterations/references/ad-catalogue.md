@@ -276,6 +276,21 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   ElevenLabs voice takes, music (1 125) and four SFX.
 - Box: ? Learning: –
 
+## B18 – B16 with a new opening: the washing machine explains (video81, made 2026-12-17)
+- Files: `leverans/norrtvatt_video81_tvattmaskinen_sv.mp4` (+ .srt), `leverans/manus_video81_tvattmaskinen.txt`. Source
+  tag: video81 (Uproot, 2:48). Text-free footage: `leverans/underlag/textfri_uproot/textfri_video81.mp4`.
+- Same ad as video78 (B16) except the opening: instead of the three cleaners, the washing machine (a face in the
+  door) tells the viewer, firmly like a teacher, that vinegar, hot cycles and the tablet all work in the drum, but
+  there is a weld-shut cavity behind it that nothing reaches, "and the smell? He hides back there". Found by matching
+  every frame: video81 17.9 s onwards = video78 25.0 s onwards ("I'm bacteria").
+- Build: new intro (LaMa on the white caption boxes, footage slowed 1.05-1.50 per block to the Swedish lines, v78
+  caption style, whoosh on the whip pan) + the finished Swedish B16 from 31.88 s, re-burned from v78's caption-free
+  picture so the cleaners' last caption does not flash at the join. Length 3:26.
+- Voice: the machine uses B16's cartoon voice `5zpslzKSomgREan02WYP` with [firm] [confident] / [matter-of-fact]
+  instead of [high voice] [nervous] (about 130 Hz, like a normal man; the original machine is 151 Hz), dry with the
+  room reverb, matched to B16's dialogue loudness.
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

@@ -54,6 +54,16 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
     knappen "LEGG I HANDLEKURVEN" träffade det; den svenska och den danska gjorde det inte. Sverige är oförändrat.
   - Korgraden "Antal:" visas som "Antall:" i NO (commit 79b189bd, `NT-CART-OPTNAME` och ordet `opt_antal` i
     `sections/nt-cart-words.html`). Alternativnamnet kommer från produktdatan och översätts inte av marknadstexterna.
+  - Avatarbokstaven i recensionerna följer namnet som visas (`NT-AVATAR` i `assets/theme.js`, commit 458ec0c6). I DK
+    hade MASKINREN-sidan bokstäverna från de svenska namnen (S vid Mette M., P vid Camilla A., J vid Anne B.).
+  - Betalikonerna i sidfoten: förhandsvisningen visar butikens gamla fyra (Amex, Maestro, Mastercard, Visa) på alla
+    sidor utom startsidan, men den skarpa sajten ritar rätt ikoner per marknad på alla sidor. Felet finns alltså bara
+    i förhandsvisningen. Ett tillägg för det (`NT-PAYICONS`) lades in och togs bort igen (commit 2e0fbb6b). Samma sak
+    gäller betalraden under köpknappen.
+  - Korgens rubrik skrivs utan versal på varje ord i NO och DK (`NT-DRAWER-CASE` i `assets/theme.css`, commit
+    2e0fbb6b; klonen har `text-transform: capitalize`). Svenska är oförändrat.
+  - Den tomma fotorutan i garantisektionen på mobil (180 px lucka, alla marknader och sidor) döljs (`NT-GUAR-EMPTY` i
+    `assets/theme.css`).
   - Erbjudandet efter köp för Tvättrent (14aef684) gäller bara SE i dag. Ägaren vill öppna det för NO/DK när
     utkastet publiceras.
 - **Bilder med norsk/dansk förpackning är live redan nu** (2026-12-17), inte bara i utkastet. Ark byter en bild per
@@ -97,3 +107,21 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
   "husdyrejere" → "kæledyrsejere", "muggne" → "mugne", "kasse" → "æske", "op til 60 vask" → "op til 60 vaske").
   "Vaskemiddelskuffen" fick ett mjukt bindestreck så rubriken bryts rätt på mobil. Kontrollerat i
   förhandsvisningen: de gamla orden finns inte kvar. Stilval, recensionernas ordval och påståenden är inte ändrade.
+- 2026-12-17: Ägaren bad om att avatarerna och de kosmetiska felen rättas ("Rätta avatarer, kosmetik"). Rättat i
+  utkastet: avatarbokstäverna på danska MASKINREN, betalikonerna i sidfoten, den tomma luckan under garantin (alla
+  marknader) och i nb/da stor bokstav på varje ord i rubriker och etiketter ("Gratis Frakt", "Pengene-Tilbake-Garanti",
+  "Produktet Dyreeiere Valgte!", "Fri Fragt", "Nem Returnering" m.fl.), norska "+15 000 KUNDER" och "499 kr" utan
+  punkt samt öppettiderna i sidfoten. Garantirubriken på produktsidorna heter nu "Pengene-tilbake garanti" /
+  "Pengene-tilbage garanti" som på startsidan (med gemener rymdes den på en rad och bindestrecket hamnade mitt i).
+  Butikstexter (store_text, live direkt) i NO: "Din handlekurv", "Din handlekurv er tom" och den dolda rubriken
+  "Kjøp MASKINREN i dag". Svenska texter är inte ändrade. Kassans DK-recension "Søren A." under en kvinnlig avatar
+  ligger utanför utkastet och är inte ändrad.
+- 2026-12-17: **Lärdom: temats översättningar är inte bara utkastets.** `write_translations` med version_id sparas per
+  text för hela butiken, så en översättning slår igenom direkt på den skarpa sajten där samma svenska text finns.
+  Dagens språkrättelser och kosmetiska texträttelser för nb/da syns därför redan på nord-vask.no och
+  shopnordvask.dk (kontrollerat 14:27 UTC). Bara temats kod och CSS (NT-AVATAR, NT-GUAR-EMPTY, NT-DRAWER-CASE,
+  korgfixarna) väntar på publicering. Vill man att en text bara ska gälla efter publicering måste den ligga i en sektion
+  som bara finns i utkastet.
+- 2026-12-17: En oberoende granskare klickade på förhandsvisningen av norska MASKINREN och hamnade i Arks kassa, och
+  lade i varor i korgen på den danska förhandsvisningen. Inga uppgifter fylldes i och inget betalades. Det kan synas
+  som en påbörjad kassa utan kontaktuppgifter.

@@ -299,17 +299,20 @@ defaults to cut_off.
 - **Level the takes:** takes from different voices differ a lot (the technician's came out ~8 dB under the cartoon
   voice). Normalize each take's active-speech RMS before the echo, then add per-character gain on purpose.
 - **Echo that sounds like a drum:** ffmpeg `aecho` sounds like a canyon. Convolve with a short synthetic drum IR
-  instead (`--post-filter` spec `ir:PATH:WET_DB[:GAIN_DB]`): early reflections 2-23 ms, metallic resonances 0.6-4.5 kHz,
-  RT60 ~0.4 s, matched to the original's decay, wet about -6 dB; a softer room IR (-16 dB) for the technician.
+  instead (`--post-filter` spec `ir:PATH:WET_DB[:GAIN_DB]`): early reflections 2-23 ms and a NOISE tail, RT60 ~0.4 s,
+  matched to the original's decay; a softer room IR (-16 dB) for the technician. Never build the drum IR with tuned
+  "metallic" resonances: v2's had modes at 610/1240/1890/2710/3620/4480 Hz, 20-30 dB over the spectrum and ringing
+  far longer than the echo (RT60 1.3 s against 0.4), so every syllable struck a bell. The user heard it as an
+  irritating "ding ding ding" in a steady tempo through every cartoon line, gone when the technician (room IR) spoke.
+  Fix: `demode_ir.py` keeps the first 8 ms and rebuilds the tail from noise with the same colour and decay per band
+  (median-smoothed STFT magnitude, random phase): tone over its neighbours in the tail fell from ~50 dB to 3-16 dB.
+  Only ~37% of the old IR's energy was echo, so the wet level went from -6 to -9 dB to keep the echo the same.
 - **Sound effects and music:** footsteps on the drum and the hand dragged over the drum (ElevenLabs SFX) are placed at
   their original times through `timemap.json` and get the same drum IR. "Mysterious" music must be asked for as slow,
   dark and evil (low drones, no melody); the first track was too happy (spectral centroid 736 Hz, the evil one 206 Hz).
-- **"Ding ding ding" in an AI music bed (v3):** the user heard a clinking, ringing sound in a steady tempo until the
-  technician came in. It was a bell toll in the ElevenLabs evil bed: three quick hits every 3.44 s, ~16 dB over the
-  drone. Find such things with onset autocorrelation per band (a strong peak at one period = a repeating hit). Removed
-  with `detoll.py` (clamp every STFT bin for 2.8 s after each hit to the drone level before/after it, phase kept): the
-  hits went from 16 dB over the drone to 0, the drone stayed. Set the bed's gain from the old file and add a few dB,
-  or the quiet drone gets pushed up 10 dB. Ask for "no bells, no chimes, no percussion" when generating a drone bed.
+- **Find the right culprit before cutting:** v3 first blamed a slow bell toll in the evil music bed and took it out;
+  the user then had no music AND still the "ding". Ask which part of the video it is in and compare stems (voice,
+  music, effects): a sound that follows the voice and stops at a change of speaker is in the voice chain.
 - **Sound design like an animated film (v3, user's list + own analysis):** footsteps only while they walk (measure it:
   optical flow on the drum surface shows when the camera tracks them, 4.8-9.4 s), short dry steps (down 28 dB in
   0.1 s, so they don't ring); a wet smear while the vinegar rubs the drum; a short strained cry after its line (the

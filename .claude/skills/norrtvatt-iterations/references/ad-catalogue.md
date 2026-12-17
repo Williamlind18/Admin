@@ -227,7 +227,9 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
 - Sound (v2): drum reverb from a synthetic drum IR (v1's echo "didn't sound real"), footsteps on the drum and the
   bacteria's hand dragged over the drum (ElevenLabs SFX at the original moments). Silence under the cleaners; a slow,
   evil drone bed from the bacteria's first line (v1's "mysterious" track was too happy); happy music from "Enzymer".
-- v3 (user, 2026-12-17: "99 % där"): the evil bed's bell toll (a "ding ding ding" every 3.44 s) removed; footsteps
+- v3 (user, 2026-12-17: "99 % där"): the irritating "ding ding ding" was the metallic modes in the drum reverb on the
+  cartoon voices; the reverb now has the same echo without them (`demode_ir.py`, wet -9 dB) and the evil music is
+  exactly as in v2 (a first try that took a toll out of the music was wrong and left no music); footsteps
   only while they walk on the drum (4.8-9.4 s) and more like a drum; a wet smear and a short strained cry for the
   vinegar; the bacteria's evil laugh when the cleaners freeze, then they hug; eating, biofilm, vinegar-wave and steam
   sounds on the bacteria; foam, slurp, whooshes on the whip pans, enzyme fizz, drain and sludge sounds, kept subtle.

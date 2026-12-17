@@ -362,7 +362,9 @@ wanted the AI scenes "exactly the same, but with our own AI videos in Higgsfield
   (optical flow minus the camera move, `swipe79.py` in the v79 work folder): sound only while and as much as
   the hand moves (v3, "när det är fixat är vi hemma"). Keep it soft and low: v3 at -13 dB under the voice, band
   250-9000 Hz and level-flattened was "sjukt högt och rispigt"; v4 uses the swish's natural level, 180-2200 Hz
-  (0.3 % energy above 3 kHz instead of 20 %), a 150 ms envelope and -25 dB under the voice.
+  (0.3 % energy above 3 kHz instead of 20 %), a 150 ms envelope and -25 dB under the voice. The user still found it
+  wrong and had it removed (v5). Conclusion: generated fabric/hand foley has failed three times (patting =
+  clapping, hiss = long sweep, shaped swish = scratchy); leave hand-on-fabric shots without foley.
 - **Non-verbal sounds:** generate sniffs/hums/laughs as separate eleven_v4 tag takes with the same voices
   (`[sniffs] [sniffs again, doubtful] Hm.`), find the real bursts by energy, and keep only the sniffs and the spoken
   "Hm."/"Haha" (a burst where a tag word sits may be the tag read aloud). Keep them at the takes' own level so they

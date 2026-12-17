@@ -265,6 +265,7 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
 - v3: the opening hand over the towels has a soft fabric swish that follows the hand (faint while it strokes,
   0-1.05 s; clear on the sweep, 1.1-1.8 s); the room tone is darker and 12 dB lower (it sounded like a long sweep).
 - v4: the swish was "too loud and scratchy": now 12 dB lower and soft (no bright top above ~2 kHz).
+- v5 (final): the swish removed altogether at the user's request; the opening has only the dark, low room tone.
 - Voices: mother `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"), daughter `PQvVIWozeyA7r1KLyqAe` ("Kvinna
   30-35 år SE ny röst 3"), picked by Claude from the user's voices. Sniffs, hums and laughs from separate
   eleven_v4 tag takes with the same voices.

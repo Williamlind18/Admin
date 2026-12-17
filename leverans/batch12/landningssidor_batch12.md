@@ -38,8 +38,28 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
   telefonfält hade formatkravet `pattern="[0-9\-]*"`, som stoppade nummer med + eller mellanslag ("Använd det begärda
   formatet"). Därför kom inga norska ärenden in. Ett block sist i `assets/theme.js` (`NT-TEL-FORMAT`) tar bort kravet på
   alla marknader. E-postfältets kontroll är kvar. Ändringen går live när utkastet publiceras.
+- Utkastet har också **NO/DK-bygget** (ägarens beställning 2026-12-17: "varje marknad ska bli en kopia utav hur
+  hemsidan ser ut för Sverige"), commits ec3ffd65 och e1063ff7 (`assets/theme.css`, `assets/theme.js`,
+  `sections/nt-cart-words.html`, `templates/all.json`):
+  - Mögelrent- och Tvättrent-sidorna öppnas för NO (nord-vask.no, nb, NOK) och DK (shopnordvask.dk, da, DKK), som
+    kopior av de svenska sidorna. Namn: MASKINRENT = MASKINREN, MÖGELRENT = MUGGREN (NO) / SKIMMELREN (DK),
+    TVÄTTRENT = VASKEREN (båda). MUGGREN kostar 399/499/599 kr i NO (ägarens priser).
+  - Varukorgens merförsäljningskort, familjesektionen "Ren maskin. Ren tøy/tøj." med "Du er her" och
+    bästsäljarna på startsidan gäller nu NO och DK, med marknadens priser (`__ARK_MARKET`, `__arkMoney`).
+  - Alla texter är översatta till nb och da med Arks översättningar (version 7afefe75). Recensionerna har fått
+    norska och danska namn; mappningen och hur den återställs står i `recensionsnamn_no_dk.md`.
+  - Erbjudandet efter köp för Tvättrent (14aef684) gäller bara SE i dag. Ägaren vill öppna det för NO/DK när
+    utkastet publiceras.
+- **Bilder med norsk/dansk förpackning är live redan nu** (2026-12-17), inte bara i utkastet. Ark byter en bild per
+  marknad i allt den visar (sidor, varukorg, kassa, erbjudandesidor, e-post), oavsett tema. 46 byten: 27 i NO
+  (Mögelrent och Tvättrent, familjebilden, galleriremsorna och småbilderna i 640 och 240 px) och 19 i DK (Tvättrent,
+  familjebilden, remsan och småbilderna; Mögelrent hade danska bilder sedan tidigare). Bilderna är gjorda med
+  Higgsfield Nano Banana Pro från de svenska fotona med NORDVASK-förpackning, och texten på förpackningen är
+  rättad för hand där AI:n stavade fel. De ligger i butikens bildlagring i Ark. Ett byte tas bort med
+  `set_market_photo` och `remove: true` på den svenska filens namn.
 - Publicering av utkastet ersätter det skarpa temat på alla marknader. Kontrollera före publicering att det skarpa
-  temat inte har ändrats sedan kopian gjordes (2026-12-15 15:07).
+  temat inte har ändrats sedan kopian gjordes (2026-12-15 15:07). Öppna Tvättrent-erbjudandet 14aef684 för NO/DK i
+  samband med publiceringen.
 
 ## Historik
 
@@ -54,3 +74,7 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
   `assets/theme.js`). Kontrollerat i förhandsvisningen för SE, NO och DK: +47 912 34 567, +46…, 12 34 56 78, 0725636184
   och tomt fält godtas, en ogiltig e-post stoppas fortfarande, inga JS-fel. Startsidan, produktsidan och två batch
   12-sidor laddar utan JS-fel. Det skarpa temat är oförändrat tills utkastet publiceras.
+- 2026-12-17: NO/DK-bygget i utkastet (commits ec3ffd65 och e1063ff7) och översättningarna nb/da. 46 bildbyten med
+  norsk/dansk förpackning satta per marknad och live direkt; kontrollerat i serverns HTML på nord-vask.no,
+  shopnordvask.dk och förhandsvisningen (startsidan och de tre produktsidorna): ingen av de 46 svenska bilderna finns
+  kvar där bytet gäller. Recensionsnamnen bytta (se `recensionsnamn_no_dk.md`), flaggat för ägarens advokat.

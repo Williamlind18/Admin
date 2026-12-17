@@ -48,6 +48,10 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
     bästsäljarna på startsidan gäller nu NO och DK, med marknadens priser (`__ARK_MARKET`, `__arkMoney`).
   - Alla texter är översatta till nb och da med Arks översättningar (version 7afefe75). Recensionerna har fått
     norska och danska namn; mappningen och hur den återställs står i `recensionsnamn_no_dk.md`.
+  - Köpknapparna på Mögelrent- och Tvättrent-sidorna tas utanför Sverige emot i capture på window (`NT_ON_ADD` i
+    `assets/theme.js`, commit 7b8de17a). Arks äldre korgskript tar annars över varje knapp vars text innehåller
+    "handlekurv", "legg i" eller "kjøp" och öppnar sin egen korg med svensk titel och 1 förpackning. Den norska
+    knappen "LEGG I HANDLEKURVEN" träffade det; den svenska och den danska gjorde det inte. Sverige är oförändrat.
   - Erbjudandet efter köp för Tvättrent (14aef684) gäller bara SE i dag. Ägaren vill öppna det för NO/DK när
     utkastet publiceras.
 - **Bilder med norsk/dansk förpackning är live redan nu** (2026-12-17), inte bara i utkastet. Ark byter en bild per
@@ -80,3 +84,8 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
   kvar där bytet gäller. Recensionsnamnen bytta (se `recensionsnamn_no_dk.md`), flaggat för ägarens advokat.
 - 2026-12-17: Ägaren bekräftade att erbjudandet två paket för 619 kr och julreamärket gäller även den dag utkastet
   publiceras. Inget i sidorna behöver ändras för det.
+- 2026-12-17: Den norska varukorgen på Muggren- och Vaskeren-sidorna rättad i utkastet (commit 7b8de17a, se ovan).
+  Kontrollerat i förhandsvisningen: köpknapparna på båda sidorna lägger i rätt paket med marknadens titel och pris i
+  temats korg i NO, DK och SE. Med MASKINREN i korgen visas tilläggskorten i NO och DK, och VASKEREN läggs i från
+  kortet. 30 länkar per land klickade i förhandsvisningen, både via nord-vask.no/shopnordvask.dk och byark.app: alla
+  stannar i rätt marknad och i utkastet.

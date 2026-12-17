@@ -11,6 +11,8 @@ voice, captions and total length stay as they are. Put the anchor a little befor
 drop or move that anchor.
 
 ANCHORS.json: [[take (1-based), word index in the take (0-based, tags excluded), orig time, "note"], ...]
+Add "end" as a fifth item to pin the word's END instead of its start (e.g. the last word before a
+laugh that place_takes.py --post-gap made room for).
 Run after place_takes.py, before retime_compose.py (and before any mix that maps original times
 through timemap.json). Safe to run again: the block map is kept in WORK/timemap_blocks.json.
 
@@ -37,8 +39,9 @@ def main():
             w = tw[a[1]]
             if not s["o0"] < a[2] < s["o1"]:
                 raise SystemExit(f"P{k + 1:02d}: anchor {a[2]} is outside the block {s['o0']}-{s['o1']}")
-            pts.append((a[2], w["start"]))
-            print(f"P{k + 1:02d} '{w['w']}' -> orig {a[2]:.2f} (voice {w['start']:.2f})")
+            key = "end" if len(a) > 4 and a[4] == "end" else "start"
+            pts.append((a[2], w[key]))
+            print(f"P{k + 1:02d} '{w['w']}' ({key}) -> orig {a[2]:.2f} (voice {w[key]:.2f})")
         pts.append((s["o1"], s["n0"] + (s["o1"] - s["o0"]) * s["factor"]))
         for (oa, na), (ob, nb) in zip(pts, pts[1:]):
             f = (nb - na) / (ob - oa)

@@ -227,6 +227,10 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
 - Sound (v2): drum reverb from a synthetic drum IR (v1's echo "didn't sound real"), footsteps on the drum and the
   bacteria's hand dragged over the drum (ElevenLabs SFX at the original moments). Silence under the cleaners; a slow,
   evil drone bed from the bacteria's first line (v1's "mysterious" track was too happy); happy music from "Enzymer".
+- v3 (user, 2026-12-17: "99 % där"): the evil bed's bell toll (a "ding ding ding" every 3.44 s) removed; footsteps
+  only while they walk on the drum (4.8-9.4 s) and more like a drum; a wet smear and a short strained cry for the
+  vinegar; the bacteria's evil laugh when the cleaners freeze, then they hug; eating, biofilm, vinegar-wave and steam
+  sounds on the bacteria; foam, slurp, whooshes on the whip pans, enzyme fizz, drain and sludge sounds, kept subtle.
 - "Enzymer" (v2): the bacteria ends on "…så länge ingen berättar om…" and the technician says "Enzymer" as his own
   line, starting when his mouth moves and the bacteria looks back (orig 111.38 s). In v1 the bacteria said it, 3.7 s late.
 - Competitors named like the original with Swedish brands (user OK, their lawyer checks): Affresh/OxiClean/Tide →
@@ -234,7 +238,7 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   "Gjord för hem med husdjur"; "2 million pet households" → "över femtontusen kunder"; 60 → 30 days.
 - On-screen Swedish: "1 ETT HEM", "2 MAT", box labels "syre-/blekmedel" (kept under the peeling rolls and "1904");
   "PROTEASE"/"LIPASE" bubble letters kept. Uproot end card → Norrtvätt offer still.
-- Length 3:32 instead of 2:55: the Swedish dialogue is longer; tempo ≤ 1.08. In v2 every character's line starts on
+- Length 3:35 (v3; v2 3:32) instead of 2:55: the Swedish dialogue is longer; tempo ≤ 1.08. In v2 every character's line starts on
   its own shot (footage slowed per block, up to 1.57 on the deck chair), key words are pinned to their picture with
   `anchor_blocks.py` (the shelf, the peeling labels, the armour), and the offer runs on over the end still (~13 s).
 - Box: ? Learning: –

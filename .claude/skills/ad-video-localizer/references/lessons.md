@@ -304,6 +304,21 @@ defaults to cut_off.
 - **Sound effects and music:** footsteps on the drum and the hand dragged over the drum (ElevenLabs SFX) are placed at
   their original times through `timemap.json` and get the same drum IR. "Mysterious" music must be asked for as slow,
   dark and evil (low drones, no melody); the first track was too happy (spectral centroid 736 Hz, the evil one 206 Hz).
+- **"Ding ding ding" in an AI music bed (v3):** the user heard a clinking, ringing sound in a steady tempo until the
+  technician came in. It was a bell toll in the ElevenLabs evil bed: three quick hits every 3.44 s, ~16 dB over the
+  drone. Find such things with onset autocorrelation per band (a strong peak at one period = a repeating hit). Removed
+  with `detoll.py` (clamp every STFT bin for 2.8 s after each hit to the drone level before/after it, phase kept): the
+  hits went from 16 dB over the drone to 0, the drone stayed. Set the bed's gain from the old file and add a few dB,
+  or the quiet drone gets pushed up 10 dB. Ask for "no bells, no chimes, no percussion" when generating a drone bed.
+- **Sound design like an animated film (v3, user's list + own analysis):** footsteps only while they walk (measure it:
+  optical flow on the drum surface shows when the camera tracks them, 4.8-9.4 s), short dry steps (down 28 dB in
+  0.1 s, so they don't ring); a wet smear while the vinegar rubs the drum; a short strained cry after its line (the
+  original has one, 380-465 Hz rising) and the bacteria's evil laugh when the cleaners freeze, both made with the same
+  cartoon voice (eleven_v4 tags [straining] / [evil laugh]) and given room with `place_takes.py --post-gap 3:1.05,5:2.5`
+  plus `anchor_blocks.py` end anchors ("här." end on the whip pan, "låg." end on the freeze). Also eating, biofilm
+  goo, the vinegar wave, steam, a slurp, foam, enzyme fizz, a drain gurgle, a sludge pour and soft whooshes on the
+  whip pans (the original has those). Effects 15-25 dB under the voice; in-drum effects get the drum IR, whooshes
+  don't. 12 SFX cost ~66 credits.
 - **Static shot with on-screen labels under moving overlays:** LaMa one reference frame into a clean plate, draw the
   Swedish labels on it, and per frame fit a colour model (gray/chroma/offset) on an untouched area so desaturation
   follows. Keep the real pixels wherever the frame differs from the reference (peeling rolls), and for a white text

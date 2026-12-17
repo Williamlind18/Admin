@@ -20,6 +20,7 @@ Writes WORK/vo.wav (exactly the video length), WORK/words_global.json (w/start/e
 captions) and WORK/timemap.json (for retime_compose.py).
 
 Usage: place_takes.py WORK --end-card 270.0 [--tempo 1.08] [--smax 1.2] [--max-pause 0.40] [--keep 0.28]
+       [--allow-drift] [--smax-blocks 21:1.2] [--post-gap 5:2.5] [--post-filter filters.json]
 """
 import argparse
 import json
@@ -116,6 +117,8 @@ def main():
                                           "e.g. an echo whose tail may ring into the next pause")
     ap.add_argument("--smax-blocks", default="", help="per-take limits for the footage slow-down, e.g. 15:1.4,16:1.6 "
                                                        "(1-based take numbers) where a line must end before a moment")
+    ap.add_argument("--post-gap", default="", help="extra time after a take, inside its own block, e.g. 3:1.05,5:2.5 "
+                                                   "(1-based): room for a sound effect such as a laugh or a cry")
     ap.add_argument("--allow-drift", action="store_true",
                     help="never speed a take beyond --tempo: a block that still does not fit runs on into the next "
                          "block (dialogue with many short lines), and the next block's footage is slowed to catch up")
@@ -132,6 +135,7 @@ def main():
     A = [0.0] + [snap(o[p["ids"][0]]) for p in paras[1:]] + [a.end_card]
     post = json.load(open(a.post_filter)) if a.post_filter else {}
     smax_b = {int(x.split(":")[0]): float(x.split(":")[1]) for x in a.smax_blocks.split(",") if x}
+    post_g = {int(x.split(":")[0]): float(x.split(":")[1]) for x in a.post_gap.split(",") if x}
     takes = []
     for i, p in enumerate(paras):
         y, _ = librosa.load(f"{W}/takes/P{i + 1:02d}.mp3", sr=SR, mono=True)
@@ -160,10 +164,11 @@ def main():
         start = max(t_new + (a.lead if k == 0 else 0.0), prev_end + a.gap if k else 0.0)
         late = max(0.0, start - t_new) if a.allow_drift else 0.0
         smax = smax_b.get(k + 1, a.smax)
-        s = min(smax, max(1.0, (late + need) / (a.tempo * L)))
+        pg = post_g.get(k + 1, 0.0)
+        s = min(smax, max(1.0, (late + need) / (a.tempo * L) + pg / L))
         f = 1.0 if last and need <= L * s + 20 else max(1.0, min(a.tempo, need / (L * s)))
         if not last:
-            f = max(1.0, (late + need) / (L * s))
+            f = max(1.0, (late + need) / max(0.1, L * s - pg))
             if a.allow_drift:
                 f = min(a.tempo, f)
         z = atempo(y, f)
@@ -189,7 +194,7 @@ def main():
         for w in words:
             words_out.append({"w": w["text"], "start": round(start + w["start"] / f, 3),
                               "end": round(start + w["end"] / f, 3), "sent": w["sent"]})
-        prev_end = start + len(z) / SR
+        prev_end = start + len(z) / SR + pg
         segs.append({"o0": round(A[k], 3), "o1": round(A[k + 1], 3), "n0": round(t_new, 3), "factor": round(s, 4)})
         print(f"P{k + 1:02d} orig {A[k]:6.2f}-{A[k + 1]:6.2f} ({L:5.2f}s) take {len(y) / SR:5.2f}s (-{cut:.2f}s pauses)  "
               f"slow x{s:.3f}  tempo x{f:.3f}  voice {start:6.2f}-{prev_end:6.2f}  picture {t_new:6.2f}-{t_new + L * s:6.2f}")

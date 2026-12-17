@@ -264,7 +264,7 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   eleven_v4 tag takes with the same voices.
 - On-screen Swedish: red intro banner "Hon tog hem den för att tvätta"; enzyme bubble letters ALFA-AMYLAS / PROTEAS /
   LIPAS (LaMa + our own labels); Uproot end card → Norrtvätt offer still. Price line ("about 9.99 a box") left out
-  until the per-box price is confirmed.
+  for good (user, 2026-12-17: "utan prisrad").
 - Cost (draft): about 430 Higgsfield credits (characters, 35 keyframes, 25 clips, 10 talking heads with lip sync),
   ElevenLabs voice takes, music (1 125) and four SFX.
 - Box: ? Learning: –

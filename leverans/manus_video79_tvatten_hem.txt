@@ -3,7 +3,7 @@ Röster: mamman = "äldre kvinna 60+ - SE" (UPl4IVQHmNGPUn6Qs7Uf), dottern = "Kv
 Ljud utan ord (sniffar, hummande, skratt) från egna eleven_v4-tagningar med samma röster.
 Rubrik i introt (röd ruta, 0–16,3 s): Hon tog hem den för att tvätta
 Enzymord i bilden: ALFA-AMYLAS, PROTEAS, LIPAS
-Utelämnat tills priset är bekräftat: "Det blir runt 299 kronor per förpackning" (originalet: about 9.99 a box).
+Prisraden ("about 9.99 a box" i originalet) är borttagen enligt användaren 2026-12-17.
 
 MAMMAN:
 Min dotter var för artig för att säga något.

@@ -259,6 +259,9 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   characters + the Maskinrent box), animated with seedance_2_0_mini (5 s, no audio). The ten talking heads: a
   seedance base clip, then Sync Lipsync 3 (sync_so, `cut_off`) to the Swedish audio cut to the shot's exact length.
   Seedance with the audio as a reference did NOT give usable lip sync (mouth closed mid-word).
+- v2 (user, 2026-12-17: "nästan helt bra"): talking heads redone with HeyGen Avatar 6 (ElevenLabs) from the
+  keyframes for clearer lip sync; the basket hand-over regenerated with closed mouths (v1: the mother talked
+  silently); the towel foley that sounded like clapping removed.
 - Voices: mother `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"), daughter `PQvVIWozeyA7r1KLyqAe` ("Kvinna
   30-35 år SE ny röst 3"), picked by Claude from the user's voices. Sniffs, hums and laughs from separate
   eleven_v4 tag takes with the same voices.

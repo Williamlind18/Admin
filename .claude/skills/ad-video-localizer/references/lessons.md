@@ -339,14 +339,24 @@ wanted the AI scenes "exactly the same, but with our own AI videos in Higgsfield
   drifts (2 of 35 here).
 - **Motion:** `seedance_2_0_mini` from the keyframe as `start_image` (1 cr/s, 5 s, no audio). Use the first d
   seconds of each clip; a 1-frame shot can borrow its neighbour's clip.
-- **Talking heads:** a seedance base clip prompted "speaking the whole time", then `sync_so` (Sync Lipsync 3,
-  `sync_mode: cut_off`) with the Swedish audio cut to the shot's exact length (+0.12 s), so you pay only for those
-  seconds. Seedance with the voice as `audio_references` did NOT lip-sync (the mouth closed mid-word); don't pay for
-  it. Check sync on a strip of mouth crops against the words' times.
+- **Talking heads (v2, the user wanted better lip sync):** HeyGen Avatar 6 in the ElevenLabs connector
+  (`avatar` node, `heygen-avatar6`): the shot's keyframe as `image` + the Swedish audio cut to the shot (+0.12 s) as
+  `audio`, a short motion prompt. It keeps the keyframe's framing and the product box, starts exactly in sync
+  (offset 0) and articulates clearly. About 310 credits/s (~14 000 credits for 42 s). Get the files in with
+  `creative_attach_reference_file` on the public Higgsfield upload URLs (`d2ol7oe51mr4n9.cloudfront.net/...`).
+  v1 used a seedance base clip + `sync_so` (Sync Lipsync 3, `cut_off`, ~4 Higgsfield cr/s): the lips barely moved.
+  Higgsfield Intone costs ~7 cr/s; OmniHuman 1.5 ~490 credits/s and moved the mouth less than HeyGen.
+  Seedance with the voice as `audio_references` did NOT lip-sync (the mouth closed mid-word). Never retime a
+  lip-synced clip in the assembly; hold its last frame if it is a few ms short. Check sync on tracked mouth crops
+  against the words' times.
+- **Silent shots:** seedance invents talking. In any shot where nobody speaks, prompt "both keep their mouths
+  closed the whole time, nobody speaks, only closed-mouth smiles" (v1's basket hand-over had the mother talking).
 - **Upload many files:** `media_upload` returns one presigned URL per file; read them back from the session's .jsonl
   transcript with a regex instead of copying them by hand, PUT with curl, then `media_confirm`.
 - **Assembly:** cut every segment by exact frame count (`-frames:v round(n1*30)-round(n0*30)`). Cutting by `-t`
   let rounding pile up to 86 ms by the end, enough to put the lips late.
+- **Foley:** an ElevenLabs SFX of "hands patting towels" came out as clapping; the user heard "a strange clapping".
+  Leave fabric sounds out unless they are checked by ear.
 - **Non-verbal sounds:** generate sniffs/hums/laughs as separate eleven_v4 tag takes with the same voices
   (`[sniffs] [sniffs again, doubtful] Hm.`), find the real bursts by energy, and keep only the sniffs and the spoken
   "Hm."/"Haha" (a burst where a tag word sits may be the tag read aloud). Keep them at the takes' own level so they

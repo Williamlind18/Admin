@@ -262,6 +262,8 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
 - v2 (user, 2026-12-17: "nästan helt bra"): talking heads redone with HeyGen Avatar 6 (ElevenLabs) from the
   keyframes for clearer lip sync; the basket hand-over regenerated with closed mouths (v1: the mother talked
   silently); the towel foley that sounded like clapping removed.
+- v3: the opening hand over the towels has a soft fabric swish that follows the hand (faint while it strokes,
+  0-1.05 s; clear on the sweep, 1.1-1.8 s); the room tone is darker and 12 dB lower (it sounded like a long sweep).
 - Voices: mother `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"), daughter `PQvVIWozeyA7r1KLyqAe` ("Kvinna
   30-35 år SE ny röst 3"), picked by Claude from the user's voices. Sniffs, hums and laughs from separate
   eleven_v4 tag takes with the same voices.

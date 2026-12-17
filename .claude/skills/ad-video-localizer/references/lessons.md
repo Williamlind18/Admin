@@ -356,7 +356,11 @@ wanted the AI scenes "exactly the same, but with our own AI videos in Higgsfield
 - **Assembly:** cut every segment by exact frame count (`-frames:v round(n1*30)-round(n0*30)`). Cutting by `-t`
   let rounding pile up to 86 ms by the end, enough to put the lips late.
 - **Foley:** an ElevenLabs SFX of "hands patting towels" came out as clapping; the user heard "a strange clapping".
-  Leave fabric sounds out unless they are checked by ear.
+  Leave fabric sounds out unless they are checked by ear. A bright room tone (hiss around 1 kHz) alone under
+  the first silent shot read as "a long strange sweep"; keep room tone dark (low-pass ~700 Hz) and low (-42 dB
+  under the voice). For a hand moving over fabric, shape a smooth swish by the hand's motion frame by frame
+  (optical flow minus the camera move, `swipe79.py` in the v79 work folder): sound only while and as much as
+  the hand moves (v3, "när det är fixat är vi hemma").
 - **Non-verbal sounds:** generate sniffs/hums/laughs as separate eleven_v4 tag takes with the same voices
   (`[sniffs] [sniffs again, doubtful] Hm.`), find the real bursts by energy, and keep only the sniffs and the spoken
   "Hm."/"Haha" (a burst where a tag word sits may be the tag read aloud). Keep them at the takes' own level so they

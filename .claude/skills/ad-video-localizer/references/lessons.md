@@ -329,3 +329,27 @@ defaults to cut_off.
 - **Narrow caption masks:** take the widest mask of each OCR caption segment (`ocr/segments.json`) for all its
   frames, then scan for pill+text left (white > 45 % and dark > 4 % inside the mask). Captions whose every frame had a
   narrow mask still need a hand-set rectangle.
+
+## Remaking the AI scenes of an Uproot ad with our own AI (video79, December 2026)
+The original mixes ~96 s of AI scenes (a mother and her daughter, 39 shots) with real machine footage. The user
+wanted the AI scenes "exactly the same, but with our own AI videos in Higgsfield".
+- **Characters:** `soul_2` portraits (two options each, ~1 credit), then one keyframe per AI shot with
+  `nano_banana_2` (1.5 cr): "Recreate image 1 … replace the woman with the woman in image 2 … remove text", with the
+  original frame as image 1, the characters and our Maskinrent box as more references. Redo a keyframe whose framing
+  drifts (2 of 35 here).
+- **Motion:** `seedance_2_0_mini` from the keyframe as `start_image` (1 cr/s, 5 s, no audio). Use the first d
+  seconds of each clip; a 1-frame shot can borrow its neighbour's clip.
+- **Talking heads:** a seedance base clip prompted "speaking the whole time", then `sync_so` (Sync Lipsync 3,
+  `sync_mode: cut_off`) with the Swedish audio cut to the shot's exact length (+0.12 s), so you pay only for those
+  seconds. Seedance with the voice as `audio_references` did NOT lip-sync (the mouth closed mid-word); don't pay for
+  it. Check sync on a strip of mouth crops against the words' times.
+- **Upload many files:** `media_upload` returns one presigned URL per file; read them back from the session's .jsonl
+  transcript with a regex instead of copying them by hand, PUT with curl, then `media_confirm`.
+- **Assembly:** cut every segment by exact frame count (`-frames:v round(n1*30)-round(n0*30)`). Cutting by `-t`
+  let rounding pile up to 86 ms by the end, enough to put the lips late.
+- **Non-verbal sounds:** generate sniffs/hums/laughs as separate eleven_v4 tag takes with the same voices
+  (`[sniffs] [sniffs again, doubtful] Hm.`), find the real bursts by energy, and keep only the sniffs and the spoken
+  "Hm."/"Haha" (a burst where a tag word sits may be the tag read aloud). Keep them at the takes' own level so they
+  match the voice; under the voice only where the picture shows it.
+- **Burned-in bubble letters** (ALPHA AMYLASE / PROTEASE / LIPASE): find them per frame by colour (blue minus red),
+  dilate, LaMa with pixel masks, then lay our Swedish word in a similar bubble style with the same fade.

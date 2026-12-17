@@ -245,6 +245,30 @@ enzymes) is the same in all of them unless noted. **Box** is filled in after lab
   `anchor_blocks.py` (the shelf, the peeling labels, the armour), and the offer runs on over the end still (~13 s).
 - Box: ? Learning: –
 
+## B17 – Uproot 1:1, AI scenes: the daughter took the laundry home (video79, draft 2026-12-17)
+- Files: `leverans/norrtvatt_video79_tvatten_hem_sv.mp4` (+ .srt), `leverans/manus_video79_tvatten_hem.txt`. Source
+  tag: video79 (Uproot, 2:24). Text-free footage: `leverans/underlag/textfri_uproot/textfri_video79.mp4`.
+- Story: a mother (60+) tells to camera how her daughter politely took her towels home to rewash them; she couldn't
+  smell it herself; the smell lives behind the drum (biofilm), enzymes break it down; the towels come out smelling
+  of nothing, the daughter asks "Mamma, vad har du gjort?", offer. Authority: the mother's own experience + the
+  real teardown footage and drain sludge.
+- How the original is made: ~96 s of AI scenes (mother and daughter, 39 shots: intro with sniffs and a "hm", the
+  hand-over in the car, talking heads with lip sync) around ~45 s of real machine footage; captions = the script.
+- Our version: our own characters (Higgsfield soul_2: mother with silver bob, oatmeal cardigan, sage blouse;
+  daughter 30-35), one keyframe per AI shot with nano_banana_2 (the original frame as composition reference + the
+  characters + the Maskinrent box), animated with seedance_2_0_mini (5 s, no audio). The ten talking heads: a
+  seedance base clip, then Sync Lipsync 3 (sync_so, `cut_off`) to the Swedish audio cut to the shot's exact length.
+  Seedance with the audio as a reference did NOT give usable lip sync (mouth closed mid-word).
+- Voices: mother `UPl4IVQHmNGPUn6Qs7Uf` ("äldre kvinna 60+ - SE"), daughter `PQvVIWozeyA7r1KLyqAe` ("Kvinna
+  30-35 år SE ny röst 3"), picked by Claude from the user's voices. Sniffs, hums and laughs from separate
+  eleven_v4 tag takes with the same voices.
+- On-screen Swedish: red intro banner "Hon tog hem den för att tvätta"; enzyme bubble letters ALFA-AMYLAS / PROTEAS /
+  LIPAS (LaMa + our own labels); Uproot end card → Norrtvätt offer still. Price line ("about 9.99 a box") left out
+  until the per-box price is confirmed.
+- Cost (draft): about 430 Higgsfield credits (characters, 35 keyframes, 25 clips, 10 talking heads with lip sync),
+  ElevenLabs voice takes, music (1 125) and four SFX.
+- Box: ? Learning: –
+
 ## Live ads → files and sources (found 2026-11-04 by matching video length to the second)
 The user names live ads `ny batch N – Cn`. Several deliveries live on other branches of this repo.
 

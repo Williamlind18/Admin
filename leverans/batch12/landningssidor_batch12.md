@@ -121,7 +121,7 @@ Status: *inte skapad*, *utkast*, *förhandsvisad*, *godkänd av ägaren*, *publi
   Dagens språkrättelser och kosmetiska texträttelser för nb/da syns därför redan på nord-vask.no och
   shopnordvask.dk (kontrollerat 14:27 UTC). Bara temats kod och CSS (NT-AVATAR, NT-GUAR-EMPTY, NT-DRAWER-CASE,
   korgfixarna) väntar på publicering. Vill man att en text bara ska gälla efter publicering måste den ligga i en sektion
-  som bara finns i utkastet.
+  som bara finns i utkastet. Ägaren valde att behålla rättelserna live ("Behåll rättelserna live", 2026-12-17).
 - 2026-12-17: En oberoende granskare klickade på förhandsvisningen av norska MASKINREN och hamnade i Arks kassa, och
   lade i varor i korgen på den danska förhandsvisningen. Inga uppgifter fylldes i och inget betalades. Det kan synas
   som en påbörjad kassa utan kontaktuppgifter.

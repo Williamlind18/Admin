@@ -61,6 +61,9 @@ video54, video49). Ordningen kommer från Ad account 3:s export (`meta/annonsstr
   valde ibland fel ställe.
 - **LaMa på band med text.** En LaMa-ruta över bandet under märket i video49 tog bort hela bandet, inte bara texten. Text
   på släta band byts med `inkswap5.py` (bläcket målas bort, bandet blir kvar); LaMa bara för text på foto.
+- **Pillrens höjd.** LaMa-rutorna för pillren i video49 måste täcka hela pillret (±8/+12 px utöver textraden); annars
+  blir pillrets vita underkant kvar och LaMa fyller rutan med vitt. Klippta rubriker som sveper in (KÖP 2 i video49)
+  ersätts med den nya rubriken klippt vid samma kant ruta för ruta.
 - **Danska.** "FRI FRAGT" överallt; DA-slutkorten har shopnordvask.dk. NO-slutkorten har ingen domän (raden är tom).
 - **video55:s röst** är `OvO33bxTqNfwQfoR6mVh`, en man (F0 cirka 158 Hz), som i batch 4 (b6 C2) → NO `iWsq…`, DA `Fc1E…`.
 - **Kvar i bilden.** Korta övergångar (1–5 rutor) där ett svenskt kort tonar över i nästa, den mycket svaga raden

@@ -1,0 +1,167 @@
+Nordvask DK batch 5 - C11: b8 C1 (video55, teknikern Sarah), dansk version
+Svensk källa: leverans/norrtvatt_video55_tekniker_sarah_sv.mp4 @ claude/ecstatic-thompson-it7k4c
+Röst: "dansk man 40-50 år" (Fc1E2eP0cRA7NC70Jdgt), ElevenLabs eleven_v4, språkkod da, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Har du kæledyr og indelukket vasketøj, er det her, hvad der sidder i din maskine.
+    (sv: Har du husdjur och unken tvätt, är det här som sitter i din maskin.)
+ 2. Efter nitten år som reparatør ved jeg, at det tager én vask at få det ud.
+    (sv: Efter 19 år som reparatör vet jag att det tar en tvätt att få ut det.)
+ 3. Se på det.
+    (sv: Titta på det.)
+ 4. Det er ikke snavs, og ikke sæbe.
+    (sv: Det är inte smuts, och inte tvål.)
+ 5. Det er et levende lag af dyrehår, fedt og skæl, der har ligget i et lukket rum bag kundens tromle i månedsvis.
+    (sv: Det är ett levande lager av djurhår, fett och mjäll, som legat i ett slutet utrymme bakom kundens trumma i månader.)
+ 6. Derfor lugtede hendes vasketøj altid af våd hund.
+    (sv: Därför luktade hennes tvätt alltid blöt hund.)
+ 7. Hver vask skyllede bakterier og skimmel fra belægningen tilbage ind i tøjet.
+    (sv: Varje tvätt spolade bakterier och mögel från beläggningen tillbaka in i kläderna.)
+ 8. Lugten var bare det, hun lagde mærke til.
+    (sv: Lukten var bara det hon märkte.)
+ 9. Alt, hvad hun havde på, tog det, der voksede derinde, med sig, mod huden hele dagen.
+    (sv: Allt hon bar tog med sig det som växte där inne, mot huden hela dagen.)
+10. Jeg har repareret vaskemaskiner i nitten år, og nu viser jeg det samme NASA-trick på fem minutter, som jeg viste hende.
+    (sv: Jag har lagat tvättmaskiner i 19 år, och nu visar jag samma NASA-trick på fem minuter som jag visade henne.)
+11. I nitten år har kæledyrsejere ringet om det samme: indelukket hundelugt på nyvasket tøj.
+    (sv: I 19 år har husdjursägare ringt om samma sak: unken hundlukt på nytvättade kläder.)
+12. Og næsten alle bekymrer sig i stilhed for, at andre kan lugte det.
+    (sv: Och nästan alla oroar sig tyst för att andra känner lukten.)
+13. Ni ud af ti gange er der intet galt med maskinen.
+    (sv: Nio gånger av tio är det inget fel på maskinen.)
+14. Den kører perfekt.
+    (sv: Den går perfekt.)
+15. Problemet er noget levende derinde.
+    (sv: Problemet är något levande därinne.)
+16. Sarah var ingen undtagelse.
+    (sv: Sarah var inget undantag.)
+17. Hun skiftede vaskemiddel to gange.
+    (sv: Hon bytte tvättmedel två gånger.)
+18. Hun brugte eddike.
+    (sv: Hon körde ättika.)
+19. Hun tørrede gummilisten af med klor.
+    (sv: Hon torkade gummilisten med klorin.)
+20. Hun brugte maskinrens hver måned, som pakken siger.
+    (sv: Hon körde maskinrengörare varje månad, som kartongen säger.)
+21. Intet hjalp, så jeg sagde, at hun langtidskogte tøjet i skimmel.
+    (sv: Inget hjälpte, så jag sa att hon långkokade kläderna i mögel.)
+22. Hun så på mig, som om jeg var skør, så jeg viste hende det.
+    (sv: Hon tittade på mig som om jag var galen, så jag visade henne.)
+23. Bag tromlen er der et lukket rum, som vandet fosser igennem ved hver vask.
+    (sv: Bakom trumman finns ett slutet utrymme som vattnet forsar igenom varje tvätt.)
+24. Du kan ikke se det, åbne det eller nå det.
+    (sv: Du kan inte se det, öppna det eller nå det.)
+25. Med kæledyr samles vaskemiddel, skyllemiddel, fedt og hår derbagved, og det forsvinder aldrig.
+    (sv: Med husdjur samlas tvättmedel, sköljmedel, fett och hår där bak, och det försvinner aldrig.)
+26. Men her er det, der fik hende.
+    (sv: Men här är det som fick henne.)
+27. Når belægningen er fugtig, flytter bakterier og skimmel ind og gør noget ulækkert.
+    (sv: När beläggningen är fuktig flyttar bakterier och mögel in och gör något otäckt.)
+28. De bygger et slimet skjold og gemmer sig under det.
+    (sv: De bygger en slemmig sköld och gömmer sig under den.)
+29. Forskere kalder det biofilm, en slags rustning.
+    (sv: Forskare kallar det biofilm, en sorts rustning.)
+30. Derfor overlever lugten alt, hvad du prøver.
+    (sv: Därför överlever lukten allt du försöker med.)
+31. Den får fat i en ny maskine på to uger, og med kæledyr holder den aldrig op med at vokse, for hår og skæl giver den uendeligt med føde.
+    (sv: Den får fäste i en ny maskin på två veckor, och med husdjur slutar den aldrig växa, för hår och mjäll ger den oändligt med mat.)
+32. Så bag Sarahs tromle levede en koloni under sin egen rustning, som havde overlevet hver eneste vask.
+    (sv: Så bakom Sarahs trumma levde en koloni under sin egen rustning, som överlevt varenda tvätt.)
+33. Så forklarede jeg, hvorfor intet havde bidt.
+    (sv: Sen förklarade jag varför inget hade bitit.)
+34. Eddike bliver for fortyndet, så snart tromlen fyldes.
+    (sv: Ättika blir för utspädd så fort trumman fylls.)
+35. Den får overfladen til at lugte bedre en dag, mens kolonien bliver liggende.
+    (sv: Den får ytan att lukta bättre en dag, medan kolonin ligger kvar.)
+36. Og hver eneste maskintablet i butikken bygger på det samme.
+    (sv: Och varenda maskintablett i butiken bygger på samma sak.)
+37. Iltbaseret blegemiddel, et kemikalie fra nitten hundrede og fire, bruges, fordi det er det billigste at komme i en pakke.
+    (sv: Syrebaserat blekmedel, en kemikalie från 1904, används för att det är det billigaste att lägga i en kartong.)
+38. Det klarer sæberester, men dyrehår er protein, skæl er fedt, og det samme er biofilmen.
+    (sv: Det klarar tvålrester, men djurhår är protein, mjäll är fett, och biofilmen likaså.)
+39. Blegemidlet kan ikke nedbryde protein eller fedt, og det kan ikke trænge igennem biofilm.
+    (sv: Blekmedlet kan inte bryta ner protein eller fett, och inte ta sig igenom biofilm.)
+40. Det rengør kun rundt om den.
+    (sv: Det rengör bara runt den.)
+41. Så Sarah skrubbede overfladen hver måned, mens kilden lå urørt.
+    (sv: Så Sarah skrubbade ytan varje månad, medan källan låg orörd.)
+42. Så tog jeg en tablet op af tasken, smed den i og startede et varmt program.
+    (sv: Sen tog jag fram en tablett ur väskan, släppte i den och startade ett varmt program.)
+43. Den skummede op og spredte sig bag tromlen, i gummilisten og ned i afløbet.
+    (sv: Den skummade upp och spred sig bakom trumman, i gummilisten och ner i avloppet.)
+44. Jeg indrømmer det, jeg kan godt lide den her del.
+    (sv: Jag erkänner, jag gillar den här delen.)
+45. Det eneste, der bryder biofilm ned, er enzymer.
+    (sv: Det enda som bryter sönder biofilm är enzymer.)
+46. De skyller ikke hen over skjoldet, de opløser det.
+    (sv: De sköljer inte över skölden, de löser upp den.)
+47. Det kommer fra NASAs forskning, for den samme belægning vokser i rumfartøjers vandrør, hvor stærke midler ødelægger udstyret.
+    (sv: Det kommer från NASA:s forskning, för samma beläggning växer i rymdfarkosters vattenledningar, där starka medel förstör utrustningen.)
+48. Hospitaler bruger dem.
+    (sv: Sjukhus använder dem.)
+49. Industrivaskerier bruger dem.
+    (sv: Industritvätterier använder dem.)
+50. Ingen af dem bruger iltbaseret blegemiddel.
+    (sv: Ingen av dem använder syrebaserat blekmedel.)
+51. Fagfolk har vidst det i årtier.
+    (sv: Proffsen har vetat det i årtionden.)
+52. Kæledyrsejere som Sarah har bare aldrig fået det at vide.
+    (sv: Husdjursägare som Sarah har bara aldrig fått veta.)
+53. Tabletten har de tre, der betyder noget.
+    (sv: Tabletten har de tre som spelar roll.)
+54. Alfa-amylase opløser filmen, der holder skjoldet fast mod tromlen, så biofilmen mister grebet, og alt nedenunder kommer frem.
+    (sv: Alfa-amylas löser upp filmen som håller skölden mot trumman, så att biofilmen tappar greppet och allt under kommer fram.)
+55. Protease nedbryder keratinen i dyrehårene, så de skylles ud i stedet for at cirkulere vask efter vask.
+    (sv: Proteas bryter ner keratinet i djurhåren, så de spolas ut i stället för att cirkulera tvätt efter tvätt.)
+56. Og lipase fjerner fedtet, som bakterierne lever af, så kolonien sulter, og lugten ikke kommer tilbage.
+    (sv: Och lipas tar bort fettet som bakterierna lever av, så kolonin svälter och lukten inte kommer tillbaka.)
+57. Et blotlægger, et ødelægger, og et udsulter resten.
+    (sv: Ett blottar, ett förstör och ett svälter ut resten.)
+58. Tabletten hedder Maskinren, fra Nordvask.
+    (sv: Tabletten heter Maskinrent, från Norrtvätt.)
+59. Lige nu er det køb to, få to gratis med fri fragt, omkring to hundrede og halvtreds kroner pakken og tredive dages garanti.
+    (sv: Just nu är det köp två, få två med fri frakt, runt 250 kronor paketet och 30 dagars garanti.)
+60. Har du kæledyr og indelukket vasketøj, finder du linket herunder.
+    (sv: Har du husdjur och unken tvätt, finns länken här nedanför.)
+61. Da programmet var færdigt, var det det vand, jeg viste i starten.
+    (sv: När programmet var klart var det där vattnet jag visade i början.)
+62. Blegemiddel kunne have kørt i et år uden at få det ud.
+    (sv: Blekmedel hade kunnat gå i ett år utan att få ut det.)
+63. En eneste enzymvask klarede det.
+    (sv: En enda enzymtvätt klarade det.)
+64. Næste morgen åbnede Sarah lugen og ringede til mig, næsten vantro.
+    (sv: Nästa morgon öppnade Sarah luckan och ringde mig, nästan misstrogen.)
+65. Ingen lugt overhovedet.
+    (sv: Ingen lukt alls.)
+66. Ikke lavendel, ikke havbrise, ingenting.
+    (sv: Inte lavendel, inte havsbris, ingenting.)
+67. Hun vaskede hundens tæppe, borede ansigtet ned i det og sagde, at det var rent for alvor for første gang i flere måneder.
+    (sv: Hon tvättade hundens filt, borrade in ansiktet och sa att den var ren på riktigt för första gången på månader.)
+68. Nu sætter jeg alle kæledyrsejere på den samme rutine.
+    (sv: Nu sätter jag alla husdjursägare på samma rutin.)
+69. En tablet hver anden uge.
+    (sv: En tablett varannan vecka.)
+70. Lugten aftager efter første vask og er væk efter to uger.
+    (sv: Lukten avtar efter första tvätten och är borta efter två veckor.)
+71. Ingen, der har holdt fast i det, har ringet til mig igen om lugten.
+    (sv: Ingen som hållit fast vid det har ringt mig igen om lukten.)
+72. Jeg gav den til det værste tilfælde på min rute, en mor med to schæferhunde og en grand danois, hvis maskine havde været igennem alt.
+    (sv: Jag gav den till värsta fallet på min runda, en mamma med två schäfrar och en grand danois, vars maskin varit med om allt.)
+73. Hun ringede et par dage senere og grinede næsten: håndklæderne lugtede ikke af noget, og hun havde stået og lugtet til et håndklæde for at være sikker.
+    (sv: Hon ringde några dagar senare och skrattade nästan: handdukarna luktade ingenting, och hon hade stått och luktat på en handduk för att vara säker.)
+74. En anden kunde havde en datter, der var holdt op med at sove med sit yndlingstæppe på grund af lugten.
+    (sv: En annan kund hade en dotter som slutat sova med sin favoritfilt på grund av lukten.)
+75. Et par uger senere fik jeg et billede af pigen under tæppet, med hunden ved fødderne.
+    (sv: Ett par veckor senare fick jag en bild på flickan under filten, med hunden vid fötterna.)
+76. Beskeden sagde bare: hun ville have det tilbage. Tak.
+    (sv: Meddelandet sa bara: hon ville ha tillbaka den. Tack.)
+77. Den hedder Maskinren, fra Nordvask, en lille virksomhed.
+    (sv: Den heter Maskinrent, från Norrtvätt, ett litet svenskt företag.)
+78. Lavet til det, der vokser i kæledyrsejeres maskiner, sikker for septiktanke og skånsom mod alle overflader indeni.
+    (sv: Gjord för det som växer i husdjursägares maskiner, säker för enskilda avlopp och skonsam mot alla ytor inuti.)
+79. Over femten tusind kunder har allerede skiftet.
+    (sv: Över 15 000 kunder har redan bytt.)
+80. Lige nu er det køb to, få to gratis med fri fragt, omkring to hundrede og halvtreds kroner pakken og tredive dages pengene-tilbage-garanti.
+    (sv: Just nu är det köp två, få två med fri frakt, runt 250 kronor paketet och 30 dagars pengarna-tillbaka-garanti.)
+81. Virker det ikke, sender du det bare tilbage.
+    (sv: Funkar det inte skickar du bara tillbaka det.)

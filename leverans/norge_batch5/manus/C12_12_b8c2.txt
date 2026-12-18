@@ -1,0 +1,33 @@
+Nordvask NO batch 5 - C12: b8 C2 (video48), norsk version
+Svensk källa: leverans/uproot_sv/Maskinrent video48 sv.mp4 @ claude/funny-rubin-truuco
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Dyreeiernes høyest rangerte maskinrens er på salg: kjøp to, få to.
+    (sv: Husdjursägarnas högst rankade maskinrengörare har rea: köp två, få två.)
+ 2. Det varer ikke lenge.
+    (sv: Det varar inte länge.)
+ 3. De fleste maskintablettene i butikken bruker oksygenblekemiddel.
+    (sv: De flesta maskintabletter i butiken använder syreblekmedel.)
+ 4. Det tar vaskemiddelrester, men ikke dyrehår eller belegget som gjør klesvasken innestengt.
+    (sv: Det tar tvättmedelsrester, men inte djurhår eller beläggningen som gör tvätten unken.)
+ 5. Maskinren er annerledes.
+    (sv: Maskinrent är annorlunda.)
+ 6. Tre enzymer, utviklet spesielt for hjem med kjæledyr.
+    (sv: Tre enzymer, framtagna speciellt för hem med husdjur.)
+ 7. NASA-godkjente enzymer som tar vaskemiddelrester, dreper mugg og bakterier og løser opp dyrehår og lukt som andre lar ligge.
+    (sv: NASA-godkända enzymer som tar tvättmedelsrester, dödar mögel och bakterier och löser upp djurhår och lukt som andra lämnar.)
+ 8. Én tablett, ett tomt program, og klærne dine lukter friskt.
+    (sv: En tablett, ett tomt program, och dina kläder luktar fräscht.)
+ 9. Ikke parfymefriskt. Ordentlig friskt.
+    (sv: Inte parfymfräscht. Riktigt fräscht.)
+10. Akkurat nå er det kjøp to, få to på kjøpet.
+    (sv: Just nu är det köp två, få två på köpet.)
+11. Jeg har flere dyr og trengte den ekstra rengjøringskraften.
+    (sv: Jag har flera djur och behövde den extra rengöringskraften.)
+12. Ingen risiko. Hver bestilling har tretti dagers pengene-tilbake-garanti.
+    (sv: Ingen risk. Varje beställning har 30 dagars pengarna-tillbaka-garanti.)
+13. Virker den ikke, betaler du ingenting.
+    (sv: Funkar den inte, betalar du inget.)
+14. Begrenset tilbud. Trykk nedenfor før det er slutt.
+    (sv: Begränsat erbjudande. Tryck nedan innan det tar slut.)

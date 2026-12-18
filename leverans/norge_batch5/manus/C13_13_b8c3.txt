@@ -1,0 +1,73 @@
+Nordvask NO batch 5 - C13: b8 C3 (video53), norsk version
+Svensk källa: leverans/norrtvatt_maskinrent_video53_sv.mp4 @ claude/inspiring-feynman-uo7z24
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Tre grunner til at maskinrens fra butikken slutter å virke.
+    (sv: Tre skäl till att maskinrengörare i butiken slutar funka.)
+ 2. Og den som faktisk virker.
+    (sv: Och den som faktiskt funkar.)
+ 3. Grunn én.
+    (sv: Skäl ett.)
+ 4. Har du kjæledyr, bygger hver eneste tablett på den hylla på det samme.
+    (sv: Har du husdjur bygger varenda tablett på den hyllan på samma sak.)
+ 5. Oksygenbasert blekemiddel.
+    (sv: Syrebaserat blekmedel.)
+ 6. Ulike esker, men samme aktive ingrediens.
+    (sv: Olika kartonger, men samma aktiva ingrediens.)
+ 7. Så da én sluttet å virke for meg, hjalp det ikke det spor å bytte merke.
+    (sv: Så när en slutade fungera för mig hjälpte det inte ett dugg att byta märke.)
+ 8. Jeg kjøpte bare nøyaktig den samme formelen, bare i en annen pakning.
+    (sv: Jag köpte bara exakt samma formel, fast i en annan förpackning.)
+ 9. Grunn to.
+    (sv: Skäl två.)
+10. Oksygenbasert blekemiddel kan bare rengjøre det det kommer til.
+    (sv: Syrebaserat blekmedel kan bara rengöra det som det kommer åt.)
+11. Det skyller overflaten.
+    (sv: Det sköljer ytan.)
+12. Det kan ikke bryte ned det som faktisk forårsaker lukten.
+    (sv: Det kan inte bryta ner det som faktiskt orsakar lukten.)
+13. Dyrehår, flass og hudfett som bygger seg opp inne i maskinen din.
+    (sv: Djurhår, mjäll och hudfett som byggs upp inne i din maskin.)
+14. Lukten forsvinner i noen dager, og så kommer den tilbake.
+    (sv: Lukten försvinner i några dagar, och sen kommer den tillbaka.)
+15. Hver gang.
+    (sv: Varje gång.)
+16. Fordi selve kilden aldri ble rørt.
+    (sv: Eftersom själva källan aldrig rördes.)
+17. Grunn tre.
+    (sv: Skäl tre.)
+18. For å bryte ned dyreprotein trenger du enzymer.
+    (sv: För att bryta ner djurprotein behöver du enzymer.)
+19. Spesifikke enzymer.
+    (sv: Specifika enzymer.)
+20. Alfa-amylase, som løser opp vaskemiddelhinnen.
+    (sv: Alfa-amylas, som löser upp tvättmedelshinnan.)
+21. Protease, som bryter ned keratinet i dyrehår.
+    (sv: Proteas, som bryter ner keratinet i djurhår.)
+22. Lipase, som fjerner fettet bakteriene lever av.
+    (sv: Lipas, som tar bort fettet som bakterierna lever av.)
+23. Ingen tablett i butikken har alle tre.
+    (sv: Ingen tablett i butiken har alla tre.)
+24. De fleste har ikke en eneste.
+    (sv: De flesta har inte en enda.)
+25. Nå bruker jeg Maskinren fra Nordvask.
+    (sv: Nu använder jag Maskinrent från Norrtvätt.)
+26. Et lite selskap som har laget den for hjem med kjæledyr.
+    (sv: Ett litet svenskt företag som gjort den för hem med husdjur.)
+27. Alle tre enzymene, én tablett, ett program.
+    (sv: Alla tre enzymerna, en tablett, ett program.)
+28. Ingen parfyme, ikke noe oksygenbasert blekemiddel.
+    (sv: Ingen parfym, inget syrebaserat blekmedel.)
+29. To hunder, én tablett.
+    (sv: Två hundar, en tablett.)
+30. Lukten har ikke kommet tilbake på to måneder.
+    (sv: Lukten har inte kommit tillbaka på två månader.)
+31. Har du flere hunder eller en som røyter, ta denne.
+    (sv: Har du flera hundar eller en som fäller, ta den här.)
+32. Den bruker jeg.
+    (sv: Den kör jag.)
+33. Akkurat nå kjører de kjøp to, få to, pluss gratis frakt.
+    (sv: Just nu kör de köp två, få två, plus fri frakt.)
+34. Klikk på lenken nedenfor mens lageret rekker.
+    (sv: Klicka på länken nedanför medan lagret räcker.)

@@ -1,0 +1,45 @@
+Nordvask DK batch 5 - C5: b7 C4 H1, dansk version
+Svensk källa: leverans/batch7/C4_I3-b4C2_kort/nb7_C4_H1_I3-b4C2_sv.mp4 @ claude/funny-rubin-truuco
+Röst: "dansk man 40-50 år" (Fc1E2eP0cRA7NC70Jdgt), ElevenLabs eleven_v4, språkkod da, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Ejeren brugte maskinrens hver måned, men den indelukkede lugt kom alligevel tilbage.
+    (sv: Ägaren körde maskinrengörare varje månad men den unkna lukten kom ändå tillbaka.)
+ 2. Jeg fiksede det på tredive sekunder, og nu køber hun aldrig den slags igen.
+    (sv: Jag fixade det på trettio sekunder och nu köper hon aldrig sånt igen.)
+ 3. Jeg har repareret vaskemaskiner i nitten år og skilt over tusind ad.
+    (sv: Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.)
+ 4. Det her er ydertromlen, væggen bag tromlen.
+    (sv: Det här är yttertrumman, väggen bakom trumman.)
+ 5. Kan du se det brunlige lag, der dækker alt?
+    (sv: Ser du det brunaktiga lagret som täcker allt?)
+ 6. Det er ikke snavs, det er et skjold, som kolonien har bygget over sig selv.
+    (sv: Det är inte smuts, det är en sköld som kolonin byggt över sig själv.)
+ 7. Fagfolk kalder det biofilm.
+    (sv: Proffsen kallar det biofilm.)
+ 8. Læs etiketterne i butikken.
+    (sv: Läs etiketterna i butiken.)
+ 9. De fleste bygger på det samme stof, iltblegemiddel.
+    (sv: De flesta bygger på samma ämne, syreblekmedel.)
+10. Men de kan ikke klare en hinde af protein og fedt fuld af dyrehår.
+    (sv: Men de klarar inte en hinna av protein och fett full av djurhår.)
+11. Det, der nedbryder den her belægning, er ikke endnu et blegemiddel.
+    (sv: Det som bryter isär den här beläggningen är inte ännu ett blekmedel.)
+12. Det er enzymer.
+    (sv: Det är enzymer.)
+13. Et bryder hinden, et angriber proteinet, og et skærer igennem fedtet.
+    (sv: En bryter hinnan, en angriper proteinet och en skär igenom fettet.)
+14. Se nu, hvad der kom ud i afløbsvandet.
+    (sv: Titta nu på vad som kom ut i avloppsvattnet.)
+15. Tabletten hedder Maskinren, fra Nordvask.
+    (sv: Tabletten heter Maskinrent, från svenska Norrtvätt.)
+16. Tre enzymer, lavet til hjem med kæledyr.
+    (sv: Tre enzymer, gjorda för hem med husdjur.)
+17. Over femten tusind kunder har allerede skiftet.
+    (sv: Över femton tusen kunder har redan bytt.)
+18. Lige nu får du fire pakker til prisen for to og fri fragt.
+    (sv: Just nu får du fyra paket för priset av två och fri frakt.)
+19. Virker den ikke, får du pengene tilbage inden for tredive dage, ingen spørgsmål.
+    (sv: Fungerar den inte får du pengarna tillbaka inom trettio dagar, inga frågor.)
+20. Klik på linket, og sikr dig tilbuddet, mens det gælder.
+    (sv: Klicka på länken och säkra erbjudandet medan det gäller.)

@@ -1,0 +1,55 @@
+Nordvask DK batch 5 - C15: b8 C5 (video49), dansk version
+Svensk källa: leverans/uproot_sv/Maskinrent video49 sv.mp4 @ claude/funny-rubin-truuco
+Röst: dansk kvinna 30-40 år (V0yHo4Uc035mmE6kOCLc), ElevenLabs eleven_v4, språkkod da, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Det første, jeg spekulerede på, før jeg testede enzymtabletter til vaskemaskinen, var, om de ville skade min maskine.
+    (sv: Det första jag undrade innan jag testade enzymtabletter för tvättmaskinen var om de skulle skada min maskin.)
+ 2. Jeg vidste allerede, at min vaskemaskine havde belægninger.
+    (sv: Jag visste redan att min tvättmaskin hade beläggningar.)
+ 3. Jeg vidste allerede, at enzymer var den rigtige måde at nedbryde dem på.
+    (sv: Jag visste redan att enzymer var rätt sätt att bryta ner dem.)
+ 4. Det, der stoppede mig, var, at jeg ikke vidste, om tabletten var sikker for netop min maskine.
+    (sv: Det som stoppade mig var att jag inte visste om tabletten var säker för just min maskin.)
+ 5. Så før jeg testede den, undersøgte jeg alt, hvad jeg var bekymret for.
+    (sv: Så innan jag testade den kollade jag upp allt jag var orolig för.)
+ 6. Og ærligt talt var det det, der overbeviste mig mere end noget andet.
+    (sv: Och ärligt talat var det det som övertygade mig mer än något annat.)
+ 7. Maskinren virker i alle typer vaskemaskiner.
+    (sv: Maskinrent fungerar i alla typer av tvättmaskiner.)
+ 8. Frontbetjente, topbetjente, energibesparende og almindelige maskiner.
+    (sv: Frontmatade, toppmatade, energisnåla och vanliga maskiner.)
+ 9. Du lægger en tablet direkte i tromlen, kører et varmt program, og enzymskummet cirkulerer gennem de samme veje, som vandet allerede tager.
+    (sv: Du lägger en tablett direkt i trumman, kör ett varmt program, och enzymskummet cirkulerar genom samma vägar som vattnet redan tar.)
+10. Intet slibende og intet ætsende rører nogen overflade.
+    (sv: Inget slipande och inget frätande rör någon yta.)
+11. Formlen er sikker for septiktanke.
+    (sv: Formulan är säker för enskilda avlopp.)
+12. Enzymer er biologiske, ikke kemiske.
+    (sv: Enzymer är biologiska, inte kemiska.)
+13. De nedbryder organisk materiale, og det er præcis det, en septiktank er bygget til at tage sig af.
+    (sv: De bryter ner organiskt material, vilket är precis vad ett enskilt avlopp är byggt för att ta hand om.)
+14. Du tilfører ikke noget, som din septiktank ikke kan klare.
+    (sv: Du tillför inget som ditt avlopp inte klarar av.)
+15. Der er intet blegemiddel, der kan misfarve gummilisterne med tiden.
+    (sv: Det finns inget blekmedel som kan missfärga gummilisterna med tiden.)
+16. Ingen stærke syrer, der slider på plastdelene.
+    (sv: Inga starka syror som sliter på plastdelarna.)
+17. Enzymerne gør deres arbejde under programmet og skylles derefter helt ud.
+    (sv: Enzymerna gör sitt jobb under programmet och sköljs sedan ut helt.)
+18. Intet bliver tilbage.
+    (sv: Inget blir kvar.)
+19. Jeg har en frontbetjent, energibesparende maskine, septiktank og to store hunde.
+    (sv: Jag har en frontmatad, energisnål maskin, enskilt avlopp och två stora hundar.)
+20. Jeg har kørt en tablet om måneden i to måneder.
+    (sv: Jag har kört en tablett i månaden i två månader.)
+21. Ingen problemer med maskinen.
+    (sv: Inga problem med maskinen.)
+22. Ingen problemer med septiktanken.
+    (sv: Inga problem med avloppet.)
+23. Bare en vaskemaskine, der ikke lugter længere.
+    (sv: Bara en tvättmaskin som inte luktar längre.)
+24. Lige nu kører Nordvask køb to, få to gratis, plus fri fragt og tredive dages pengene-tilbage-garanti.
+    (sv: Just nu kör Norrtvätt köp två, få två på köpet, plus fri frakt och 30 dagars pengarna-tillbaka-garanti.)
+25. Hvis det eneste, der holdt dig tilbage, var, om den er sikker, så ved du det nu.
+    (sv: Om det enda som höll dig tillbaka var om den är säker, så vet du nu.)

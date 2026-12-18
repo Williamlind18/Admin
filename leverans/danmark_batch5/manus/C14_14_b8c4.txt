@@ -1,0 +1,83 @@
+Nordvask DK batch 5 - C14: b8 C4 (video54, jämförelse), dansk version
+Svensk källa: leverans/norrtvatt_video54_jamforelse_sv.mp4 @ claude/zealous-dijkstra-nzvyw0
+Röst: dansk kvinna 30-40 år (V0yHo4Uc035mmE6kOCLc), ElevenLabs eleven_v4, språkkod da, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Her er etiketten på en almindelig maskinrens.
+    (sv: Här är etiketten på en vanlig maskinrengörare.)
+ 2. Her er Maskinren.
+    (sv: Här är Maskinrents.)
+ 3. Døm selv.
+    (sv: Döm själv.)
+ 4. Vi testede begge under de samme forhold.
+    (sv: Vi testade båda under samma villkor.)
+ 5. Samme dyrehår.
+    (sv: Samma djurhår.)
+ 6. Samme program.
+    (sv: Samma program.)
+ 7. Den almindelige har kun iltblegemiddel.
+    (sv: Den vanliga har bara syreblekmedel.)
+ 8. Det opløser vaskemiddelrester og kalk.
+    (sv: Det löser tvättmedelsrester och kalk.)
+ 9. Sæben og kalken.
+    (sv: Tvålen och kalken.)
+10. Men det er den lette del.
+    (sv: Men det är den lätta delen.)
+11. Og mere klarer iltblegemiddel ikke.
+    (sv: Och mer klarar syreblekmedel inte.)
+12. Maskinren har det samme, plus tre enzymer, som den mangler.
+    (sv: Maskinrent har samma, plus tre enzymer som den saknar.)
+13. Alfa-amylase opløser vaskemiddelfilmen.
+    (sv: Alfa-amylas löser tvättmedelsfilmen.)
+14. Protease nedbryder proteinet i dyrehår.
+    (sv: Proteas bryter ner proteinet i djurhår.)
+15. Lipase tager skælfedtet, som bakterierne spiser.
+    (sv: Lipas tar mjällfettet som bakterierna äter.)
+16. Det rår iltblegemiddel ikke med.
+    (sv: Det rår syreblekmedel inte på.)
+17. Og det skyller den almindelige bare forbi.
+    (sv: Och det sköljer den vanliga bara förbi.)
+18. Det her løb ud af maskinen med den almindelige.
+    (sv: Det här rann ut ur maskinen med den vanliga.)
+19. Og det her ud af maskinen med Maskinren.
+    (sv: Och det här ur maskinen med Maskinrent.)
+20. Samme maskine, samme program.
+    (sv: Samma maskin, samma program.)
+21. Enzymerne trak alt det ud, som iltblegemidlet efterlod.
+    (sv: Enzymerna drog ut allt syreblekmedlet lämnade.)
+22. Med den almindelige lugtede det bedre i to dage.
+    (sv: Med den vanliga luktade det bättre i två dagar.)
+23. Med Maskinren har det duftet rent i to måneder.
+    (sv: Med Maskinrent har det luktat rent i två månader.)
+24. Samme iltblegemiddel i begge.
+    (sv: Samma syreblekmedel i båda.)
+25. Forskellen er de tre enzymer.
+    (sv: Skillnaden är de tre enzymerna.)
+26. Så du behøver ikke at vælge.
+    (sv: Så du behöver inte välja.)
+27. Maskinren har alt det, den almindelige mangler for dyreejere.
+    (sv: Maskinrent har allt den vanliga saknar för djurägare.)
+28. Lige nu kører Nordvask køb to, få to gratis, plus fri fragt.
+    (sv: Just nu kör Norrtvätt köp två, få två, plus fri frakt.)
+29. Fire pakker til prisen for to.
+    (sv: Fyra paket till priset av två.)
+30. Cirka to hundrede og halvtreds kroner pakken.
+    (sv: Cirka tvåhundrafemtio kronor paketet.)
+31. Mindre end du allerede betaler for den almindelige.
+    (sv: Mindre än du redan betalar för den vanliga.)
+32. For tabletten med de enzymer, den mangler.
+    (sv: För tabletten med enzymerna den saknar.)
+33. Tredive dages pengene-tilbage-garanti.
+    (sv: Trettio dagars pengarna-tillbaka-garanti.)
+34. Virker den ikke, får du pengene tilbage.
+    (sv: Funkar den inte får du pengarna tillbaka.)
+35. Du har læst etiketterne.
+    (sv: Du har läst etiketterna.)
+36. Du har set vandet.
+    (sv: Du har sett vattnet.)
+37. Du ved, hvilken du har brug for.
+    (sv: Du vet vilken du behöver.)
+38. Skift til Maskinren fra Nordvask.
+    (sv: Byt till Maskinrent från Norrtvätt.)
+39. Klik herunder og bestil nu.
+    (sv: Klicka nedan och beställ nu.)

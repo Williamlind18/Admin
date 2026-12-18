@@ -1,0 +1,55 @@
+Nordvask NO batch 5 - C15: b8 C5 (video49), norsk version
+Svensk källa: leverans/uproot_sv/Maskinrent video49 sv.mp4 @ claude/funny-rubin-truuco
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Det første jeg lurte på før jeg testet enzymtabletter for vaskemaskinen, var om de ville skade maskinen min.
+    (sv: Det första jag undrade innan jag testade enzymtabletter för tvättmaskinen var om de skulle skada min maskin.)
+ 2. Jeg visste allerede at vaskemaskinen min hadde belegg.
+    (sv: Jag visste redan att min tvättmaskin hade beläggningar.)
+ 3. Jeg visste allerede at enzymer var riktig måte å bryte dem ned på.
+    (sv: Jag visste redan att enzymer var rätt sätt att bryta ner dem.)
+ 4. Det som stoppet meg, var at jeg ikke visste om tabletten var trygg for akkurat min maskin.
+    (sv: Det som stoppade mig var att jag inte visste om tabletten var säker för just min maskin.)
+ 5. Så før jeg testet den, sjekket jeg alt jeg var bekymret for.
+    (sv: Så innan jag testade den kollade jag upp allt jag var orolig för.)
+ 6. Og ærlig talt var det det som overbeviste meg mer enn noe annet.
+    (sv: Och ärligt talat var det det som övertygade mig mer än något annat.)
+ 7. Maskinren virker i alle typer vaskemaskiner.
+    (sv: Maskinrent fungerar i alla typer av tvättmaskiner.)
+ 8. Frontmatede, toppmatede, energieffektive og vanlige maskiner.
+    (sv: Frontmatade, toppmatade, energisnåla och vanliga maskiner.)
+ 9. Du legger én tablett rett i trommelen, kjører et varmt program, og enzymskummet sirkulerer gjennom de samme veiene som vannet allerede tar.
+    (sv: Du lägger en tablett direkt i trumman, kör ett varmt program, och enzymskummet cirkulerar genom samma vägar som vattnet redan tar.)
+10. Ingenting slipende og ingenting etsende rører noen overflate.
+    (sv: Inget slipande och inget frätande rör någon yta.)
+11. Formelen er trygg for private avløp.
+    (sv: Formulan är säker för enskilda avlopp.)
+12. Enzymer er biologiske, ikke kjemiske.
+    (sv: Enzymer är biologiska, inte kemiska.)
+13. De bryter ned organisk materiale, og det er akkurat det et privat avløp er bygget for å ta hånd om.
+    (sv: De bryter ner organiskt material, vilket är precis vad ett enskilt avlopp är byggt för att ta hand om.)
+14. Du tilfører ingenting som avløpet ditt ikke tåler.
+    (sv: Du tillför inget som ditt avlopp inte klarar av.)
+15. Det finnes ikke noe blekemiddel som kan misfarge gummipakningene over tid.
+    (sv: Det finns inget blekmedel som kan missfärga gummilisterna med tiden.)
+16. Ingen sterke syrer som sliter på plastdelene.
+    (sv: Inga starka syror som sliter på plastdelarna.)
+17. Enzymene gjør jobben sin under programmet og skylles så helt ut.
+    (sv: Enzymerna gör sitt jobb under programmet och sköljs sedan ut helt.)
+18. Ingenting blir igjen.
+    (sv: Inget blir kvar.)
+19. Jeg har en frontmatet, energieffektiv maskin, privat avløp og to store hunder.
+    (sv: Jag har en frontmatad, energisnål maskin, enskilt avlopp och två stora hundar.)
+20. Jeg har kjørt én tablett i måneden i to måneder.
+    (sv: Jag har kört en tablett i månaden i två månader.)
+21. Ingen problemer med maskinen.
+    (sv: Inga problem med maskinen.)
+22. Ingen problemer med avløpet.
+    (sv: Inga problem med avloppet.)
+23. Bare en vaskemaskin som ikke lukter lenger.
+    (sv: Bara en tvättmaskin som inte luktar längre.)
+24. Akkurat nå kjører Nordvask kjøp to, få to på kjøpet, pluss gratis frakt og tretti dagers pengene-tilbake-garanti.
+    (sv: Just nu kör Norrtvätt köp två, få två på köpet, plus fri frakt och 30 dagars pengarna-tillbaka-garanti.)
+25. Hvis det eneste som holdt deg tilbake, var om den er trygg, så vet du det nå.
+    (sv: Om det enda som höll dig tillbaka var om den är säker, så vet du nu.)

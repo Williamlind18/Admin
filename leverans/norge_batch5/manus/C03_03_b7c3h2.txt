@@ -1,0 +1,119 @@
+Nordvask NO batch 5 - C3: b7 C3 H2, norsk version
+Svensk källa: leverans/batch7/C3_I1-b5.1C3_nya-hooks/nb7_C3_H2_I1-b5.1C3_sv.mp4 @ claude/funny-rubin-truuco
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Jeg trodde lenge at det var hunden som luktet.
+    (sv: Jag trodde länge att det var hunden som luktade.)
+ 2. Det var vaskemaskinen.
+    (sv: Det var tvättmaskinen.)
+ 3. Jeg kjørte en maskinrens fra butikken hver måned i nesten et år.
+    (sv: Jag körde en maskinrengörare från butiken varje månad i nästan ett år.)
+ 4. Slapp i tabletten og kjørte et varmt program.
+    (sv: Släppte i tabletten och körde ett varmt program.)
+ 5. Maskinen luktet friskt i noen dager, og jeg trodde det virket.
+    (sv: Maskinen luktade fräscht i några dagar, och jag trodde att det funkade.)
+ 6. Så kom lukten av våt hund tilbake.
+    (sv: Sen kom lukten av blöt hund tillbaka.)
+ 7. Hver gang.
+    (sv: Varje gång.)
+ 8. Jeg byttet merke.
+    (sv: Jag bytte märke.)
+ 9. Prøvde et til.
+    (sv: Testade ett till.)
+10. Samme resultat.
+    (sv: Samma resultat.)
+11. Rent i noen dager, og så tilbake til klær som luktet innestengt.
+    (sv: Rent i några dagar, och sen tillbaka till kläder som luktade unket.)
+12. Det jeg ikke visste, før jeg begynte å grave i det: Alle tablettene i butikken bygger på det samme: oksygenbasert blekemiddel.
+    (sv: Det jag inte visste, förrän jag började gräva i det: Alla tabletter i butiken bygger på samma sak: syrebaserat blekmedel.)
+13. Det bryter ned vaskemiddelrester og kalkavleiringer, og det er akkurat det det er laget for.
+    (sv: Det bryter ner tvättmedelsrester och kalkavlagringar, och det är precis vad det är gjort för.)
+14. I de fleste hjem holder det.
+    (sv: I de flesta hem räcker det.)
+15. Men i hjem med dyr dannes noe helt annet inne i maskinen.
+    (sv: Men i hem med djur bildas något helt annat inne i maskinen.)
+16. Dyrehår, flass og hudfett lager et lag av protein som blekemiddelet bare skyller over.
+    (sv: Djurhår, mjäll och hudfett skapar ett lager av protein som blekmedlet bara sköljer över.)
+17. Det løser det ikke opp og bryter det ikke ned, det rengjør bare rundt.
+    (sv: Det löser inte upp det och bryter inte ner det, det rengör bara runt omkring.)
+18. Derfor kommer lukten tilbake.
+    (sv: Därför kommer lukten tillbaka.)
+19. Overflaten blir ren hver gang, men det som gir lukten, blir sittende.
+    (sv: Ytan blir ren varje gång, men det som orsakar lukten sitter kvar.)
+20. For å bryte ned det dyrene etterlater seg, trenger du enzymer.
+    (sv: För att bryta ner det som djuren lämnar efter sig behöver du enzymer.)
+21. Riktig type enzymer, som ingen vanlig tablett i butikken inneholder.
+    (sv: Rätt sorts enzymer, som ingen vanlig tablett i butiken innehåller.)
+22. Tenk deg å tørke av en fettete komfyr med et vått tørkepapir.
+    (sv: Tänk dig att torka av en flottig spis med en blöt pappershandduk.)
+23. Det ser renere ut, men fettet sitter igjen.
+    (sv: Det ser renare ut, men fettet sitter kvar.)
+24. Enzymer er det som faktisk skjærer gjennom fettet og løser det opp.
+    (sv: Enzymer är det som faktiskt skär igenom fettet och löser upp det.)
+25. Belegget fra dyr består av tre lag, og hvert lag krever sitt eget enzym.
+    (sv: Beläggningen från djur består av tre lager, och varje lager kräver sitt eget enzym.)
+26. Først alfa-amylase.
+    (sv: Först alfa-amylas.)
+27. Den løser opp hinnen av vaskemiddel og tøymykner som holder dyrehårene fast mot trommelen og gummipakningen.
+    (sv: Det löser upp hinnan av tvättmedel och sköljmedel som håller fast djurhåren mot trumman och gummilisten.)
+28. Når hinnen er borte, ligger alt under den åpent.
+    (sv: När hinnan är borta ligger allt under den öppet.)
+29. Så tar protease over, og det er den som betyr mest for dyreeiere.
+    (sv: Sen tar proteas över, och det är det som betyder mest för djurägare.)
+30. Den bryter ned keratinet i selve dyrehårene, så de skylles ut i stedet for å sirkulere rundt.
+    (sv: Det bryter ner keratinet i själva djurhåren, så att de spolas ut i stället för att cirkulera runt.)
+31. Til slutt fjerner lipase det fete laget fra flass og hudfett.
+    (sv: Sist tar lipas bort det feta lagret från mjäll och hudfett.)
+32. Det er det fettet bakteriene lever av.
+    (sv: Det är det fettet som bakterierna lever på.)
+33. Når det er borte, kan ikke bakteriene overleve, og lukten forsvinner ved kilden.
+    (sv: När det är borta kan bakterierna inte överleva, och lukten försvinner vid källan.)
+34. Amylase frilegger, protease bryter ned, og lipase sulter ut det som lever der.
+    (sv: Amylas frilägger, proteas bryter ner, och lipas svälter ut det som lever där.)
+35. Uten alle tre rengjør du bare overflaten hver måned, og kilden blir værende.
+    (sv: Utan alla tre rengör du bara ytan varje månad, och källan blir kvar.)
+36. Da jeg forsto det, lette jeg etter en tablett som faktisk hadde disse enzymene.
+    (sv: När jag förstod det letade jag efter en tablett som faktiskt hade de här enzymerna.)
+37. Slik fant jeg Maskinren fra Nordvask.
+    (sv: Så hittade jag Maskinrent från Norrtvätt.)
+38. Et lite nordisk selskap som lager tabletter nettopp for hjem med dyr, ikke blekemiddel med litt parfyme i.
+    (sv: Ett litet nordiskt företag som gör tabletter just för hem med djur, inte blekmedel med lite parfym i.)
+39. Tre enzymer som bryter ned akkurat det belegget dyreeiere har.
+    (sv: Tre enzymer som bryter ner precis den beläggning som djurägare har.)
+40. Jeg har to hunder som røyter mye, så det var akkurat det jeg trengte.
+    (sv: Jag har två hundar som fäller mycket, så det var precis det jag behövde.)
+41. Jeg slapp i en tablett og kjørte et varmt program.
+    (sv: Jag släppte i en tablett och körde ett varmt program.)
+42. Neste morgen åpnet jeg luken.
+    (sv: Nästa morgon öppnade jag luckan.)
+43. Ingen lavendel, ingen havbris. Ingenting.
+    (sv: Ingen lavendel, ingen havsbris. Ingenting.)
+44. Etter et år med rengjøringsmidler som aldri var laget for dette, var ingenting det første ærlige resultatet jeg hadde fått.
+    (sv: Efter ett år med rengörare som aldrig var gjorda för det här var ingenting det första ärliga resultatet jag fått.)
+45. Så vasket jeg hundens teppe, bare med vanlig vaskemiddel i en ren maskin.
+    (sv: Sen tvättade jag hundens filt, bara med vanligt tvättmedel i en ren maskin.)
+46. Tok det ut og begravde ansiktet i det.
+    (sv: Tog ut den och borrade ner ansiktet i den.)
+47. Rent. Virkelig rent.
+    (sv: Ren. På riktigt ren.)
+48. Ikke rent i tre dager til lukten kommer tilbake.
+    (sv: Inte ren i tre dagar tills lukten kommer tillbaka.)
+49. Nå har det gått to måneder med én tablett i måneden, og lukten har ikke kommet tilbake.
+    (sv: Nu har det gått två månader med en tablett i månaden, och lukten har inte kommit tillbaka.)
+50. Ikke fordi jeg fant en bedre variant av det jeg brukte.
+    (sv: Inte för att jag hittade en bättre variant av det jag använde.)
+51. Men fordi jeg til slutt fant noe som er laget for hjem med dyr.
+    (sv: Utan för att jag till slut hittade något som är gjort för hem med djur.)
+52. Slutt å kjøpe rengjøringsmidler som er laget for hjem uten dyr.
+    (sv: Sluta köpa rengörare som är gjorda för hem utan djur.)
+53. Maskinren fra Nordvask er laget for hjem med dyr, og det er den jeg bruker nå.
+    (sv: Maskinrent från Norrtvätt är gjord för hem med djur, och det är den jag använder nu.)
+54. Akkurat nå er det salg: fire pakker til halv pris, og gratis frakt.
+    (sv: Just nu är det rea: fyra paket till halva priset, och fri frakt.)
+55. Tabletten avkalker også maskinen og passer alle vaskemaskiner.
+    (sv: Tabletten avkalkar också maskinen och passar alla tvättmaskiner.)
+56. Du kan prøve i tretti dager, ellers får du pengene tilbake.
+    (sv: Du kan prova i trettio dagar, annars får du pengarna tillbaka.)
+57. Klikk på lenken før tilbudet tar slutt.
+    (sv: Klicka på länken innan erbjudandet tar slut.)

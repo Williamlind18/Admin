@@ -1,0 +1,37 @@
+Nordvask NO batch 5 - C8: b7 C5 H1, norsk version
+Svensk källa: leverans/batch7/C5_I2-b5C2_kort/nb7_C5_H1_I2-b5C2_sv.mp4 @ claude/funny-rubin-truuco
+Röst: "Norsk äldre man 55-60 år" (iWsqLB1KXhKYZqry79ma), ElevenLabs eleven_v4, språkkod no, en tagning per stycke (alla hooks i första tagningen).
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Jeg har tatt fra hverandre over seks tusen vaskemaskiner, og jeg vet hvorfor vasken din fortsatt lukter, særlig med kjæledyr.
+    (sv: Jag har plockat isär över sextusen tvättmaskiner, och jag vet exakt varför din tvätt fortfarande luktar, särskilt om du har husdjur.)
+ 2. Jeg kjører rundt i servicebilen, og nesten hver telefon handler om det samme.
+    (sv: Jag åker runt i min servicebil, och nästan varje samtal jag får handlar om samma sak.)
+ 3. Noens vask lukter innestengt.
+    (sv: Någons tvätt luktar unket.)
+ 4. De har prøvd alt, og de vil vite om det er feil på maskinen.
+    (sv: De har testat allt, och de vill veta om det är fel på maskinen.)
+ 5. Problemet er noe de ikke ser.
+    (sv: Problemet är något de inte ser.)
+ 6. Ser du?
+    (sv: Ser du?)
+ 7. Det er et mellomrom mellom inner- og yttertrommelen som de fleste ikke vet om.
+    (sv: Det finns ett mellanrum mellan inner- och yttertrumman som de flesta inte ens vet om.)
+ 8. Over tid bygges det opp et belegg på flatene, og det blir bare verre.
+    (sv: Med tiden byggs en beläggning upp på ytorna, och den blir bara värre.)
+ 9. Det er derfra lukten kommer.
+    (sv: Det är därifrån lukten kommer.)
+10. Jeg har sett alle maskinrensene i butikkene, og de fleste gjør det samme som rengjøringsprogrammet.
+    (sv: Jag har sett varenda maskinrengöring i butikerna, och de flesta gör samma sak som rengöringsprogrammet.)
+11. Det skyller bare over, belegget blir sittende, og lukten er tilbake etter en dag eller to, fordi ingenting ble rent.
+    (sv: Det sköljer bara över, beläggningen sitter kvar, och lukten är tillbaka efter en dag eller två, eftersom inget blev rent.)
+12. Produktet heter Maskinren fra Nordvask, et lite selskap som selv har hund og bare lager dette produktet.
+    (sv: Produkten heter Maskinrent från Norrtvätt, ett litet företag som själva har hund och bara gör just den här produkten.)
+13. Tabletten når rommet mellom trommelen og kabinettet, der jeg har vist folk i årevis, og den er laget for å bryte ned belegget.
+    (sv: Tabletten når utrymmena mellan trumman och höljet, precis där jag har visat folk i åratal, och den är gjord för att bryta ner beläggningen.)
+14. Lukten er borte. Ikke litt bedre. Ikke nesten borte. Borte.
+    (sv: Lukten är borta. Inte lite bättre. Inte nästan borta. Borta.)
+15. Akkurat nå sparer du opptil femti prosent, med tretti dagers pengene-tilbake-garanti.
+    (sv: Just nu sparar du upp till femtio procent, med trettio dagars pengarna-tillbaka-garanti.)
+16. Klikk på lenken nedenfor og se selv.
+    (sv: Klicka på länken nedan och se själv.)

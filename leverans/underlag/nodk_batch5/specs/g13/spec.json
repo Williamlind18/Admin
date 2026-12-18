@@ -1,0 +1,9 @@
+{"items":[
+ {"name":"enzym","t0":51.0,"t1":56.0,"ref":52.75,"box":[316,692,406,736],"sv":"ENZYM|AVSLÖJAS","no":"ENZYM|AVSLØRES","da":"ENZYM|AFSLØRES","roi":[0,640,720,790],"multi":3,"thr":0.62,"inkpad":[14,3],"sc":[0.85,0.92,1.0,1.08,1.16]},
+ {"name":"alfa_t","t0":55.0,"t1":59.0,"ref":56.5,"box":[294,474,442,548],"sv":"ALFA-|AMYLAS","no":"ALFA-|AMYLASE","da":"ALFA-|AMYLASE","roi":[120,400,600,640],"thr":0.56,"sc":[0.85,0.92,1.0,1.08,1.16,1.24]},
+ {"name":"alfa_d","t0":55.0,"t1":59.0,"ref":56.5,"box":[294,730,428,786],"sv":"Löser upp|tvättmedelshinnan","no":"Løser opp|vaskemiddelhinnen","da":"Opløser|vaskemiddelfilmen","roi":[120,660,600,860],"thr":0.56,"sc":[0.85,0.92,1.0,1.08,1.16,1.24],"font":"/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-Bold.ttf"},
+ {"name":"prot_t","t0":58.3,"t1":62.0,"ref":59.75,"box":[282,496,436,536],"sv":"PROTEAS","no":"PROTEASE","da":"PROTEASE","roi":[120,400,600,640],"thr":0.56,"sc":[0.85,0.92,1.0,1.08,1.16,1.24]},
+ {"name":"prot_d","t0":58.3,"t1":62.0,"ref":59.75,"box":[280,732,438,783],"sv":"Bryter ner|keratin i djurhår","no":"Bryter ned|keratin i dyrehår","da":"Nedbryder|keratin i dyrehår","roi":[120,660,600,860],"thr":0.56,"sc":[0.85,0.92,1.0,1.08,1.16,1.24],"font":"/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-Bold.ttf"},
+ {"name":"lip_t","t0":61.3,"t1":65.3,"ref":63.5,"box":[300,494,414,536],"sv":"LIPAS","no":"LIPASE","da":"LIPASE","roi":[120,400,600,640],"thr":0.56,"sc":[0.85,0.92,1.0,1.08,1.16,1.24]},
+ {"name":"lip_d","t0":61.3,"t1":65.3,"ref":63.5,"box":[272,734,446,782],"sv":"Tar bort fettet som|bakterierna lever av","no":"Fjerner fettet som|bakteriene lever av","da":"Fjerner fedtet, som|bakterierne lever af","roi":[120,660,600,860],"thr":0.56,"sc":[0.85,0.92,1.0,1.08,1.16,1.24],"font":"/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-Bold.ttf"}
+]}

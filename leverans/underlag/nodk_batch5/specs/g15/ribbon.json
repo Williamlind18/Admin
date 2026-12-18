@@ -1,0 +1,91 @@
+{
+ "items": [
+  {
+   "name": "rb1",
+   "t0": 43.6,
+   "t1": 47.0,
+   "ref": 45.0,
+   "box": [
+    420,
+    712,
+    672,
+    754
+   ],
+   "sv": "INGET FR\u00c4TANDE",
+   "no": "IKKE ETSENDE",
+   "da": "IKKE \u00c6TSENDE",
+   "roi": [
+    250,
+    600,
+    720,
+    900
+   ],
+   "thr": 0.55,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-ExtraBold.ttf",
+   "inkd": 60,
+   "maxw": 240,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1
+   ],
+   "angles": [
+    -1.0,
+    0.5,
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ]
+  },
+  {
+   "name": "rb2",
+   "t0": 43.6,
+   "t1": 47.0,
+   "ref": 45.0,
+   "box": [
+    458,
+    752,
+    638,
+    782
+   ],
+   "sv": "TV\u00c4TTMASKIN",
+   "no": "VASKEMASKIN",
+   "da": "VASKEMASKINE",
+   "roi": [
+    250,
+    640,
+    720,
+    920
+   ],
+   "thr": 0.55,
+   "light": true,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-ExtraBold.ttf",
+   "inkd": 60,
+   "maxw": 175,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1
+   ],
+   "angles": [
+    -1.0,
+    0.5,
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ]
+  }
+ ]
+}

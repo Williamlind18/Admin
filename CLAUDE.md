@@ -213,6 +213,19 @@ in both languages:
 - **Tools and lessons:** `leverans/underlag/nodk_batch4/` (frame-by-frame rebuild from clean sources, the video22 English text,
   ffmpeg seek off by one frame, the batch 6 music loop).
 
+## NO/DK batch 5 (2026-12-18)
+
+The next 15 Swedish ads in Meta upload order (b7 C2 H3, b7 C3 H1–H3, b7 C4 H1–H3, b7 C5 H1–H3, ny batch 8 C1–C5 = video55,
+video48, video53, video54, video49) are in both languages:
+- **Files:** `leverans/norge_batch5/Nordvask NO batch 5 - C1.mp4` to `C15.mp4` and `leverans/danmark_batch5/Nordvask DK batch 5 -
+  C1.mp4` to `C15.mp4` on `claude/funny-rubin-truuco`, each with an .srt; scripts in `manus/`. The READMEs map each file to its
+  Swedish source. The next batch starts with ny batch 8.1 (video50, 52, 51, 58, 57).
+- **Text-free copies** of the five batch 8 ads: `leverans/underlag/textfri/textfri_21_video55` to `textfri_25_video49`.
+- **Danish** says "FRI FRAGT" and shows shopnordvask.dk; Norwegian end cards have no domain.
+- **Tools and lessons:** `leverans/underlag/nodk_batch5/` (swapping text on moving cards and end cards frame by frame,
+  tracked badges, pill masks, rescuing a LaMa part after a full disk; `.git` is about 30 GB, so move finals into the repo
+  instead of copying them).
+
 ## Batch 11: new concepts for audiences without pets (2026-12-10)
 
 Five new concepts (C1–C5), not iterations. Everything is in `leverans/batch11/` on `claude/funny-rubin-truuco`. Read its

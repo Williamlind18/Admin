@@ -1,0 +1,225 @@
+{
+ "items": [
+  {
+   "name": "e_word",
+   "t0": 104.8,
+   "t1": 107.8,
+   "ref": 106.67,
+   "box": [
+    198,
+    566,
+    521,
+    602
+   ],
+   "sv": "NORRTV\u00c4TT",
+   "no": "NORDVASK",
+   "da": "NORDVASK",
+   "roi": [
+    100,
+    520,
+    620,
+    650
+   ],
+   "thr": 0.55,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts_dl/Montserrat[wght].ttf",
+   "wght": 600,
+   "size": 40,
+   "track": "auto",
+   "inkd": 80,
+   "maxw": 420,
+   "inkpad": [
+    3,
+    10
+   ],
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1
+   ]
+  },
+  {
+   "name": "e_pill",
+   "t0": 104.8,
+   "t1": 107.8,
+   "ref": 106.67,
+   "box": [
+    160,
+    636,
+    562,
+    670
+   ],
+   "sv": "K\u00d6P 2 \u00b7 F\u00c5 2 P\u00c5 K\u00d6PET",
+   "no": "KJ\u00d8P 2 \u00b7 F\u00c5 2 P\u00c5 KJ\u00d8PET",
+   "da": "K\u00d8B 2 \u00b7 F\u00c5 2 GRATIS",
+   "roi": [
+    100,
+    600,
+    620,
+    710
+   ],
+   "thr": 0.55,
+   "light": true,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-ExtraBold.ttf",
+   "inkd": 80,
+   "maxw": 410,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1
+   ]
+  },
+  {
+   "name": "e_row1",
+   "t0": 104.8,
+   "t1": 107.8,
+   "ref": 106.67,
+   "box": [
+    344,
+    693,
+    609,
+    729
+   ],
+   "sv": "15 000+ n\u00f6jda kunder",
+   "no": "15 000+ forn\u00f8yde kunder",
+   "da": "15.000+ tilfredse kunder",
+   "roi": [
+    250,
+    670,
+    700,
+    750
+   ],
+   "thr": 0.55,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-Bold.ttf",
+   "inkd": 70,
+   "align": "left",
+   "maxw": 330,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1
+   ]
+  },
+  {
+   "name": "e_row2",
+   "t0": 104.8,
+   "t1": 107.8,
+   "ref": 106.67,
+   "box": [
+    283,
+    727,
+    614,
+    764
+   ],
+   "sv": "30 dagars pengarna tillbaka",
+   "no": "30 dagers pengene tilbake",
+   "da": "30 dages pengene tilbage",
+   "roi": [
+    200,
+    705,
+    700,
+    785
+   ],
+   "thr": 0.55,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-Bold.ttf",
+   "inkd": 70,
+   "align": "left",
+   "maxw": 360,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1
+   ]
+  },
+  {
+   "name": "e_dom",
+   "t0": 104.8,
+   "t1": 107.8,
+   "ref": 106.67,
+   "box": [
+    204,
+    915,
+    517,
+    957
+   ],
+   "sv": "norrtvatt.se",
+   "no": " ",
+   "da": "shopnordvask.dk",
+   "roi": [
+    100,
+    880,
+    620,
+    990
+   ],
+   "thr": 0.55,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-Bold.ttf",
+   "inkd": 70,
+   "maxw": 360,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1
+   ]
+  },
+  {
+   "name": "e_frakt",
+   "t0": 104.8,
+   "t1": 107.8,
+   "ref": 106.67,
+   "box": [
+    135,
+    727,
+    230,
+    764
+   ],
+   "sv": "Fri frakt",
+   "no": "Fri frakt",
+   "da": "Fri fragt",
+   "roi": [
+    80,
+    705,
+    330,
+    785
+   ],
+   "thr": 0.55,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-Bold.ttf",
+   "inkd": 70,
+   "align": "left",
+   "maxw": 120,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1
+   ]
+  }
+ ]
+}

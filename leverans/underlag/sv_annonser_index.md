@@ -144,3 +144,23 @@ Verktyg och lärdomar: `leverans/underlag/nodk_batch4/README.md`.
 Varje koncept har samma kropp i alla hooks (H2/H3 är förskjutna). Kropparna i b6 C3, b6 C4, b7 C1 och b7 C2 är ordagrant
 samma meningar som i NO/DK batch 2 (b6 C3 H3, b6 C4 H1) och de danska vinnarna (b5 C2, b5 C5).
 ElevenLabs-flödet med alla NO/DA-tagningar: `Hi8akQQvFwQUVL7O9SMo` (cirka 17 500 krediter).
+
+## De 15 svenska annonserna i NO/DK batch 5 (december 2026)
+
+Nästa 15 i uppladdningsordning (Meta) efter batch 4: resten av ny batch 7 och ny batch 8. NO/DK-leveranser:
+`leverans/norge_batch5/` och `leverans/danmark_batch5/` på `claude/funny-rubin-truuco` (C1–C15 i den här ordningen).
+Verktyg och lärdomar: `leverans/underlag/nodk_batch5/README.md`. Nästa batch börjar med ny batch 8.1 (video50, 52, 51, 58, 57).
+
+| C | Svensk annons | Svensk fil | Ren källa för bilden | Röst NO / DA | Musik | Caption y | Svenska kort och skyltar |
+|---|---|---|---|---|---|---|---|
+| 1 | b7 C2 H3 | `leverans/batch7/C2_I1-b5C5_problemet-forst/nb7_C2_H3_I1-b5C5_sv.mp4` | `textfri_b5-C5` | wmWN… / B1bv… | `musik_b5-C5` | 0.749 | inga |
+| 2–4 | b7 C3 H1–H3 | `leverans/batch7/C3_I1-b5.1C3_nya-hooks/nb7_C3_H{1,2,3}_I1-b5.1C3_sv.mp4` | `textfri_b5.1-C3` | wmWN… / V0yH… | b5.1 C3-bädden, loop 136 s | 0.645 | slutkortet (SALG/UDSALG) |
+| 5–7 | b7 C4 H1–H3 | `leverans/batch7/C4_I3-b4C2_kort/nb7_C4_H{1,2,3}_I3-b4C2_sv.mp4` | `textfri_b4-C2` + 22 rutor ur `video22` | iWsq… / Fc1E… | `musik_b4-C2` | 0.711, hooks 0.255 | inga |
+| 8–10 | b7 C5 H1–H3 | `leverans/batch7/C5_I2-b5C2_kort/nb7_C5_H{1,2,3}_I2-b5C2_sv.mp4` | `textfri_b5-C2` | iWsq… / Fc1E… | `musik_b5-C2` | 0.652 | Maskinrent-kartonger (bytta ruta för ruta), FÖRE/EFTER |
+| 11 | b8 C1 (video55) | `leverans/norrtvatt_video55_tekniker_sarah_sv.mp4` @ `claude/ecstatic-thompson-it7k4c` | LaMa → `textfri_21_video55` | iWsq… / Fc1E… (svensk OvO33…) | ElevenLabs-bädd, från 0 s | 0.664 | slutkortet (272,8 s) |
+| 12 | b8 C2 (video48) | `leverans/uproot_sv/Maskinrent video48 sv.mp4` | LaMa → `textfri_22_video48` | wmWN… / V0yH… | från 0 s | piller 830 px | bannern 0–6,3 s |
+| 13 | b8 C3 (video53, 23,98 fps) | `leverans/norrtvatt_maskinrent_video53_sv.mp4` @ `claude/inspiring-feynman-uo7z24` | LaMa → `textfri_23_video53` | wmWN… / V0yH… | från 0 s | 0.80, 70,3–77 s 0.175, slutkort 0.242 | skälkort 1–3, enzymkort, KÖP 2-rutan, 30 DAGARS-märket, slutkortet |
+| 14 | b8 C4 (video54) | `leverans/norrtvatt_video54_jamforelse_sv.mp4` @ `claude/zealous-dijkstra-nzvyw0` | LaMa → `textfri_24_video54` | wmWN… / V0yH… | 60 s-bädd i loop | 0.59, slutkort 0.953 | VANLIG VS.-bandet, enzymetiketter, sex turkosa rader, slutkortet |
+| 15 | b8 C5 (video49) | `leverans/uproot_sv/Maskinrent video49 sv.mp4` | LaMa → `textfri_25_video49` | wmWN… / V0yH… | från 0 s | piller på de svenska höjderna | märkena 42–47 s, erbjudandeanimationen 94–100 s, slutkortet |
+
+ElevenLabs-flödet med alla NO/DA-tagningar: `Hi8akQQvFwQUVL7O9SMo` (noder "b5 …", cirka 17 500 krediter).

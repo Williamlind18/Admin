@@ -1,0 +1,105 @@
+{
+ "items": [
+  {
+   "name": "vanlig",
+   "t0": 0.0,
+   "t1": 8.0,
+   "ref": 0.5,
+   "box": [
+    226,
+    622,
+    494,
+    654
+   ],
+   "sv": "VANLIG VS. MASKINRENT",
+   "no": "VANLIG VS. MASKINREN",
+   "da": "ALMINDELIG VS. MASKINREN",
+   "roi": [
+    60,
+    480,
+    660,
+    720
+   ],
+   "thr": 0.6,
+   "light": true,
+   "inkd": 60,
+   "maxw": 330,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-ExtraBold.ttf"
+  },
+  {
+   "name": "alfa",
+   "t0": 22.0,
+   "t1": 24.3,
+   "ref": 22.5,
+   "box": [
+    298,
+    308,
+    428,
+    392
+   ],
+   "sv": "Alfa-|amylas",
+   "no": "Alfa-|amylase",
+   "da": "Alfa-|amylase",
+   "roi": [
+    150,
+    220,
+    560,
+    480
+   ],
+   "thr": 0.6,
+   "inkd": 80,
+   "maxw": 140,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-Bold.ttf"
+  },
+  {
+   "name": "prot",
+   "t0": 24.3,
+   "t1": 26.3,
+   "ref": 25.0,
+   "box": [
+    322,
+    350,
+    442,
+    388
+   ],
+   "sv": "Proteas",
+   "no": "Protease",
+   "da": "Protease",
+   "roi": [
+    200,
+    240,
+    600,
+    520
+   ],
+   "thr": 0.6,
+   "inkd": 80,
+   "maxw": 150,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-Bold.ttf"
+  },
+  {
+   "name": "lipas",
+   "t0": 26.3,
+   "t1": 29.134,
+   "ref": 26.8,
+   "box": [
+    352,
+    390,
+    442,
+    426
+   ],
+   "sv": "Lipas",
+   "no": "Lipase",
+   "da": "Lipase",
+   "roi": [
+    200,
+    140,
+    680,
+    540
+   ],
+   "thr": 0.6,
+   "inkd": 80,
+   "maxw": 130,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-Bold.ttf"
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "items": [
+  {
+   "name": "e_word",
+   "t0": 272.767,
+   "t1": 276.0,
+   "ref": 275.0,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.85,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.15
+   ],
+   "box": [
+    192,
+    88,
+    529,
+    121
+   ],
+   "sv": "NORRTV\u00c4TT",
+   "no": "NORDVASK",
+   "da": "NORDVASK",
+   "roi": [
+    100,
+    30,
+    620,
+    180
+   ],
+   "thr": 0.55,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts_dl/Montserrat[wght].ttf",
+   "wght": 600,
+   "size": 41,
+   "track": "auto",
+   "inkd": 80,
+   "maxw": 380,
+   "inkpad": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "e_kop",
+   "t0": 272.767,
+   "t1": 276.0,
+   "ref": 275.0,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.85,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.15
+   ],
+   "box": [
+    143,
+    204,
+    262,
+    237
+   ],
+   "sv": "K\u00d6P 2",
+   "no": "KJ\u00d8P 2",
+   "da": "K\u00d8B 2",
+   "roi": [
+    60,
+    150,
+    340,
+    300
+   ],
+   "thr": 0.55,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-ExtraBold.ttf",
+   "inkd": 60,
+   "maxw": 122,
+   "inkpad": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "e_paa",
+   "t0": 272.767,
+   "t1": 276.0,
+   "ref": 275.0,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.85,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.15
+   ],
+   "box": [
+    141,
+    291,
+    262,
+    314
+   ],
+   "sv": "P\u00c5 K\u00d6PET",
+   "no": "P\u00c5 KJ\u00d8PET",
+   "da": "GRATIS",
+   "roi": [
+    60,
+    250,
+    340,
+    360
+   ],
+   "thr": 0.55,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts/Montserrat-ExtraBold.ttf",
+   "inkd": 60,
+   "maxw": 120,
+   "inkpad": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "e_pill",
+   "t0": 272.767,
+   "t1": 276.0,
+   "ref": 275.0,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.85,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.15
+   ],
+   "box": [
+    112,
+    911,
+    607,
+    966
+   ],
+   "sv": "4 paket f\u00f6r 999 kr",
+   "no": "4 pakker for 999 kr",
+   "da": "4 pakker for 999 kr",
+   "roi": [
+    40,
+    860,
+    680,
+    1010
+   ],
+   "thr": 0.55,
+   "light": true,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts_dl/Poppins-SemiBold.ttf",
+   "inkd": 90,
+   "maxw": 500
+  },
+  {
+   "name": "e_30",
+   "t0": 272.767,
+   "t1": 276.0,
+   "ref": 275.0,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.85,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.15
+   ],
+   "box": [
+    90,
+    1007,
+    630,
+    1041
+   ],
+   "sv": "30 dagars pengarna-tillbaka-garanti",
+   "no": "30 dagers pengene-tilbake-garanti",
+   "da": "30 dages pengene-tilbage-garanti",
+   "roi": [
+    20,
+    980,
+    700,
+    1065
+   ],
+   "thr": 0.55,
+   "light": true,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts_dl/Poppins-SemiBold.ttf",
+   "inkd": 70,
+   "maxw": 560
+  },
+  {
+   "name": "e_row",
+   "t0": 272.767,
+   "t1": 276.0,
+   "ref": 275.0,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.85,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.15
+   ],
+   "box": [
+    324,
+    1073,
+    676,
+    1112
+   ],
+   "sv": "15 000+ n\u00f6jda kunder",
+   "no": "15 000+ forn\u00f8yde kunder",
+   "da": "15.000+ tilfredse kunder",
+   "roi": [
+    250,
+    1050,
+    715,
+    1135
+   ],
+   "thr": 0.55,
+   "light": true,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts_dl/Poppins-SemiBold.ttf",
+   "inkd": 70,
+   "align": "left",
+   "maxw": 370
+  },
+  {
+   "name": "e_dom",
+   "t0": 272.767,
+   "t1": 276.0,
+   "ref": 275.0,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.85,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.15
+   ],
+   "box": [
+    248,
+    1141,
+    472,
+    1170
+   ],
+   "sv": "norrtvatt.se",
+   "no": " ",
+   "da": "shopnordvask.dk",
+   "roi": [
+    150,
+    1120,
+    570,
+    1195
+   ],
+   "thr": 0.55,
+   "light": true,
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts_dl/Poppins-Bold.ttf",
+   "inkd": 70,
+   "maxw": 320
+  }
+ ]
+}

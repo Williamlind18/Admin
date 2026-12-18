@@ -1,0 +1,143 @@
+{
+ "items": [
+  {
+   "name": "o_kop",
+   "t0": 93.7667,
+   "t1": 100.3667,
+   "ref": 95.3333,
+   "box": [
+    240,
+    552,
+    486,
+    624
+   ],
+   "sv": "K\u00d6P 2",
+   "no": "KJ\u00d8P 2",
+   "da": "K\u00d8B 2",
+   "roi": [
+    0,
+    250,
+    720,
+    900
+   ],
+   "thr": 0.6,
+   "light": true,
+   "inkd": 90,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.4,
+    0.43,
+    0.46,
+    0.5,
+    0.54,
+    0.58,
+    0.62,
+    0.67,
+    0.72,
+    0.78,
+    0.84,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.16
+   ],
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts_dl/Kanit-ExtraBoldItalic.ttf",
+   "maxw": 300
+  },
+  {
+   "name": "o_box",
+   "t0": 93.7667,
+   "t1": 100.3667,
+   "ref": 100.0,
+   "box": [
+    232,
+    672,
+    482,
+    702
+   ],
+   "sv": "30 dagars pengarna tillbaka",
+   "no": "30 dagers pengene tilbake",
+   "da": "30 dages pengene tilbage",
+   "roi": [
+    60,
+    560,
+    700,
+    900
+   ],
+   "thr": 0.55,
+   "inkd": 70,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.88,
+    0.94,
+    1.0,
+    1.06
+   ],
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts_dl/Poppins-SemiBold.ttf",
+   "maxw": 280,
+   "align": "left",
+   "angles": [
+    -35,
+    -30,
+    -25,
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5
+   ]
+  },
+  {
+   "name": "o_frakt",
+   "t0": 93.7667,
+   "t1": 100.3667,
+   "ref": 100.0,
+   "box": [
+    346,
+    536,
+    460,
+    572
+   ],
+   "sv": "FRAKT",
+   "no": "FRAKT",
+   "da": "FRAGT",
+   "roi": [
+    60,
+    300,
+    700,
+    900
+   ],
+   "thr": 0.62,
+   "light": true,
+   "inkd": 60,
+   "sx": [
+    1.0
+   ],
+   "sc": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.35,
+    1.5,
+    1.7
+   ],
+   "font": "/tmp/claude-0/s/088234394265/scratchpad/fonts_dl/Poppins-ExtraBold.ttf",
+   "maxw": 130
+  }
+ ]
+}

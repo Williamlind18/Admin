@@ -215,7 +215,10 @@ next 15 from that order without asking which ones, and update the file afterward
   - **NO/DK batch 8:** b10 C5 H3, b11 C1 H1 to b11 C5 H2. **New concepts with their own landing pages and primary texts.**
   - **NO/DK batch 9:** b11 C5 H3 (**new concept**), b12 C1-C5 (video68, 74, 56, 72, 71), b12.1 C1-C5 (video77, 75, 73, 76,
     70), b12.2 C1-C4 (video78, 80, 79, 81).
-  - After that: new Swedish ads in upload order (the "Maskinrent SE Ny batch 13" videos are uploaded but not live yet).
+  - After that: new Swedish ads in upload order. Next in Sweden is our batch 12 concepts (`leverans/batch12/`, 15 ads), set
+    up as "ny batch 13 – C1 (Hundfilten)" … "ny batch 13 – C5 (Näsblind)" (user, 2026-12-20), with their own landing pages.
+    The 14 videos titled "Maskinrent SE Ny batch 13 - C1–C14" in Norrtvatt 1 are not those: they are re-uploads of
+    ny batch 12, 12.1 and 12.2 (same lengths to the millisecond).
 - **A new market:** the 26 launch-set ads first (section below), then the same Swedish order from the top of the file,
   skipping ads the launch set already covers, Black Friday, K1-K4 and duplicates. Note each market's progress in the file.
 - **Say it straight away when concept ads with their own landing pages and primary texts are up** (user, 2026-12-20,
@@ -223,9 +226,9 @@ next 15 from that order without asking which ones, and update the file afterward
   first reply, before production starts, so they can have the market's landing pages and primary texts made in time.
   Today that is the batch 11 concepts (NO/DK batch 8 and the first ad of batch 9): pages and texts in
   `leverans/batch11/landningssidor_b11_brief.md` and `leverans/batch11/primartexter_b11.md` @ `claude/kind-hopper-3latmk`.
-  Later it is the batch 12 concepts (Hundfilten, Torkställningen, Lakanen, Fjorton mil, Näsblind; `leverans/batch12/`
-  `landningssidor_b12_brief.md` and `annonstexter_b12.md`) once they are live in Sweden, and any later concept batch with its
-  own pages. The other ads use the standard product page and the usual text (batch 10 keeps its parents' text and page).
+  Later it is the batch 12 concepts (Swedish "ny batch 13": Hundfilten, Torkställningen, Lakanen, Fjorton mil, Näsblind;
+  `leverans/batch12/landningssidor_b12_brief.md` and `annonstexter_b12.md`; all five Swedish pages live on 2026-12-20), and
+  any later concept batch with its own pages. The other ads use the standard product page and the usual text (batch 10 keeps its parents' text and page).
 - **Order = Meta upload order** (ad set start date, then C number) in "Norrtvatt 1", where the Swedish ads were rebuilt on
   2026-11-29; the original dates before that are in the Ad account 3 export (`meta/annonsstruktur/` @
   `claude/kind-hopper-3latmk`). Not the order the files were made.

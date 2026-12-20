@@ -47,9 +47,11 @@ Filerna (svensk leverans @ gren): video50, 56, 59, 68, 74, 75 i `leverans/uproot
 Maskinrent 7 tvättomaten och Maskinrent 8 tvättknep @ `claude/ecstatic-thompson-it7k4c`; video58, 60, 65 (Maskinrent),
 76 @ `claude/inspiring-feynman-uo7z24`; video62, 71, 78, 79, 81 @ `claude/zealous-dijkstra-nzvyw0`; video65 morfar Cooper @
 `claude/focused-hamilton-930j6d`; nb10/nb11 i `leverans/batch10/` och `leverans/batch11/` @ `claude/funny-rubin-truuco`.
-Videorna "Maskinrent SE Ny batch 13 - C1–C14" är uppladdade i Norrtvatt 1 men har inga annonser än; de kommer efter b12.2.
-Batch 12-koncepten (Hundfilten, Torkställningen, Lakanen, Fjorton mil, Näsblind) har också egna landningssidor och texter
-(`leverans/batch12/`); när de går live i Sverige får de samma märkning här.
+Nästa svenska batch är våra batch 12-koncept (Hundfilten, Torkställningen, Lakanen, Fjorton mil, Näsblind; 15 annonser i
+`leverans/batch12/`). De läggs upp som "ny batch 13 – C1 (Hundfilten)" … "ny batch 13 – C5 (Näsblind)" (användaren,
+2026-12-20) och har egna landningssidor och texter, så de får märkningen **egna landningssidor** när de kommer i kön.
+De 14 videorna "Maskinrent SE Ny batch 13 - C1–C14" i Norrtvatt 1 är inte de, utan samma videor som ny batch 12, 12.1 och
+12.2 uppladdade igen (exakt samma längder).
 
 Landningssidor och primärtexter för batch 11: `leverans/batch11/landningssidor_b11_brief.md` och
 `leverans/batch11/primartexter_b11.md` @ `claude/kind-hopper-3latmk` (registret över sidorna: `landningssidor_batch11.md` där).

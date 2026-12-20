@@ -6,8 +6,10 @@ krok.
 
 ## Så läggs de upp
 
-- **Annonsgrupper:** en per koncept, `ny batch 12 – C1` till `ny batch 12 – C5`. Annonserna heter som filerna utan
-  ".mp4" (`nb12_C1_H1_hundfilten_sv` och så vidare).
+- **Annonsgrupper:** en per koncept, `ny batch 13 – C1 (Hundfilten)` till `ny batch 13 – C5 (Näsblind)`. Meta har redan
+  en "ny batch 12" (Uproot-videorna), så konceptbatchen heter 13 i Meta (2026-12-20). Annonserna heter som filerna utan
+  ".mp4" (`nb12_C1_H1_hundfilten_sv` och så vidare), så att varje annons går att spåra till sin fil.
+- **Landningssidorna** är publicerade (alla fem svarade med rätt sida 2026-12-20).
 - **Rubrik:** lägg in både rubrik A och rubrik B som textalternativ. A upprepar kroken, B är erbjudandet (samma sort
   som "50% RABATT" i vinnarna).
 - **Beskrivning** (raden under rubriken), samma för alla: `2 paket −40 % · 619 kr · räcker i 2 år`

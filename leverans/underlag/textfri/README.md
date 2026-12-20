@@ -33,3 +33,12 @@ Se även `leverans/underlag/textfri_vinnare/` (de sju vinnarna, Vmake) och `leve
 
 Inte rensade här eftersom en textfri version redan finns:
 - 01 NASA (Maskinrent 3, `leverans/norrtvatt_maskinrent3_sv.mp4` @ `claude/gallant-planck-pw09eg`): release `video7` är textfri med samma tidslinje.
+
+Rensade före regeln 2026-12-09 men aldrig sparade (kontrollerat 2026-12-20):
+- Uproot 1:1 `video48`, `video49`, `video50`, `video56` (2026-11-23) och `video59` (2026-12-04): den engelska texten togs bort
+  med Vmake och LaMa, men filerna sparades inte. video48 och video49 fick därför rensas en gång till i NO/DK batch 5
+  (rad 22 och 25). video50, video56 och video59 har ingen textfri version än.
+- Batch 10 (2026-12-09): de korta öppningsklippen ur releaserna (`b10_shots.py`) rensades med LaMa men sparades inte.
+
+Nästa NO/DK-batch (ny batch 8.1: video50, video52, video51, video58, video57) har inga textfria versioner här än.
+Rensa dem en gång och spara dem här.

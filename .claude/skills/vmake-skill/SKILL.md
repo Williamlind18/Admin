@@ -100,6 +100,8 @@ Do not ask them to paste keys into the chat.
 
 5. **Deliver** as CLAUDE.md says: a preview in chat and full quality on GitHub. If the step is part of an
    ad localization, continue with the `ad-video-localizer` skill using the cleaned video.
+   **Save the cleaned video** to `leverans/underlag/textfri/` right away, silent and ≤ 95 MB, with a row in its README
+   (user, 2026-12-09), so no video is cleaned or paid for twice. Look there before every new run.
 
 ## Tested in this sandbox (2026-10-21)
 

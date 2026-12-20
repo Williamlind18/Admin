@@ -63,6 +63,10 @@ Ask in **one** message for whatever is missing:
 - **The original voiceover text.** You cannot transcribe audio here. If the video has burned-in
   captions, `scripts/ocr_captions.py` reads them with timestamps instead (see `references/lessons.md`,
   "Removing burned-in captions"; `scripts/lama_inpaint.py` removes them from the picture).
+- **Text-free library first, and save every cleaning** (user, 2026-12-09). Before removing text from any video, look in
+  `leverans/underlag/textfri/` (its README lists source, method and what is left) and `textfri_vinnare/`. Save every
+  new cleaning there right away (silent, same timeline, ≤ 95 MB), with a README row, even short clips. Never clean
+  the same video twice.
 - **Target language**, and whether to translate directly or adapt.
 - **The ElevenLabs voice ID.** Check that the ElevenLabs connector tools are available; see
   `references/elevenlabs.md`.

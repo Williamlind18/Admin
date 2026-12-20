@@ -525,17 +525,3 @@ line is timed to what is shown, with the Swedish video as the template.**
 - **Cut sentences only at real silences.** ElevenLabs word timings gave sentence breaks with gaps of only 0.03-0.04 s.
   A cut at their midpoint can clip a word's tail or onset. Snap cuts to the quietest frame near the break
   (`espeak_cuts.py` snaps to real silences), and listen-check boundaries flagged as tight.
-
-## Meta rejection: public figure or brand (video55, 2026-12-20)
-The Swedish ny batch 8 C1 (video55) ran well for three weeks; a copy made on 2026-12-19 was rejected: "falsely uses a public
-figure or brand's name, likeness or imagery, along with misleading tactics" (Prohibited Commercial Practices). Copies are
-reviewed again under the current rules, so an approved ad is no proof. Triggers in the film:
-- a real, recognisable astronaut (ISS footage) under "samma NASA-trick", and an AI astronaut holding a bottle;
-- "Det kommer från NASA:s forskning …" with space-station footage;
-- Uproot's box and packets on screen while the voice says "Tabletten heter Maskinrent" and the offer.
-
-Fix without new voice credits (`leverans/video55_v2/README.md`): cut the word or sentence out of the original mix at a
-stop closure or a pause, with the cut length a multiple of the music's beat (autocorrelation of the bed's onset envelope;
-6.00 s and 0.33 s here) so the bed stays in time; remove the same number of frames inside the replaced picture segments;
-put the offer still where our product is named; re-burn the captions from the original's chunk timings (detected from
-white-text pixels in the caption band, OCR'd with tesseract and matched to the script).

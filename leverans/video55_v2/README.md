@@ -24,6 +24,3 @@ och raderna om oro och "mot huden hela dagen".
 
 Bygget: `textfri_21_video55` som bild, originalets ljud klippt på två ställen (10 ms och 40 ms övertoning), svenska captions
 avlästa ur originalet (tid per bit) och brända på nytt i samma stil (Montserrat ExtraBold, y 850).
-
-**Norska och danska C11 (NO/DK batch 5)** har samma astronaut- och NASA-delar och Uproot-kartongerna. Samma ändringar behövs
-där innan de laddas upp igen.

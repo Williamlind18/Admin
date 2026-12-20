@@ -29,11 +29,6 @@
   - Cut clips on the original's scene cuts: no slivers of another shot at the start or end of a clip.
   - Don't swap or blur footage because a brand shows: Uproot's box, Tide, OxiClean, Ariel or any other packaging in the
     footage is fine (user, 2026-12-11).
-  - **Meta rejects public figures and borrowed brands** (2026-12-20: ny batch 8 C1, video55, rejected under "Prohibited
-    Commercial Practices: falsely uses a public figure or brand's name, likeness or imagery"). Before delivering or
-    re-uploading an ad, check that it has no real, recognisable person (the ISS astronaut clip), no NASA or other agency
-    named or shown as if it stood behind the product, and no Uproot packaging on screen while the voice names Maskinrent or
-    the offer. Competitor boxes in a comparison stay. Fixed version and method: `leverans/video55_v2/README.md`.
   - When we cut our own video from existing footage (new concepts, new edits, new hooks), follow the `broll-selection`
     skill in `.claude/skills/broll-selection/` (user, 2026-12-11): no shot twice and never the same frames twice ("on
     repeat"), show everything the script names, quick cuts but not jumpy, and search the whole footage library
@@ -293,8 +288,6 @@ video48, video53, video54, video49) are in both languages:
     1.08 and still put eight sentences on top of each other (two voices at once from 4:19), up to 25 s off the
     picture. DK C11 is up to 7.5 s off. NO C14 has three small overlaps and is up to 3.3 s off.
   - **Not redone:** the user chose to keep batch 5 as it is (2026-12-20). The rule applies from the next batch on.
-- **C11 (video55) holds the astronaut, the NASA lines and the Uproot boxes** that got the Swedish ad rejected by Meta
-  (2026-12-20). Apply the `leverans/video55_v2/` changes before NO/DK C11 is uploaded again.
 
 ## Batch 11: new concepts for audiences without pets (2026-12-10)
 

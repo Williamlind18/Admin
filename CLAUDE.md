@@ -253,7 +253,7 @@ video48, video53, video54, video49) are in both languages:
   - **Too long, not timed.** The Norwegian video55 (NO C11) ran far longer than the Swedish. The planner hit tempo
     1.08 and still put eight sentences on top of each other (two voices at once from 4:19), up to 25 s off the
     picture. DK C11 is up to 7.5 s off. NO C14 has three small overlaps and is up to 3.3 s off.
-  - **Fix:** rewrite the lines to the Swedish lengths and generate new takes. Not done; it waits for the user's go.
+  - **Not redone:** the user chose to keep batch 5 as it is (2026-12-20). The rule applies from the next batch on.
 
 ## Batch 11: new concepts for audiences without pets (2026-12-10)
 

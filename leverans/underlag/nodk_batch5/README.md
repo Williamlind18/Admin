@@ -48,8 +48,8 @@ video54, video49). Ordningen kommer från Ad account 3:s export (`meta/annonsstr
     (två röster samtidigt från 4:19), upp till 25 s fel mot bilden. DK C11 ligger upp till 7,5 s fel och NO C14
     upp till 3,3 s, med tre små överlapp.
 
-  Regeln framåt står i CLAUDE.md: anpassa längden med texten, ha svenska pauser, kör grinden före rendering. Om
-  annonserna görs om är det i den ordningen: NO C11, DK C11, NO C14, DK C2–C7 och sedan resten.
+  Användaren valde att behålla batch 5 som den är (2026-12-20). Regeln gäller från nästa batch och står i CLAUDE.md:
+  anpassa längden med texten, ha svenska pauser och kör kontrollen före rendering.
 
 - **Disken.** `.git` är cirka 30 GB och tar det mesta av sessionens diskutrymme. Flytta färdiga filmer till repot (inte
   kopiera), committa i omgångar och radera mellanfiler (renderade b7-källor, PNG-sekvenser) när de är använda. När disken

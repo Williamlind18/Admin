@@ -34,6 +34,23 @@
     repeat"), show everything the script names, quick cuts but not jumpy, and search the whole footage library
     (`leverans/underlag/broll/`, all GitHub releases) so each ad gets fresh b-roll. Run `edl_dry.py` before rendering.
   - Deliver a preview in chat, full quality on GitHub and an .srt file.
+- **The voice in every new-market version (NO, DK and any new language) flows from start to finish and is timed
+  to the picture** (user, 2026-12-20, after several NO/DK ads "hackade" and "stammade" and one was not timed at
+  all). Always start from this rule:
+  - **No stutter:** no stop-start inside a paragraph, no two sentences on top of each other, no clipped words, no
+    audible speed change between neighbouring sentences.
+  - **Everything is timed. The Swedish video is the template:** each line is said while its picture is on screen,
+    at the same moment as in the Swedish ad. Each Swedish sentence's start comes from its .srt.
+  - **Pauses as in the Swedish:** about 0.2 s (the Swedish ads' median is 0.1-0.4 s). A longer pause goes only
+    where the Swedish has one.
+  - **Fit the length with the text, never with pauses or speed.** Before generating the voice, compare each
+    translated paragraph's length with the Swedish paragraph. Shorten a translation that runs long and lengthen
+    one that runs short, with natural phrasing and the same content. Tempo stays at 1.00-1.08 and the same within a
+    paragraph.
+  - **Gate:** after planning, run `check_vo_flow.py SENT_DIR SV_TXT` (in `.claude/skills/ad-video-localizer/scripts/`).
+    Render only when it prints OK. On FAIL, rewrite the lines and generate a new paragraph take; never deliver a FAIL.
+    Put each ad's gate line in the delivery report. `build_voiceover.py` refuses plans with overlapping sentences.
+  - What went wrong in NO/DK batch 5 is in the batch 5 section below and in the `ad-video-localizer` lessons.
 - For ad iterations (new versions, hooks or concepts from an existing ad, ad breakdowns, labeling
   winners, planning the next batch), use the `ad-iterations` skill for any brand. For Norrtvätt /
   Maskinrent / Uproot Clean, also use `norrtvatt-iterations`, which holds the brand facts, the ad
@@ -66,6 +83,9 @@ their files by length on 2026-11-19. Don't search Ads Manager or GitHub for them
 - **Same ad, new language.** Keep the footage, content, offer and structure. Change only the language, brand
   name, currency and domain. Translate from the Swedish script, and use the Norwegian one as support. Scripts and
   .srt files sit next to the videos (`manus_*.txt`, same name `.srt`).
+- **The voice flows and is timed like the Swedish** (user, 2026-12-20): see the voice rule under the standing video
+  preferences above. Write each translation to the Swedish paragraph's length, and pass `check_vo_flow.py` before
+  rendering.
 - **Ask the user first,** before anything costs credits: the voices (gender and age per ad), the brand and
   product names, the price in local currency and the domain.
 - **Already in Danish:** all 26 (2026-11-20), in `leverans/danmark/` on `claude/funny-rubin-truuco`: A1 C1-C3 are the
@@ -225,6 +245,15 @@ video48, video53, video54, video49) are in both languages:
 - **Tools and lessons:** `leverans/underlag/nodk_batch5/` (swapping text on moving cards and end cards frame by frame,
   tracked badges, pill masks, rescuing a LaMa part after a full disk; `.git` is about 30 GB, so move finals into the repo
   instead of copying them).
+- **The voice fails the flow rule (found 2026-12-20; every ad fails `check_vo_flow.py`).** `plan_on_reference.py` put
+  every sentence on its Swedish start:
+  - **Long pauses.** Where the translation read faster than the Swedish, the planner filled the slack with pauses of
+    0.7-1.2 s. In DK C2-C4 that is 35-37 of 56 pauses, where the Swedish has about 0.2 s, so the voice stops and starts.
+    NO C2-C4 have 13-14 such pauses.
+  - **Too long, not timed.** The Norwegian video55 (NO C11) ran far longer than the Swedish. The planner hit tempo
+    1.08 and still put eight sentences on top of each other (two voices at once from 4:19), up to 25 s off the
+    picture. DK C11 is up to 7.5 s off. NO C14 has three small overlaps and is up to 3.3 s off.
+  - **Fix:** rewrite the lines to the Swedish lengths and generate new takes. Not done; it waits for the user's go.
 
 ## Batch 11: new concepts for audiences without pets (2026-12-10)
 

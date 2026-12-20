@@ -39,6 +39,18 @@ video54, video49). Ordningen kommer från Ad account 3:s export (`meta/annonsstr
 
 ## Lärdomar
 
+- **Rösten flyter inte och är inte tajmad (hittat 2026-12-20, användarens feedback).** Alla 30 rösterna faller i
+  `check_vo_flow.py` (i `.claude/skills/ad-video-localizer/scripts/`). `plan_on_reference.py` lade varje mening på sin
+  svenska start och fyllde ut med pauser och tempo:
+  - **Långa pauser.** Danskan läste snabbare och fick pauser på 0,7–1,2 s i 35–37 av 56 meningsbyten i DK C2–C4,
+    mot cirka 0,2 s på svenska. Rösten stannar och startar igen. NO C2–C4 har 13–14 sådana.
+  - **För lång text.** Norskan i video55 (NO C11) var för lång: tempo 1,08 och ändå åtta meningar ovanpå varandra
+    (två röster samtidigt från 4:19), upp till 25 s fel mot bilden. DK C11 ligger upp till 7,5 s fel och NO C14
+    upp till 3,3 s, med tre små överlapp.
+
+  Regeln framåt står i CLAUDE.md: anpassa längden med texten, ha svenska pauser, kör grinden före rendering. Om
+  annonserna görs om är det i den ordningen: NO C11, DK C11, NO C14, DK C2–C7 och sedan resten.
+
 - **Disken.** `.git` är cirka 30 GB och tar det mesta av sessionens diskutrymme. Flytta färdiga filmer till repot (inte
   kopiera), committa i omgångar och radera mellanfiler (renderade b7-källor, PNG-sekvenser) när de är använda. När disken
   tog slut dog LaMa-kodarna och lämnade mp4-filer utan `moov`.

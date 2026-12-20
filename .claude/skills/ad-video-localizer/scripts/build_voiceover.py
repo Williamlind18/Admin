@@ -53,9 +53,19 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--stretch", choices=["atempo", "rubberband"], default="atempo",
                     help="speed-up filter; atempo sounds natural on speech, rubberband sounded robotic")
+    ap.add_argument("--allow-overlap", action="store_true",
+                    help="build even if planned sentences overlap (never for a delivery: two voices at once)")
     a = ap.parse_args()
     F = {s["id"]: s for s in load_json(os.path.join(a.sent_dir, "fused.json"))["sentences"]}
     P = load_json(os.path.join(a.sent_dir, "plan.json"))
+    # Overlapping sentences are summed below, so the listener hears two sentences at once ("hackar").
+    # Norwegian video55 (NO/DK batch 5) shipped like that. Refuse unless explicitly allowed.
+    seq = sorted(P["items"], key=lambda it: it["start"])
+    ov = [(x["id"], y["id"], round(x["end"] - y["start"], 2)) for x, y in zip(seq, seq[1:])
+          if "end" in x and y["start"] < x["end"] - 0.01]
+    if ov and not a.allow_overlap:
+        sys.exit(f"plan.json has overlapping sentences {ov[:6]} - shorten the script or re-plan; "
+                 "run check_vo_flow.py before building")
     rb = a.stretch == "rubberband" and has_rubberband()
     if a.stretch == "rubberband" and not rb:
         print("note: rubberband filter missing - using atempo")

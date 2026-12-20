@@ -28,6 +28,10 @@ render ~3-4 min).
   rubberband filter made the voice sound metallic/robotic from the first sped-up sentence on; the
   unstretched opening sounded "perfect". Keep speed-ups small (aim ≤ 1.08).
 - **Pauses:** short and even, about 0.2 s between sentences. Long gaps were the main complaint.
+- **New markets (NO, DK, any new language): flowing and timed** (user, 2026-12-20). The voice must never stop-start,
+  stutter or overlap, and every line lands on its picture as in the Swedish ad. Fit each paragraph's length with the
+  text, not with pauses or tempo, and pass `scripts/check_vo_flow.py` before rendering. See `references/lessons.md`,
+  "Flowing, timed voice in new markets".
 - **Script:** natural, flowing target language. You may rephrase for flow and fit, and should adapt it to
   their product, prices and offers.
 - **Never remove content the user wants kept.** Flag risky claims once and let them decide.

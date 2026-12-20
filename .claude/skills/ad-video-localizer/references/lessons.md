@@ -183,10 +183,10 @@ was female).
   the same sentences, snapped to real silences) matched the ElevenLabs Scribe word times on every checked boundary;
   feed its cuts to `split_takes.py --cuts`. Scribe (`creative_transcribe_audio`, 0 credits) gives word times, but
   they run ~0.15-0.3 s late and every status call dumps all words into the context, so use it only to verify.
-- **Timing:** `scripts/plan_on_reference.py` puts each sentence near the original sentence start (from the .srt),
-  with tempo 0.92-1.08 and pauses 0.2-1.2 s. Danish ran 5-23 % shorter than Swedish; c8 needed 0.92 and ~0.8 s
-  pauses, and where the Swedish voice itself was slow (one sentence 9 s vs 6 s) let the pauses there grow rather
-  than drift 2 s off the footage.
+- **Timing:** `scripts/plan_on_reference.py` puts each sentence near the original sentence start (from the .srt).
+  Danish ran 5-23 % shorter than Swedish. In November we filled that with ~0.8 s pauses and tempo down to 0.92;
+  the user later heard that as stop-start. **Superseded (2026-12-20):** fit the length with the text and keep
+  pauses Swedish-like. See "Flowing, timed voice in new markets" below and `check_vo_flow.py`.
 - **Loudness:** Danish v4 voices peak higher than the Swedish deliveries, so scaling to the Swedish RMS clips.
   Mix voice + bed at the Swedish voice/music ratio, then two-pass `loudnorm` to the Swedish ad's integrated loudness
   (≈ −15 LUFS, TP −1.5).
@@ -492,3 +492,36 @@ line, and the rest of the parent (body, ending, offer, length, music) is untouch
 - **Higgsfield b-roll:** the default video model (seedance_2_5) gives 5 s 9:16 clips for 35 credits, realistic enough
   for hands-and-objects shots. Max 6 jobs at a time. "Baby bottle … creamy" was blocked by the filter; "a bowl of
   oatmeal porridge and a glass of oat drink" passed.
+
+## Flowing, timed voice in new markets (user feedback after NO/DK batch 5, 2026-12-20)
+The user heard several NO/DK ads "hacka" and "stamma" (stop-start, stutter-like) and at least one that was not timed at
+all. Their rule now applies to every version for a new market: **the voice flows from start to finish, and every
+line is timed to what is shown, with the Swedish video as the template.**
+- **What went wrong.** `plan_on_reference.py` snapped every sentence to its Swedish start and treated pauses (0.2-1.2 s)
+  and tempo (1.00-1.08) as slack. Two failures followed:
+  - **Shorter translation:** the slack became pauses. DK C2-C4 had pauses of 0.7-1.2 s at 35-37 of 56 sentence
+    breaks, where the Swedish has about 0.2 s. That is the stop-start sound.
+  - **Longer translation:** the tempo hit 1.08 and the solver then overlapped sentences. NO video55 had eight
+    overlaps of up to 3.8 s (two voices at once from 4:19) and lagged the picture by up to 25 s.
+
+  `build_voiceover.py` summed overlapping clips silently; it now refuses them. Tempo jumps of 0.03-0.08 between
+  neighbouring sentences added audible speed changes.
+- **Fit with the text, not with pauses or speed.** After translating, estimate each paragraph's spoken length at the
+  voice's measured rate. The target is the span of the same Swedish paragraph (first start to last end in the
+  reference .txt), within about ±5 %. Shorten long lines and lengthen short ones with natural phrasing and the same
+  content before any credits are spent. Danish ran 5-23 % shorter than Swedish; Norwegian video55 ran much longer.
+- **Plan with Swedish-like pauses:** `--gmin 0.15 --gmax 0.5 --tmin 1.0 --tmax 1.08`, and keep one tempo per
+  paragraph. A pause longer than 0.5 s only where the Swedish has one.
+- **Gate:** `check_vo_flow.py SENT_DIR SV_TXT` fails on:
+  - an overlap;
+  - a start more than 0.5 s from the Swedish start, or a mean deviation over 0.25 s;
+  - a pause longer than max(0.5 s, the Swedish pause + 0.25 s);
+  - a tempo over 1.08, or a tempo jump over 0.03;
+  - a voice that ends after the video.
+
+  Render only on OK. On FAIL, the failing lines show where the text is too long (off picture or overlap) or too
+  short (long pauses). Rewrite those lines and generate a new paragraph take. Report each ad's gate line in the
+  delivery.
+- **Cut sentences only at real silences.** ElevenLabs word timings gave sentence breaks with gaps of only 0.03-0.04 s.
+  A cut at their midpoint can clip a word's tail or onset. Snap cuts to the quietest frame near the break
+  (`espeak_cuts.py` snaps to real silences), and listen-check boundaries flagged as tight.

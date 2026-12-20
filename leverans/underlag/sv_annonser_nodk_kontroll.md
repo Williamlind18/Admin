@@ -31,12 +31,16 @@ annonser läggs upp. Statiska annonser (MOF Bilder, BOF-bilder, Natives) är int
 
 ## Kön, i ordning
 
+När användaren skriver "dags för nästa batch" tas nästa rad här, oavsett marknad. Rader märkta **egna landningssidor** har
+koncept med egen landningssida och egna primärtexter: säg till användaren direkt när de står på tur, innan produktionen
+börjar, så att sidor och texter hinner göras för marknaden (användaren, 2026-12-20).
+
 | NO/DK-batch | Svenska annonser |
 |---|---|
 | **6** | b4.1 C9 (Maskinrent 7, tvättomaten), b5 C1 (Maskinrent 8, tvättknep), b8.1 C1 video50, b8.1 C2 video52, b8.1 C3 video51, b8.1 C4 video58, b8.1 C5 video57, b9 C1 video60, b9 C2 video63, b9 C3 video61, b9 C4 video64, b9 C5 video62, b9.1 C1 video59, b9.1 C2 video67, b9.1 C3 video65 (Maskinrent video65) |
 | 7 | b9.1 C5 video65 (morfar Cooper), b10 C1 H1–H3, b10 C2 H1–H3, b10 C3 H1–H3, b10 C4 H1–H3, b10 C5 H1–H2 |
-| 8 | b10 C5 H3, b11 C1 H1–H3, b11 C2 H1–H3, b11 C3 H1–H3, b11 C4 H1–H3, b11 C5 H1–H2 |
-| 9 | b11 C5 H3, b12 C1–C5 (video68, 74, 56, 72, 71), b12.1 C1–C5 (video77, 75, 73, 76, 70), b12.2 C1–C4 (video78, 80, 79, 81) |
+| 8 (**egna landningssidor**: batch 11-koncepten) | b10 C5 H3, b11 C1 H1–H3, b11 C2 H1–H3, b11 C3 H1–H3, b11 C4 H1–H3, b11 C5 H1–H2 |
+| 9 (**egna landningssidor** för b11 C5 H3) | b11 C5 H3, b12 C1–C5 (video68, 74, 56, 72, 71), b12.1 C1–C5 (video77, 75, 73, 76, 70), b12.2 C1–C4 (video78, 80, 79, 81) |
 
 Filerna (svensk leverans @ gren): video50, 56, 59, 68, 74, 75 i `leverans/uproot_sv/` @ `claude/funny-rubin-truuco`; video51,
 64, 67, 73 @ `claude/quirky-mayer-tsglxb`; video52, 61, 70, 80 @ `claude/focused-hamilton-930j6d`; video57, 63, 72, 77,
@@ -44,6 +48,14 @@ Maskinrent 7 tvättomaten och Maskinrent 8 tvättknep @ `claude/ecstatic-thompso
 76 @ `claude/inspiring-feynman-uo7z24`; video62, 71, 78, 79, 81 @ `claude/zealous-dijkstra-nzvyw0`; video65 morfar Cooper @
 `claude/focused-hamilton-930j6d`; nb10/nb11 i `leverans/batch10/` och `leverans/batch11/` @ `claude/funny-rubin-truuco`.
 Videorna "Maskinrent SE Ny batch 13 - C1–C14" är uppladdade i Norrtvatt 1 men har inga annonser än; de kommer efter b12.2.
+Batch 12-koncepten (Hundfilten, Torkställningen, Lakanen, Fjorton mil, Näsblind) har också egna landningssidor och texter
+(`leverans/batch12/`); när de går live i Sverige får de samma märkning här.
+
+Landningssidor och primärtexter för batch 11: `leverans/batch11/landningssidor_b11_brief.md` och
+`leverans/batch11/primartexter_b11.md` @ `claude/kind-hopper-3latmk` (registret över sidorna: `landningssidor_batch11.md` där).
+
+**En ny marknad:** först de 26 i lanseringssetet (CLAUDE.md), sedan samma svenska ordning uppifrån i tabellen nedan, utan de
+annonser lanseringssetet redan täcker, Black Friday, K1–K4 och dubbletter. Skriv in marknadens framsteg här.
 
 ## Alla svenska videoannonser
 
@@ -177,21 +189,21 @@ Videorna "Maskinrent SE Ny batch 13 - C1–C14" är uppladdade i Norrtvatt 1 men
 | 2026-12-10 | b10 C5 H1 | 53.07 | nb10_C5_H1 | kö |
 | 2026-12-10 | b10 C5 H2 | 52.5 | nb10_C5_H2 | kö |
 | 2026-12-10 | b10 C5 H3 | 54.8 | nb10_C5_H3 | kö |
-| 2026-12-14 | b11 C1 H1 | 258.3 | nb11_C1_H1 | kö |
-| 2026-12-14 | b11 C1 H2 | 256.62 | nb11_C1_H2 | kö |
-| 2026-12-14 | b11 C1 H3 | 255.21 | nb11_C1_H3 | kö |
-| 2026-12-14 | b11 C2 H1 | 245.91 | nb11_C2_H1 | kö |
-| 2026-12-14 | b11 C2 H2 | 245.63 | nb11_C2_H2 | kö |
-| 2026-12-14 | b11 C2 H3 | 245.01 | nb11_C2_H3 | kö |
-| 2026-12-14 | b11 C3 H1 | 249.38 | nb11_C3_H1 | kö |
-| 2026-12-14 | b11 C3 H2 | 248.32 | nb11_C3_H2 | kö |
-| 2026-12-14 | b11 C3 H3 | 247.67 | nb11_C3_H3 | kö |
-| 2026-12-14 | b11 C4 H1 | 250.95 | nb11_C4_H1 | kö |
-| 2026-12-14 | b11 C4 H2 | 248.94 | nb11_C4_H2 | kö |
-| 2026-12-14 | b11 C4 H3 | 251.08 | nb11_C4_H3 | kö |
-| 2026-12-14 | b11 C5 H1 | 221.99 | nb11_C5_H1 | kö |
-| 2026-12-14 | b11 C5 H2 | 222.77 | nb11_C5_H2 | kö |
-| 2026-12-14 | b11 C5 H3 | 224.27 | nb11_C5_H3 | kö |
+| 2026-12-14 | b11 C1 H1 | 258.3 | nb11_C1_H1 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C1 H2 | 256.62 | nb11_C1_H2 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C1 H3 | 255.21 | nb11_C1_H3 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C2 H1 | 245.91 | nb11_C2_H1 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C2 H2 | 245.63 | nb11_C2_H2 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C2 H3 | 245.01 | nb11_C2_H3 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C3 H1 | 249.38 | nb11_C3_H1 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C3 H2 | 248.32 | nb11_C3_H2 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C3 H3 | 247.67 | nb11_C3_H3 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C4 H1 | 250.95 | nb11_C4_H1 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C4 H2 | 248.94 | nb11_C4_H2 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C4 H3 | 251.08 | nb11_C4_H3 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C5 H1 | 221.99 | nb11_C5_H1 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C5 H2 | 222.77 | nb11_C5_H2 | kö (**egna landningssidor**) |
+| 2026-12-14 | b11 C5 H3 | 224.27 | nb11_C5_H3 | kö (**egna landningssidor**) |
 | 2026-12-17 | b12 C1 | 87.25 | video68 | kö |
 | 2026-12-17 | b12 C2 | 225.27 | video74 | kö |
 | 2026-12-17 | b12 C3 | 285.17 | video56 | kö |

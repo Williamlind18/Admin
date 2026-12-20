@@ -203,11 +203,29 @@ Seven more Swedish ads exist in Norwegian:
 - **Voices:** "Norsk äldre man 55-60 år" `iWsqLB1KXhKYZqry79ma` for men, "medelålders kvinna - NO" `wmWNq8zv8Au6slnVf0MZ`
   for women.
 
-## Which Swedish ads go to NO/DK next (checked 2026-12-20)
+## "Dags för nästa batch": which ads are next, in every market (checked 2026-12-20)
 
 `leverans/underlag/sv_annonser_nodk_kontroll.md` lists every Swedish video ad in Meta upload order, the Swedish film
-behind it and its NO/DK version, and holds the queue: NO/DK batch 6-9 (60 ads). Read it before every NO/DK batch, take
-the next 15 in that order, and update it afterwards.
+behind it and its NO/DK version, and holds the queue. When the user writes "dags för nästa batch" (any market), take the
+next 15 from that order without asking which ones, and update the file afterwards.
+- **NO and DK:** batch 1-5 are done. Next, in this order (user, 2026-12-20):
+  - **NO/DK batch 6:** b4.1 C9 (Maskinrent 7, tvättomaten) and b5 C1 (Maskinrent 8, tvättknep), both missed in batch 3;
+    then b8.1 C1-C5 (video50, 52, 51, 58, 57), b9 C1-C5 (video60, 63, 61, 64, 62), b9.1 C1-C3 (video59, 67, 65 Maskinrent).
+  - **NO/DK batch 7:** b9.1 C5 (video65, morfar Cooper), b10 C1 H1 to b10 C5 H2.
+  - **NO/DK batch 8:** b10 C5 H3, b11 C1 H1 to b11 C5 H2. **New concepts with their own landing pages and primary texts.**
+  - **NO/DK batch 9:** b11 C5 H3 (**new concept**), b12 C1-C5 (video68, 74, 56, 72, 71), b12.1 C1-C5 (video77, 75, 73, 76,
+    70), b12.2 C1-C4 (video78, 80, 79, 81).
+  - After that: new Swedish ads in upload order (the "Maskinrent SE Ny batch 13" videos are uploaded but not live yet).
+- **A new market:** the 26 launch-set ads first (section below), then the same Swedish order from the top of the file,
+  skipping ads the launch set already covers, Black Friday, K1-K4 and duplicates. Note each market's progress in the file.
+- **Say it straight away when concept ads with their own landing pages and primary texts are up** (user, 2026-12-20,
+  "detta är viktigt"). Before starting any batch, check whether it holds such ads, and if it does, tell the user in the
+  first reply, before production starts, so they can have the market's landing pages and primary texts made in time.
+  Today that is the batch 11 concepts (NO/DK batch 8 and the first ad of batch 9): pages and texts in
+  `leverans/batch11/landningssidor_b11_brief.md` and `leverans/batch11/primartexter_b11.md` @ `claude/kind-hopper-3latmk`.
+  Later it is the batch 12 concepts (Hundfilten, Torkställningen, Lakanen, Fjorton mil, Näsblind; `leverans/batch12/`
+  `landningssidor_b12_brief.md` and `annonstexter_b12.md`) once they are live in Sweden, and any later concept batch with its
+  own pages. The other ads use the standard product page and the usual text (batch 10 keeps its parents' text and page).
 - **Order = Meta upload order** (ad set start date, then C number) in "Norrtvatt 1", where the Swedish ads were rebuilt on
   2026-11-29; the original dates before that are in the Ad account 3 export (`meta/annonsstruktur/` @
   `claude/kind-hopper-3latmk`). Not the order the files were made.
@@ -283,6 +301,8 @@ README first: file list, build order, the user's decisions and the landing page 
   another session from `landningssidor_b11_brief.md`. Do not build or change store pages from here.
 - **Offer in all five:** two packs, "40 % rabatt", 619 kr, lasts two years (the user's decision; the real discount is
   about 38 %).
+- **Other markets:** batch 11 is NO/DK batch 8 (and the first ad of batch 9). Tell the user as soon as it is up, before any
+  production, so the market's landing pages and primary texts can be made (see "Dags för nästa batch" above).
 
 ## Batch 12: new concepts from the core buyer (2026-12-14)
 
@@ -297,6 +317,8 @@ Five new concepts (C1–C5) built on who buys most and on that buyer's everyday 
   `landningssidor_b12_brief.md` is the build brief for one landing page per concept (C1 too), with stills in
   `landningssidor/bilder/`. The pages are built in another session, on Ark, like the five live batch 11 pages. Do not
   build or change store pages from here.
+- **Other markets:** these concepts have their own landing pages and texts too. When they are live in Sweden and come up
+  in another market's queue, tell the user straight away (see "Dags för nästa batch" above).
 - **Core buyer:** a woman aged 55–64 with a dog, in a house in a small town or the countryside. Batch 11's concepts
   were untested when batch 12 was written, so batch 12 does not build on their results.
 - **Concepts:** C1 Hundfilten, C2 Torkställningen, C3 Lakanen, C4 Fjorton mil, C5 Näsblind. Build order C1, C2, C5,

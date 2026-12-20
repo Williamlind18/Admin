@@ -203,6 +203,19 @@ Seven more Swedish ads exist in Norwegian:
 - **Voices:** "Norsk äldre man 55-60 år" `iWsqLB1KXhKYZqry79ma` for men, "medelålders kvinna - NO" `wmWNq8zv8Au6slnVf0MZ`
   for women.
 
+## Which Swedish ads go to NO/DK next (checked 2026-12-20)
+
+`leverans/underlag/sv_annonser_nodk_kontroll.md` lists every Swedish video ad in Meta upload order, the Swedish film
+behind it and its NO/DK version, and holds the queue: NO/DK batch 6-9 (60 ads). Read it before every NO/DK batch, take
+the next 15 in that order, and update it afterwards.
+- **Order = Meta upload order** (ad set start date, then C number) in "Norrtvatt 1", where the Swedish ads were rebuilt on
+  2026-11-29; the original dates before that are in the Ad account 3 export (`meta/annonsstruktur/` @
+  `claude/kind-hopper-3latmk`). Not the order the files were made.
+- **Identify each ad by its Meta video length** (`ads_get_ad_videos`; Ad account 3 still answers for its videos) matched
+  to the Swedish file's ffprobe length. Never by file name: "Maskinrent 3/7/8" and "video65" each name several ads. That
+  name clash is why b4.1 C9 (Maskinrent 7, tvättomaten) and b5 C1 (Maskinrent 8, tvättknep) were missed in batch 3.
+- Black Friday ads are skipped. K1-K4 (September tests, no files in the repo) wait for the user.
+
 ## DK batch 2 (2026-11-25)
 
 The same seven ads in Danish: `leverans/danmark_batch2/Nordvask DK batch 2 - C1.mp4` to `C7.mp4` on
@@ -239,7 +252,7 @@ The next 15 Swedish ads in Meta upload order (b7 C2 H3, b7 C3 H1–H3, b7 C4 H1�
 video48, video53, video54, video49) are in both languages:
 - **Files:** `leverans/norge_batch5/Nordvask NO batch 5 - C1.mp4` to `C15.mp4` and `leverans/danmark_batch5/Nordvask DK batch 5 -
   C1.mp4` to `C15.mp4` on `claude/funny-rubin-truuco`, each with an .srt; scripts in `manus/`. The READMEs map each file to its
-  Swedish source. The next batch starts with ny batch 8.1 (video50, 52, 51, 58, 57).
+  Swedish source. The next batch is NO/DK batch 6 in `leverans/underlag/sv_annonser_nodk_kontroll.md` (it starts with two missed ads).
 - **Text-free copies** of the five batch 8 ads: `leverans/underlag/textfri/textfri_21_video55` to `textfri_25_video49`.
 - **Danish** says "FRI FRAGT" and shows shopnordvask.dk; Norwegian end cards have no domain.
 - **Tools and lessons:** `leverans/underlag/nodk_batch5/` (swapping text on moving cards and end cards frame by frame,

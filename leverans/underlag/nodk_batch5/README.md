@@ -3,8 +3,8 @@
 Leveransen: `leverans/norge_batch5/` och `leverans/danmark_batch5/` (README där mappar varje fil mot sin svenska källa).
 De 15 annonserna: b7 C2 H3, b7 C3 H1–H3, b7 C4 H1–H3, b7 C5 H1–H3 och ny batch 8 C1–C5 (video55, video48, video53,
 video54, video49). Ordningen kommer från Ad account 3:s export (`meta/annonsstruktur/raw/cbo_maskinrent/` på
-`claude/kind-hopper-3latmk`) och videotitlarna "Norrtvätt ny batch 8 - C1..C10". Nästa batch: ny batch 8.1
-(video50, 52, 51, 58, 57).
+`claude/kind-hopper-3latmk`) och videotitlarna "Norrtvätt ny batch 8 - C1..C10". Nästa batch står i
+`leverans/underlag/sv_annonser_nodk_kontroll.md` (NO/DK batch 6, som börjar med två annonser som missades i batch 3).
 
 ## Arbetsgång
 

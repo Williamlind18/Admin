@@ -149,7 +149,8 @@ ElevenLabs-flödet med alla NO/DA-tagningar: `Hi8akQQvFwQUVL7O9SMo` (cirka 17 50
 
 Nästa 15 i uppladdningsordning (Meta) efter batch 4: resten av ny batch 7 och ny batch 8. NO/DK-leveranser:
 `leverans/norge_batch5/` och `leverans/danmark_batch5/` på `claude/funny-rubin-truuco` (C1–C15 i den här ordningen).
-Verktyg och lärdomar: `leverans/underlag/nodk_batch5/README.md`. Nästa batch börjar med ny batch 8.1 (video50, 52, 51, 58, 57).
+Verktyg och lärdomar: `leverans/underlag/nodk_batch5/README.md`. Nästa batch och hela kön: `sv_annonser_nodk_kontroll.md` (kontroll
+2026-12-20: b4.1 C9 och b5 C1 hade missats och ligger först i NO/DK batch 6).
 
 | C | Svensk annons | Svensk fil | Ren källa för bilden | Röst NO / DA | Musik | Caption y | Svenska kort och skyltar |
 |---|---|---|---|---|---|---|---|

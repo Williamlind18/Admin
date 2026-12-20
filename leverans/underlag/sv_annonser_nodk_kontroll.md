@@ -22,8 +22,8 @@ annonser läggs upp. Statiska annonser (MOF Bilder, BOF-bilder, Natives) är int
   svensk annons, och lanseringssetets A3 C1 (video5) finns inte heller bland de svenska annonserna; det är extra, inte fel.
 - **Black Friday** (BF Hero och BF våg 1, 17 videor) hoppas över med flit: de är BF-versioner av vinnare som redan finns, och
   erbjudandet är slut.
-- **K1–K4** (2026-09-25, pausade sedan september) har inga filer i repot (68,9 / 54,8 / 99,0 / 52,2 s). Användaren avgör om de
-  ska med.
+- **K1–K4** (2026-09-25, pausade sedan september) har inga filer i repot (68,9 / 54,8 / 99,0 / 52,2 s). De hoppas över
+  (användaren, 2026-12-20).
 - **Dubbletter:** b2 C2 = b1 C4 (Maskinrent 3, 30 s) och b9.1 C4 = b8.1 C5 (video57) är samma video. b8.1 C4 (video58) är samma
   film som Maskinrent 10 (b5.1 C1) men med nytt svenskt manus och ny röst, så den räknas som egen annons.
 - **Kö:** 60 svenska videoannonser saknar NO/DK: de 2 missade och ny batch 8.1, 9, 9.1, 10, 11, 12, 12.1 och 12.2 (58 st,
@@ -49,10 +49,10 @@ Videorna "Maskinrent SE Ny batch 13 - C1–C14" är uppladdade i Norrtvatt 1 men
 
 | Uppladdad | Annons | Längd (s) | Svensk film | NO/DK |
 |---|---|---|---|---|
-| 2026-09-25 | K1 | 68.94 | okänd (68,9 s, ingen fil i repot) | – |
-| 2026-09-25 | K2 | 54.78 | okänd (54,8 s) | – |
-| 2026-09-25 | K3 | 98.99 | okänd (99,0 s) | – |
-| 2026-09-25 | K4 | 52.17 | okänd (52,2 s) | – |
+| 2026-09-25 | K1 | 68.94 | okänd (68,9 s, ingen fil i repot) | hoppas över |
+| 2026-09-25 | K2 | 54.78 | okänd (54,8 s) | hoppas över |
+| 2026-09-25 | K3 | 98.99 | okänd (99,0 s) | hoppas över |
+| 2026-09-25 | K4 | 52.17 | okänd (52,2 s) | hoppas över |
 | 2026-09-30 | b1 C1 | 110.43 | Maskinrent 1 | lansering A2 C3 |
 | 2026-09-30 | b1 C2 | 135 | Maskinrent 2 | lansering A2 C2 |
 | 2026-09-30 | b1 C3 | 289.97 | video2 (b1 C3, med musik) | lansering A1 C1 |

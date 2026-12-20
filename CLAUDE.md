@@ -214,7 +214,7 @@ the next 15 in that order, and update it afterwards.
 - **Identify each ad by its Meta video length** (`ads_get_ad_videos`; Ad account 3 still answers for its videos) matched
   to the Swedish file's ffprobe length. Never by file name: "Maskinrent 3/7/8" and "video65" each name several ads. That
   name clash is why b4.1 C9 (Maskinrent 7, tvättomaten) and b5 C1 (Maskinrent 8, tvättknep) were missed in batch 3.
-- Black Friday ads are skipped. K1-K4 (September tests, no files in the repo) wait for the user.
+- Black Friday ads and K1-K4 (September tests, no files in the repo) are skipped (user, 2026-12-20).
 
 ## DK batch 2 (2026-11-25)
 

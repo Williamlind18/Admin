@@ -1,0 +1,258 @@
+# ScandiWash MachineClean – A5-C5 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Ongeveer een jaar geleden stopte ik ermee om huisdiereigenaren een machinereiniger aan te raden.
+   (sv 0.1 s) För ett år sen slutade jag be djurägare köra maskinrengörare i sina tvättmaskiner.
+
+2. Als je schone was nog steeds muf ruikt, wat je ook probeert, luister dan nu even.
+   (sv 5.5 s) Om din rena tvätt fortfarande luktar unket, vad du än testar, så lyssna nu.
+
+3. Ik heet Danny.
+   (sv 10.6 s) Jag heter Danny.
+
+4. Ik rijd in een servicebus en repareer al negentien jaar wasmachines.
+   (sv 11.5 s) Jag kör en servicebil och har lagat tvättmaskiner i över nitton år nu.
+
+5. Bijna elk telefoontje gaat over precies hetzelfde, vooral in huizen met huisdieren.
+   (sv 15.5 s) Och nästan varje samtal jag får handlar om samma sak, särskilt i hem med husdjur.
+
+6. De was ruikt muf, ze hebben echt alles al geprobeerd, en nu moet ik maar eens de fout in de machine zien te vinden.
+   (sv 20.7 s) Tvätten luktar unket, de har testat allt de kan komma på, och nu vill de att jag kommer och hittar felet på maskinen.
+
+7. En negen van de tien keer is er niets mis met de machine.
+   (sv 27.5 s) Och nio gånger av tio är det inget fel på maskinen.
+
+8. Mechanisch werkt hij helemaal prima.
+   (sv 30.8 s) Mekaniskt går den alldeles utmärkt.
+
+9. Het probleem is iets waarvan de meeste mensen niet eens weten dat het in hun wasmachine zit.
+   (sv 33.2 s) Problemet är något som de flesta inte ens vet finns i deras tvättmaskin.
+
+10. Achter de trommel zit een afgesloten ruimte die je nooit ziet.
+   (sv 37.6 s) Bakom trumman finns ett slutet utrymme som du aldrig ser.
+
+11. Daar stroomt bij elke was het water doorheen.
+   (sv 41.7 s) Där rinner vattnet igenom vid varje tvätt.
+
+12. Na verloop van tijd hechten wasmiddel, wasverzachter, kalk en dierenhaar zich aan alles daarbinnen.
+   (sv 44.7 s) Med tiden fastnar tvättmedel, sköljmedel, kalk och djurhår på ytorna där inne.
+
+13. En dierenhaar maakt het nog erger.
+   (sv 50.5 s) Och djurhåren gör det värre.
+
+14. Het is bedekt met huidvet, talg, dat nog veel meer resten aantrekt, net zoals een magneet.
+   (sv 52.4 s) De är täckta av hudfett, sebum, som drar till sig ännu mer rester, som en magnet.
+
+15. Die laag vangt nog meer vuil en creëert de perfecte omgeving waarin de aanslag kan groeien.
+   (sv 58.0 s) Den fångar ännu mer smuts och skapar den perfekta miljön för beläggningen att växa.
+
+16. Elke keer dat je wast, stroomt het water precies door die verborgen ruimte.
+   (sv 63.1 s) Varje gång du tvättar rinner vattnet genom just det utrymmet.
+
+17. Het spoelt over de aanslag heen en neemt zo kleine deeltjes mee terug in je kleren.
+   (sv 67.3 s) Det sköljer över beläggningen och tar med sig små partiklar tillbaka in i kläderna.
+
+18. Daar komt de geur vandaan: niet van de was, maar van binnenin de machine.
+   (sv 72.1 s) Det är därifrån lukten kommer: inte från tvätten, utan inifrån maskinen.
+
+19. En nu moet je één ding begrijpen over alles wat je al hebt geprobeerd.
+   (sv 77.1 s) Och nu måste du förstå en sak om allt du redan har testat.
+
+20. Niets daarvan is gemaakt om af te breken wat daarbinnen echt groeit.
+   (sv 80.4 s) Inget av det är gjort för att bryta ner det som faktiskt växer där inne.
+
+21. Ik heb zo ongeveer alles getest wat ik te pakken kon krijgen: tabletten, poeders en vloeibare middelen.
+   (sv 84.5 s) Jag har testat i stort sett allt jag har kunnat få tag på: tabletter, pulver och flytande medel.
+
+22. Ze zijn gemaakt voor zeepresten, wasmiddel en kalk, en dat doen ze best goed.
+   (sv 90.4 s) Det är gjort för tvålrester, tvättmedel och kalk, och det klarar det rätt bra.
+
+23. Maar dat is niet wat er stinkt in een huis met dieren.
+   (sv 95.1 s) Men det är inte det som luktar i ett hem med djur.
+
+24. Het echte probleem is de laag dierenhaar, huidschilfers en biologische aanslag die zich verzamelt in de verborgen ruimte achter de trommel.
+   (sv 98.1 s) Det verkliga problemet är lagret av djurhår, mjäll och biologisk beläggning som samlas i det dolda utrymmet bakom trumman.
+
+25. En ze zijn gewoon niet gemaakt om af te breken wat daar leeft.
+   (sv 106.3 s) Och det är helt enkelt inte gjort för att bryta ner det som lever där.
+
+26. Azijn is ook niet het antwoord.
+   (sv 110.1 s) Ättika är inte svaret heller.
+
+27. Het is een zwak zuur dat nooit bedoeld was om een vettige laag vol dierenhaar op te lossen.
+   (sv 112.4 s) Det är en svag syra som aldrig var tänkt att lösa upp ett fett lager fullt av djurhår.
+
+28. Zuiveringszout heeft hetzelfde probleem: het is maar licht basisch.
+   (sv 117.8 s) Bikarbonat har samma problem: det är bara milt basiskt.
+
+29. Het stroomt door de machine, bereikt de aanslag en doet zo goed als niets.
+   (sv 121.4 s) Det rinner genom maskinen, når beläggningen och gör i stort sett ingenting.
+
+30. En het zelfreinigingsprogramma is waarschijnlijk het meest onbegrepen van allemaal.
+   (sv 126.0 s) Och självrengöringsprogrammet är nog det mest missförstådda av allt.
+
+31. Het is gewoon heet water door dezelfde buizen, en de aanslag leeft elke dag al in warmte en vocht.
+   (sv 129.7 s) Det är bara varmt vatten genom samma rör, och beläggningen lever redan i värme och fukt varje dag.
+
+32. Warmte is niet genoeg.
+   (sv 135.4 s) Värme räcker inte.
+
+33. Zo zit het met al die oplossingen: ze zijn nooit gebouwd voor precies dit probleem.
+   (sv 137.1 s) Så ser det ut med alla de här lösningarna: de byggdes aldrig för just det här problemet.
+
+34. Ze bereiken de aanslag, maar ze kunnen hem niet afbreken.
+   (sv 141.6 s) De når beläggningen, men de kan inte bryta ner den.
+
+35. De geur verdwijnt een dag of twee, misschien een week als je geluk hebt, en dan komt hij terug.
+   (sv 144.7 s) Lukten försvinner en dag eller två, kanske en vecka om du har tur, och sen kommer den tillbaka.
+
+36. Niet omdat je het verkeerde product of programma koos.
+   (sv 150.0 s) Inte för att du valde fel produkt eller fel program.
+
+37. Maar omdat geen van al die producten ooit voor het echte probleem gemaakt was.
+   (sv 152.9 s) Utan för att ingen av produkterna var gjord för att lösa det verkliga problemet.
+
+38. Jarenlang wist ik dit allemaal, maar ik had er geen echt antwoord op.
+   (sv 157.2 s) I flera år visste jag allt det här, men jag hade inget riktigt svar att ge.
+
+39. Ik kon het paneel losschroeven, de bron laten zien en uitleggen waarom niets anders ooit werkte.
+   (sv 161.5 s) Jag kunde skruva loss panelen, visa var lukten kom ifrån och förklara varför inget fungerade.
+
+40. En dan moest ik weer weg en ze zonder oplossing achterlaten.
+   (sv 166.7 s) Och sen fick jag åka därifrån och lämna dem utan en lösning.
+
+41. Dat heeft me altijd dwarsgezeten.
+   (sv 170.4 s) Det har alltid stört mig.
+
+42. Maar een jaar geleden tipte een collega me over tabletten die precies hiervoor zijn.
+   (sv 172.1 s) Men för ungefär ett år sen tipsade en kollega om tabletter gjorda för just det här.
+
+43. Ze breken de biologische aanslag in de afgesloten ruimtes af.
+   (sv 176.8 s) De bryter ner den biologiska beläggningen i de slutna utrymmena.
+
+44. Niet eroverheen spoelen zoals al de rest, maar hem echt helemaal afbreken.
+   (sv 180.5 s) Inte skölja över den som allt annat, utan faktiskt bryta isär den.
+
+45. En nu even een stapje terug, want juist dit is wat mij overtuigde.
+   (sv 184.9 s) Och nu vill jag backa lite, för det här är det som fick mig att ta det på allvar.
+
+46. De enzymen komen helemaal niet van een schoonmaakbedrijf.
+   (sv 188.6 s) Enzymerna i tabletterna kommer inte från ett städföretag.
+
+47. Ze komen oorspronkelijk uit onderzoek van NASA.
+   (sv 192.0 s) De kommer från början från forskning hos NASA.
+
+48. Onderzoekers zochten manieren om biologisch afval af te breken in gewichtloosheid, waar sterke chemicaliën apparatuur beschadigen.
+   (sv 194.9 s) Forskare letade efter sätt att bryta ner biologiskt avfall i tyngdlöshet, där starka kemikalier skadar utrustningen.
+
+49. Hetzelfde probleem als in een wasmachine, als je erover nadenkt: een afgesloten ruimte, biologische aanslag, en niets mag inbijten.
+   (sv 202.2 s) Samma problem som i en tvättmaskin, om man tänker efter: ett slutet utrymme, biologisk beläggning, och inget som får fräta.
+
+50. Dus ontwikkelden ze enzymen die elk een soort aanslag aanvallen: eiwit, vet en zetmeel.
+   (sv 209.7 s) Så de tog fram enzymer som angriper en sorts beläggning var: protein, fett och stärkelse.
+
+51. Elk enzym doet één klus, alleen die klus, en beschadigt verder niets.
+   (sv 215.3 s) Varje enzym gör ett jobb, bara det jobbet, och skadar inget annat.
+
+52. ScandiWash, een klein Scandinavisch bedrijf, pakte dat onderzoek op en kreeg drie van die enzymen in één enkel tablet.
+   (sv 219.9 s) Norrtvätt, ett litet svenskt företag, tog fasta på forskningen och fick in tre av enzymerna i en enda tablett.
+
+53. Het is gemaakt voor precies wat zich opbouwt in de wasmachine, en daarom werkt het waar al het andere faalt.
+   (sv 227.2 s) Den är gjord för just det som byggs upp i tvättmaskinen, och därför fungerar den där allt annat misslyckas.
+
+54. Het tablet heeft drie enzymen die drie verschillende klussen doen.
+   (sv 233.5 s) Tabletten har tre enzymer som gör tre olika jobb.
+
+55. Het eerste, alfa-amylase, lost het laagje wasmiddel en wasverzachter op dat alles tegen de trommel vasthoudt.
+   (sv 237.1 s) Det första, alfa-amylas, löser upp hinnan av tvättmedel och sköljmedel som håller fast allt mot trumman.
+
+56. Als dat laagje loslaat, ligt alles wat erin vastzat bloot.
+   (sv 243.6 s) När hinnan släpper ligger allt som satt fast i den öppet.
+
+57. Het tweede enzym, protease, breekt het eiwit in het dierenhaar zelf af.
+   (sv 247.2 s) Det andra enzymet, proteas, bryter ner proteinet i själva djurhåren.
+
+58. Dierenhaar bestaat uit keratine, een eiwit, en azijn noch gewone reinigers kunnen dat oplossen.
+   (sv 252.0 s) Djurhår består av keratin, ett protein, och varken ättika eller vanliga rengörare kan lösa upp det.
+
+59. Maar protease kan dat wel, dus het haar spoelt weg in plaats van voor altijd in de machine te blijven.
+   (sv 258.4 s) Men proteas kan det, så håren spolas ut i stället för att ligga kvar i maskinen för alltid.
+
+60. Het derde enzym, lipase, haalt de vettige laag van huidschilfers en huidvet weg.
+   (sv 264.1 s) Det tredje enzymet, lipas, tar bort det feta lagret från mjäll och hudfett.
+
+61. Juist van dat vet leven de bacteriën als ze de geur maken.
+   (sv 269.3 s) Det är just det fettet som bakterierna lever av när de skapar lukten.
+
+62. Als het vet weg is, verliezen de bacteriën hun voedsel, en komt de geur niet meer terug.
+   (sv 273.1 s) När fettet är borta förlorar bakterierna sin mat, och lukten slutar komma tillbaka.
+
+63. Ik was sceptisch, eerlijk gezegd.
+   (sv 277.9 s) Jag var skeptisk, ärligt talat.
+
+64. Ik heb elke machinereiniger op de markt getest, en geen enkele had de juiste enzymen. Alleen deze.
+   (sv 280.1 s) Jag har testat varenda maskinrengörare som finns på marknaden, och ingen av dem hade rätt enzymer. Bara den här.
+
+65. Maar na voor-en-nafoto's uit machines van klanten bestelde ik diezelfde avond nog een doosje.
+   (sv 287.0 s) Men efter före- och efterbilder från kunders maskiner beställde jag en ask samma kväll.
+
+66. Ik gaf het aan het ergste geval op mijn lijst: een vrouw met twee husky's en een voorlader, waar ik al drie keer was geweest voor dezelfde muffe geur.
+   (sv 292.1 s) Jag gav den till det värsta fallet på min lista: en kvinna med två huskys och en frontmatare som jag redan hade besökt tre gånger för samma unkna lukt.
+
+67. Vijf dagen later belde ze: de handdoeken roken nergens naar, zelfs de hondenhanddoeken niet.
+   (sv 300.7 s) Fem dagar senare ringde hon: handdukarna luktade ingenting, inte ens hundhanddukarna.
+
+68. Ik reed erheen en schroefde het paneel zelf los.
+   (sv 306.2 s) Jag åkte dit och skruvade loss panelen själv.
+
+69. De aanslag in die ruimte was bijna helemaal weg. Niet losser, niet dunner, maar afgebroken.
+   (sv 308.6 s) Beläggningen i utrymmet var nästan helt borta. Inte lösare, inte tunnare, utan nedbruten.
+
+70. Zonder dat ik de machine uit elkaar haalde, en zonder dat ik iets met de hand schrobde.
+   (sv 315.0 s) Utan att jag tog isär maskinen, och utan att jag skrubbade något för hand.
+
+71. Eén tablet deed wat in negentien jaar niets anders zelfs maar in beweging kreeg.
+   (sv 319.1 s) En tablett klarade det som inget annat på nitton år ens kunnat rubba.
+
+72. Dus begon ik het aan te raden aan elke huisdiereigenaar die ik bezocht.
+   (sv 323.8 s) Så jag började rekommendera den till varje djurägare jag besökte.
+
+73. Daarna vertelde de vrouw met de husky's het aan haar zus, die een golden retriever heeft en een wasmachine van vijf jaar oud die zo erg stonk dat ze de hondenmanden er helemaal niet meer in wasten.
+   (sv 327.5 s) Huskykvinnan berättade för sin syster, som har en golden retriever och en fem år gammal tvättmaskin som luktade så illa att de hade slutat tvätta hundsängarna i den helt och hållet.
+
+74. Een week later stuurde ze een foto van de kinderen die sliepen in vers gewassen dekens, met de hond tussen hen in.
+   (sv 338.0 s) En vecka senare skickade hon en bild på barnen som sov i nytvättade filtar, med hunden mellan sig.
+
+75. Het onderschrift was: de eerste keer dat ze niet naar natte hond ruiken, dank je.
+   (sv 344.2 s) Bildtexten löd: första gången de inte luktar blöt hund, tack.
+
+76. Allemaal hadden ze eerst precies hetzelfde lijstje geprobeerd: azijn, zuiveringszout, het zelfreinigingsprogramma, nieuw wasmiddel en de rubberen ring schrobben.
+   (sv 348.9 s) Varenda en av dem hade testat samma lista först: ättika, bikarbonat, självrengöring, nytt tvättmedel och att skrubba gummilisten.
+
+77. De hele checklist van internet, en niets daarvan was gemaakt om af te breken wat daarbinnen groeit.
+   (sv 358.2 s) Hela checklistan från nätet, och inget av det var gjort för att bryta ner det som växer där inne.
+
+78. Het product heet MachineClean, van ScandiWash.
+   (sv 363.5 s) Produkten heter Maskinrent, från Norrtvätt.
+
+79. Ze hebben het onderzoek gevolgd naar wat er in de machines gebeurt, en iets gebouwd dat precies dat aanpakt.
+   (sv 366.4 s) De har följt forskningen om vad som händer inne i maskinerna, och byggt något som angriper just det.
+
+80. Ik heb het gegeven aan eigenaren van husky's, golden retrievers, herders, labradors, allerlei honden.
+   (sv 371.7 s) Jag har gett den till djurägare med huskys, golden retrievers, schäfrar, labradorer, ja, alla sorters hundar.
+
+81. En het resultaat is altijd hetzelfde: de geur is weg, en de was ruikt weer naar was.
+   (sv 378.2 s) Och resultatet är alltid detsamma: lukten är borta, och tvätten luktar som tvätt igen.
+
+82. Nu is het uitverkoop: vier pakken voor de halve prijs, en gratis verzending.
+   (sv 383.9 s) Just nu är det rea: fyra paket till halva priset, och fri frakt.
+
+83. Dat is genoeg voor je wasmachine voor vier jaar.
+   (sv 389.3 s) Det räcker till din tvättmaskin i fyra år.
+
+84. En je kunt het dertig dagen proberen, anders krijg je je geld terug.
+   (sv 392.1 s) Och du kan prova i trettio dagar, annars får du pengarna tillbaka.
+
+85. Klik op de link en zie het zelf.
+   (sv 395.7 s) Klicka på länken och se själv.
+

@@ -1,0 +1,42 @@
+# ScandiWash MachineClean – A4-C1 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Schone was begint in de wasmachine.
+   (sv 0.1 s) Ren tvätt börjar i tvättmaskinen.
+
+2. Als de wasmachine vuil is, wordt je kleding nooit echt schoon.
+   (sv 2.7 s) Om tvättmaskinen är smutsig, blir kläderna aldrig riktigt rena.
+
+3. Na verloop van tijd hopen wasmiddel, aanslag, vuil en haar zich op in de trommel, en dat krijg je er niet uit als je hem niet grondig schoonmaakt.
+   (sv 6.6 s) Med tiden byggs tvättmedel, avlagringar, smuts och hår upp i trumman, och det går inte att få bort om du inte rengör den ordentligt.
+
+4. Wasmiddel maakt het alleen maar erger, het legt er nog meer vuil op, laag na laag.
+   (sv 15.0 s) Tvättmedel gör bara problemet värre, det lägger på ännu mer smuts, lager på lager.
+
+5. Ik ben de machine gaan schoonmaken met deze tabletten.
+   (sv 21.0 s) Jag började rengöra maskinen med de här tabletterna.
+
+6. Zo handig: geen afmeten, en ze zijn allemaal apart verpakt.
+   (sv 23.9 s) Så smidigt: inget mätande, och de är inslagna en och en.
+
+7. Leg er een in de trommel en zet een heet programma of trommelreiniging aan, dan maakt hij alles voor je schoon.
+   (sv 28.1 s) Lägg en i trumman och kör ett varmt program eller trumrengöring, så rengör den allt åt dig.
+
+8. Hij doodt negenennegentig procent van de bacteriën die slechte geur veroorzaken.
+   (sv 34.5 s) Den dödar nittionio procent av bakterierna som orsakar dålig lukt.
+
+9. Een enzym lost ook voorzichtig het haar in de machine op.
+   (sv 38.9 s) Ett enzym löser också varsamt upp håret i maskinen.
+
+10. Ze passen in alle wasmachines, zowel voorladers als bovenladers.
+   (sv 42.5 s) De passar alla tvättmaskiner, både frontmatade och toppmatade.
+
+11. Ik heb MachineClean hieronder gelinkt.
+   (sv 46.7 s) Jag har länkat Maskinrent här nedanför.
+
+12. Nu: tot vijftig procent korting, gratis verzending en dertig dagen je geld terug.
+   (sv 49.4 s) Just nu: upp till femtio procent rabatt, fri frakt och pengarna tillbaka i trettio dagar.
+
+13. Je gaat het verschil geweldig vinden, in de machine en aan je kleding.
+   (sv 55.1 s) Du kommer älska skillnaden, i maskinen och på kläderna.
+

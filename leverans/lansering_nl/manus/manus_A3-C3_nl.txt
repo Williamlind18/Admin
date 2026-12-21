@@ -1,0 +1,168 @@
+# ScandiWash MachineClean – A3-C3 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Je wasmachine is eigenlijk viezer dan je wc.
+   (sv 0.1 s) Din tvättmaskin är smutsigare än din toalett.
+
+2. En elke keer dat je je kleren wast, was je ze gewoon in dat vuil.
+   (sv 3.5 s) Och varje gång du tvättar dina kläder, tvättar du dem i den smutsen.
+
+3. Ik dacht lang dat het wasmiddel de machine meteen schoonmaakte, samen met de kleren.
+   (sv 7.8 s) Jag trodde länge att tvättmedlet rengjorde maskinen samtidigt som kläderna.
+
+4. Je doet er wasmiddel in, hij draait, en hij spoelt.
+   (sv 12.5 s) Man häller i tvättmedel, den snurrar, den sköljer.
+
+5. Hoe zou daar nou iets vies kunnen overleven?
+   (sv 15.9 s) Hur skulle något smutsigt kunna överleva det?
+
+6. Maar op een dag kwamen de kleren eruit en roken ze echt heel vies.
+   (sv 18.4 s) Men en dag kom kläderna ut och luktade riktigt illa.
+
+7. Eerst dacht ik dat ze gewoon te lang nat in de machine hadden gelegen.
+   (sv 21.9 s) Först trodde jag att de bara hade legat kvar för länge.
+
+8. Dus waste ik nog eens en nog eens, nam ander wasmiddel en wasverzachter.
+   (sv 26.5 s) Så jag körde en tvätt till, och en till, bytte tvättmedel och testade sköljmedel.
+
+9. Ik probeerde zelfs de huismiddeltjes van internet die echte wonderen beloofden.
+   (sv 30.4 s) Jag testade till och med huskurerna på nätet som lovade mirakel.
+
+10. Niets hielp.
+   (sv 34.7 s) Ingenting hjälpte.
+
+11. Toen hoorde ik de waarheid.
+   (sv 36.1 s) Det var då jag fick veta sanningen.
+
+12. In elke wasmachine, diep achter de trommel en in de slangen, vormt zich langzaam een aanslag.
+   (sv 37.9 s) Inuti varje tvättmaskin, djupt bakom trumman och i slangarna, bildas en beläggning.
+
+13. Wasmiddelresten, wasverzachter en dierenhaar plakken aan elkaar als een soort lijm.
+   (sv 43.9 s) Tvättmedelsrester, sköljmedel och djurhår klistrar ihop sig som lim.
+
+14. De warme, vochtige omgeving wordt een perfecte broedplaats voor schimmel en bacteriën.
+   (sv 49.2 s) Den varma, fuktiga miljön blir en grogrund för mögel och bakterier.
+
+15. En elke wasbeurt zwiert die smurrie gewoon weer terug in je kleren.
+   (sv 54.3 s) Och varje tvätt snurrar tillbaka den där geggan in i dina kläder.
+
+16. Als je dat eenmaal weet, kun je er niet meer niet aan denken.
+   (sv 58.8 s) När du väl vet om det, kan du inte sluta tänka på det.
+
+17. Dus besloot ik uit te zoeken hoe je dat nou oplost.
+   (sv 62.0 s) Så jag bestämde mig för att ta reda på hur man fixar det.
+
+18. En toen vond ik iets heel geks.
+   (sv 64.9 s) Och då hittade jag något helt galet.
+
+19. De beste manier om een wasmachine schoon te maken kwam niet eens van de grote wasmiddelgiganten zelf.
+   (sv 67.2 s) Det bästa sättet att rengöra en tvättmaskin kom inte ens från de stora tvättmedelsjättarna.
+
+20. Het kwam van NASA, al in de jaren zeventig.
+   (sv 73.0 s) Det kom från NASA, redan på sjuttiotalet.
+
+21. De onderzoekers van NASA hadden een lastig probleem.
+   (sv 75.8 s) Forskarna på NASA hade ett knepigt problem.
+
+22. Hoe was je kleren in gewichtloosheid?
+   (sv 78.6 s) Hur tvättar man kläder i tyngdlöshet?
+
+23. Gewone wasmiddelen werkten niet, omdat er enorm veel water nodig was om de resten weg te spoelen.
+   (sv 80.9 s) Vanliga tvättmedel fungerade inte, eftersom det krävdes massor av vatten för att skölja bort resterna.
+
+24. Dus ontwikkelden ze reinigingsmiddelen met enzymen, die vuil, vet en organische resten op moleculair niveau afbreken.
+   (sv 86.7 s) Så de tog fram rengöringsmedel med enzymer, som bryter ner smuts, fett och organiska rester på molekylnivå.
+
+25. Gewone reinigingsmiddelen spoelen alleen over het vuil heen, maar enzymen lossen het echt op.
+   (sv 94.3 s) Vanliga rengöringsmedel sköljer bara över smutsen, men enzymerna löser faktiskt upp den.
+
+26. Ze gaan door biologische resten, de wasmiddelfilm en zelfs het vet van dierenhaar, waar andere middelen gewoon niet tegen kunnen.
+   (sv 100.1 s) De tar sig igenom biologiska rester, tvättmedelsfilm och till och med fettet från djurhår, som andra medel inte rår på.
+
+27. Dat is echte reiniging op microscopisch niveau.
+   (sv 108.2 s) Det är rengöring på mikroskopisk nivå.
+
+28. Het soort reiniging dat de machine echt herstelt, in plaats van alleen maar de geur te maskeren.
+   (sv 111.1 s) Den sortens rengöring som faktiskt återställer maskinen, i stället för att bara dölja lukten.
+
+29. En tientallen jaren later vond precies dezelfde techniek zijn weg naar gewone huishoudproducten.
+   (sv 116.9 s) Och årtionden senare hittade samma teknik vägen in i vanliga hushållsprodukter.
+
+30. Maar zoals met de meeste goede ideeën, begonnen bedrijven al snel te sjoemelen.
+   (sv 122.4 s) Men som med de flesta bra idéer, började företagen snart fuska.
+
+31. Toen enzymen een modewoord werden, begonnen ontzettend veel merken op basis van enzymen op hun verpakking te zetten.
+   (sv 126.8 s) När enzymer blev ett modeord, började massor av märken skriva enzymbaserad på sina förpackningar.
+
+32. Sommige gebruikten maar piepkleine hoeveelheden, net genoeg om het erop te mogen zetten.
+   (sv 133.8 s) Vissa använde bara pyttesmå mängder, precis tillräckligt för att kunna skriva det.
+
+33. Andere gebruikten goedkope enzymen die niet eens voor wasmachines gemaakt zijn.
+   (sv 138.8 s) Andra använde billiga enzymer som inte ens är gjorda för tvättmaskiner.
+
+34. En sommige lieten de enzymen helemaal weg.
+   (sv 143.3 s) Och några hoppade över enzymerna helt och hållet.
+
+35. Ze lieten parfum de geur maskeren en logen over de inhoud.
+   (sv 146.3 s) De lät parfym dölja lukten, och ljög om innehållet på förpackningen.
+
+36. Toen vond ik een klein bedrijf uit Scandinavië dat dat spelletje weigerde mee te spelen.
+   (sv 150.9 s) Sen hittade jag ett litet företag här i Sverige som vägrade spela det spelet.
+
+37. Ze heten ScandiWash, en ze bouwden hun formule op precies dezelfde enzymwetenschap waar NASA als eerste mee kwam.
+   (sv 155.7 s) Norrtvätt heter de, och de byggde sin formel på exakt samma enzymvetenskap som NASA var först med.
+
+38. En ze combineerden die met geurbestrijders die veilig zijn voor het hele gezin en de huisdieren.
+   (sv 162.7 s) Och de kombinerade den med luktbekämpare som är säkra för både familjen och husdjuren.
+
+39. Ze noemden het MachineClean.
+   (sv 168.3 s) De döpte den till Maskinrent.
+
+40. Dat trok mijn aandacht, want alles in de machine komt terecht op de kleren van mijn man, de pyjama's van de kinderen en de dekens waar de huisdieren op slapen.
+   (sv 170.8 s) Det fångade mitt intresse, för allt i maskinen hamnar på min mans kläder, barnens pyjamasar och filtarna som husdjuren sover på.
+
+41. Ik wilde geen risico nemen met agressieve chemicaliën of onbekende stoffen.
+   (sv 179.3 s) Jag ville inte chansa med starka kemikalier eller okända ämnen.
+
+42. Dus bestelde ik een pak.
+   (sv 183.3 s) Så jag beställde ett paket.
+
+43. De allereerste was loste al jaren aan aanslag op.
+   (sv 184.9 s) Redan första tvätten löste upp flera års beläggning.
+
+44. De geur was weg.
+   (sv 188.5 s) Lukten försvann.
+
+45. De trommel zag er zelfs een stuk lichter uit.
+   (sv 189.7 s) Trumman såg till och med ljusare ut.
+
+46. De kleren kwamen er lichter, frisser en schoner uit, gewoon als nieuw.
+   (sv 191.9 s) Kläderna kom ut lättare, fräschare och renare, som nyköpta.
+
+47. Zelfs het dierenhaar en de huidschilfers die vroeger overal bleven hangen, waren weg.
+   (sv 196.6 s) Till och med djurhåren och mjället som brukade fastna överallt var borta.
+
+48. Nu draai ik één tablet per maand, en de geur is nooit meer teruggekomen.
+   (sv 201.1 s) Nu kör jag en tablett i månaden, och lukten har inte kommit tillbaka.
+
+49. De machine draait stiller, de was droogt sneller, en alles voelt weer lekker fris.
+   (sv 205.0 s) Maskinen går tystare, tvätten torkar snabbare, och allt känns fräscht igen.
+
+50. De tabletten zijn milieuvriendelijk, ook veilig voor septictanks en hebben dertig volle dagen geld-terug-garantie.
+   (sv 209.9 s) Tabletterna är miljövänliga, säkra för enskilda avlopp och har trettio dagars pengarna-tillbaka-garanti.
+
+51. En nu steeds meer mensen merken wat er in hun machine verstopt zit, is de voorraad heel snel op.
+   (sv 216.8 s) Och nu när allt fler inser vad som gömmer sig i maskinerna, tar lagret snabbt slut.
+
+52. Op dit moment is het uitverkoop met tot vijftig procent korting en gratis verzending.
+   (sv 222.0 s) Just nu är det höstrea med upp till femtio procent rabatt och fri frakt.
+
+53. Vroeg je je af waarom je was niet zo schoon ruikt als hij zou moeten? Hier is het antwoord.
+   (sv 226.7 s) Har du undrat varför tvätten inte luktar så rent som den borde? Här är svaret.
+
+54. Pak snel je pakket MachineClean van ScandiWash, zolang het er nog is.
+   (sv 231.2 s) Säkra ditt paket Maskinrent från Norrtvätt medan det finns kvar.
+
+55. Want als je eenmaal hebt geroken hoe echt schoon ruikt, wil je nooit meer terug.
+   (sv 235.3 s) För när du väl känt doften av riktigt rent, vill du aldrig tillbaka.
+

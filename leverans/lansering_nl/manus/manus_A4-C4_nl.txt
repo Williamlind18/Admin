@@ -1,0 +1,60 @@
+# ScandiWash MachineClean – A4-C4 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. We moeten alle dierenbaasjes die MachineClean kochten, publiekelijk excuses aanbieden.
+   (sv 0.1 s) Vi måste be alla djurägare som köpt Maskinrent om ursäkt, offentligt.
+
+2. Want we hebben iets achtergehouden.
+   (sv 5.0 s) För vi har hållit inne med något.
+
+3. Ja, één enkele tablet haalt de muffe geur van natte hond uit je was.
+   (sv 7.4 s) Ja, en enda tablett tar bort den unkna lukten av blöt hund i tvätten.
+
+4. De geur die terugkomt, ondanks wasmiddel en azijn.
+   (sv 12.1 s) Lukten som kommer tillbaka trots tvättmedel och ättika.
+
+5. En ja, de enzymen lossen dierenhaar en vet achter de trommel op.
+   (sv 15.7 s) Och ja, enzymerna löser upp djurhår och fett bakom trumman.
+
+6. De bron van de geur.
+   (sv 19.7 s) Själva källan till lukten.
+
+7. Eiwit wordt alleen door enzymen afgebroken, niet door het bleekmiddel in gewone tabletten.
+   (sv 21.3 s) Protein bryts bara ner av enzymer, inte av syreblekmedlet i vanliga tabletter.
+
+8. En oké, veilig voor je machine.
+   (sv 26.8 s) Och okej, den är säker för maskinen.
+
+9. Deurtje open? Dan ruikt het nergens naar.
+   (sv 29.5 s) Öppnar du luckan luktar det ingenting.
+
+10. Niet naar lavendel, gewoon niks.
+   (sv 31.7 s) Inte lavendel, bara ingenting.
+
+11. De handdoeken ruiken naar frisse lucht, en de deken van de hond is eindelijk schoon.
+   (sv 34.1 s) Handdukarna luktar luft, och hundens filt är äntligen ren.
+
+12. En ja, vijftienduizend tevreden klanten zijn al overgestapt.
+   (sv 38.3 s) Och visst, femtontusen nöjda kunder har redan bytt.
+
+13. Maar hiervoor bieden we excuses aan.
+   (sv 41.8 s) Men här är det vi ber om ursäkt för.
+
+14. We hadden nooit gedacht dat we zo'n grote uitverkoop zouden hebben.
+   (sv 44.1 s) Vi trodde aldrig att vi skulle ha en så stor rea.
+
+15. Nu krijg je tot vijftig procent korting en gratis verzending.
+   (sv 47.3 s) Just nu: upp till femtio procent rabatt och fri frakt.
+
+16. Het magazijn is vol, maar niet lang meer.
+   (sv 51.1 s) Lagret är fullt, men inte länge till.
+
+17. En dertig dagen lang geld-terug-garantie.
+   (sv 53.5 s) Och trettio dagars pengarna-tillbaka-garanti.
+
+18. Je hebt dus niks te verliezen, behalve die muffe geur.
+   (sv 56.1 s) Du har inget att förlora, utom den unkna lukten.
+
+19. Tik hieronder, voordat alles op is.
+   (sv 59.5 s) Tryck nedan innan det tar slut.
+

@@ -1,0 +1,189 @@
+# ScandiWash MachineClean – A1-C2 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Als je was muf ruikt, zit dit er waarschijnlijk gewoon in je machine verstopt.
+   (sv 0.1 s) Luktar kläderna unket, gömmer sig det här troligen i din maskin.
+
+2. Na negentien jaar als monteur laat ik je de vijfminutentruc van NASA zien die het er helemaal uithaalt.
+   (sv 4.4 s) Efter nitton år som reparatör ska jag visa dig femminuterstricket från NASA som får bort det.
+
+3. Kijk hier maar eens naar.
+   (sv 10.5 s) Titta på det här.
+
+4. Het is geen vuil, en het is ook zeker geen zeep.
+   (sv 11.5 s) Det är inte smuts, och det är inte tvål.
+
+5. Het is dierenhaar, vet en huidschilfers die maandenlang achter de trommel zijn vastgekoekt.
+   (sv 14.5 s) Det är djurhår, fett och mjäll som packats in bakom trumman i månader.
+
+6. Dat was de geur van natte hond waar ze maar niet vanaf kwam.
+   (sv 20.2 s) Det var det som gav lukten av blöt hund som hon aldrig blev av med.
+
+7. Elke wasbeurt spoelde het gewoon terug in de kleding, samen met de bacteriën en de schimmel.
+   (sv 24.2 s) Varje tvätt sköljde det rakt tillbaka in i kläderna, med bakterier och mögel.
+
+8. Ik laat je dezelfde truc zien die ik haar liet zien.
+   (sv 29.8 s) Jag ska visa dig samma trick som jag visade henne.
+
+9. Maandenlang kwam alles muf uit de machine, de handdoeken, de T-shirts, zelfs het ondergoed.
+   (sv 32.5 s) I flera månader hade allt kommit ut unket, handdukar, t-shirts, till och med underkläder.
+
+10. Het ergste was nooit te weten of anderen het roken als ze iemand knuffelde of op het werk naast iemand zat.
+   (sv 38.9 s) Det värsta var att aldrig veta om andra kände lukten när hon kramade dem, eller satt bredvid någon på jobbet.
+
+11. Ze is twee keer van wasmiddel gewisseld.
+   (sv 44.9 s) Hon bytte tvättmedel två gånger.
+
+12. Toen gaf ze de hond de schuld, want wat anders als het huis naar natte vacht ruikt?
+   (sv 47.4 s) Sen skyllde hon på hunden, för vad annars när huset luktar blöt päls?
+
+13. Ze probeerde extra spoelen, azijn en zelfs chloor.
+   (sv 51.7 s) Hon testade extra sköljning, ättika och klorin.
+
+14. Ze draaide zelfs elke maand een speciale machinereiniger.
+   (sv 55.4 s) Hon körde till och med en maskinrengöring varje månad.
+
+15. De geur verdween een dag of twee en kwam daarna gewoon terug.
+   (sv 59.2 s) Lukten försvann en dag eller två och kom sen tillbaka.
+
+16. En dat verhaal hoor ik in bijna elk huis met huisdieren.
+   (sv 62.9 s) Och jag hör samma historia i nästan varje hem med husdjur.
+
+17. Ik vroeg haar eerst of ze huisdieren had.
+   (sv 67.0 s) Jag frågade först om hon hade husdjur.
+
+18. Ja, een hondje.
+   (sv 69.3 s) Ja, en hund.
+
+19. Dan kook je je kleding eigenlijk in schimmel.
+   (sv 70.5 s) Då långkokar du kläderna i mögel.
+
+20. Ze dacht echt dat ik gek was.
+   (sv 73.0 s) Hon trodde att jag var galen.
+
+21. Dus trok ik de rubberen rand opzij en liet haar zien wat eronder zat.
+   (sv 74.8 s) Så jag drog undan gummilisten och visade vad som gömde sig under.
+
+22. Een dikke laag slijmerige, grijsbruine aanslag.
+   (sv 78.4 s) Ett tjockt lager slemmig, gråbrun beläggning.
+
+23. Wasmiddel, wasverzachter en klonten nat hondenhaar.
+   (sv 81.8 s) Tvättmedel, sköljmedel och klumpar av blött hundhår.
+
+24. Ze schrok zich rot, maar ik was niet verbaasd, want ik zie het elke dag.
+   (sv 85.7 s) Hon blev förfärad, men jag var inte förvånad, för jag ser det varje dag.
+
+25. Toen moest ik haar de waarheid vertellen: dit was maar een derde.
+   (sv 90.0 s) Sen fick jag säga sanningen: det var bara en tredjedel.
+
+26. De rest zat dieper, achter de trommel, in de slangen en in de pomp helemaal onderin.
+   (sv 93.4 s) Resten satt djupare, bakom trumman, i slangarna och i pumpen längst ner.
+
+27. Plekken waar je nooit bij komt, hoe hard je ook schrobt.
+   (sv 98.7 s) Ställen du aldrig når, hur hårt du än skrubbar.
+
+28. En in huizen met huisdieren is het altijd het ergst, want het dierenhaar hecht zich aan de resten en de laag groeit alleen maar.
+   (sv 102.0 s) Och i hem med husdjur är det alltid värst, för djurhåren binder till resterna och lagret bara växer.
+
+29. Toen legde ik uit waarom niets had gewerkt.
+   (sv 108.2 s) Sen förklarade jag varför inget hade fungerat.
+
+30. Azijn wordt in een hele wasbeurt zo verdund dat het nergens doorheen komt.
+   (sv 111.2 s) Ättika blir så utspädd i en hel tvätt att den inte tar sig igenom någonting.
+
+31. Het oppervlak ruikt een dag beter, maar de laag blijft zitten.
+   (sv 115.8 s) Ytan luktar bättre en dag, men lagret sitter kvar.
+
+32. En elke machinereiniger in de winkel is op hetzelfde gebaseerd.
+   (sv 119.3 s) Och varenda maskinrengöring i butiken bygger på samma sak.
+
+33. Het is zuurstofbleekmiddel.
+   (sv 123.4 s) Syreblekmedel.
+
+34. Een chemische stof van begin twintigste eeuw, die de grote merken gebruiken omdat die het goedkoopst is.
+   (sv 125.0 s) En kemikalie från början av nittonhundratalet, som de stora märkena använder för att den är billigast.
+
+35. Het kan zeep en kalk aan, maar geen dierenhaar en geen vet van huidschilfers en talg.
+   (sv 130.8 s) Den klarar tvål och kalk, men inte djurhår eller fettet från mjäll och hudfett.
+
+36. Het reinigt alleen maar eromheen.
+   (sv 136.4 s) Den rengör bara runt omkring.
+
+37. Dus elke maand schrobde ze alleen het oppervlak en liet ze de echte bron met rust.
+   (sv 138.7 s) Så varje månad skrubbade hon ytan och lämnade källan orörd.
+
+38. Toen pakte ik een klein tabletje, liet het in de trommel vallen en zette een heet programma aan.
+   (sv 143.6 s) Sen tog jag fram en liten tablett, släppte i den i trumman och körde ett varmt program.
+
+39. Het schuimde op door de hele machine, achter de trommel, in de rubberen rand en tot in de afvoer.
+   (sv 148.6 s) Den fräste upp skum i hela maskinen, bakom trumman, i gummilisten och ner i avloppet.
+
+40. De meesten proberen bacteriën te doden of resten weg te spoelen, maar dat bestrijdt alleen de symptomen.
+   (sv 154.8 s) De flesta försöker döda bakterier eller skölja bort rester, men det behandlar bara symptomen.
+
+41. Het enige dat de bron reinigt, zijn enzymen, dezelfde soort die NASA ontwikkelde voor gesloten watersystemen.
+   (sv 160.9 s) Det enda som rengör källan är enzymer, samma sort som NASA tog fram för slutna vattensystem.
+
+42. En het is het enige tablet met alle drie die ertoe doen.
+   (sv 168.0 s) Och det är den enda tablett jag har hittat med alla tre som spelar roll.
+
+43. Alfa-amylase lost het laagje wasmiddel en wasverzachter op, zodat wat eronder zit vrijkomt.
+   (sv 172.1 s) Alfa-amylas löser upp hinnan av tvätt- och sköljmedel, så att det under kommer fram.
+
+44. Protease breekt de keratine in het dierenhaar af, zodat het wegspoelt in plaats van in de machine te blijven.
+   (sv 177.7 s) Proteas bryter ner keratinet i djurhåren, så att de spolas ut i stället för att stanna i maskinen.
+
+45. En lipase haalt de vetlaag van huidschilfers weg waar de geurbacteriën van leven.
+   (sv 184.5 s) Och lipas tar bort fettlagret från mjäll som luktbakterierna lever av.
+
+46. Zonder vet krijgt de geur geen voeding.
+   (sv 189.6 s) Utan fett får lukten ingen näring.
+
+47. Toen het programma klaar was, kwam het water van het begin.
+   (sv 192.3 s) När programmet var klart var det vattnet jag visade i början.
+
+48. Zuurstofbleekmiddel had een jaar in de machine kunnen draaien zonder dat eruit te krijgen.
+   (sv 196.1 s) Syreblekmedel hade kunnat gå i maskinen i ett år utan att få ut det.
+
+49. Eén enkele enzymwas loste het op.
+   (sv 201.2 s) En enda enzymtvätt fixade det.
+
+50. De volgende ochtend belde ze me op, bijna geschokt.
+   (sv 203.8 s) Nästa morgon ringde hon mig, nästan chockad.
+
+51. Helemaal geen enkele geur.
+   (sv 206.7 s) Ingen lukt alls.
+
+52. Geen lavendel, geen frisse zeebries, gewoon helemaal niks.
+   (sv 208.3 s) Ingen lavendel, ingen havsbris, bara ingenting.
+
+53. De trommel, de rubberen rand, en zelfs de delen waar ze nooit aan denkt, alles was weer fris.
+   (sv 212.4 s) Trumman, gummilisten, till och med delarna hon aldrig tänker på, allt fräscht igen.
+
+54. Ze waste de deken van de hond in de volgende was, drukte haar gezicht erin en zei dat hij eindelijk schoon was.
+   (sv 218.0 s) Hon körde hundens filt i nästa tvätt, borrade ner ansiktet i den och sa att den äntligen var ren.
+
+55. Ik zei dat ze er elke maand één moest draaien, en dat is de routine die ik elk huis met huisdieren geef.
+   (sv 224.3 s) Jag sa åt henne att köra en tablett i månaden, och det är rutinen jag ger alla hem med husdjur.
+
+56. De machine ruikt nergens meer naar, de handdoeken blijven dagenlang fris en het dierenhaar blijft niet meer aan alles hangen.
+   (sv 230.0 s) Maskinen luktar ingenting, handdukarna håller sig fräscha i flera dagar, och djurhåren slutar fastna.
+
+57. En hij is zacht voor alle onderdelen van de machine.
+   (sv 236.8 s) Och den är skonsam mot alla delar i maskinen.
+
+58. Geen bleekmiddel en geen agressieve chemicaliën, alleen enzymen die al het werk doen, en daarom vertrouw ik er volledig op.
+   (sv 239.6 s) Inget blekmedel och inga starka kemikalier, bara enzymer som gör jobbet, och det är därför jag litar på den.
+
+59. Hij heet MachineClean, van het Scandinavische ScandiWash.
+   (sv 247.1 s) Den heter Maskinrent, från svenska Norrtvätt.
+
+60. Drie enzymen, gemaakt voor huizen met huisdieren.
+   (sv 250.3 s) Tre enzymer, gjorda för hem med husdjur.
+
+61. Meer dan vijftienduizend klanten zijn al overgestapt.
+   (sv 253.3 s) Över femton tusen kunder har redan bytt.
+
+62. Nu krijg je vier pakken voor de prijs van twee, plus gratis verzending en dertig dagen geld-terug-garantie.
+   (sv 256.2 s) Just nu får du fyra paket för priset av två, fri frakt och trettio dagars pengarna-tillbaka-garanti.
+

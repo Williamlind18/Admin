@@ -1,0 +1,102 @@
+# ScandiWash MachineClean – A3-C5 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Dit is wat er in je wasmachine gebeurt in tweehonderd dagen met je hond.
+   (sv 0.1 s) Det här händer i tvättmaskinen på tvåhundra dagar med din hund.
+
+2. Dag één.
+   (sv 4.7 s) Dag ett.
+
+3. In een heel gewoon huis met huisdieren.
+   (sv 5.8 s) I ett vanligt hem med husdjur.
+
+4. Na dertig dagen begint de kolonie vorm te krijgen.
+   (sv 7.9 s) På trettio dagar tar kolonin form.
+
+5. Het voedsel: wasmiddelresten.
+   (sv 10.5 s) Födan: tvättmedelsrester.
+
+6. Het bouwmateriaal: dierenhaar.
+   (sv 12.9 s) Byggmaterialet: djurhår.
+
+7. Ze koopt haar allereerste machinereiniger.
+   (sv 15.4 s) Hon köper sitt första rengöringsmedel.
+
+8. Op dag zestig heeft de kolonie zich gevestigd waar niemand kijkt.
+   (sv 18.2 s) Dag sextio har kolonin slagit sig ner där ingen tittar.
+
+9. Azijn.
+   (sv 23.0 s) Ättika.
+
+10. Bleek.
+   (sv 23.9 s) Klorin.
+
+11. Drie verschillende tabletten.
+   (sv 24.9 s) Tre olika tabletter.
+
+12. Niets ervan bereikt de kolonie.
+   (sv 26.6 s) Inget når kolonin.
+
+13. Op dag honderdtachtig bereikt de kolonie haar.
+   (sv 28.5 s) Dag hundraåttio når kolonin ut till henne.
+
+14. Elke wasbeurt geeft de kleren een chemische handtekening die ze de hele dag draagt.
+   (sv 31.9 s) Varje tvätt märker kläderna med en kemisk signatur hon bär hela dagen.
+
+15. Ze ruikt het gewoon op haar werk.
+   (sv 37.2 s) Hon känner den på jobbet.
+
+16. En in de auto.
+   (sv 39.2 s) I bilen.
+
+17. Op het dekentje van de hond als ze thuiskomt.
+   (sv 40.6 s) På hundens filt när hon kommer hem.
+
+18. Op dag honderdnegentig ontdekt ze eindelijk iets nieuws.
+   (sv 43.3 s) Dag hundranittio hittar hon något nytt.
+
+19. Alles wat ze had geprobeerd, miste enzymen.
+   (sv 46.4 s) Allt hon testat saknade enzymer.
+
+20. De aanslag is helemaal geen vuil, hij is biologisch.
+   (sv 49.1 s) Beläggningen är inte smuts, den är biologisk.
+
+21. Hij moet worden afgebroken, niet gewoon weggespoeld.
+   (sv 52.5 s) Den måste brytas ner, inte sköljas bort.
+
+22. Drie enzymen.
+   (sv 55.6 s) Tre enzymer.
+
+23. Protease, lipase en amylase.
+   (sv 57.0 s) Proteas, lipas och amylas.
+
+24. Ze breken haar, vet en resten direct af bij de bron.
+   (sv 59.6 s) De bryter ner hår, fett och rester vid källan.
+
+25. De voedselvoorraad van de kolonie stort in.
+   (sv 63.0 s) Matförrådet kollapsar.
+
+26. Na één enkel programma is de aanslag weg.
+   (sv 65.1 s) Efter programmet är beläggningen borta.
+
+27. Geen geschrob, geen wattenstaafjes, geen gedoe.
+   (sv 67.7 s) Ingen skrubbning, inga tops, inget krångel.
+
+28. Dit is MachineClean van ScandiWash.
+   (sv 71.1 s) Maskinrent från Norrtvätt.
+
+29. Drie enzymen in één enkel tablet.
+   (sv 73.2 s) Tre enzymer i en tablett.
+
+30. Gemaakt voor huizen met huisdieren.
+   (sv 75.6 s) Gjord för hem med husdjur.
+
+31. Gebruik er gewoon één per maand.
+   (sv 77.9 s) Kör en i månaden.
+
+32. Want de kolonie wil altijd terug.
+   (sv 79.7 s) Kolonin vill alltid tillbaka.
+
+33. Alleen zo blijft ze voorgoed weg.
+   (sv 82.2 s) Bara så hålls den borta.
+

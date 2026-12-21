@@ -1,0 +1,174 @@
+# ScandiWash MachineClean – A3-C2 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Een halfjaar lang gaf ik het wasmiddel, de wasverzachter en de stof van de pyjama de schuld.
+   (sv 0.1 s) I ett halvår skyllde jag på tvättmedlet, sköljmedlet och pyjamastyget.
+
+2. Toen begreep ik wat er tegen de huid van mijn dochter zat.
+   (sv 4.9 s) Sen förstod jag vad som låg mot min dotters hud.
+
+3. Ik ben geen dermatoloog.
+   (sv 7.7 s) Jag är inte hudläkare.
+
+4. Ik testte elk wasproduct om te begrijpen waarom mijn dochter van vier wakker werd en zich krabde.
+   (sv 9.3 s) Jag testade varenda tvättprodukt för att förstå varför min fyraåring vaknade och kliade sig.
+
+5. Het antwoord was geen beter wasmiddel.
+   (sv 14.9 s) Svaret var inte ett bättre tvättmedel.
+
+6. Het was iets dat in de wasmachine groeide en op elk kledingstuk terechtkwam dat ze op haar huid droeg.
+   (sv 17.7 s) Det var något som växte inne i tvättmaskinen och hamnade på varenda plagg hon bar mot huden.
+
+7. Het begon met uitslag waar haar legging tegen haar huid zat.
+   (sv 23.6 s) Det började med utslag där leggingsen satt mot huden.
+
+8. Ik gaf het elastiek de schuld en kocht zachtere broeken.
+   (sv 27.1 s) Jag skyllde på resåren och köpte mjukare byxor.
+
+9. Toen verplaatste de uitslag zich naar haar nek, knieholtes en elleboogplooien.
+   (sv 29.8 s) Sen flyttade utslagen till halsen, knävecken och armvecken.
+
+10. Contacteczeem, heette het, waarschijnlijk door het wasmiddel.
+   (sv 34.0 s) Kontakteksem, hette det, förmodligen tvättmedlet.
+
+11. We stapten over op een hypoallergeen middel zonder parfum.
+   (sv 37.5 s) Vi bytte till ett allergivänligt utan parfym.
+
+12. We hebben een golden en een beagle die op de bank en in de bedden slapen, en hun dekens gaan constant in de was.
+   (sv 40.9 s) Vi har en golden och en beagle som sover i soffan och sängarna, och deras filtar tvättas hela tiden.
+
+13. Ik waste de kleren van mijn dochter apart van de hondendekens.
+   (sv 47.5 s) Jag tvättade min dotters kläder separat från hundfiltarna.
+
+14. Dierenspullen in de ene was, kinderspullen in de andere.
+   (sv 50.8 s) Djurens saker i en tvätt, barnens i en annan.
+
+15. Ik dacht dat haar kleren zo schoon bleven.
+   (sv 54.1 s) Jag trodde att det höll hennes kläder rena.
+
+16. Dat deden ze niet.
+   (sv 56.4 s) Det gjorde det inte.
+
+17. Een dikke laag grijsbruine smurrie.
+   (sv 57.4 s) Ett tjockt lager gråbrun sörja.
+
+18. Oude wasmiddelresten, wasverzachter en hondenhaar, helemaal vastgekoekt in de rubberen ring.
+   (sv 60.3 s) Gamla tvättmedelsrester, sköljmedel och hundhår, fastgjutet i gummilisten.
+
+19. Dat was jarenlang opgebouwd.
+   (sv 66.3 s) Det hade byggts upp i flera år.
+
+20. Toen hoorde ik iets dat echt alles veranderde.
+   (sv 68.4 s) Sen fick jag veta något som ändrade allt.
+
+21. Het vuil zat niet alleen in de rubberen ring, maar achter de trommel, in de slangen en onderin de machine.
+   (sv 71.1 s) Smutsen satt inte bara i gummilisten, utan bakom trumman, i slangarna och i botten av maskinen.
+
+22. Elke was, ook de kleren van mijn dochter, werd in dat water gespoeld voordat het haar huid raakte.
+   (sv 77.8 s) Varje tvätt, även min dotters kläder, sköljdes i det vattnet innan det nådde hennes hud.
+
+23. Apart wassen hielp helemaal niet, want het vuil zat in de machine zelf.
+   (sv 83.6 s) Att tvätta separat hjälpte inte, för smutsen satt i själva maskinen.
+
+24. Eiwitten uit huidschilfers van dieren, resten van bacteriën, schimmelsporen en resten van chemicaliën kwamen op haar pyjama, haar leggings en haar T-shirts terecht.
+   (sv 88.0 s) Proteiner från djurmjäll, bakterierester, mögelsporer och rester av kemikalier lades på hennes pyjamas, hennes leggings och hennes t-shirts.
+
+25. Bij elke wasbeurt.
+   (sv 97.9 s) Vid varenda tvätt.
+
+26. Ze reageerde op wat de wasmachine op haar kleren achterliet, nadat het wasmiddel zijn werk al had gedaan.
+   (sv 99.5 s) Hon reagerade på det som tvättmaskinen lade på kläderna, efter att tvättmedlet redan gjort sitt jobb.
+
+27. Ik gebruikte azijn en chloor en kocht reinigingstabletten die ik elke maand draaide.
+   (sv 105.2 s) Jag körde ättika, klorin och köpte rengöringstabletter som jag körde varje månad.
+
+28. De uitslag werd een paar dagen iets lichter en kwam daarna terug.
+   (sv 110.6 s) Utslagen bleknade lite i ett par dagar och kom sedan tillbaka.
+
+29. Al die methodes zijn gebaseerd op verdund zuur of bleekmiddel op basis van zuurstof.
+   (sv 114.4 s) Alla de metoderna bygger på utspädd syra eller syrebaserat blekmedel.
+
+30. Zuurstofbleekmiddel lost wasmiddelresten en kalk op, maar niet de eiwitlaag van huidschilfers en haar.
+   (sv 119.6 s) Syreblekmedel löser upp tvättmedelsrester och kalk, men inte proteinlagret från djurmjäll och hår.
+
+31. En ook niet de vettige laag waarin de bacteriën eigenlijk leven.
+   (sv 126.3 s) Och inte heller det feta lagret där bakterierna lever.
+
+32. En juist die lagen brengen allergenen en irriterende stoffen rechtstreeks naar de kleren.
+   (sv 129.9 s) Det är just de lagren som bär allergener och irriterande ämnen till kläderna.
+
+33. De azijn wordt in een hele wasbeurt te veel verdund om ergens doorheen te komen.
+   (sv 134.8 s) Ättikan blir för utspädd i en hel tvätt för att tränga igenom något av det.
+
+34. Het chloor reageert met het oppervlak en is op voordat het dieper komt.
+   (sv 139.2 s) Klorinet reagerar med ytan och tar slut innan det når djupare.
+
+35. En de machinetabletten in de winkel zijn gewoon zuurstofbleekmiddel.
+   (sv 143.2 s) Och maskintabletterna i butiken är bara syreblekmedel.
+
+36. De allergenen in die lagen zijn geen wasmiddelresten, ze zijn biologisch.
+   (sv 147.0 s) Allergenerna i de lagren är inte tvättmedelsrester, de är biologiska.
+
+37. Huidschilfers van dieren bevatten eiwitten die zich in de machine ophopen en met elke was meegaan.
+   (sv 151.8 s) Djurmjäll innehåller proteiner som samlas i maskinen och följer med varje tvätt.
+
+38. Niet alleen met de was van de dieren, maar met alle was.
+   (sv 157.1 s) Inte bara djurens tvätt, utan all tvätt.
+
+39. Alleen enzymen kunnen eiwit en vet afbreken.
+   (sv 160.0 s) Bara enzymer bryter ner protein och fett.
+
+40. Alfa-amylase lost de wasmiddelfilm op, protease breekt huidschilfers en haar af, en lipase haalt de vettige laag weg waarin de bacteriën leven.
+   (sv 163.0 s) Alfa-amylas löser upp tvättmedelsfilmen, proteas bryter ner djurmjäll och hår, och lipas tar bort fettlagret där bakterierna lever.
+
+41. Zonder alle drie blijven de allergenen gewoon zitten, hoe vaak je de machine ook reinigt.
+   (sv 172.5 s) Utan alla tre blir allergenerna kvar, hur många rengöringar du än kör.
+
+42. Dus toen ging ik op zoek naar een machinereiniger met enzymen.
+   (sv 177.7 s) Då letade jag efter en maskinrengöring med enzymer.
+
+43. Maar elke doos in het schap was zuurstofbleekmiddel.
+   (sv 181.2 s) Men varenda kartong på hyllan var syreblekmedel.
+
+44. Toen vond ik ScandiWash, een klein Scandinavisch bedrijf dat ontwikkelt voor huizen met huisdieren.
+   (sv 184.6 s) Sen hittade jag Norrtvätt, ett litet svenskt företag som utvecklar för hem med husdjur.
+
+45. MachineClean was het enige tablet met alle drie de enzymen erin, plus theepolyfenolen die nare geuren weghalen zonder ook maar enig synthetisch parfum.
+   (sv 190.5 s) Maskinrent var den enda tabletten med alla tre enzymerna, plus te-polyfenoler som tar bort lukt utan syntetisk parfym.
+
+46. Belangrijk als je kind een gevoelige huid heeft.
+   (sv 199.4 s) Viktigt när barnet har känslig hud.
+
+47. Geen bleekmiddel en geen agressieve chemicaliën.
+   (sv 201.6 s) Inget blekmedel och inga starka kemikalier.
+
+48. Ik draaide toen één tablet op een lekker heet programma.
+   (sv 204.7 s) Jag körde en tablett på ett varmt program.
+
+49. Het water dat eruit liep, was donkerbruin.
+   (sv 207.5 s) Vattnet som rann ut var mörkbrunt.
+
+50. Jaren aan aanslag uit een machine die ik schoon dacht.
+   (sv 209.9 s) Flera års beläggning från en maskin jag trodde var ren.
+
+51. De week daarna waste ik haar kleren erin, voor het eerst helemaal zonder zorgen.
+   (sv 213.4 s) Veckan efter tvättade jag hennes kläder där, för första gången utan oro.
+
+52. Binnen tien dagen begon de uitslag langzaam te vervagen.
+   (sv 218.4 s) Inom tio dagar började utslagen blekna.
+
+53. Na drie weken was hij helemaal weg.
+   (sv 221.4 s) Efter tre veckor var de borta.
+
+54. Niet dankzij een beter wasmiddel, maar omdat ik eindelijk schoonmaakte wat haar kleren al die tijd vies maakte.
+   (sv 223.6 s) Inte tack vare ett bättre tvättmedel, utan för att jag äntligen rengjorde det som smutsade ner hennes kläder.
+
+55. Nu heeft ScandiWash uitverkoop met tot vijftig procent korting, en daarbij gratis verzending en dertig dagen geld-terug-garantie.
+   (sv 230.4 s) Just nu har Norrtvätt höstrea med upp till femtio procent rabatt, fri frakt och trettio dagars pengarna-tillbaka-garanti.
+
+56. Ben je steeds weer van wasmiddel gewisseld zonder dat de irritatie overgaat, en heb je huisdieren in huis, dan ligt het antwoord misschien niet in het schap in de winkel.
+   (sv 238.3 s) Har du bytt tvättmedel gång på gång utan att irritationen går över, och har du husdjur hemma, så finns svaret kanske inte på hyllan i butiken.
+
+57. Misschien zit het gewoon in de machine.
+   (sv 247.4 s) Det kanske sitter inne i maskinen.
+

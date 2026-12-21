@@ -1,0 +1,33 @@
+# ScandiWash MachineClean – A2-C4 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Ik dacht dat heet wassen met azijn de machine schoon hield.
+   (sv 0.1 s) Jag trodde att varmtvätt med ättika höll maskinen ren.
+
+2. Maar toen hij verstopt raakte, liet de monteur de waarheid zien.
+   (sv 3.6 s) Men när den satte igen visade reparatören sanningen.
+
+3. Lagen dierenhaar, slib en smurrie achter de trommel.
+   (sv 6.8 s) Lager av djurhår, slam och gegga bakom trumman.
+
+4. Daarom ruikt de was muf, zei hij.
+   (sv 10.9 s) Därför luktar tvätten unket, sa han.
+
+5. Daarna raadde hij MachineClean van ScandiWash aan.
+   (sv 13.2 s) Sen tipsade han om Maskinrent från Norrtvätt.
+
+6. NASA-enzymen breken af wat huismiddeltjes nooit bereiken.
+   (sv 16.3 s) NASA-klassade enzymer bryter ner det huskurer aldrig når.
+
+7. Na één wasbeurt rook de machine weer fris.
+   (sv 20.4 s) Efter en tvätt luktade maskinen fräscht igen.
+
+8. Nu gebruik ik er één per maand, zonder problemen.
+   (sv 23.0 s) Nu kör jag en i månaden, och inga problem sen dess.
+
+9. Met huisdieren is dit een must.
+   (sv 26.1 s) Har du husdjur är det ett måste.
+
+10. Wacht niet tot hij kapotgaat.
+   (sv 28.1 s) Vänta inte tills den går sönder.
+

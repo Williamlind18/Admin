@@ -1,0 +1,84 @@
+# ScandiWash MachineClean – A5-C2 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Dit is wat er gebeurt in de wasmachine van een huisdiereigenaar na één, twee en drie enzymprogramma's, één per week.
+   (sv 0.1 s) Det här händer inuti en husdjursägares tvättmaskin efter ett, två och tre enzymprogram, ett i veckan.
+
+2. Al na het eerste programma ruikt haar machine anders.
+   (sv 7.1 s) Redan efter första programmet luktar det annorlunda i hennes maskin.
+
+3. Het tablet liet een geconcentreerd enzymschuim vrij.
+   (sv 10.8 s) Tabletten släppte ut ett koncentrerat enzymskum.
+
+4. Amylase, protease en lipase braken het laagje wasmiddel, dierenhaar en vet af op de trommel, de rubberen ring en in de slangen.
+   (sv 14.0 s) Amylas, proteas och lipas bröt ner hinnan av tvättmedel, djurhår och fett på trumman, gummilisten och i slangarna.
+
+5. Maanden aan aanslag losten op en spoelden weg in één enkel heet programma.
+   (sv 21.4 s) Månader av beläggning löstes upp och spolades ut på ett enda varmt program.
+
+6. Dan draait ze de volgende was.
+   (sv 26.3 s) Sen kör hon nästa tvätt.
+
+7. Kleren ruiken naar niets, geen parfum, gewoon schoon.
+   (sv 27.8 s) Kläderna luktar ingenting, inte parfym, bara rent.
+
+8. De muffe geur die elke wissel van wasmiddel en elke extra spoelbeurt overleefde, is weg.
+   (sv 31.5 s) Den unkna lukten som överlevt varje byte av tvättmedel och varje extra sköljning är borta.
+
+9. Na de tweede week blijft het verschil gewoon.
+   (sv 37.5 s) Efter andra veckan blir skillnaden bestående.
+
+10. De kleren krijgen niet meer die typische vochtige geur.
+   (sv 40.2 s) Kläderna får inte längre den där fuktiga lukten.
+
+11. Sportshirts ruiken neutraal, en de dekens van de hond komen eruit zonder die hardnekkige geur.
+   (sv 43.0 s) Träningströjor luktar neutralt, och hundens filtar kommer ut utan den envisa lukten.
+
+12. Dat komt doordat het tweede programma de aanslag bereikt die het eerste losmaakte maar niet eruit kreeg.
+   (sv 48.5 s) Det beror på att andra programmet når beläggningen som det första lossade men inte fick ut.
+
+13. Diepere lagen resten in de buitenkuip en de slangen worden nu afgebroken en weggespoeld.
+   (sv 53.6 s) Djupare lager av rester i yttertrumman och slangarna bryts nu ner och spolas bort.
+
+14. In week drie draait haar machine stiller en pompt hij sneller af, zonder aanslag die de waterstroom afknijpt.
+   (sv 58.8 s) Vecka tre går hennes maskin tystare och tömmer snabbare, utan beläggningar som stryper vattenflödet.
+
+15. De machine werkt zoals het hoort.
+   (sv 65.1 s) Maskinen fungerar som den är tänkt.
+
+16. Handdoeken blijven dagenlang fris in plaats van meteen zuur te ruiken.
+   (sv 67.1 s) Handdukar håller sig fräscha i dagar i stället för att surna direkt.
+
+17. Zelfs de mandjes van de dieren komen er helemaal neutraal uit.
+   (sv 71.1 s) Även djurens bäddar kommer ut helt neutrala.
+
+18. Ze neemt niet meer wasmiddel.
+   (sv 74.1 s) Hon tar inte mer tvättmedel.
+
+19. Ze draait geen extra spoelbeurten.
+   (sv 75.8 s) Hon kör inga extra sköljningar.
+
+20. Ze laat de deur niet open staan in de hoop op het beste.
+   (sv 77.7 s) Hon lämnar inte luckan öppen och hoppas på det bästa.
+
+21. Eén tablet.
+   (sv 81.6 s) En tablett, ett varmt program.
+
+22. Eén heet programma, drie weken lang één keer per week, daarna maandelijks zodat de aanslag niet terugkomt.
+   (sv 82.9 s) En gång i veckan i tre veckor mot beläggningen, sen en gång i månaden så att den inte kommer tillbaka.
+
+23. MachineClean van ScandiWash is gemaakt voor huizen met dieren.
+   (sv 88.5 s) Norrtvätt Maskinrent är gjord för hem med husdjur.
+
+24. Daar vormen haar, schilfers en resten aanslag die gewone reinigers niet aankunnen.
+   (sv 91.5 s) Där bildar hår, mjäll och organiska rester beläggningar som vanliga rengöringar inte klarar.
+
+25. Ruikt je was nog steeds muf, en heb je huisdieren?
+   (sv 96.7 s) Luktar tvätten fortfarande unket och har du husdjur?
+
+26. Probeer het en merk het verschil bij de volgende was.
+   (sv 99.9 s) Testa och känn skillnaden redan i nästa tvätt.
+
+27. Nu is het uitverkoop, met gratis verzending en dertig dagen bedenktijd.
+   (sv 102.6 s) Nu är det höstrea med fri frakt, och du kan prova i trettio dagar.
+

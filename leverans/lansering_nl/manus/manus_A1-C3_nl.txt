@@ -1,0 +1,177 @@
+# ScandiWash MachineClean – A1-C3 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Een klant vroeg me een wasmachine van drie jaar oud weg te gooien.
+   (sv 0.1 s) En kund bad mig skrota en tre år gammal tvättmaskin.
+
+2. Kijk nu hoe ik hem weer als nieuw krijg.
+   (sv 4.2 s) Se nu hur jag får den som ny igen.
+
+3. Ik repareer al negentien jaar wasmachines, meer dan duizend stuks.
+   (sv 6.6 s) Jag har lagat tvättmaskiner i nitton år, över tusen stycken.
+
+4. Vorige maand vroeg een klant me haar machine mee te nemen en te slopen.
+   (sv 10.7 s) Förra månaden bad en kund mig ta hennes och skrota den.
+
+5. Hij was pas drie jaar oud, maar alles wat ze waste rook muf.
+   (sv 14.7 s) Den var bara tre år, men allt hon tvättade luktade unket.
+
+6. Handdoeken, de kleren van de kinderen, de dekens van de hond.
+   (sv 18.8 s) Handdukar, barnens kläder, hundens filtar.
+
+7. Ze had alles uit de winkel geprobeerd en gaf het op.
+   (sv 22.3 s) Hon hade testat allt på hyllan och gett upp.
+
+8. Ze wilde een nieuwe kopen en deze vergeten.
+   (sv 25.5 s) Hon ville köpa en ny och glömma den här.
+
+9. Dus in plaats van hem te slopen, maak ik hem open en laat ik zien waarom de was nooit schoon werd.
+   (sv 28.4 s) Så i stället för att skrota den öppnar jag den och visar varför tvätten aldrig blev ren.
+
+10. Eerst halen we het paneel eraf.
+   (sv 34.2 s) Först tar vi av panelen.
+
+11. Dit hier is de buitenkuip, de wand achter de trommel die ronddraait.
+   (sv 36.0 s) Det här är yttertrumman, väggen bakom trumman som snurrar.
+
+12. Elke wasbeurt spoelt hier water doorheen, maar geen spons of reinigingsprogramma komt hier.
+   (sv 40.5 s) Varje tvätt spolar vatten här, men ingen svamp eller rengöringsprogram når hit.
+
+13. Hij is al in de fabriek dichtgemaakt.
+   (sv 45.8 s) Den är förseglad från fabriken.
+
+14. En in een huis met huisdieren gebeurt precies dit.
+   (sv 48.2 s) Och i ett hem med husdjur händer det här.
+
+15. Wasmiddel en wasverzachter laten overal een plakfilm achter.
+   (sv 51.3 s) Tvätt- och sköljmedel lämnar en kladdig film överallt.
+
+16. Dierenhaar blijft in dat laagje hangen en zit vast.
+   (sv 54.8 s) Djurhår fastnar i filmen och sitter kvar.
+
+17. Huidschilfers en huidvet leggen zich erbovenop.
+   (sv 58.0 s) Mjäll och hudfett lägger sig ovanpå.
+
+18. Dan trekken de bacteriën erin, en voor hen is dat allemaal voedsel.
+   (sv 60.9 s) Sen flyttar bakterier in, och för dem är allt det där mat.
+
+19. Zie je die bruingele laag die echt alles bedekt?
+   (sv 65.2 s) Ser du det brungula lagret som täcker allt?
+
+20. Het is helemaal geen vuil.
+   (sv 68.4 s) Det är inte smuts.
+
+21. Het is een schild dat de bacteriën hebben gebouwd.
+   (sv 70.0 s) Det är en sköld som bakterierna byggt över sig.
+
+22. De vakmensen noemen dat een biofilm.
+   (sv 72.8 s) Proffsen kallar det biofilm.
+
+23. Het leeft, het is gepantserd en het heeft elke wasbeurt overleefd.
+   (sv 75.2 s) Den lever, den är pansrad och har överlevt varenda tvätt.
+
+24. Elke wasbeurt ging dwars door die aanslag heen, dus kwam de geur altijd weer terug, hoeveel ze ook schoonmaakte van alles wat ze zag.
+   (sv 79.4 s) Varje tvätt går rakt genom beläggningen, så lukten kom alltid tillbaka, hur mycket hon än rengjorde det hon såg.
+
+25. En dit viel me eigenlijk meteen op.
+   (sv 87.4 s) Och det här fick mig att reagera.
+
+26. Het kastje boven de machine stond helemaal vol met machinetabletten, zuurstofpoeder, azijn en zuiveringszout, alles wat je eigenlijk zou moeten gebruiken.
+   (sv 89.7 s) Skåpet ovanför maskinen var fullt av maskintabletter, syrepulver, ättika och bikarbonat, allt man ska använda.
+
+27. Maar lees de etiketten in de winkel maar eens: de meeste zijn gebaseerd op precies hetzelfde, zuurstofbleekmiddel.
+   (sv 98.9 s) Men läs etiketterna i butiken: de flesta bygger på samma ämne, syrebaserat blekmedel.
+
+28. Ze kunnen resten aan het oppervlak en kalk best wel aan, maar geen dikke laag van eiwit en vet vol met dierenhaar.
+   (sv 106.2 s) De klarar ytrester och kalk, men inte en film av protein och fett full av djurhår.
+
+29. Maand na maand spoelden ze alleen over het schild heen en lieten ze de bacteriën gewoon zitten.
+   (sv 112.8 s) Månad efter månad sköljde de över skölden och lämnade bakterierna kvar.
+
+30. Het was echt niet haar schuld.
+   (sv 118.2 s) Det var inte hennes fel.
+
+31. Niets in dat kastje was hiervoor gemaakt.
+   (sv 119.9 s) Inget i skåpet var gjort för det här.
+
+32. Wat zoiets echt afbreekt, is niet nog een ander bleekmiddel.
+   (sv 122.5 s) Det som bryter ner sånt här är inte ännu ett blekmedel.
+
+33. Dat zijn enzymen.
+   (sv 126.3 s) Det är enzymer.
+
+34. Ze spoelen er niet alleen maar overheen, ze breken de hele laag stukje voor stukje af, en elk enzym pakt zijn eigen laag aan.
+   (sv 127.8 s) De sköljer inte bara över, de bryter ner lagret bit för bit, och varje enzym tar sitt eget lager.
+
+35. Dus testte ik het hier, op deze machine.
+   (sv 135.6 s) Så jag testade på just den här maskinen.
+
+36. Eén enkel enzymtablet, één heet programma, verder helemaal niets.
+   (sv 138.0 s) En enzymtablett, ett varmt program, inget annat.
+
+37. Terwijl hij draaide, gebeurde dit allemaal vanbinnen.
+   (sv 142.0 s) Medan den gick hände det här inuti.
+
+38. Amylase pakt het plaklaagje dat alles bij elkaar houdt.
+   (sv 144.7 s) Amylas tar den kladdiga filmen som håller ihop allt.
+
+39. Protease pakt de eiwitresten aan, dus vooral het dierenhaar.
+   (sv 148.1 s) Proteas tar proteinresterna, alltså djurhåret.
+
+40. En lipase pakt de vetlaag aan waar de bacteriën eigenlijk van leven.
+   (sv 151.9 s) Och lipas tar det feta lagret som bakterierna lever av.
+
+41. Eén breekt open, één pakt eiwit, één snijdt door vet.
+   (sv 155.9 s) Ett bryter upp filmen, ett tar proteinet, ett skär igenom fettet.
+
+42. Kijk naar het water dat eruit kwam.
+   (sv 159.2 s) Titta på vattnet som kom ut.
+
+43. Drie jaar van wat je achter het paneel zag, afgebroken en weggespoeld.
+   (sv 161.0 s) Tre år av det du såg bakom panelen, nedbrutet och utspolat.
+
+44. Dus maakte ik hem daarna weer open.
+   (sv 165.8 s) Så jag öppnade den igen.
+
+45. Hetzelfde paneel als eerst, en precies dezelfde buitenkuip als daarnet.
+   (sv 168.1 s) Samma panel, samma yttertrumma.
+
+46. Kijk nu maar.
+   (sv 172.2 s) Titta nu.
+
+47. Eén tablet en één heet programma deden wat geen enkel ander middel of huismiddeltje ooit lukte.
+   (sv 173.1 s) En tablett och ett varmt program fixade det som inga andra medel eller huskurer klarade.
+
+48. De machine die ze wilde slopen, kreeg ze gewoon terug.
+   (sv 179.2 s) Maskinen hon ville skrota fick hon tillbaka.
+
+49. Ze waste handdoeken en belde me de dag erna: ze roken helemaal nergens naar.
+   (sv 182.0 s) Hon tvättade handdukar och ringde dagen efter: de luktade ingenting alls.
+
+50. Voor het eerst in drie hele jaren.
+   (sv 186.8 s) För första gången på tre år.
+
+51. Ze dacht dat hij dood was, maar hij was nooit kapot.
+   (sv 189.0 s) Hon trodde maskinen var död, men den var aldrig trasig.
+
+52. Er woonde alleen iets in, en het tablet zette het in één keer op straat.
+   (sv 192.3 s) Det bodde bara något i den, och tabletten vräkte ut det på en gång.
+
+53. Nu draait ze gewoon elke maand één tablet, zodat die vieze aanslag nooit meer terugkomt.
+   (sv 196.3 s) Nu kör hon en tablett i månaden så beläggningen aldrig kommer tillbaka.
+
+54. Het heet MachineClean, van het Scandinavische ScandiWash, voor huizen met huisdieren.
+   (sv 201.4 s) Tabletten heter Maskinrent, från svenska Norrtvätt, framtagen för hem med husdjur.
+
+55. Nu: tot vijftig procent korting en gratis verzending.
+   (sv 206.7 s) Just nu: upp till femtio procent rabatt och fri frakt.
+
+56. Werkt het niet, dan krijg je binnen dertig dagen je geld terug.
+   (sv 210.4 s) Funkar den inte får du pengarna tillbaka inom trettio dagar.
+
+57. Voordat je de hond, het wasmiddel of de machine de schuld geeft: denk eerst aan wat er achter het paneel zat.
+   (sv 213.9 s) Innan du skyller på hunden, tvättmedlet eller maskinen: tänk på vad som satt bakom panelen.
+
+58. Klik op de link hieronder.
+   (sv 220.2 s) Klicka på länken nedan.
+

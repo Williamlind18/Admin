@@ -1,0 +1,36 @@
+# ScandiWash MachineClean – A4-C2 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Dit doet enzymschuim in de delen van je wasmachine die je nog nooit hebt schoongemaakt.
+   (sv 0.1 s) Det här gör enzymskum i de delar av tvättmaskinen du aldrig rengjort.
+
+2. Elke wasbeurt laat een dun laagje wasmiddel en wasverzachter achter.
+   (sv 5.2 s) Varje tvätt lämnar en tunn film av tvättmedel och sköljmedel.
+
+3. In huizen met huisdieren blijven haar en huidschilfers in dat laagje hangen en worden ze hard.
+   (sv 9.5 s) I hem med husdjur fastnar hår och mjäll i filmen och stelnar.
+
+4. In heet water lost de enzymtablet op en bereikt het schuim elk verborgen oppervlak.
+   (sv 14.5 s) I varmt vatten löses enzymtabletten upp och skummet når varje dold yta.
+
+5. Alfa-amylase lost het laagje op dat de dierenharen in de trommel en de rubberen rand vasthoudt.
+   (sv 20.0 s) Alfa-amylas löser upp filmen som håller fast djurhåren i trumman och gummilisten.
+
+6. Protease breekt de keratine af, waar het haar zelf uit bestaat.
+   (sv 26.5 s) Proteas bryter ner keratinet i själva håret.
+
+7. Lipase verwijdert de vetlaag van huidschilfers en huidvet.
+   (sv 30.3 s) Lipas tar bort fettlagret från mjäll och hudfett.
+
+8. Je kleding ruikt niet meer muf, en je handdoeken blijven lekker fris.
+   (sv 33.9 s) Kläderna slutar lukta unket, och handdukarna håller sig fräscha.
+
+9. MachineClean van ScandiWash is de enige formule met alle drie de enzymen, speciaal gemaakt voor huizen met honden en katten.
+   (sv 38.0 s) Maskinrent från Norrtvätt är den enda formeln med alla tre enzymerna, gjord för hem med husdjur.
+
+10. Nu krijg je tot vijftig procent korting, gratis verzending en dertig dagen lang je geld terug als het niet bevalt.
+   (sv 45.2 s) Just nu: upp till femtio procent rabatt, fri frakt och pengarna tillbaka i trettio dagar.
+
+11. Eén tablet, één heet programma, en maanden aan aanslag zijn weg.
+   (sv 52.4 s) En tablett, ett varmt program, månader av beläggning borta.
+

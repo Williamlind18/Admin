@@ -198,3 +198,16 @@ Ad account 3 again unless the user asks for a fresh copy.
     Ad sets already paused in Ad account 3 (K1-K4 and ny batch 2 - LP) stay paused.
   - Before building, the agency account must be visible in the Meta connector, and pixel 1262459122680812, the
     three pages and their Instagram accounts must be shared to it.
+
+## Scandiwash: open to-do (user, 2026-12-21)
+
+- **Carry the 21 Dec terms change into the Scandiwash draft** ("Scandiwash DE/NL/BE/ES – kopia av live 20 dec",
+  cb522075) before it is published, or the old text comes back. Live got it on 2026-12-21 (theme "Villkor:
+  returfrakt + ångerrätt (utkast 21 dec)"). Copy `pages/pages/kopvillkor.html` and
+  `pages/pages/returer-aterbetalningar.html` from live (duplicate live and read them there) and copy the FAQ answer
+  in `pages/pages/vanliga-fragor.html`. The change, in short:
+  - The ångerrätt (14 days, 5.1, 5.2) stays.
+  - Every "du behöver inte skicka tillbaka (något/förpackningen)" is gone: the customer sends the pack back and pays
+    the return shipping, also under the 30-day guarantee.
+  - The product page guarantee text is not changed.
+  - Then translate the new lines for de, nl (BE) and es.

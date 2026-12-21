@@ -1,0 +1,204 @@
+# ScandiWash MachineClean – A3-C1 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Tres ingredientes que faltan en todos los limpiadores de lavadora de la tienda, sobre todo si tienes mascotas.
+   (sv 0.1 s) Tre ingredienser som saknas i varenda maskinrengörare i butiken, särskilt om du har husdjur.
+
+2. Usé un limpiador de lavadora normal cada mes durante casi un año entero.
+   (sv 7.3 s) Jag använde en vanlig maskinrengörare varje månad i nästan ett år.
+
+3. Echaba la pastilla y ponía un programa caliente.
+   (sv 12.1 s) Släppte i tabletten och körde ett varmt program.
+
+4. La lavadora olía a limpio unos días, y luego volvía el olor a perro mojado.
+   (sv 14.9 s) Maskinen luktade fräscht i några dagar, sen kom lukten av blöt hund tillbaka.
+
+5. Siempre, cada vez.
+   (sv 19.8 s) Varje gång.
+
+6. Probé otras dos marcas, y pasó lo mismo.
+   (sv 21.0 s) Jag testade två andra märken, samma sak.
+
+7. Tres marcas distintas, el mismo resultado.
+   (sv 24.1 s) Tre olika märken, samma resultat.
+
+8. Limpia unos días, y luego la ropa volvía a oler a cerrado.
+   (sv 26.8 s) Rent i några dagar, sen luktade kläderna instängt igen.
+
+9. Esto no lo sabía hasta que empecé a investigar.
+   (sv 30.5 s) Det här visste jag inte förrän jag började gräva i det.
+
+10. Todas las pastillas de la tienda, da igual la marca, se basan en lo mismo.
+   (sv 33.1 s) Varenda tablett i butiken, oavsett märke, bygger på samma sak.
+
+11. Blanqueador de oxígeno.
+   (sv 37.9 s) Syreblekmedel.
+
+12. El blanqueador de oxígeno descompone los restos de detergente y la cal.
+   (sv 39.4 s) Syreblekmedel bryter ner tvättmedelsrester och kalkavlagringar.
+
+13. Para eso está hecho.
+   (sv 43.9 s) Det är vad det är till för.
+
+14. Y para casi todos los hogares basta.
+   (sv 45.1 s) Och för de flesta hushåll räcker det.
+
+15. Pero en casas con mascotas se forma un tipo de capa muy distinto dentro de la lavadora.
+   (sv 47.1 s) Men i hem med husdjur bildas en helt annan sorts beläggning inne i maskinen.
+
+16. El pelo, la caspa y la grasa de la piel forman una capa de proteína que el blanqueador solo aclara por encima.
+   (sv 52.3 s) Djurhår, mjäll och hudfett bildar ett proteinlager som syreblekmedlet bara sköljer rakt över.
+
+17. No la disuelve.
+   (sv 59.4 s) Det löser inte upp det.
+
+18. No la descompone.
+   (sv 60.7 s) Det bryter inte ner det.
+
+19. Solo limpia alrededor.
+   (sv 62.0 s) Det rengör bara runt omkring.
+
+20. Por eso el olor vuelve cada vez.
+   (sv 63.9 s) Det är därför lukten kommer tillbaka varje gång.
+
+21. La superficie queda limpia, pero lo que causa el olor sigue ahí.
+   (sv 66.9 s) Ytan blir ren, men det som orsakar lukten sitter kvar.
+
+22. Para descomponer lo que dejan las mascotas, necesitas enzimas.
+   (sv 70.7 s) För att bryta ner det husdjur lämnar efter sig behöver du enzymer.
+
+23. Enzimas especiales que las pastillas normales no tienen.
+   (sv 74.7 s) Särskilda enzymer som vanliga tabletter inte har.
+
+24. Piénsalo así.
+   (sv 78.0 s) Tänk så här.
+
+25. El blanqueador de oxígeno es como limpiar una cocina grasienta con papel mojado.
+   (sv 78.9 s) Syreblekmedel är som att torka av en flottig spis med blött hushållspapper.
+
+26. Parece más limpia, pero la grasa sigue ahí.
+   (sv 84.0 s) Det ser renare ut, men fettet sitter kvar.
+
+27. Las enzimas son lo que de verdad atraviesa la grasa y la disuelve.
+   (sv 86.8 s) Enzymer är det som faktiskt tar sig igenom fettet och löser upp det.
+
+28. Y en la suciedad que dejan las mascotas hay tres capas distintas que hay que descomponer.
+   (sv 91.1 s) Och när det gäller beläggning från husdjur finns det tre lager som måste brytas ner.
+
+29. Y cada capa necesita su propia enzima.
+   (sv 96.1 s) Och varje lager kräver ett eget enzym.
+
+30. Lo primero es la alfa-amilasa.
+   (sv 99.1 s) Först ut är alfa-amylas.
+
+31. Disuelve la película de detergente y suavizante que retiene todo el pelo en el tambor y en la goma de la puerta.
+   (sv 101.6 s) Det löser upp hinnan av tvätt- och sköljmedel som håller kvar djurhåren i trumman och gummilisten.
+
+32. Sin esa película, todo queda al descubierto.
+   (sv 107.8 s) När hinnan är borta blottas allt under.
+
+33. Luego actúa la proteasa.
+   (sv 110.6 s) Sen sätter proteas igång.
+
+34. Es la enzima clave para quien tiene mascotas.
+   (sv 112.4 s) Det är det viktigaste enzymet för husdjursägare.
+
+35. Descompone la queratina, que es la proteína del propio pelo, para que se vaya del todo con el agua en vez de quedarse ahí dando vueltas en cada lavado.
+   (sv 115.3 s) Det bryter ner keratinet, proteinet i själva djurhåren, så att de spolas ut helt i stället för att snurra runt i varje tvätt.
+
+36. Después, la lipasa elimina la capa de grasa de la caspa y la piel.
+   (sv 123.8 s) Sen tar lipas bort fettlagret från mjäll och hudfett.
+
+37. De esa grasa viven las bacterias que causan el mal olor.
+   (sv 127.8 s) Det är fettet som de illaluktande bakterierna lever av.
+
+38. Sin grasa, las bacterias no pueden sobrevivir, y el olor desaparece en su origen.
+   (sv 131.1 s) När fettet är borta kan bakterierna inte överleva, och lukten försvinner vid källan.
+
+39. La amilasa lo destapa.
+   (sv 136.3 s) Amylas blottar det.
+
+40. La proteasa lo descompone.
+   (sv 137.8 s) Proteas bryter ner det.
+
+41. La lipasa deja sin comida a lo que vive de ello.
+   (sv 139.6 s) Lipas svälter ut det som lever av det.
+
+42. Sin las tres, cada mes solo limpias la superficie, y la verdadera fuente del olor sigue ahí.
+   (sv 142.2 s) Utan alla tre rengör du bara ytan varje månad, och själva källan sitter kvar.
+
+43. Cuando lo entendí, busqué una pastilla que de verdad tuviera todas estas enzimas.
+   (sv 147.8 s) När jag förstod det här letade jag efter en tablett som faktiskt innehöll de här enzymerna.
+
+44. Así encontré MachineClean de ScandiWash, una empresa escandinava que hace pastillas especialmente para hogares con mascotas.
+   (sv 152.8 s) Så hittade jag Maskinrent från Norrtvätt, ett svenskt företag som gör tabletter särskilt för hem med husdjur.
+
+45. No es simple blanqueador con perfume, sino varias enzimas para justo lo que sufren los dueños de mascotas.
+   (sv 160.0 s) Inte syreblekmedel med doft, utan flera enzymer för just det husdjursägare brottas med.
+
+46. Tengo dos perros que sueltan muchísimo pelo, así que cogí el pack doble.
+   (sv 166.3 s) Jag har två hundar som fäller massor, så jag tog tvåpacket.
+
+47. Eché una pastilla y puse un programa caliente.
+   (sv 170.5 s) Släppte i en tablett och körde ett varmt program.
+
+48. A la mañana siguiente abrí la puerta.
+   (sv 173.2 s) Nästa morgon öppnade jag luckan.
+
+49. Nada.
+   (sv 175.2 s) Ingenting.
+
+50. Ni lavanda, ni brisa marina, nada de nada.
+   (sv 176.3 s) Ingen lavendel, ingen havsbris, ingenting.
+
+51. Después de un año de pastillas nuevas cada mes, y de dinero en algo que nunca estuvo hecho para mi problema, nada fue el primer resultado honesto que obtuve.
+   (sv 179.7 s) Efter ett år av nya tabletter varje månad, och pengar på något som aldrig var gjort för mitt problem, var ingenting det första ärliga resultatet jag fått.
+
+52. En el siguiente lavado metí la manta de mi perro.
+   (sv 189.3 s) I nästa tvätt körde jag hundens filt.
+
+53. Solo detergente y una lavadora limpia.
+   (sv 191.6 s) Bara tvättmedel och en ren maskin.
+
+54. La saqué y hundí toda la cara en ella.
+   (sv 193.9 s) Tog ut den och borrade ner ansiktet i den.
+
+55. Limpia de verdad.
+   (sv 197.5 s) Ren, riktigt ren.
+
+56. No limpia durante tres días hasta que vuelve el olor.
+   (sv 198.9 s) Inte ren i tre dagar innan lukten kommer tillbaka.
+
+57. Ya han pasado dos meses.
+   (sv 202.1 s) Nu har det gått två månader.
+
+58. Una pastilla al mes.
+   (sv 204.0 s) En tablett i månaden.
+
+59. El olor no ha vuelto.
+   (sv 205.6 s) Lukten har inte kommit tillbaka.
+
+60. No porque encontrara una versión mejor de lo que ya usaba antes.
+   (sv 207.3 s) Inte för att jag hittade en bättre variant av det jag redan använde.
+
+61. Sino porque por fin encontré algo hecho de verdad para hogares con mascotas.
+   (sv 210.7 s) Utan för att jag äntligen hittade något som faktiskt är gjort för hem med husdjur.
+
+62. Deja ya de comprar limpiadores hechos para hogares sin mascotas.
+   (sv 215.4 s) Sluta köpa rengöring som är gjord för hem utan husdjur.
+
+63. Esto es MachineClean de ScandiWash.
+   (sv 219.5 s) Maskinrent från Norrtvätt.
+
+64. La única fórmula de enzimas creada especialmente para los dueños de mascotas como tú.
+   (sv 222.0 s) Den enda enzymformulan som är framtagen särskilt för husdjursägare.
+
+65. Ahora hay rebajas anticipadas con un cuarenta por ciento de descuento en el pack doble, y el envío es gratis.
+   (sv 227.2 s) Just nu är det tidig höstrea med fyrtio procent rabatt på tvåpacket, och fri frakt.
+
+66. Es respetuosa con el medio ambiente y segura para fosas sépticas, y además tienes treinta días de garantía de devolución.
+   (sv 233.6 s) Den är miljövänlig och säker för enskilda avlopp, och du har trettio dagars pengarna-tillbaka-garanti.
+
+67. Pulsa el enlace de abajo y asegura la oferta mientras todavía dure.
+   (sv 240.6 s) Klicka på länken och säkra erbjudandet medan det finns kvar.
+

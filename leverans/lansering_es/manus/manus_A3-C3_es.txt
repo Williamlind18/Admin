@@ -1,0 +1,168 @@
+# ScandiWash MachineClean – A3-C3 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Tu lavadora está más sucia que tu propio inodoro.
+   (sv 0.1 s) Din tvättmaskin är smutsigare än din toalett.
+
+2. Y cada vez que lavas tu ropa, en realidad la lavas en esa suciedad.
+   (sv 3.5 s) Och varje gång du tvättar dina kläder, tvättar du dem i den smutsen.
+
+3. Durante mucho tiempo pensé que el detergente limpiaba la lavadora a la vez que la ropa.
+   (sv 7.8 s) Jag trodde länge att tvättmedlet rengjorde maskinen samtidigt som kläderna.
+
+4. Echas el detergente, la lavadora gira y aclara.
+   (sv 12.5 s) Man häller i tvättmedel, den snurrar, den sköljer.
+
+5. ¿Cómo iba a sobrevivir algo sucio a todo eso?
+   (sv 15.9 s) Hur skulle något smutsigt kunna överleva det?
+
+6. Pero un día la ropa salió de la lavadora oliendo fatal.
+   (sv 18.4 s) Men en dag kom kläderna ut och luktade riktigt illa.
+
+7. Al principio pensé que se había quedado demasiado tiempo dentro de la lavadora.
+   (sv 21.9 s) Först trodde jag att de bara hade legat kvar för länge.
+
+8. Así que lavé otra vez, y otra, y cambié de detergente y suavizante.
+   (sv 26.5 s) Så jag körde en tvätt till, och en till, bytte tvättmedel och testade sköljmedel.
+
+9. Incluso probé los remedios caseros de internet que prometían milagros.
+   (sv 30.4 s) Jag testade till och med huskurerna på nätet som lovade mirakel.
+
+10. Nada funcionó.
+   (sv 34.7 s) Ingenting hjälpte.
+
+11. Fue entonces cuando supe la verdad.
+   (sv 36.1 s) Det var då jag fick veta sanningen.
+
+12. Dentro de cada lavadora, muy detrás del tambor y en los tubos, se forma poco a poco una capa.
+   (sv 37.9 s) Inuti varje tvättmaskin, djupt bakom trumman och i slangarna, bildas en beläggning.
+
+13. Los restos de detergente, el suavizante y el pelo de las mascotas se pegan como cola.
+   (sv 43.9 s) Tvättmedelsrester, sköljmedel och djurhår klistrar ihop sig som lim.
+
+14. El ambiente cálido y húmedo se convierte en un caldo de cultivo para el moho y las bacterias.
+   (sv 49.2 s) Den varma, fuktiga miljön blir en grogrund för mögel och bakterier.
+
+15. Y cada lavado devuelve toda esa porquería directamente a tu ropa.
+   (sv 54.3 s) Och varje tvätt snurrar tillbaka den där geggan in i dina kläder.
+
+16. Una vez que lo sabes, no puedes dejar de pensar en ello.
+   (sv 58.8 s) När du väl vet om det, kan du inte sluta tänka på det.
+
+17. Así que decidí averiguar cómo solucionarlo.
+   (sv 62.0 s) Så jag bestämde mig för att ta reda på hur man fixar det.
+
+18. Y encontré algo de locos.
+   (sv 64.9 s) Och då hittade jag något helt galet.
+
+19. La mejor forma de limpiar una lavadora ni siquiera venía de los grandes gigantes del detergente.
+   (sv 67.2 s) Det bästa sättet att rengöra en tvättmaskin kom inte ens från de stora tvättmedelsjättarna.
+
+20. Venía de la NASA, ya en los años setenta.
+   (sv 73.0 s) Det kom från NASA, redan på sjuttiotalet.
+
+21. Los investigadores de la NASA tenían un problema complicado.
+   (sv 75.8 s) Forskarna på NASA hade ett knepigt problem.
+
+22. ¿Cómo se lava la ropa en gravedad cero?
+   (sv 78.6 s) Hur tvättar man kläder i tyngdlöshet?
+
+23. Los detergentes normales no funcionaban, porque hacía falta muchísima agua para aclarar los restos.
+   (sv 80.9 s) Vanliga tvättmedel fungerade inte, eftersom det krävdes massor av vatten för att skölja bort resterna.
+
+24. Así que crearon limpiadores con enzimas, que descomponen la suciedad, la grasa y los restos orgánicos a nivel molecular.
+   (sv 86.7 s) Så de tog fram rengöringsmedel med enzymer, som bryter ner smuts, fett och organiska rester på molekylnivå.
+
+25. Los limpiadores normales solo pasan por encima de la suciedad, pero las enzimas la disuelven de verdad.
+   (sv 94.3 s) Vanliga rengöringsmedel sköljer bara över smutsen, men enzymerna löser faktiskt upp den.
+
+26. Atraviesan los restos biológicos, la película de detergente e incluso la grasa del pelo de las mascotas, con la que otros productos no pueden.
+   (sv 100.1 s) De tar sig igenom biologiska rester, tvättmedelsfilm och till och med fettet från djurhår, som andra medel inte rår på.
+
+27. Es limpieza de verdad, a nivel microscópico.
+   (sv 108.2 s) Det är rengöring på mikroskopisk nivå.
+
+28. El tipo de limpieza que de verdad recupera la lavadora, en vez de solo tapar el mal olor un rato.
+   (sv 111.1 s) Den sortens rengöring som faktiskt återställer maskinen, i stället för att bara dölja lukten.
+
+29. Y décadas después, esa misma tecnología llegó por fin a los productos normales del hogar.
+   (sv 116.9 s) Och årtionden senare hittade samma teknik vägen in i vanliga hushållsprodukter.
+
+30. Pero como con la mayoría de las buenas ideas, las empresas pronto empezaron a hacer trampa.
+   (sv 122.4 s) Men som med de flesta bra idéer, började företagen snart fuska.
+
+31. Cuando enzimas se convirtió en una palabra de moda, muchísimas marcas empezaron a poner a base de enzimas en sus envases.
+   (sv 126.8 s) När enzymer blev ett modeord, började massor av märken skriva enzymbaserad på sina förpackningar.
+
+32. Algunas usaban cantidades diminutas, justo lo suficiente para poder ponerlo.
+   (sv 133.8 s) Vissa använde bara pyttesmå mängder, precis tillräckligt för att kunna skriva det.
+
+33. Otras usaban enzimas baratas que ni siquiera están hechas para lavadoras.
+   (sv 138.8 s) Andra använde billiga enzymer som inte ens är gjorda för tvättmaskiner.
+
+34. Y algunas se saltaron las enzimas por completo.
+   (sv 143.3 s) Och några hoppade över enzymerna helt och hållet.
+
+35. Dejaron que el perfume tapara el olor y mintieron sobre el contenido en el envase.
+   (sv 146.3 s) De lät parfym dölja lukten, och ljög om innehållet på förpackningen.
+
+36. Luego encontré una pequeña empresa de Escandinavia que se negó a jugar a ese juego.
+   (sv 150.9 s) Sen hittade jag ett litet företag här i Sverige som vägrade spela det spelet.
+
+37. Se llaman ScandiWash, y basaron su fórmula exactamente en la misma ciencia de enzimas con la que la NASA fue pionera.
+   (sv 155.7 s) Norrtvätt heter de, och de byggde sin formel på exakt samma enzymvetenskap som NASA var först med.
+
+38. Y la combinaron con neutralizadores de olor seguros para toda la familia y para las mascotas.
+   (sv 162.7 s) Och de kombinerade den med luktbekämpare som är säkra för både familjen och husdjuren.
+
+39. La llamaron MachineClean.
+   (sv 168.3 s) De döpte den till Maskinrent.
+
+40. Eso me llamó la atención, porque todo lo que hay en la lavadora acaba en la ropa de mi marido, en los pijamas de los niños y en las mantas donde duermen las mascotas.
+   (sv 170.8 s) Det fångade mitt intresse, för allt i maskinen hamnar på min mans kläder, barnens pyjamasar och filtarna som husdjuren sover på.
+
+41. No quería arriesgarme con químicos agresivos ni con sustancias desconocidas.
+   (sv 179.3 s) Jag ville inte chansa med starka kemikalier eller okända ämnen.
+
+42. Así que pedí un paquete.
+   (sv 183.3 s) Så jag beställde ett paket.
+
+43. Ya el primer lavado disolvió años de suciedad.
+   (sv 184.9 s) Redan första tvätten löste upp flera års beläggning.
+
+44. El olor desapareció.
+   (sv 188.5 s) Lukten försvann.
+
+45. El tambor hasta se veía más claro.
+   (sv 189.7 s) Trumman såg till och med ljusare ut.
+
+46. La ropa salía más ligera, más fresca y más limpia, como nueva.
+   (sv 191.9 s) Kläderna kom ut lättare, fräschare och renare, som nyköpta.
+
+47. Incluso el pelo y la caspa que antes se pegaban por todas partes habían desaparecido.
+   (sv 196.6 s) Till och med djurhåren och mjället som brukade fastna överallt var borta.
+
+48. Ahora uso una pastilla al mes, y el olor no ha vuelto.
+   (sv 201.1 s) Nu kör jag en tablett i månaden, och lukten har inte kommit tillbaka.
+
+49. La lavadora hace menos ruido, la ropa se seca antes, y todo vuelve a sentirse fresco.
+   (sv 205.0 s) Maskinen går tystare, tvätten torkar snabbare, och allt känns fräscht igen.
+
+50. Las pastillas son respetuosas con el medio ambiente, seguras para fosas sépticas y tienen treinta días de garantía de devolución.
+   (sv 209.9 s) Tabletterna är miljövänliga, säkra för enskilda avlopp och har trettio dagars pengarna-tillbaka-garanti.
+
+51. Y ahora que cada vez más gente sabe lo que se esconde en sus lavadoras, el stock se agota rápido.
+   (sv 216.8 s) Och nu när allt fler inser vad som gömmer sig i maskinerna, tar lagret snabbt slut.
+
+52. Ahora mismo hay rebajas de hasta el cincuenta por ciento y envío gratis.
+   (sv 222.0 s) Just nu är det höstrea med upp till femtio procent rabatt och fri frakt.
+
+53. ¿Te has preguntado por qué tu ropa no huele tan limpia como debería? Aquí está la respuesta.
+   (sv 226.7 s) Har du undrat varför tvätten inte luktar så rent som den borde? Här är svaret.
+
+54. Asegura tu paquete de MachineClean de ScandiWash mientras quede.
+   (sv 231.2 s) Säkra ditt paket Maskinrent från Norrtvätt medan det finns kvar.
+
+55. Porque cuando hueles lo que es limpio de verdad, ya no quieres volver atrás.
+   (sv 235.3 s) För när du väl känt doften av riktigt rent, vill du aldrig tillbaka.
+

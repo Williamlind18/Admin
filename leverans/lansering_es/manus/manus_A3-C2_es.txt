@@ -1,0 +1,174 @@
+# ScandiWash MachineClean – A3-C2 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Durante medio año culpé al detergente, al suavizante y a la tela del pijama.
+   (sv 0.1 s) I ett halvår skyllde jag på tvättmedlet, sköljmedlet och pyjamastyget.
+
+2. Luego entendí qué era lo que tocaba la piel de mi hija.
+   (sv 4.9 s) Sen förstod jag vad som låg mot min dotters hud.
+
+3. No soy dermatóloga.
+   (sv 7.7 s) Jag är inte hudläkare.
+
+4. Probé todos los productos de lavado para entender por qué mi hija de cuatro años se despertaba rascándose.
+   (sv 9.3 s) Jag testade varenda tvättprodukt för att förstå varför min fyraåring vaknade och kliade sig.
+
+5. La respuesta no era un detergente mejor.
+   (sv 14.9 s) Svaret var inte ett bättre tvättmedel.
+
+6. Era algo que crecía dentro de la lavadora y acababa en cada prenda que llevaba sobre la piel.
+   (sv 17.7 s) Det var något som växte inne i tvättmaskinen och hamnade på varenda plagg hon bar mot huden.
+
+7. Empezó con un sarpullido donde le rozaban los leggings.
+   (sv 23.6 s) Det började med utslag där leggingsen satt mot huden.
+
+8. Culpé al elástico y le compré pantalones más suaves.
+   (sv 27.1 s) Jag skyllde på resåren och köpte mjukare byxor.
+
+9. Luego pasó al cuello, a las corvas y a los pliegues de los codos.
+   (sv 29.8 s) Sen flyttade utslagen till halsen, knävecken och armvecken.
+
+10. Eccema de contacto, dijeron, probablemente por el detergente.
+   (sv 34.0 s) Kontakteksem, hette det, förmodligen tvättmedlet.
+
+11. Cambiamos a uno hipoalergénico y sin perfume.
+   (sv 37.5 s) Vi bytte till ett allergivänligt utan parfym.
+
+12. Tenemos un golden y un beagle que duermen en el sofá y en las camas, y sus mantas se lavan constantemente.
+   (sv 40.9 s) Vi har en golden och en beagle som sover i soffan och sängarna, och deras filtar tvättas hela tiden.
+
+13. Lavaba la ropa de mi hija aparte de las mantas de los perros.
+   (sv 47.5 s) Jag tvättade min dotters kläder separat från hundfiltarna.
+
+14. Las cosas de los animales en un lavado, las de los niños en otro.
+   (sv 50.8 s) Djurens saker i en tvätt, barnens i en annan.
+
+15. Pensaba que así su ropa se mantenía limpia.
+   (sv 54.1 s) Jag trodde att det höll hennes kläder rena.
+
+16. No era así.
+   (sv 56.4 s) Det gjorde det inte.
+
+17. Una capa gruesa de pasta marrón grisácea.
+   (sv 57.4 s) Ett tjockt lager gråbrun sörja.
+
+18. Restos viejos de detergente, suavizante y pelo de perro, incrustados en la goma de la puerta.
+   (sv 60.3 s) Gamla tvättmedelsrester, sköljmedel och hundhår, fastgjutet i gummilisten.
+
+19. Se había ido acumulando durante años.
+   (sv 66.3 s) Det hade byggts upp i flera år.
+
+20. Luego descubrí algo que lo cambió todo.
+   (sv 68.4 s) Sen fick jag veta något som ändrade allt.
+
+21. La suciedad no estaba solo en la goma, sino detrás del tambor, en los tubos y en el fondo de la lavadora.
+   (sv 71.1 s) Smutsen satt inte bara i gummilisten, utan bakom trumman, i slangarna och i botten av maskinen.
+
+22. Cada lavado, también la ropa de mi hija, se aclaraba con esa agua antes de tocar su piel.
+   (sv 77.8 s) Varje tvätt, även min dotters kläder, sköljdes i det vattnet innan det nådde hennes hud.
+
+23. Lavar por separado no servía, porque la suciedad estaba en la propia lavadora.
+   (sv 83.6 s) Att tvätta separat hjälpte inte, för smutsen satt i själva maskinen.
+
+24. Proteínas de la caspa de los animales, restos de bacterias, esporas de moho y restos de químicos acababan en su pijama, sus leggings y sus camisetas.
+   (sv 88.0 s) Proteiner från djurmjäll, bakterierester, mögelsporer och rester av kemikalier lades på hennes pyjamas, hennes leggings och hennes t-shirts.
+
+25. En cada lavado.
+   (sv 97.9 s) Vid varenda tvätt.
+
+26. Reaccionaba a lo que la lavadora dejaba en la ropa, después de que el detergente ya hubiera hecho su trabajo.
+   (sv 99.5 s) Hon reagerade på det som tvättmaskinen lade på kläderna, efter att tvättmedlet redan gjort sitt jobb.
+
+27. Usé vinagre y lejía y compré pastillas de limpieza que pasaba cada mes.
+   (sv 105.2 s) Jag körde ättika, klorin och köpte rengöringstabletter som jag körde varje månad.
+
+28. El sarpullido mejoraba un poco un par de días y luego volvía.
+   (sv 110.6 s) Utslagen bleknade lite i ett par dagar och kom sedan tillbaka.
+
+29. Todos esos métodos se basan en ácido diluido o en blanqueador a base de oxígeno.
+   (sv 114.4 s) Alla de metoderna bygger på utspädd syra eller syrebaserat blekmedel.
+
+30. El blanqueador de oxígeno disuelve los restos de detergente y la cal, pero no la capa de proteína de la caspa y el pelo.
+   (sv 119.6 s) Syreblekmedel löser upp tvättmedelsrester och kalk, men inte proteinlagret från djurmjäll och hår.
+
+31. Ni tampoco la capa grasa donde viven las bacterias.
+   (sv 126.3 s) Och inte heller det feta lagret där bakterierna lever.
+
+32. Son justo esas capas las que llevan alérgenos e irritantes a la ropa.
+   (sv 129.9 s) Det är just de lagren som bär allergener och irriterande ämnen till kläderna.
+
+33. El vinagre se diluye demasiado en un lavado entero para atravesar nada de eso.
+   (sv 134.8 s) Ättikan blir för utspädd i en hel tvätt för att tränga igenom något av det.
+
+34. La lejía reacciona con la superficie y se agota antes de llegar más adentro.
+   (sv 139.2 s) Klorinet reagerar med ytan och tar slut innan det når djupare.
+
+35. Y las pastillas de la tienda son solo blanqueador de oxígeno.
+   (sv 143.2 s) Och maskintabletterna i butiken är bara syreblekmedel.
+
+36. Los alérgenos de esas capas no son restos de detergente, son biológicos.
+   (sv 147.0 s) Allergenerna i de lagren är inte tvättmedelsrester, de är biologiska.
+
+37. La caspa de los animales contiene proteínas que se acumulan en la lavadora y se van con cada lavado.
+   (sv 151.8 s) Djurmjäll innehåller proteiner som samlas i maskinen och följer med varje tvätt.
+
+38. No solo con la ropa de los animales, sino con toda.
+   (sv 157.1 s) Inte bara djurens tvätt, utan all tvätt.
+
+39. Solo las enzimas descomponen la proteína y la grasa.
+   (sv 160.0 s) Bara enzymer bryter ner protein och fett.
+
+40. La alfa-amilasa disuelve la película de detergente, la proteasa descompone la caspa y el pelo, y la lipasa elimina la capa de grasa donde viven las bacterias.
+   (sv 163.0 s) Alfa-amylas löser upp tvättmedelsfilmen, proteas bryter ner djurmjäll och hår, och lipas tar bort fettlagret där bakterierna lever.
+
+41. Sin las tres, los alérgenos se quedan, por muchas limpiezas que hagas.
+   (sv 172.5 s) Utan alla tre blir allergenerna kvar, hur många rengöringar du än kör.
+
+42. Así que busqué un limpiador de lavadora con enzimas.
+   (sv 177.7 s) Då letade jag efter en maskinrengöring med enzymer.
+
+43. Pero todas las cajas del estante eran blanqueador de oxígeno.
+   (sv 181.2 s) Men varenda kartong på hyllan var syreblekmedel.
+
+44. Luego encontré ScandiWash, una pequeña empresa escandinava que desarrolla productos para hogares con mascotas.
+   (sv 184.6 s) Sen hittade jag Norrtvätt, ett litet svenskt företag som utvecklar för hem med husdjur.
+
+45. MachineClean era la única pastilla con las tres enzimas, además de polifenoles de té que eliminan el olor sin nada de perfume sintético.
+   (sv 190.5 s) Maskinrent var den enda tabletten med alla tre enzymerna, plus te-polyfenoler som tar bort lukt utan syntetisk parfym.
+
+46. Importante cuando tu hijo tiene la piel sensible.
+   (sv 199.4 s) Viktigt när barnet har känslig hud.
+
+47. Sin lejía y sin ningún químico agresivo.
+   (sv 201.6 s) Inget blekmedel och inga starka kemikalier.
+
+48. Puse una pastilla con un programa bien caliente.
+   (sv 204.7 s) Jag körde en tablett på ett varmt program.
+
+49. El agua que salió era marrón oscuro.
+   (sv 207.5 s) Vattnet som rann ut var mörkbrunt.
+
+50. Años de suciedad de una lavadora que yo creía limpia.
+   (sv 209.9 s) Flera års beläggning från en maskin jag trodde var ren.
+
+51. La semana siguiente lavé su ropa ahí, por primera vez sin ninguna preocupación.
+   (sv 213.4 s) Veckan efter tvättade jag hennes kläder där, för första gången utan oro.
+
+52. En diez días el sarpullido empezó a desaparecer.
+   (sv 218.4 s) Inom tio dagar började utslagen blekna.
+
+53. A las tres semanas ya no estaba.
+   (sv 221.4 s) Efter tre veckor var de borta.
+
+54. No gracias a un detergente mejor, sino porque por fin limpié lo que de verdad le ensuciaba toda la ropa.
+   (sv 223.6 s) Inte tack vare ett bättre tvättmedel, utan för att jag äntligen rengjorde det som smutsade ner hennes kläder.
+
+55. Ahora ScandiWash tiene rebajas de hasta el cincuenta por ciento, con envío gratis y treinta días de garantía de devolución.
+   (sv 230.4 s) Just nu har Norrtvätt höstrea med upp till femtio procent rabatt, fri frakt och trettio dagars pengarna-tillbaka-garanti.
+
+56. Si has cambiado de detergente una y otra vez sin que la irritación desaparezca, y tienes mascotas en casa, puede que la respuesta no esté en la estantería de la tienda.
+   (sv 238.3 s) Har du bytt tvättmedel gång på gång utan att irritationen går över, och har du husdjur hemma, så finns svaret kanske inte på hyllan i butiken.
+
+57. Puede que esté dentro de la lavadora.
+   (sv 247.4 s) Det kanske sitter inne i maskinen.
+

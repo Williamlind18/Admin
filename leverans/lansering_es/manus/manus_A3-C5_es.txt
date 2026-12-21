@@ -1,0 +1,102 @@
+# ScandiWash MachineClean – A3-C5 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Esto es lo que pasa dentro de tu lavadora en doscientos días con tu perro.
+   (sv 0.1 s) Det här händer i tvättmaskinen på tvåhundra dagar med din hund.
+
+2. Día uno.
+   (sv 4.7 s) Dag ett.
+
+3. En una casa normal con mascotas.
+   (sv 5.8 s) I ett vanligt hem med husdjur.
+
+4. A los treinta días, la colonia toma forma.
+   (sv 7.9 s) På trettio dagar tar kolonin form.
+
+5. El alimento: restos de detergente.
+   (sv 10.5 s) Födan: tvättmedelsrester.
+
+6. El material de construcción: pelo de mascota.
+   (sv 12.9 s) Byggmaterialet: djurhår.
+
+7. Ella compra su primer limpiador de lavadora.
+   (sv 15.4 s) Hon köper sitt första rengöringsmedel.
+
+8. El día sesenta, la colonia se ha instalado donde nadie mira.
+   (sv 18.2 s) Dag sextio har kolonin slagit sig ner där ingen tittar.
+
+9. Vinagre.
+   (sv 23.0 s) Ättika.
+
+10. Lejía.
+   (sv 23.9 s) Klorin.
+
+11. Tres pastillas diferentes.
+   (sv 24.9 s) Tre olika tabletter.
+
+12. Nada de eso llega a la colonia.
+   (sv 26.6 s) Inget når kolonin.
+
+13. El día ciento ochenta, la colonia llega por fin hasta ella.
+   (sv 28.5 s) Dag hundraåttio når kolonin ut till henne.
+
+14. Cada lavado marca su ropa con una firma química que ella lleva puesta durante todo el día.
+   (sv 31.9 s) Varje tvätt märker kläderna med en kemisk signatur hon bär hela dagen.
+
+15. Ella la nota en el trabajo.
+   (sv 37.2 s) Hon känner den på jobbet.
+
+16. En el coche.
+   (sv 39.2 s) I bilen.
+
+17. En la manta del perro cuando vuelve a casa por la noche.
+   (sv 40.6 s) På hundens filt när hon kommer hem.
+
+18. El día ciento noventa descubre algo nuevo.
+   (sv 43.3 s) Dag hundranittio hittar hon något nytt.
+
+19. A todo lo que había probado le faltaban enzimas.
+   (sv 46.4 s) Allt hon testat saknade enzymer.
+
+20. La capa no es suciedad, es algo biológico.
+   (sv 49.1 s) Beläggningen är inte smuts, den är biologisk.
+
+21. Hay que descomponerla, no solo aclararla.
+   (sv 52.5 s) Den måste brytas ner, inte sköljas bort.
+
+22. Tres enzimas.
+   (sv 55.6 s) Tre enzymer.
+
+23. Proteasa, lipasa y amilasa.
+   (sv 57.0 s) Proteas, lipas och amylas.
+
+24. Descomponen el pelo, la grasa y los restos en su origen.
+   (sv 59.6 s) De bryter ner hår, fett och rester vid källan.
+
+25. La despensa de la colonia se derrumba.
+   (sv 63.0 s) Matförrådet kollapsar.
+
+26. Después de un solo programa, la capa ha desaparecido.
+   (sv 65.1 s) Efter programmet är beläggningen borta.
+
+27. Sin frotar, sin bastoncillos, sin complicaciones.
+   (sv 67.7 s) Ingen skrubbning, inga tops, inget krångel.
+
+28. Esto es MachineClean de ScandiWash.
+   (sv 71.1 s) Maskinrent från Norrtvätt.
+
+29. Tres enzimas en una sola pastilla.
+   (sv 73.2 s) Tre enzymer i en tablett.
+
+30. Hecha para hogares con mascotas.
+   (sv 75.6 s) Gjord för hem med husdjur.
+
+31. Usa una pastilla al mes.
+   (sv 77.9 s) Kör en i månaden.
+
+32. Porque la colonia siempre quiere volver.
+   (sv 79.7 s) Kolonin vill alltid tillbaka.
+
+33. Solo así se mantiene alejada.
+   (sv 82.2 s) Bara så hålls den borta.
+

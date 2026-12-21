@@ -1,0 +1,42 @@
+# ScandiWash MachineClean – A4-C1 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. La ropa limpia empieza en la lavadora.
+   (sv 0.1 s) Ren tvätt börjar i tvättmaskinen.
+
+2. Con la lavadora sucia, la ropa nunca queda limpia.
+   (sv 2.7 s) Om tvättmaskinen är smutsig, blir kläderna aldrig riktigt rena.
+
+3. Con el tiempo se acumulan detergente, cal, suciedad y pelo en el tambor, y eso no se va si no la limpias a fondo.
+   (sv 6.6 s) Med tiden byggs tvättmedel, avlagringar, smuts och hår upp i trumman, och det går inte att få bort om du inte rengör den ordentligt.
+
+4. El detergente solo empeora el problema, añade aún más suciedad, capa sobre capa.
+   (sv 15.0 s) Tvättmedel gör bara problemet värre, det lägger på ännu mer smuts, lager på lager.
+
+5. Empecé a limpiar la lavadora con estas pastillas.
+   (sv 21.0 s) Jag började rengöra maskinen med de här tabletterna.
+
+6. Muy cómodas: nada de medir, y vienen envueltas una a una.
+   (sv 23.9 s) Så smidigt: inget mätande, och de är inslagna en och en.
+
+7. Pon una en el tambor y elige un programa caliente o la limpieza del tambor, y lo limpia todo por ti.
+   (sv 28.1 s) Lägg en i trumman och kör ett varmt program eller trumrengöring, så rengör den allt åt dig.
+
+8. Elimina el noventa y nueve por ciento de las bacterias que causan mal olor.
+   (sv 34.5 s) Den dödar nittionio procent av bakterierna som orsakar dålig lukt.
+
+9. Una enzima también disuelve con suavidad el pelo de la lavadora.
+   (sv 38.9 s) Ett enzym löser också varsamt upp håret i maskinen.
+
+10. Sirven para todas las lavadoras, de carga frontal y superior.
+   (sv 42.5 s) De passar alla tvättmaskiner, både frontmatade och toppmatade.
+
+11. Te dejo MachineClean aquí abajo.
+   (sv 46.7 s) Jag har länkat Maskinrent här nedanför.
+
+12. Ahora: hasta un cincuenta por ciento de descuento, envío gratis y treinta días de garantía.
+   (sv 49.4 s) Just nu: upp till femtio procent rabatt, fri frakt och pengarna tillbaka i trettio dagar.
+
+13. Vas a notar la diferencia, en la lavadora y en la ropa.
+   (sv 55.1 s) Du kommer älska skillnaden, i maskinen och på kläderna.
+

@@ -1,0 +1,72 @@
+# ScandiWash MachineClean – A5-C3 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Así es como tu lavadora sucia está cociendo tu ropa en moho, sobre todo si en casa tienes perros o gatos.
+   (sv 0.1 s) Så långkokar din smutsiga tvättmaskin kläderna i mögel, särskilt om du har husdjur.
+
+2. Estos son tres errores comunes con la lavadora.
+   (sv 7.0 s) Här är tre vanliga misstag med tvättmaskinen.
+
+3. Error número uno: demasiado detergente.
+   (sv 10.1 s) Misstag nummer ett: för mycket tvättmedel.
+
+4. Más detergente no es más limpio.
+   (sv 13.3 s) Mer tvättmedel betyder inte renare.
+
+5. Deja restos espesos que atrapan la suciedad, las bacterias y el pelo.
+   (sv 16.5 s) Det lämnar tjocka rester som fångar smuts, bakterier och djurhår.
+
+6. Al final la lavadora cría moho, y tu ropa se cuece justo dentro de él.
+   (sv 21.1 s) Till slut odlar maskinen mögel, och du långkokar kläderna i det.
+
+7. Error número dos: ignorar el pelo de mascota.
+   (sv 25.7 s) Misstag nummer två: att strunta i djurhåren.
+
+8. Aunque no lo veas, se queda pegado en los filtros y en las gomas de la puerta.
+   (sv 29.3 s) Även om du inte ser dem fastnar de i filter och gummilister.
+
+9. Cada lavado empuja la suciedad cada vez más adentro de los tubos.
+   (sv 33.3 s) Varje tvätt trycker bara in smutsen djupare i slangarna.
+
+10. Por eso las toallas huelen a humedad, por mucho que las laves una y otra vez.
+   (sv 37.4 s) Därför luktar handdukarna unket, hur ofta du än tvättar.
+
+11. Error número tres: trucos con vinagre.
+   (sv 41.6 s) Misstag nummer tre: ättikknep.
+
+12. Parece que ayuda, pero el vinagre no disuelve la suciedad incrustada ni los restos de detergente.
+   (sv 44.6 s) Det verkar hjälpa, men ättika löser inte beläggningar eller tvättmedelsrester.
+
+13. Solo oculta el problema un día, y eso con suerte.
+   (sv 50.0 s) Den döljer bara problemet en dag, om du har tur.
+
+14. Pero hubo una cosa que sí corrigió mis errores: MachineClean de ScandiWash.
+   (sv 53.4 s) Men en sak rättade faktiskt till mina misstag: Maskinrent från Norrtvätt.
+
+15. Parece una pastillita sin más, pero en agua caliente hace espuma y limpia a fondo todo el interior de la lavadora.
+   (sv 58.7 s) Den ser ut som en liten tablett, men i varmt vatten skummar den upp och rengör djupt inne i maskinen.
+
+16. Todos los sitios que nunca quieres tocar, bajo la goma, detrás del tambor y alrededor del cajetín.
+   (sv 65.2 s) Alla ställen du aldrig vill röra, som under gummilisten, bakom trumman och runt facket.
+
+17. Echa una, pon un programa caliente y deja que ella haga todo el trabajo.
+   (sv 71.2 s) Släng bara i en, kör ett varmt program och låt den göra jobbet.
+
+18. Notarás la diferencia tras un solo lavado.
+   (sv 75.5 s) Du känner skillnaden redan efter en tvätt.
+
+19. No solo refresca, sino que disuelve la causa real de los olores raros y de esos restos misteriosos.
+   (sv 78.3 s) Den fräschar inte bara upp, den löser upp själva orsaken till konstiga lukter och mystiska rester.
+
+20. Y lo mejor: si la lavadora no queda reluciente, te devolvemos todo el dinero.
+   (sv 84.8 s) Och det bästa: blir maskinen inte skinande ren får du pengarna tillbaka.
+
+21. La garantía dura treinta días enteros.
+   (sv 89.9 s) Garantin gäller i 30 dagar.
+
+22. Pulsa abajo y pruébalo.
+   (sv 92.5 s) Så tryck nedan och testa.
+
+23. La ropa fresca empieza con una lavadora limpia.
+   (sv 94.5 s) Fräscha kläder börjar med en ren maskin.
+

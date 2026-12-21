@@ -1,0 +1,60 @@
+# ScandiWash MachineClean – A4-C4 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Tenemos que pedir perdón en público a todos los dueños de mascotas que compraron MachineClean.
+   (sv 0.1 s) Vi måste be alla djurägare som köpt Maskinrent om ursäkt, offentligt.
+
+2. Porque les hemos ocultado algo.
+   (sv 5.0 s) För vi har hållit inne med något.
+
+3. Sí, una sola pastilla quita el olor a perro mojado de la ropa.
+   (sv 7.4 s) Ja, en enda tablett tar bort den unkna lukten av blöt hund i tvätten.
+
+4. El olor que vuelve a pesar del detergente y el vinagre.
+   (sv 12.1 s) Lukten som kommer tillbaka trots tvättmedel och ättika.
+
+5. Y sí, las enzimas disuelven el pelo y la grasa detrás del tambor.
+   (sv 15.7 s) Och ja, enzymerna löser upp djurhår och fett bakom trumman.
+
+6. La verdadera fuente del olor.
+   (sv 19.7 s) Själva källan till lukten.
+
+7. Las proteínas solo las rompen las enzimas, no el blanqueador de oxígeno de las pastillas normales.
+   (sv 21.3 s) Protein bryts bara ner av enzymer, inte av syreblekmedlet i vanliga tabletter.
+
+8. Y vale, es segura para la lavadora.
+   (sv 26.8 s) Och okej, den är säker för maskinen.
+
+9. Abres la puerta y no huele a nada.
+   (sv 29.5 s) Öppnar du luckan luktar det ingenting.
+
+10. Ni a lavanda, simplemente a nada.
+   (sv 31.7 s) Inte lavendel, bara ingenting.
+
+11. Las toallas huelen a aire limpio y la manta del perro por fin está limpia.
+   (sv 34.1 s) Handdukarna luktar luft, och hundens filt är äntligen ren.
+
+12. Y claro, quince mil clientes satisfechos ya se han pasado.
+   (sv 38.3 s) Och visst, femtontusen nöjda kunder har redan bytt.
+
+13. Pero por esto pedimos perdón.
+   (sv 41.8 s) Men här är det vi ber om ursäkt för.
+
+14. Nunca pensamos que tendríamos una oferta tan grande.
+   (sv 44.1 s) Vi trodde aldrig att vi skulle ha en så stor rea.
+
+15. Ahora: hasta un cincuenta por ciento de descuento y envío gratis.
+   (sv 47.3 s) Just nu: upp till femtio procent rabatt och fri frakt.
+
+16. Hay stock, pero no por mucho tiempo.
+   (sv 51.1 s) Lagret är fullt, men inte länge till.
+
+17. Y treinta días de garantía de devolución.
+   (sv 53.5 s) Och trettio dagars pengarna-tillbaka-garanti.
+
+18. No tienes nada que perder, salvo ese olor a humedad.
+   (sv 56.1 s) Du har inget att förlora, utom den unkna lukten.
+
+19. Pulsa abajo antes de que se agote.
+   (sv 59.5 s) Tryck nedan innan det tar slut.
+

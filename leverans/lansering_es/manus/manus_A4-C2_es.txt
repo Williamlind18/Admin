@@ -1,0 +1,36 @@
+# ScandiWash MachineClean – A4-C2 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Esto es lo que hace la espuma de enzimas en las partes de la lavadora que nunca has limpiado.
+   (sv 0.1 s) Det här gör enzymskum i de delar av tvättmaskinen du aldrig rengjort.
+
+2. Cada lavado deja una fina capa de detergente y de suavizante dentro de la máquina.
+   (sv 5.2 s) Varje tvätt lämnar en tunn film av tvättmedel och sköljmedel.
+
+3. En casas con mascotas, el pelo y la caspa se quedan pegados a esa capa y se endurecen.
+   (sv 9.5 s) I hem med husdjur fastnar hår och mjäll i filmen och stelnar.
+
+4. En agua caliente, la pastilla de enzimas se disuelve y la espuma llega a cada rincón oculto.
+   (sv 14.5 s) I varmt vatten löses enzymtabletten upp och skummet når varje dold yta.
+
+5. La alfa-amilasa disuelve la capa pegajosa que sujeta el pelo de tu mascota al tambor y a la goma de la puerta.
+   (sv 20.0 s) Alfa-amylas löser upp filmen som håller fast djurhåren i trumman och gummilisten.
+
+6. La proteasa descompone la queratina, la proteína de la que está hecho el pelo.
+   (sv 26.5 s) Proteas bryter ner keratinet i själva håret.
+
+7. Y la lipasa elimina la capa de grasa de la caspa y de la piel.
+   (sv 30.3 s) Lipas tar bort fettlagret från mjäll och hudfett.
+
+8. La ropa deja de oler a humedad y las toallas se mantienen frescas.
+   (sv 33.9 s) Kläderna slutar lukta unket, och handdukarna håller sig fräscha.
+
+9. MachineClean de ScandiWash es la única fórmula con las tres enzimas, hecha especialmente para hogares con perros y gatos.
+   (sv 38.0 s) Maskinrent från Norrtvätt är den enda formeln med alla tre enzymerna, gjord för hem med husdjur.
+
+10. Ahora tienes hasta un cincuenta por ciento de descuento, envío gratis y treinta días para devolverlo si no te convence.
+   (sv 45.2 s) Just nu: upp till femtio procent rabatt, fri frakt och pengarna tillbaka i trettio dagar.
+
+11. Una pastilla, un lavado caliente, y adiós suciedad.
+   (sv 52.4 s) En tablett, ett varmt program, månader av beläggning borta.
+

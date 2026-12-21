@@ -1,0 +1,33 @@
+# ScandiWash MachineClean – A2-C4 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Creía que el vinagre caliente limpiaba la lavadora.
+   (sv 0.1 s) Jag trodde att varmtvätt med ättika höll maskinen ren.
+
+2. Pero cuando se atascó, el técnico me enseñó la verdad.
+   (sv 3.6 s) Men när den satte igen visade reparatören sanningen.
+
+3. Capas de pelo de mascota, lodo y mugre detrás del tambor.
+   (sv 6.8 s) Lager av djurhår, slam och gegga bakom trumman.
+
+4. Por eso la ropa huele a humedad, dijo.
+   (sv 10.9 s) Därför luktar tvätten unket, sa han.
+
+5. Luego me recomendó MachineClean de ScandiWash.
+   (sv 13.2 s) Sen tipsade han om Maskinrent från Norrtvätt.
+
+6. Enzimas de nivel NASA disuelven lo que los trucos caseros no alcanzan.
+   (sv 16.3 s) NASA-klassade enzymer bryter ner det huskurer aldrig når.
+
+7. Tras un lavado, volvió a oler a limpio.
+   (sv 20.4 s) Efter en tvätt luktade maskinen fräscht igen.
+
+8. Ahora uso una al mes, y cero problemas.
+   (sv 23.0 s) Nu kör jag en i månaden, och inga problem sen dess.
+
+9. Si tienes mascotas, es imprescindible.
+   (sv 26.1 s) Har du husdjur är det ett måste.
+
+10. No esperes a que falle.
+   (sv 28.1 s) Vänta inte tills den går sönder.
+

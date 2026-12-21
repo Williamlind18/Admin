@@ -1,0 +1,258 @@
+# ScandiWash MachineClean – A5-C5 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Hace más o menos un año dejé de recomendar limpiadores de lavadora a los dueños de mascotas.
+   (sv 0.1 s) För ett år sen slutade jag be djurägare köra maskinrengörare i sina tvättmaskiner.
+
+2. Si tu ropa limpia sigue oliendo a cerrado, pruebes lo que pruebes, escucha esto ahora.
+   (sv 5.5 s) Om din rena tvätt fortfarande luktar unket, vad du än testar, så lyssna nu.
+
+3. Me llamo Danny.
+   (sv 10.6 s) Jag heter Danny.
+
+4. Tengo una furgoneta de servicio y llevo diecinueve años reparando lavadoras.
+   (sv 11.5 s) Jag kör en servicebil och har lagat tvättmaskiner i över nitton år nu.
+
+5. Y casi todas las llamadas que recibo tratan de lo mismo, sobre todo en casas con mascotas.
+   (sv 15.5 s) Och nästan varje samtal jag får handlar om samma sak, särskilt i hem med husdjur.
+
+6. La ropa huele a cerrado, han probado todo lo que se les ocurre, y ahora quieren que vaya y encuentre la avería de la lavadora.
+   (sv 20.7 s) Tvätten luktar unket, de har testat allt de kan komma på, och nu vill de att jag kommer och hittar felet på maskinen.
+
+7. Y nueve de cada diez veces, la lavadora está perfecta.
+   (sv 27.5 s) Och nio gånger av tio är det inget fel på maskinen.
+
+8. Mecánicamente funciona perfectamente.
+   (sv 30.8 s) Mekaniskt går den alldeles utmärkt.
+
+9. El problema es algo que la mayoría ni siquiera sabe que existe en su lavadora.
+   (sv 33.2 s) Problemet är något som de flesta inte ens vet finns i deras tvättmaskin.
+
+10. Detrás del tambor hay un espacio cerrado que nunca llegas a ver.
+   (sv 37.6 s) Bakom trumman finns ett slutet utrymme som du aldrig ser.
+
+11. Por ahí pasa el agua cada vez que lavas.
+   (sv 41.7 s) Där rinner vattnet igenom vid varje tvätt.
+
+12. Con el tiempo, el detergente, el suavizante, la cal y el pelo de mascota se pegan ahí dentro.
+   (sv 44.7 s) Med tiden fastnar tvättmedel, sköljmedel, kalk och djurhår på ytorna där inne.
+
+13. Y el pelo lo empeora aún más.
+   (sv 50.5 s) Och djurhåren gör det värre.
+
+14. Está cubierto de grasa de la piel, el sebo, que atrae todavía más restos, como un imán.
+   (sv 52.4 s) De är täckta av hudfett, sebum, som drar till sig ännu mer rester, som en magnet.
+
+15. Esa capa atrapa aún más suciedad y crea el ambiente perfecto para que siga creciendo.
+   (sv 58.0 s) Den fångar ännu mer smuts och skapar den perfekta miljön för beläggningen att växa.
+
+16. Y cada vez que lavas la ropa, el agua pasa justo por ese mismo espacio.
+   (sv 63.1 s) Varje gång du tvättar rinner vattnet genom just det utrymmet.
+
+17. Pasa por encima de la capa y se lleva pequeñas partículas directamente de vuelta a la ropa.
+   (sv 67.3 s) Det sköljer över beläggningen och tar med sig små partiklar tillbaka in i kläderna.
+
+18. De ahí viene el mal olor: no de la ropa en sí, sino del interior de la lavadora.
+   (sv 72.1 s) Det är därifrån lukten kommer: inte från tvätten, utan inifrån maskinen.
+
+19. Y ahora tienes que entender una cosa sobre todo lo que ya has probado.
+   (sv 77.1 s) Och nu måste du förstå en sak om allt du redan har testat.
+
+20. Nada de eso está hecho para descomponer lo que de verdad crece ahí dentro.
+   (sv 80.4 s) Inget av det är gjort för att bryta ner det som faktiskt växer där inne.
+
+21. He probado prácticamente todo lo que he podido conseguir: pastillas, polvos y líquidos.
+   (sv 84.5 s) Jag har testat i stort sett allt jag har kunnat få tag på: tabletter, pulver och flytande medel.
+
+22. Están hechos para restos de jabón, detergente y cal, y con eso funcionan bastante bien.
+   (sv 90.4 s) Det är gjort för tvålrester, tvättmedel och kalk, och det klarar det rätt bra.
+
+23. Pero eso no es lo que huele en una casa con animales.
+   (sv 95.1 s) Men det är inte det som luktar i ett hem med djur.
+
+24. El verdadero problema es la capa de pelo, caspa y suciedad biológica que se acumula en el espacio oculto detrás del tambor.
+   (sv 98.1 s) Det verkliga problemet är lagret av djurhår, mjäll och biologisk beläggning som samlas i det dolda utrymmet bakom trumman.
+
+25. Y simplemente no están hechos para descomponer lo que vive ahí.
+   (sv 106.3 s) Och det är helt enkelt inte gjort för att bryta ner det som lever där.
+
+26. El vinagre tampoco es la solución.
+   (sv 110.1 s) Ättika är inte svaret heller.
+
+27. Es un ácido débil que nunca se pensó para disolver una capa grasa llena de pelo.
+   (sv 112.4 s) Det är en svag syra som aldrig var tänkt att lösa upp ett fett lager fullt av djurhår.
+
+28. El bicarbonato tiene el mismo problema: solo es ligeramente alcalino.
+   (sv 117.8 s) Bikarbonat har samma problem: det är bara milt basiskt.
+
+29. Pasa por la lavadora, llega a la capa y prácticamente no hace nada.
+   (sv 121.4 s) Det rinner genom maskinen, når beläggningen och gör i stort sett ingenting.
+
+30. Y el programa de autolimpieza es probablemente lo más incomprendido de todo.
+   (sv 126.0 s) Och självrengöringsprogrammet är nog det mest missförstådda av allt.
+
+31. Es solo agua caliente por los mismos tubos, y la capa ya vive con calor y humedad todos los días.
+   (sv 129.7 s) Det är bara varmt vatten genom samma rör, och beläggningen lever redan i värme och fukt varje dag.
+
+32. El calor no basta.
+   (sv 135.4 s) Värme räcker inte.
+
+33. Así son todas estas soluciones: nunca se crearon para este problema concreto.
+   (sv 137.1 s) Så ser det ut med alla de här lösningarna: de byggdes aldrig för just det här problemet.
+
+34. Llegan a la capa, pero no pueden descomponerla.
+   (sv 141.6 s) De når beläggningen, men de kan inte bryta ner den.
+
+35. El olor desaparece un día o dos, quizá una semana si tienes suerte, y luego vuelve.
+   (sv 144.7 s) Lukten försvinner en dag eller två, kanske en vecka om du har tur, och sen kommer den tillbaka.
+
+36. No porque eligieras el producto o el programa equivocado.
+   (sv 150.0 s) Inte för att du valde fel produkt eller fel program.
+
+37. Sino porque ninguno de esos productos estaba hecho para resolver el verdadero problema.
+   (sv 152.9 s) Utan för att ingen av produkterna var gjord för att lösa det verkliga problemet.
+
+38. Durante años supe todo esto, pero no tenía una respuesta real.
+   (sv 157.2 s) I flera år visste jag allt det här, men jag hade inget riktigt svar att ge.
+
+39. Podía quitar el panel, enseñar de dónde venía el olor y explicar por qué nada funcionaba.
+   (sv 161.5 s) Jag kunde skruva loss panelen, visa var lukten kom ifrån och förklara varför inget fungerade.
+
+40. Y luego tenía que irme y dejarlos sin ninguna solución.
+   (sv 166.7 s) Och sen fick jag åka därifrån och lämna dem utan en lösning.
+
+41. Eso siempre me molestó.
+   (sv 170.4 s) Det har alltid stört mig.
+
+42. Pero hace un año, un compañero me habló de unas pastillas hechas justo para esto.
+   (sv 172.1 s) Men för ungefär ett år sen tipsade en kollega om tabletter gjorda för just det här.
+
+43. Descomponen la capa biológica en los espacios cerrados.
+   (sv 176.8 s) De bryter ner den biologiska beläggningen i de slutna utrymmena.
+
+44. No pasan por encima como todo lo demás, sino que la rompen de verdad.
+   (sv 180.5 s) Inte skölja över den som allt annat, utan faktiskt bryta isär den.
+
+45. Y ahora quiero retroceder un poco, porque esto es lo que me convenció.
+   (sv 184.9 s) Och nu vill jag backa lite, för det här är det som fick mig att ta det på allvar.
+
+46. Las enzimas de las pastillas no vienen de una empresa de limpieza.
+   (sv 188.6 s) Enzymerna i tabletterna kommer inte från ett städföretag.
+
+47. Vienen originalmente de la investigación de la NASA.
+   (sv 192.0 s) De kommer från början från forskning hos NASA.
+
+48. Los investigadores buscaban formas de descomponer residuos biológicos en gravedad cero, donde los químicos fuertes dañan el equipo.
+   (sv 194.9 s) Forskare letade efter sätt att bryta ner biologiskt avfall i tyngdlöshet, där starka kemikalier skadar utrustningen.
+
+49. El mismo problema que en una lavadora, si lo piensas: un espacio cerrado, suciedad biológica, y nada que pueda corroer.
+   (sv 202.2 s) Samma problem som i en tvättmaskin, om man tänker efter: ett slutet utrymme, biologisk beläggning, och inget som får fräta.
+
+50. Así que crearon enzimas que atacan cada una un tipo de suciedad: proteína, grasa y almidón.
+   (sv 209.7 s) Så de tog fram enzymer som angriper en sorts beläggning var: protein, fett och stärkelse.
+
+51. Cada enzima hace un trabajo, solo ese trabajo, y no daña nada más.
+   (sv 215.3 s) Varje enzym gör ett jobb, bara det jobbet, och skadar inget annat.
+
+52. ScandiWash, una pequeña empresa escandinava, se basó en esa investigación y metió tres de esas enzimas en una sola pastilla.
+   (sv 219.9 s) Norrtvätt, ett litet svenskt företag, tog fasta på forskningen och fick in tre av enzymerna i en enda tablett.
+
+53. Está hecha justo para lo que se acumula en la lavadora, y por eso funciona donde todo lo demás falla.
+   (sv 227.2 s) Den är gjord för just det som byggs upp i tvättmaskinen, och därför fungerar den där allt annat misslyckas.
+
+54. La pastilla lleva tres enzimas con tres funciones.
+   (sv 233.5 s) Tabletten har tre enzymer som gör tre olika jobb.
+
+55. La primera, la alfa-amilasa, disuelve la película de detergente y suavizante que lo sujeta todo al tambor.
+   (sv 237.1 s) Det första, alfa-amylas, löser upp hinnan av tvättmedel och sköljmedel som håller fast allt mot trumman.
+
+56. Al soltarse esa película, todo lo atrapado queda al descubierto.
+   (sv 243.6 s) När hinnan släpper ligger allt som satt fast i den öppet.
+
+57. La segunda enzima, la proteasa, descompone la proteína del propio pelo.
+   (sv 247.2 s) Det andra enzymet, proteas, bryter ner proteinet i själva djurhåren.
+
+58. El pelo es queratina, una proteína, y ni el vinagre ni los limpiadores normales pueden disolverla.
+   (sv 252.0 s) Djurhår består av keratin, ett protein, och varken ättika eller vanliga rengörare kan lösa upp det.
+
+59. Pero la proteasa sí puede, así que el pelo se va con el agua en vez de quedarse para siempre en la lavadora.
+   (sv 258.4 s) Men proteas kan det, så håren spolas ut i stället för att ligga kvar i maskinen för alltid.
+
+60. La tercera enzima, la lipasa, elimina la capa grasa de la caspa y la grasa de la piel.
+   (sv 264.1 s) Det tredje enzymet, lipas, tar bort det feta lagret från mjäll och hudfett.
+
+61. Es justo de esa grasa de la que viven las bacterias cuando crean el olor.
+   (sv 269.3 s) Det är just det fettet som bakterierna lever av när de skapar lukten.
+
+62. Cuando la grasa desaparece, las bacterias pierden su comida, y el olor deja de volver.
+   (sv 273.1 s) När fettet är borta förlorar bakterierna sin mat, och lukten slutar komma tillbaka.
+
+63. Al principio yo era escéptico, la verdad.
+   (sv 277.9 s) Jag var skeptisk, ärligt talat.
+
+64. He probado todos y cada uno de los limpiadores de lavadora del mercado, y ninguno tenía las enzimas correctas. Solo este.
+   (sv 280.1 s) Jag har testat varenda maskinrengörare som finns på marknaden, och ingen av dem hade rätt enzymer. Bara den här.
+
+65. Pero tras ver fotos de antes y después de lavadoras de clientes, pedí una caja esa noche.
+   (sv 287.0 s) Men efter före- och efterbilder från kunders maskiner beställde jag en ask samma kväll.
+
+66. Se la di al peor caso de mi lista: una mujer con dos huskies y una lavadora de carga frontal que ya había visitado tres veces por el mismo olor.
+   (sv 292.1 s) Jag gav den till det värsta fallet på min lista: en kvinna med två huskys och en frontmatare som jag redan hade besökt tre gånger för samma unkna lukt.
+
+67. Cinco días después me llamó: las toallas no olían a nada, ni siquiera las toallas del perro.
+   (sv 300.7 s) Fem dagar senare ringde hon: handdukarna luktade ingenting, inte ens hundhanddukarna.
+
+68. Fui a su casa y desatornillé el panel yo mismo.
+   (sv 306.2 s) Jag åkte dit och skruvade loss panelen själv.
+
+69. La capa de ese espacio casi había desaparecido. No más suelta, no más fina, sino descompuesta.
+   (sv 308.6 s) Beläggningen i utrymmet var nästan helt borta. Inte lösare, inte tunnare, utan nedbruten.
+
+70. Sin que yo desmontara la lavadora, y sin que frotara nada a mano.
+   (sv 315.0 s) Utan att jag tog isär maskinen, och utan att jag skrubbade något för hand.
+
+71. Una pastilla consiguió lo que nada más había podido ni mover en diecinueve años.
+   (sv 319.1 s) En tablett klarade det som inget annat på nitton år ens kunnat rubba.
+
+72. Así que empecé a recomendarla a cada dueño de mascota que visitaba.
+   (sv 323.8 s) Så jag började rekommendera den till varje djurägare jag besökte.
+
+73. Después, la mujer de los huskies se lo contó a su hermana, que tiene un golden retriever y una lavadora de cinco años que olía tan mal que ya habían dejado incluso de lavar ahí las camas del perro.
+   (sv 327.5 s) Huskykvinnan berättade för sin syster, som har en golden retriever och en fem år gammal tvättmaskin som luktade så illa att de hade slutat tvätta hundsängarna i den helt och hållet.
+
+74. Una semana después me mandó una foto de los niños durmiendo con mantas recién lavadas, con el perro entre ellos.
+   (sv 338.0 s) En vecka senare skickade hon en bild på barnen som sov i nytvättade filtar, med hunden mellan sig.
+
+75. El mensaje decía: la primera vez que no huelen a perro mojado, gracias.
+   (sv 344.2 s) Bildtexten löd: första gången de inte luktar blöt hund, tack.
+
+76. Todos y cada uno habían probado antes la misma lista: vinagre, bicarbonato, el programa de autolimpieza, un detergente nuevo y frotar la goma de la puerta.
+   (sv 348.9 s) Varenda en av dem hade testat samma lista först: ättika, bikarbonat, självrengöring, nytt tvättmedel och att skrubba gummilisten.
+
+77. Toda la lista de internet, y nada de eso estaba hecho para descomponer lo que crece ahí dentro.
+   (sv 358.2 s) Hela checklistan från nätet, och inget av det var gjort för att bryta ner det som växer där inne.
+
+78. Se llama MachineClean, de ScandiWash.
+   (sv 363.5 s) Produkten heter Maskinrent, från Norrtvätt.
+
+79. Siguieron la investigación sobre lo que pasa en las lavadoras y crearon algo que ataca justo eso.
+   (sv 366.4 s) De har följt forskningen om vad som händer inne i maskinerna, och byggt något som angriper just det.
+
+80. Se lo he dado a dueños de huskies, golden retrievers, pastores alemanes y labradores, de todo tipo de perros.
+   (sv 371.7 s) Jag har gett den till djurägare med huskys, golden retrievers, schäfrar, labradorer, ja, alla sorters hundar.
+
+81. Y el resultado siempre es el mismo: el olor desaparece, y la ropa vuelve a oler a ropa.
+   (sv 378.2 s) Och resultatet är alltid detsamma: lukten är borta, och tvätten luktar som tvätt igen.
+
+82. Ahora mismo hay rebajas: cuatro paquetes a mitad de precio, y envío gratis.
+   (sv 383.9 s) Just nu är det rea: fyra paket till halva priset, och fri frakt.
+
+83. Te llega para tu lavadora durante cuatro años.
+   (sv 389.3 s) Det räcker till din tvättmaskin i fyra år.
+
+84. Y puedes probarlo treinta días, y si no, te devolvemos el dinero.
+   (sv 392.1 s) Och du kan prova i trettio dagar, annars får du pengarna tillbaka.
+
+85. Pulsa el enlace y compruébalo tú mismo.
+   (sv 395.7 s) Klicka på länken och se själv.
+

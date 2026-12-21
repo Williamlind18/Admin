@@ -1,0 +1,84 @@
+# ScandiWash MachineClean – A5-C2 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Esto pasa dentro de la lavadora de una dueña de mascotas tras uno, dos y tres programas de enzimas, uno por semana.
+   (sv 0.1 s) Det här händer inuti en husdjursägares tvättmaskin efter ett, två och tre enzymprogram, ett i veckan.
+
+2. Ya después del primer programa, su lavadora huele diferente.
+   (sv 7.1 s) Redan efter första programmet luktar det annorlunda i hennes maskin.
+
+3. La pastilla liberó una espuma concentrada de enzimas.
+   (sv 10.8 s) Tabletten släppte ut ett koncentrerat enzymskum.
+
+4. La amilasa, la proteasa y la lipasa descompusieron la capa de detergente, pelo y grasa del tambor, la goma y los tubos.
+   (sv 14.0 s) Amylas, proteas och lipas bröt ner hinnan av tvättmedel, djurhår och fett på trumman, gummilisten och i slangarna.
+
+5. Meses de suciedad se disolvieron y se fueron con el agua en un solo programa caliente.
+   (sv 21.4 s) Månader av beläggning löstes upp och spolades ut på ett enda varmt program.
+
+6. Luego pone otra lavadora.
+   (sv 26.3 s) Sen kör hon nästa tvätt.
+
+7. La ropa no huele a nada, ni a perfume, solo a limpio.
+   (sv 27.8 s) Kläderna luktar ingenting, inte parfym, bara rent.
+
+8. El olor a cerrado que sobrevivió a cada cambio de detergente y cada aclarado extra ha desaparecido.
+   (sv 31.5 s) Den unkna lukten som överlevt varje byte av tvättmedel och varje extra sköljning är borta.
+
+9. Tras la segunda semana, la diferencia se queda.
+   (sv 37.5 s) Efter andra veckan blir skillnaden bestående.
+
+10. La ropa ya no coge ese olor a humedad.
+   (sv 40.2 s) Kläderna får inte längre den där fuktiga lukten.
+
+11. Las camisetas de deporte huelen neutras, y las mantas del perro salen sin ese olor.
+   (sv 43.0 s) Träningströjor luktar neutralt, och hundens filtar kommer ut utan den envisa lukten.
+
+12. Es porque el segundo programa llega a la suciedad que el primero soltó pero no consiguió sacar.
+   (sv 48.5 s) Det beror på att andra programmet når beläggningen som det första lossade men inte fick ut.
+
+13. Las capas más profundas de la cuba exterior y los tubos ahora se descomponen y se van con el agua.
+   (sv 53.6 s) Djupare lager av rester i yttertrumman och slangarna bryts nu ner och spolas bort.
+
+14. En la tercera semana, su lavadora suena más silenciosa y desagua más rápido, sin capas que frenen el agua.
+   (sv 58.8 s) Vecka tre går hennes maskin tystare och tömmer snabbare, utan beläggningar som stryper vattenflödet.
+
+15. La lavadora funciona como debe.
+   (sv 65.1 s) Maskinen fungerar som den är tänkt.
+
+16. Las toallas siguen frescas durante días en vez de oler a agrio enseguida.
+   (sv 67.1 s) Handdukar håller sig fräscha i dagar i stället för att surna direkt.
+
+17. Hasta las camas de los animales salen neutras.
+   (sv 71.1 s) Även djurens bäddar kommer ut helt neutrala.
+
+18. Ya no echa más detergente.
+   (sv 74.1 s) Hon tar inte mer tvättmedel.
+
+19. No hace aclarados extra.
+   (sv 75.8 s) Hon kör inga extra sköljningar.
+
+20. Ya no deja la puerta abierta de par en par esperando que pase lo mejor.
+   (sv 77.7 s) Hon lämnar inte luckan öppen och hoppas på det bästa.
+
+21. Una pastilla.
+   (sv 81.6 s) En tablett, ett varmt program.
+
+22. Un programa caliente, una vez por semana durante tres semanas, y luego una al mes para que no vuelva.
+   (sv 82.9 s) En gång i veckan i tre veckor mot beläggningen, sen en gång i månaden så att den inte kommer tillbaka.
+
+23. MachineClean de ScandiWash es para casas con mascotas.
+   (sv 88.5 s) Norrtvätt Maskinrent är gjord för hem med husdjur.
+
+24. Ahí, el pelo, la caspa y los restos forman capas que un limpiador normal no elimina.
+   (sv 91.5 s) Där bildar hår, mjäll och organiska rester beläggningar som vanliga rengöringar inte klarar.
+
+25. ¿Tu ropa sigue oliendo a cerrado y tienes mascotas?
+   (sv 96.7 s) Luktar tvätten fortfarande unket och har du husdjur?
+
+26. Pruébalo y nota la diferencia en el próximo lavado.
+   (sv 99.9 s) Testa och känn skillnaden redan i nästa tvätt.
+
+27. Ahora hay rebajas con envío gratis y treinta días de prueba.
+   (sv 102.6 s) Nu är det höstrea med fri frakt, och du kan prova i trettio dagar.
+

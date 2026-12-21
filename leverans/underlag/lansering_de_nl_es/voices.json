@@ -1,0 +1,6 @@
+{"women": {"de": "kci7CEkhNFs9kjXD4aXB", "nl": "uKlikBmuMtMwrKBHRTcm", "es": "SdDPiiwFAKikTY1Qi7IQ"},
+ "women_young": {"de": "jbSFI59WKiKi2inVCVz0", "nl": "uKlikBmuMtMwrKBHRTcm", "es": "SdDPiiwFAKikTY1Qi7IQ"},
+ "men": {"de": "inzbTRMKB7JEaLokwrKF", "nl": "BZdeEs9ayOMivWcWr625", "es": "c1HmLEN9ln5qW5nOniQe"},
+ "ad": {"A1C2": "men", "A1C3": "men", "A3C5": "men", "A5C5": "men", "A3C1": "women_young",
+        "A2C2": "women", "A2C3": "women", "A2C4": "women", "A3C2": "women", "A3C3": "women", "A4C1": "women",
+        "A4C2": "women", "A4C4": "women", "A5C2": "women", "A5C3": "women"}}

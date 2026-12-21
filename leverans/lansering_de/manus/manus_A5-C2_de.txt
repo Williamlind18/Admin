@@ -1,0 +1,84 @@
+# ScandiWash MachineClean – A5-C2 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Das passiert in der Waschmaschine einer Tierbesitzerin nach einem, zwei und drei Enzymprogrammen, eins pro Woche.
+   (sv 0.1 s) Det här händer inuti en husdjursägares tvättmaskin efter ett, två och tre enzymprogram, ett i veckan.
+
+2. Schon nach dem ersten Programm riecht es in ihrer Maschine anders.
+   (sv 7.1 s) Redan efter första programmet luktar det annorlunda i hennes maskin.
+
+3. Die Tablette setzte einen konzentrierten Enzymschaum frei.
+   (sv 10.8 s) Tabletten släppte ut ett koncentrerat enzymskum.
+
+4. Amylase, Protease und Lipase haben den Film aus Waschmittel, Tierhaaren und Fett in Trommel, Dichtung und Schläuchen zersetzt.
+   (sv 14.0 s) Amylas, proteas och lipas bröt ner hinnan av tvättmedel, djurhår och fett på trumman, gummilisten och i slangarna.
+
+5. Monate an Belag lösten sich und wurden in einem heißen Programm ausgespült.
+   (sv 21.4 s) Månader av beläggning löstes upp och spolades ut på ett enda varmt program.
+
+6. Dann wäscht sie die nächste Ladung.
+   (sv 26.3 s) Sen kör hon nästa tvätt.
+
+7. Die Kleidung riecht nach nichts, nicht nach Parfüm, nur sauber.
+   (sv 27.8 s) Kläderna luktar ingenting, inte parfym, bara rent.
+
+8. Der muffige Geruch, der jeden Waschmittelwechsel und jeden zusätzlichen Spülgang überlebt hat, ist weg.
+   (sv 31.5 s) Den unkna lukten som överlevt varje byte av tvättmedel och varje extra sköljning är borta.
+
+9. Nach der zweiten Woche bleibt der Unterschied.
+   (sv 37.5 s) Efter andra veckan blir skillnaden bestående.
+
+10. Die Kleidung bekommt nicht mehr diesen feuchten Geruch.
+   (sv 40.2 s) Kläderna får inte längre den där fuktiga lukten.
+
+11. Sportshirts riechen neutral, und die Decken des Hundes kommen ohne den hartnäckigen Geruch heraus.
+   (sv 43.0 s) Träningströjor luktar neutralt, och hundens filtar kommer ut utan den envisa lukten.
+
+12. Denn das zweite Programm erreicht den Belag, den das erste gelöst, aber nicht herausbekommen hat.
+   (sv 48.5 s) Det beror på att andra programmet når beläggningen som det första lossade men inte fick ut.
+
+13. Tiefere Schichten im Außenbottich und in den Schläuchen werden jetzt zersetzt und ausgespült.
+   (sv 53.6 s) Djupare lager av rester i yttertrumman och slangarna bryts nu ner och spolas bort.
+
+14. In Woche drei läuft ihre Maschine leiser und pumpt schneller ab, ohne Beläge, die den Wasserfluss bremsen.
+   (sv 58.8 s) Vecka tre går hennes maskin tystare och tömmer snabbare, utan beläggningar som stryper vattenflödet.
+
+15. Die Maschine funktioniert so, wie sie soll.
+   (sv 65.1 s) Maskinen fungerar som den är tänkt.
+
+16. Handtücher bleiben tagelang frisch, statt sofort säuerlich zu riechen.
+   (sv 67.1 s) Handdukar håller sig fräscha i dagar i stället för att surna direkt.
+
+17. Sogar die Tierbetten kommen völlig neutral heraus.
+   (sv 71.1 s) Även djurens bäddar kommer ut helt neutrala.
+
+18. Sie nimmt nicht mehr Waschmittel.
+   (sv 74.1 s) Hon tar inte mer tvättmedel.
+
+19. Sie macht keine zusätzlichen Spülgänge.
+   (sv 75.8 s) Hon kör inga extra sköljningar.
+
+20. Sie lässt die Tür nicht offen stehen und hofft auf das Beste.
+   (sv 77.7 s) Hon lämnar inte luckan öppen och hoppas på det bästa.
+
+21. Eine Tablette.
+   (sv 81.6 s) En tablett, ett varmt program.
+
+22. Ein heißes Programm, drei Wochen lang einmal pro Woche, danach einmal im Monat, damit der Belag wegbleibt.
+   (sv 82.9 s) En gång i veckan i tre veckor mot beläggningen, sen en gång i månaden så att den inte kommer tillbaka.
+
+23. MachineClean von ScandiWash ist für Tierhaushalte gemacht.
+   (sv 88.5 s) Norrtvätt Maskinrent är gjord för hem med husdjur.
+
+24. Dort bilden Haare, Hautschuppen und organische Reste Beläge, die normale Reiniger nicht schaffen.
+   (sv 91.5 s) Där bildar hår, mjäll och organiska rester beläggningar som vanliga rengöringar inte klarar.
+
+25. Riecht deine Wäsche noch muffig, und hast du Haustiere?
+   (sv 96.7 s) Luktar tvätten fortfarande unket och har du husdjur?
+
+26. Probier es aus und spür den Unterschied bei der nächsten Wäsche.
+   (sv 99.9 s) Testa och känn skillnaden redan i nästa tvätt.
+
+27. Jetzt ist Sale mit Gratisversand und dreißig Tagen zum Testen.
+   (sv 102.6 s) Nu är det höstrea med fri frakt, och du kan prova i trettio dagar.
+

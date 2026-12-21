@@ -1,0 +1,78 @@
+# ScandiWash MachineClean – A2-C3 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Der eklige Grund, warum deine Handtücher dir Pickel machen können.
+   (sv 0.1 s) Den äckliga anledningen till att dina handdukar kan ge dig finnar.
+
+2. Meine Haustiere haaren wie verrückt, also läuft die Waschmaschine praktisch ständig.
+   (sv 3.8 s) Mina husdjur fäller som tokiga, så tvättmaskinen går i princip hela tiden.
+
+3. Aber ich hatte keine Ahnung, dass all die Tierhaare in der Maschine auch meiner Haut schaden.
+   (sv 9.0 s) Men jag hade ingen aning om att allt djurhår i maskinen påverkade min hud också.
+
+4. Und zwar so.
+   (sv 14.2 s) Så här ligger det till.
+
+5. Waschmittelreste setzen sich in der Maschine fest und bilden einen Film, einen sogenannten Biofilm.
+   (sv 15.2 s) Tvättmedelsrester fastnar inuti maskinen och bildar en hinna, en så kallad biofilm.
+
+6. Kommen Tierhaare dazu, entsteht ein ekliger Brei aus Schimmel und Bakterien, der sich in der ganzen Trommel festsetzt.
+   (sv 21.0 s) Lägg till djurhår, så blir det en äcklig sörja av mögel och bakterier som sätter sig i hela trumman.
+
+7. Jedes Mal, wenn ich die Handtücher wusch, kamen sie voller unsichtbarem Schmodder heraus, wie Staphylokokken, Aknebakterien und andere Bakterien, mit denen ich mir dann das ganze Gesicht abtrocknete.
+   (sv 28.4 s) Varje gång jag tvättade handdukarna kom de ut täckta av osynlig gegga, som stafylokocker, aknebakterier och alla möjliga andra bakterier, som jag sen torkade mig i hela ansiktet med.
+
+8. Kein Wunder, dass meine Haut immer gereizt war.
+   (sv 40.1 s) Inte konstigt att huden alltid var irriterad.
+
+9. Am Ende bekam ich das hier.
+   (sv 42.8 s) Det gick så långt att jag fick det här.
+
+10. Das nennt man Orbitalphlegmone.
+   (sv 45.0 s) Det kallas orbital cellulit.
+
+11. Eklig, oder?
+   (sv 47.0 s) Äckligt, eller hur?
+
+12. Mein Arzt fand heraus, dass es von meinen schmutzigen Handtüchern kam.
+   (sv 48.0 s) Min läkare kom fram till att det kom från smutsiga handdukar.
+
+13. Da wusste ich, dass die Waschmaschine der Übeltäter war, und fand MachineClean von ScandiWash.
+   (sv 51.7 s) Då förstod jag att tvättmaskinen var boven, och hittade Maskinrent från Norrtvätt.
+
+14. Einfach eine Tablette, heißes Programm.
+   (sv 57.4 s) Du kör bara en tablett på ett varmt program.
+
+15. Sie löst Tierhaare, Fett und Waschmittelreste und reinigt die Trommel und die Gummidichtung, all die versteckten Stellen, an die man sonst nie denkt.
+   (sv 59.8 s) Den löser upp djurhår, fett och tvättmedelsrester och rengör trumman och gummilisten, alla ställen man aldrig tänker på.
+
+16. Außerdem entfernt sie den muffigen Geruch und entkalkt die ganze Maschine gleich mit.
+   (sv 68.0 s) Dessutom tar den bort den unkna lukten och avkalkar maskinen på samma gång.
+
+17. Das Wasser nach der ersten Wäsche war ehrlich gesagt richtig ekelhaft.
+   (sv 72.3 s) Vattnet som rann ut efter första tvätten var rent ut sagt äckligt.
+
+18. Jetzt riechen die Handtücher wieder frisch, und die Haut ist ruhig.
+   (sv 76.2 s) Men nu luktar handdukarna fräscht igen, och huden har lugnat sig.
+
+19. Hast du Haustiere? Dann brauchst du das, vor allem, wenn du deine Waschmaschine noch nie richtig gereinigt hast.
+   (sv 79.4 s) Har du husdjur? Då behöver du det här, särskilt om du aldrig har rengjort din tvättmaskin.
+
+20. Du wirst nicht glauben, was sich da drin versteckt.
+   (sv 85.6 s) Du kommer inte tro vad som gömmer sig där inne.
+
+21. So sahen meine Handtücher vorher unter dem Mikroskop aus.
+   (sv 88.3 s) Så här såg mina handdukar ut i mikroskop innan.
+
+22. Und so sehen sie jetzt aus, nach MachineClean.
+   (sv 91.6 s) Och så här ser de ut nu, efter Maskinrent.
+
+23. MachineClean passt in alle Waschmaschinen, zwölf Tabletten reichen ein ganzes Jahr, und du bekommst kostenlosen Versand und dreißig Tage Geld-zurück-Garantie.
+   (sv 94.3 s) Maskinrent passar alla tvättmaskiner, tolv tabletter räcker ett helt år, och du får fri frakt och trettio dagars pengarna-tillbaka-garanti.
+
+24. Gerade läuft eine frühe Aktion mit bis zu fünfzig Prozent Rabatt, aber sie endet heute Abend.
+   (sv 102.9 s) Just nu är det tidig höstrea med upp till femtio procent rabatt, men den avslutas ikväll.
+
+25. Klick auf den Link und sichere dir dein Paket!
+   (sv 108.2 s) Klicka på länken och säkra ditt paket!
+

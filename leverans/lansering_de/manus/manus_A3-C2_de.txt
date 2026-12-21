@@ -1,0 +1,174 @@
+# ScandiWash MachineClean – A3-C2 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Ein halbes Jahr lang gab ich dem Waschmittel, dem Weichspüler und dem Pyjamastoff die Schuld.
+   (sv 0.1 s) I ett halvår skyllde jag på tvättmedlet, sköljmedlet och pyjamastyget.
+
+2. Dann verstand ich, was an der Haut meiner Tochter lag.
+   (sv 4.9 s) Sen förstod jag vad som låg mot min dotters hud.
+
+3. Ich bin keine Hautärztin.
+   (sv 7.7 s) Jag är inte hudläkare.
+
+4. Ich habe jedes Waschmittel getestet, um zu verstehen, warum meine Vierjährige aufwachte und sich kratzte.
+   (sv 9.3 s) Jag testade varenda tvättprodukt för att förstå varför min fyraåring vaknade och kliade sig.
+
+5. Die Antwort war kein besseres Waschmittel.
+   (sv 14.9 s) Svaret var inte ett bättre tvättmedel.
+
+6. Es war etwas, das in der Waschmaschine wuchs und auf jedem Kleidungsstück landete, das sie auf der Haut trug.
+   (sv 17.7 s) Det var något som växte inne i tvättmaskinen och hamnade på varenda plagg hon bar mot huden.
+
+7. Es begann mit Ausschlag dort, wo die Leggings auf der Haut saßen.
+   (sv 23.6 s) Det började med utslag där leggingsen satt mot huden.
+
+8. Ich gab dem Gummizug die Schuld und kaufte weichere Hosen.
+   (sv 27.1 s) Jag skyllde på resåren och köpte mjukare byxor.
+
+9. Dann wanderte der Ausschlag zum Hals, in die Kniekehlen und in die Armbeugen.
+   (sv 29.8 s) Sen flyttade utslagen till halsen, knävecken och armvecken.
+
+10. Kontaktekzem, hieß es, wahrscheinlich vom Waschmittel.
+   (sv 34.0 s) Kontakteksem, hette det, förmodligen tvättmedlet.
+
+11. Wir wechselten zu einem allergikerfreundlichen ohne Parfüm.
+   (sv 37.5 s) Vi bytte till ett allergivänligt utan parfym.
+
+12. Wir haben einen Golden und einen Beagle, die auf Sofa und Betten schlafen, und ihre Decken werden ständig gewaschen.
+   (sv 40.9 s) Vi har en golden och en beagle som sover i soffan och sängarna, och deras filtar tvättas hela tiden.
+
+13. Ich wusch die Kleidung meiner Tochter getrennt von den Hundedecken.
+   (sv 47.5 s) Jag tvättade min dotters kläder separat från hundfiltarna.
+
+14. Tiersachen in einer Wäsche, Kindersachen in einer anderen.
+   (sv 50.8 s) Djurens saker i en tvätt, barnens i en annan.
+
+15. Ich dachte, so bleibt ihre Kleidung sauber.
+   (sv 54.1 s) Jag trodde att det höll hennes kläder rena.
+
+16. Tat sie nicht.
+   (sv 56.4 s) Det gjorde det inte.
+
+17. Eine dicke Schicht graubrauner Schlamm.
+   (sv 57.4 s) Ett tjockt lager gråbrun sörja.
+
+18. Alte Waschmittelreste, Weichspüler und Hundehaare, festgebacken in der Türdichtung.
+   (sv 60.3 s) Gamla tvättmedelsrester, sköljmedel och hundhår, fastgjutet i gummilisten.
+
+19. Das hatte sich über viele Jahre aufgebaut.
+   (sv 66.3 s) Det hade byggts upp i flera år.
+
+20. Dann erfuhr ich etwas, das wirklich alles veränderte.
+   (sv 68.4 s) Sen fick jag veta något som ändrade allt.
+
+21. Der Schmutz saß nicht nur in der Dichtung, sondern hinter der Trommel, in den Schläuchen und unten in der Maschine.
+   (sv 71.1 s) Smutsen satt inte bara i gummilisten, utan bakom trumman, i slangarna och i botten av maskinen.
+
+22. Jede Wäsche, auch die Kleidung meiner Tochter, wurde in diesem Wasser gespült, bevor sie ihre Haut berührte.
+   (sv 77.8 s) Varje tvätt, även min dotters kläder, sköljdes i det vattnet innan det nådde hennes hud.
+
+23. Getrennt waschen half überhaupt nicht, denn der Schmutz saß in der Maschine selbst.
+   (sv 83.6 s) Att tvätta separat hjälpte inte, för smutsen satt i själva maskinen.
+
+24. Proteine aus Tierschuppen, Reste von Bakterien, Schimmelsporen und Reste von Chemikalien landeten auf ihrem Pyjama, auf ihren Leggings und auf ihren ganz normalen T-Shirts.
+   (sv 88.0 s) Proteiner från djurmjäll, bakterierester, mögelsporer och rester av kemikalier lades på hennes pyjamas, hennes leggings och hennes t-shirts.
+
+25. Bei jeder Wäsche.
+   (sv 97.9 s) Vid varenda tvätt.
+
+26. Sie reagierte auf das, was die Maschine auf der Kleidung hinterließ, nachdem das Waschmittel seine Arbeit getan hatte.
+   (sv 99.5 s) Hon reagerade på det som tvättmaskinen lade på kläderna, efter att tvättmedlet redan gjort sitt jobb.
+
+27. Ich nahm Essig und Chlor und kaufte Reinigungstabletten, die ich dann jeden Monat laufen ließ.
+   (sv 105.2 s) Jag körde ättika, klorin och köpte rengöringstabletter som jag körde varje månad.
+
+28. Der Ausschlag wurde ein paar Tage etwas blasser und kam dann zurück.
+   (sv 110.6 s) Utslagen bleknade lite i ett par dagar och kom sedan tillbaka.
+
+29. All diese Methoden basieren entweder auf verdünnter Säure oder auf sauerstoffbasierter Bleiche.
+   (sv 114.4 s) Alla de metoderna bygger på utspädd syra eller syrebaserat blekmedel.
+
+30. Sauerstoffbleiche löst zwar Waschmittelreste und Kalk, aber nicht die Proteinschicht aus Tierschuppen und Haaren.
+   (sv 119.6 s) Syreblekmedel löser upp tvättmedelsrester och kalk, men inte proteinlagret från djurmjäll och hår.
+
+31. Und auch nicht die fettige Schicht, in der die Bakterien eigentlich leben.
+   (sv 126.3 s) Och inte heller det feta lagret där bakterierna lever.
+
+32. Und genau diese Schichten tragen Allergene und Reizstoffe direkt in die Kleidung.
+   (sv 129.9 s) Det är just de lagren som bär allergener och irriterande ämnen till kläderna.
+
+33. Der Essig wird in einer ganzen Wäsche zu stark verdünnt, um durch etwas davon zu dringen.
+   (sv 134.8 s) Ättikan blir för utspädd i en hel tvätt för att tränga igenom något av det.
+
+34. Das Chlor reagiert mit der Oberfläche und ist verbraucht, bevor es tiefer kommt.
+   (sv 139.2 s) Klorinet reagerar med ytan och tar slut innan det når djupare.
+
+35. Und die Maschinentabs aus dem Laden sind auch nur wieder Sauerstoffbleiche.
+   (sv 143.2 s) Och maskintabletterna i butiken är bara syreblekmedel.
+
+36. Die Allergene in diesen Schichten sind keine Waschmittelreste, sie sind biologisch.
+   (sv 147.0 s) Allergenerna i de lagren är inte tvättmedelsrester, de är biologiska.
+
+37. Tierschuppen enthalten Proteine, die sich in der Maschine sammeln und mit jeder Wäsche mitgehen.
+   (sv 151.8 s) Djurmjäll innehåller proteiner som samlas i maskinen och följer med varje tvätt.
+
+38. Nicht nur bei der Wäsche der Tiere, sondern bei aller Wäsche.
+   (sv 157.1 s) Inte bara djurens tvätt, utan all tvätt.
+
+39. Nur Enzyme können Protein und Fett zersetzen.
+   (sv 160.0 s) Bara enzymer bryter ner protein och fett.
+
+40. Alpha-Amylase löst den Waschmittelfilm, Protease zersetzt Tierschuppen und Haare, und Lipase entfernt die fettige Schicht, in der die Bakterien dann leben.
+   (sv 163.0 s) Alfa-amylas löser upp tvättmedelsfilmen, proteas bryter ner djurmjäll och hår, och lipas tar bort fettlagret där bakterierna lever.
+
+41. Ohne alle drei bleiben die Allergene, ganz egal, wie viele Reinigungen du laufen lässt.
+   (sv 172.5 s) Utan alla tre blir allergenerna kvar, hur många rengöringar du än kör.
+
+42. Also suchte ich nach einem Maschinenreiniger mit Enzymen.
+   (sv 177.7 s) Då letade jag efter en maskinrengöring med enzymer.
+
+43. Aber jede Packung im Regal war Sauerstoffbleiche.
+   (sv 181.2 s) Men varenda kartong på hyllan var syreblekmedel.
+
+44. Dann fand ich ScandiWash, ein kleines skandinavisches Unternehmen, das für Haushalte mit Haustieren entwickelt.
+   (sv 184.6 s) Sen hittade jag Norrtvätt, ett litet svenskt företag som utvecklar för hem med husdjur.
+
+45. MachineClean war die einzige Tablette mit allen drei Enzymen, plus Tee-Polyphenolen, die Gerüche ganz ohne synthetisches Parfüm entfernen.
+   (sv 190.5 s) Maskinrent var den enda tabletten med alla tre enzymerna, plus te-polyfenoler som tar bort lukt utan syntetisk parfym.
+
+46. Wichtig, wenn das Kind empfindliche Haut hat.
+   (sv 199.4 s) Viktigt när barnet har känslig hud.
+
+47. Keine Bleiche und keine aggressiven Chemikalien.
+   (sv 201.6 s) Inget blekmedel och inga starka kemikalier.
+
+48. Ich ließ eine Tablette in einem heißen Programm laufen.
+   (sv 204.7 s) Jag körde en tablett på ett varmt program.
+
+49. Das Wasser, das herauslief, war dunkelbraun.
+   (sv 207.5 s) Vattnet som rann ut var mörkbrunt.
+
+50. Jahrelanger Belag aus einer Maschine, die ich für sauber hielt.
+   (sv 209.9 s) Flera års beläggning från en maskin jag trodde var ren.
+
+51. In der Woche danach wusch ich ihre Kleidung darin, zum ersten Mal ohne Sorge.
+   (sv 213.4 s) Veckan efter tvättade jag hennes kläder där, för första gången utan oro.
+
+52. Innerhalb von zehn Tagen wurde der Ausschlag langsam blasser.
+   (sv 218.4 s) Inom tio dagar började utslagen blekna.
+
+53. Nach drei Wochen war er ganz weg.
+   (sv 221.4 s) Efter tre veckor var de borta.
+
+54. Nicht dank eines besseren Waschmittels, sondern weil ich endlich das gereinigt habe, was ihre Kleidung die ganze Zeit verschmutzt hat.
+   (sv 223.6 s) Inte tack vare ett bättre tvättmedel, utan för att jag äntligen rengjorde det som smutsade ner hennes kläder.
+
+55. Gerade hat ScandiWash einen Sale mit bis zu fünfzig Prozent Rabatt, dazu kostenlosen Versand und dreißig Tage Geld-zurück-Garantie.
+   (sv 230.4 s) Just nu har Norrtvätt höstrea med upp till femtio procent rabatt, fri frakt och trettio dagars pengarna-tillbaka-garanti.
+
+56. Hast du immer wieder das Waschmittel gewechselt, ohne dass die Reizung verschwindet, und hast du Haustiere zu Hause, dann liegt die Antwort vielleicht nicht im Regal im Laden.
+   (sv 238.3 s) Har du bytt tvättmedel gång på gång utan att irritationen går över, och har du husdjur hemma, så finns svaret kanske inte på hyllan i butiken.
+
+57. Sie steckt vielleicht in der Maschine.
+   (sv 247.4 s) Det kanske sitter inne i maskinen.
+

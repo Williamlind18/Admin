@@ -1,0 +1,36 @@
+# ScandiWash MachineClean – A4-C2 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Das macht Enzymschaum in den Teilen deiner Waschmaschine, die du noch nie gereinigt hast.
+   (sv 0.1 s) Det här gör enzymskum i de delar av tvättmaskinen du aldrig rengjort.
+
+2. Jede einzelne Wäsche hinterlässt einen dünnen Film aus Waschmittel und Weichspüler.
+   (sv 5.2 s) Varje tvätt lämnar en tunn film av tvättmedel och sköljmedel.
+
+3. In Haushalten mit Tieren bleiben Haare und Hautschuppen in diesem Film hängen und werden hart.
+   (sv 9.5 s) I hem med husdjur fastnar hår och mjäll i filmen och stelnar.
+
+4. In heißem Wasser löst sich die Enzymtablette auf, und der Schaum erreicht wirklich jede versteckte Fläche.
+   (sv 14.5 s) I varmt vatten löses enzymtabletten upp och skummet når varje dold yta.
+
+5. Alpha-Amylase löst den klebrigen Film, der die Tierhaare in der Trommel und an der Gummidichtung der Tür festhält.
+   (sv 20.0 s) Alfa-amylas löser upp filmen som håller fast djurhåren i trumman och gummilisten.
+
+6. Protease zersetzt das Keratin, aus dem das Haar selbst besteht.
+   (sv 26.5 s) Proteas bryter ner keratinet i själva håret.
+
+7. Und Lipase entfernt die Fettschicht aus Hautschuppen und Hautfett.
+   (sv 30.3 s) Lipas tar bort fettlagret från mjäll och hudfett.
+
+8. Die Kleidung riecht nicht mehr muffig, und die Handtücher bleiben lange frisch.
+   (sv 33.9 s) Kläderna slutar lukta unket, och handdukarna håller sig fräscha.
+
+9. MachineClean von ScandiWash ist die einzige Formel mit allen drei Enzymen, speziell gemacht für Haushalte mit Hunden und Katzen.
+   (sv 38.0 s) Maskinrent från Norrtvätt är den enda formeln med alla tre enzymerna, gjord för hem med husdjur.
+
+10. Gerade jetzt bekommst du bis zu fünfzig Prozent Rabatt, kostenlosen Versand und dreißig Tage lang die Geld-zurück-Garantie.
+   (sv 45.2 s) Just nu: upp till femtio procent rabatt, fri frakt och pengarna tillbaka i trettio dagar.
+
+11. Eine Tablette, ein heißes Programm, monatelange Beläge weg.
+   (sv 52.4 s) En tablett, ett varmt program, månader av beläggning borta.
+

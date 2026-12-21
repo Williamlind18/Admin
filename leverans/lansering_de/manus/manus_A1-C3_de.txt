@@ -1,0 +1,177 @@
+# ScandiWash MachineClean – A1-C3 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Eine Kundin bat mich, eine drei Jahre alte Waschmaschine zu verschrotten.
+   (sv 0.1 s) En kund bad mig skrota en tre år gammal tvättmaskin.
+
+2. Schau, wie ich sie wieder wie neu mache.
+   (sv 4.2 s) Se nu hur jag får den som ny igen.
+
+3. Ich repariere seit neunzehn Jahren Waschmaschinen, über tausend.
+   (sv 6.6 s) Jag har lagat tvättmaskiner i nitton år, över tusen stycken.
+
+4. Letzten Monat bat mich eine Kundin, ihre mitzunehmen und zu verschrotten.
+   (sv 10.7 s) Förra månaden bad en kund mig ta hennes och skrota den.
+
+5. Sie war erst drei Jahre alt, aber alles roch muffig.
+   (sv 14.7 s) Den var bara tre år, men allt hon tvättade luktade unket.
+
+6. Handtücher, Kinderkleidung, die Decken vom Hund.
+   (sv 18.8 s) Handdukar, barnens kläder, hundens filtar.
+
+7. Sie hatte alles aus dem Regal probiert und aufgegeben.
+   (sv 22.3 s) Hon hade testat allt på hyllan och gett upp.
+
+8. Sie wollte eine neue kaufen und die hier vergessen.
+   (sv 25.5 s) Hon ville köpa en ny och glömma den här.
+
+9. Statt sie zu verschrotten, öffne ich sie also und zeige, warum die Wäsche nie sauber wurde.
+   (sv 28.4 s) Så i stället för att skrota den öppnar jag den och visar varför tvätten aldrig blev ren.
+
+10. Erst kommt die Verkleidung ab.
+   (sv 34.2 s) Först tar vi av panelen.
+
+11. Das hier ist der Außenbottich, die Wand hinter der Trommel, die sich dreht.
+   (sv 36.0 s) Det här är yttertrumman, väggen bakom trumman som snurrar.
+
+12. Jede Wäsche spült hier Wasser durch, aber kein Schwamm und kein Reinigungsprogramm kommt hin.
+   (sv 40.5 s) Varje tvätt spolar vatten här, men ingen svamp eller rengöringsprogram når hit.
+
+13. Er ist schon ab Werk komplett versiegelt.
+   (sv 45.8 s) Den är förseglad från fabriken.
+
+14. Und im Haushalt mit Haustieren passiert das.
+   (sv 48.2 s) Och i ett hem med husdjur händer det här.
+
+15. Waschmittel und Weichspüler hinterlassen einen klebrigen Film.
+   (sv 51.3 s) Tvätt- och sköljmedel lämnar en kladdig film överallt.
+
+16. Tierhaare bleiben in dem Film hängen und sitzen fest.
+   (sv 54.8 s) Djurhår fastnar i filmen och sitter kvar.
+
+17. Hautschuppen und Hautfett legen sich obendrauf.
+   (sv 58.0 s) Mjäll och hudfett lägger sig ovanpå.
+
+18. Dann ziehen Bakterien ein, und für sie ist das alles Futter.
+   (sv 60.9 s) Sen flyttar bakterier in, och för dem är allt det där mat.
+
+19. Siehst du die braungelbe Schicht, die alles bedeckt?
+   (sv 65.2 s) Ser du det brungula lagret som täcker allt?
+
+20. Das ist kein Schmutz.
+   (sv 68.4 s) Det är inte smuts.
+
+21. Das ist ein Schild, den die Bakterien gebaut haben.
+   (sv 70.0 s) Det är en sköld som bakterierna byggt över sig.
+
+22. Die Profis nennen das einen Biofilm.
+   (sv 72.8 s) Proffsen kallar det biofilm.
+
+23. Er lebt, er ist gepanzert und hat jede Wäsche überlebt.
+   (sv 75.2 s) Den lever, den är pansrad och har överlevt varenda tvätt.
+
+24. Jede Wäsche lief direkt durch diesen Belag, deshalb kam der Geruch immer wieder, egal wie viel sie reinigte, was sie sehen konnte.
+   (sv 79.4 s) Varje tvätt går rakt genom beläggningen, så lukten kom alltid tillbaka, hur mycket hon än rengjorde det hon såg.
+
+25. Und das hier hat mich stutzig gemacht.
+   (sv 87.4 s) Och det här fick mig att reagera.
+
+26. Der Schrank über der Maschine war voll mit Maschinentabs, Sauerstoffpulver, Essig und Natron, also mit allem, was man angeblich nehmen soll.
+   (sv 89.7 s) Skåpet ovanför maskinen var fullt av maskintabletter, syrepulver, ättika och bikarbonat, allt man ska använda.
+
+27. Aber lies mal die Etiketten im Laden: Die meisten basieren alle auf demselben Stoff, auf Sauerstoffbleiche.
+   (sv 98.9 s) Men läs etiketterna i butiken: de flesta bygger på samma ämne, syrebaserat blekmedel.
+
+28. Sie schaffen Reste an der Oberfläche und Kalk, aber keinen Film aus Protein und Fett voller Tierhaare.
+   (sv 106.2 s) De klarar ytrester och kalk, men inte en film av protein och fett full av djurhår.
+
+29. Monat für Monat spülten sie nur über den Schild und ließen die Bakterien einfach zurück.
+   (sv 112.8 s) Månad efter månad sköljde de över skölden och lämnade bakterierna kvar.
+
+30. Es war wirklich nicht ihre Schuld.
+   (sv 118.2 s) Det var inte hennes fel.
+
+31. Nichts in diesem Schrank war dafür gemacht.
+   (sv 119.9 s) Inget i skåpet var gjort för det här.
+
+32. Was so etwas wirklich zersetzt, ist kein weiteres Bleichmittel.
+   (sv 122.5 s) Det som bryter ner sånt här är inte ännu ett blekmedel.
+
+33. Das sind Enzyme.
+   (sv 126.3 s) Det är enzymer.
+
+34. Sie spülen nicht nur darüber, sie bauen die Schicht Stück für Stück ab, und jedes Enzym nimmt sich seine eigene Schicht vor.
+   (sv 127.8 s) De sköljer inte bara över, de bryter ner lagret bit för bit, och varje enzym tar sitt eget lager.
+
+35. Also testete ich es an dieser Maschine.
+   (sv 135.6 s) Så jag testade på just den här maskinen.
+
+36. Eine Enzymtablette, ein heißes Programm, sonst nichts.
+   (sv 138.0 s) En enzymtablett, ett varmt program, inget annat.
+
+37. Während sie lief, passierte das hier im Inneren.
+   (sv 142.0 s) Medan den gick hände det här inuti.
+
+38. Amylase löst den klebrigen Film, der alles hält.
+   (sv 144.7 s) Amylas tar den kladdiga filmen som håller ihop allt.
+
+39. Protease nimmt sich die Proteinreste vor, also die Tierhaare.
+   (sv 148.1 s) Proteas tar proteinresterna, alltså djurhåret.
+
+40. Und Lipase nimmt die Fettschicht, von der die Bakterien leben.
+   (sv 151.9 s) Och lipas tar det feta lagret som bakterierna lever av.
+
+41. Eins bricht den Film auf, eins nimmt das Protein, eins das Fett.
+   (sv 155.9 s) Ett bryter upp filmen, ett tar proteinet, ett skär igenom fettet.
+
+42. Schau dir das Wasser an.
+   (sv 159.2 s) Titta på vattnet som kom ut.
+
+43. Drei Jahre von dem, was hinter der Verkleidung saß, zersetzt und weggespült.
+   (sv 161.0 s) Tre år av det du såg bakom panelen, nedbrutet och utspolat.
+
+44. Also habe ich sie noch einmal geöffnet.
+   (sv 165.8 s) Så jag öppnade den igen.
+
+45. Dieselbe Verkleidung, und derselbe Außenbottich wie vorher.
+   (sv 168.1 s) Samma panel, samma yttertrumma.
+
+46. Und jetzt schau.
+   (sv 172.2 s) Titta nu.
+
+47. Eine Tablette und ein heißes Programm haben geschafft, was kein anderes Mittel und kein Hausmittel geschafft hat.
+   (sv 173.1 s) En tablett och ett varmt program fixade det som inga andra medel eller huskurer klarade.
+
+48. Ihre Maschine, die sie verschrotten wollte, bekam sie zurück.
+   (sv 179.2 s) Maskinen hon ville skrota fick hon tillbaka.
+
+49. Sie wusch Handtücher und rief am nächsten Tag an: Sie rochen nach überhaupt nichts.
+   (sv 182.0 s) Hon tvättade handdukar och ringde dagen efter: de luktade ingenting alls.
+
+50. Zum ersten Mal seit drei Jahren.
+   (sv 186.8 s) För första gången på tre år.
+
+51. Sie dachte, die Maschine sei hin, aber sie war nie kaputt.
+   (sv 189.0 s) Hon trodde maskinen var död, men den var aldrig trasig.
+
+52. Es hat nur etwas darin gewohnt, und die Tablette hat es rausgeworfen.
+   (sv 192.3 s) Det bodde bara något i den, och tabletten vräkte ut det på en gång.
+
+53. Jetzt nimmt sie jeden Monat eine Tablette, damit der Belag nie wieder zurückkommt.
+   (sv 196.3 s) Nu kör hon en tablett i månaden så beläggningen aldrig kommer tillbaka.
+
+54. Die Tablette heißt MachineClean, von ScandiWash, entwickelt für Haushalte mit Haustieren.
+   (sv 201.4 s) Tabletten heter Maskinrent, från svenska Norrtvätt, framtagen för hem med husdjur.
+
+55. Gerade: bis zu fünfzig Prozent Rabatt und Gratisversand.
+   (sv 206.7 s) Just nu: upp till femtio procent rabatt och fri frakt.
+
+56. Wirkt sie nicht, bekommst du dein Geld innerhalb von dreißig Tagen zurück.
+   (sv 210.4 s) Funkar den inte får du pengarna tillbaka inom trettio dagar.
+
+57. Bevor du dem Hund, dem Waschmittel oder der Maschine die Schuld gibst: Denk daran, was hinter der Verkleidung saß.
+   (sv 213.9 s) Innan du skyller på hunden, tvättmedlet eller maskinen: tänk på vad som satt bakom panelen.
+
+58. Klick unten auf den Link.
+   (sv 220.2 s) Klicka på länken nedan.
+

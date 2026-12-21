@@ -1,0 +1,189 @@
+# ScandiWash MachineClean – A1-C2 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Riecht deine Wäsche muffig, steckt wahrscheinlich genau das in deiner Maschine.
+   (sv 0.1 s) Luktar kläderna unket, gömmer sig det här troligen i din maskin.
+
+2. Nach neunzehn Jahren als Techniker zeige ich dir den Fünf-Minuten-Trick der NASA, der es entfernt.
+   (sv 4.4 s) Efter nitton år som reparatör ska jag visa dig femminuterstricket från NASA som får bort det.
+
+3. Schau dir das hier mal an.
+   (sv 10.5 s) Titta på det här.
+
+4. Das ist kein Schmutz, und es ist keine Seife.
+   (sv 11.5 s) Det är inte smuts, och det är inte tvål.
+
+5. Das sind Tierhaare, Fett und Hautschuppen, die sich monatelang hinter der Trommel festgesetzt haben.
+   (sv 14.5 s) Det är djurhår, fett och mjäll som packats in bakom trumman i månader.
+
+6. Genau das war der Geruch nach nassem Hund, den sie nie losgeworden ist.
+   (sv 20.2 s) Det var det som gav lukten av blöt hund som hon aldrig blev av med.
+
+7. Jede Wäsche hat ihn direkt zurück in die Kleidung gespült, mit Bakterien und Schimmel.
+   (sv 24.2 s) Varje tvätt sköljde det rakt tillbaka in i kläderna, med bakterier och mögel.
+
+8. Ich zeige dir denselben Trick, den ich ihr gezeigt habe.
+   (sv 29.8 s) Jag ska visa dig samma trick som jag visade henne.
+
+9. Monatelang kam alles muffig aus der Maschine, die Handtücher, die T-Shirts, sogar die Unterwäsche.
+   (sv 32.5 s) I flera månader hade allt kommit ut unket, handdukar, t-shirts, till och med underkläder.
+
+10. Das Schlimmste war, nie zu wissen, ob andere es riechen, beim Umarmen oder neben Kollegen bei der Arbeit.
+   (sv 38.9 s) Det värsta var att aldrig veta om andra kände lukten när hon kramade dem, eller satt bredvid någon på jobbet.
+
+11. Sie hat zweimal das Waschmittel gewechselt.
+   (sv 44.9 s) Hon bytte tvättmedel två gånger.
+
+12. Dann gab sie dem Hund die Schuld, denn was sonst, wenn das Haus nach nassem Fell riecht?
+   (sv 47.4 s) Sen skyllde hon på hunden, för vad annars när huset luktar blöt päls?
+
+13. Sie probierte extra Spülgänge, Essig und Chlor.
+   (sv 51.7 s) Hon testade extra sköljning, ättika och klorin.
+
+14. Sie ließ sogar jeden Monat einen Maschinenreiniger durchlaufen.
+   (sv 55.4 s) Hon körde till och med en maskinrengöring varje månad.
+
+15. Der Geruch verschwand für ein, zwei Tage und kam dann zurück.
+   (sv 59.2 s) Lukten försvann en dag eller två och kom sen tillbaka.
+
+16. Und diese Geschichte höre ich in fast jedem Haushalt mit Haustieren.
+   (sv 62.9 s) Och jag hör samma historia i nästan varje hem med husdjur.
+
+17. Ich fragte sie zuerst, ob sie Haustiere hat.
+   (sv 67.0 s) Jag frågade först om hon hade husdjur.
+
+18. Ja, einen Hund.
+   (sv 69.3 s) Ja, en hund.
+
+19. Dann kochst du deine Kleidung in Schimmel.
+   (sv 70.5 s) Då långkokar du kläderna i mögel.
+
+20. Sie hielt mich für verrückt.
+   (sv 73.0 s) Hon trodde att jag var galen.
+
+21. Also zog ich die Dichtung zurück und zeigte ihr, was darunter war.
+   (sv 74.8 s) Så jag drog undan gummilisten och visade vad som gömde sig under.
+
+22. Eine dicke Schicht schleimiger, graubrauner Belag.
+   (sv 78.4 s) Ett tjockt lager slemmig, gråbrun beläggning.
+
+23. Waschmittel, Weichspüler und Klumpen nasser Hundehaare.
+   (sv 81.8 s) Tvättmedel, sköljmedel och klumpar av blött hundhår.
+
+24. Sie war entsetzt, aber ich nicht, denn das sehe ich jeden Tag.
+   (sv 85.7 s) Hon blev förfärad, men jag var inte förvånad, för jag ser det varje dag.
+
+25. Dann sagte ich ihr die Wahrheit: Das war nur ein Drittel.
+   (sv 90.0 s) Sen fick jag säga sanningen: det var bara en tredjedel.
+
+26. Der Rest saß tiefer, hinter der Trommel, in den Schläuchen und in der Pumpe ganz unten.
+   (sv 93.4 s) Resten satt djupare, bakom trumman, i slangarna och i pumpen längst ner.
+
+27. Stellen, an die du nie kommst, egal wie du schrubbst.
+   (sv 98.7 s) Ställen du aldrig når, hur hårt du än skrubbar.
+
+28. Und mit Haustieren ist es am schlimmsten, weil sich die Haare mit den Resten verbinden und die Schicht wächst.
+   (sv 102.0 s) Och i hem med husdjur är det alltid värst, för djurhåren binder till resterna och lagret bara växer.
+
+29. Dann erklärte ich, warum nichts funktioniert hatte.
+   (sv 108.2 s) Sen förklarade jag varför inget hade fungerat.
+
+30. Essig wird in einer ganzen Wäsche so verdünnt, dass er durch nichts hindurchkommt.
+   (sv 111.2 s) Ättika blir så utspädd i en hel tvätt att den inte tar sig igenom någonting.
+
+31. Die Oberfläche riecht einen Tag besser, aber die Schicht bleibt.
+   (sv 115.8 s) Ytan luktar bättre en dag, men lagret sitter kvar.
+
+32. Und jeder Maschinenreiniger im Laden basiert auf demselben Stoff.
+   (sv 119.3 s) Och varenda maskinrengöring i butiken bygger på samma sak.
+
+33. Die Sauerstoffbleiche.
+   (sv 123.4 s) Syreblekmedel.
+
+34. Eine Chemikalie aus dem frühen zwanzigsten Jahrhundert, die große Marken nehmen, weil sie billig ist.
+   (sv 125.0 s) En kemikalie från början av nittonhundratalet, som de stora märkena använder för att den är billigast.
+
+35. Sie schafft Seife und Kalk, aber keine Tierhaare und nicht das Fett aus Schuppen und Hautfett.
+   (sv 130.8 s) Den klarar tvål och kalk, men inte djurhår eller fettet från mjäll och hudfett.
+
+36. Sie reinigt eigentlich nur drum herum.
+   (sv 136.4 s) Den rengör bara runt omkring.
+
+37. Also schrubbte sie jeden Monat nur die Oberfläche, und die Quelle blieb unberührt.
+   (sv 138.7 s) Så varje månad skrubbade hon ytan och lämnade källan orörd.
+
+38. Dann warf ich eine kleine Tablette in die Trommel und startete ein heißes Programm.
+   (sv 143.6 s) Sen tog jag fram en liten tablett, släppte i den i trumman och körde ett varmt program.
+
+39. Sie schäumte in der ganzen Maschine auf, hinter der Trommel, in der Gummidichtung und bis in den Abfluss.
+   (sv 148.6 s) Den fräste upp skum i hela maskinen, bakom trumman, i gummilisten och ner i avloppet.
+
+40. Die meisten wollen Bakterien abtöten oder Reste wegspülen, aber das behandelt nur Symptome.
+   (sv 154.8 s) De flesta försöker döda bakterier eller skölja bort rester, men det behandlar bara symptomen.
+
+41. Das Einzige, was die Quelle reinigt, sind Enzyme, dieselbe Art, die die NASA für geschlossene Wassersysteme entwickelt hat.
+   (sv 160.9 s) Det enda som rengör källan är enzymer, samma sort som NASA tog fram för slutna vattensystem.
+
+42. Und es ist die einzige Tablette mit allen drei, auf die es ankommt.
+   (sv 168.0 s) Och det är den enda tablett jag har hittat med alla tre som spelar roll.
+
+43. Alpha-Amylase löst den Film aus Waschmittel und Weichspüler, damit frei wird, was darunter liegt.
+   (sv 172.1 s) Alfa-amylas löser upp hinnan av tvätt- och sköljmedel, så att det under kommer fram.
+
+44. Protease zersetzt das Keratin in den Tierhaaren, damit sie weggespült werden, statt in der Maschine zu bleiben.
+   (sv 177.7 s) Proteas bryter ner keratinet i djurhåren, så att de spolas ut i stället för att stanna i maskinen.
+
+45. Und Lipase entfernt die Fettschicht aus Schuppen, von der die Geruchsbakterien leben.
+   (sv 184.5 s) Och lipas tar bort fettlagret från mjäll som luktbakterierna lever av.
+
+46. Ohne Fett bekommt der Geruch keine Nahrung.
+   (sv 189.6 s) Utan fett får lukten ingen näring.
+
+47. Als das Programm fertig war, kam das Wasser vom Anfang.
+   (sv 192.3 s) När programmet var klart var det vattnet jag visade i början.
+
+48. Sauerstoffbleiche hätte ein Jahr lang in der Maschine laufen können, ohne das herauszuholen.
+   (sv 196.1 s) Syreblekmedel hade kunnat gå i maskinen i ett år utan att få ut det.
+
+49. Eine Enzymwäsche hat es gelöst.
+   (sv 201.2 s) En enda enzymtvätt fixade det.
+
+50. Am nächsten Morgen rief sie mich an, fast schon schockiert.
+   (sv 203.8 s) Nästa morgon ringde hon mig, nästan chockad.
+
+51. Gar kein Geruch.
+   (sv 206.7 s) Ingen lukt alls.
+
+52. Kein Lavendel, keine frische Meeresbrise, einfach gar nichts.
+   (sv 208.3 s) Ingen lavendel, ingen havsbris, bara ingenting.
+
+53. Die Trommel, die Dichtung, sogar die Teile, an die sie nie denkt, alles wieder frisch.
+   (sv 212.4 s) Trumman, gummilisten, till och med delarna hon aldrig tänker på, allt fräscht igen.
+
+54. Sie wusch die Hundedecke in der nächsten Ladung, drückte ihr Gesicht hinein und sagte, sie sei endlich sauber.
+   (sv 218.0 s) Hon körde hundens filt i nästa tvätt, borrade ner ansiktet i den och sa att den äntligen var ren.
+
+55. Ich sagte ihr, jeden Monat eine Tablette, und diese Routine gebe ich jedem Haushalt mit Haustieren.
+   (sv 224.3 s) Jag sa åt henne att köra en tablett i månaden, och det är rutinen jag ger alla hem med husdjur.
+
+56. Die Maschine riecht nach nichts, die Handtücher bleiben tagelang frisch, und die Tierhaare bleiben nicht mehr hängen.
+   (sv 230.0 s) Maskinen luktar ingenting, handdukarna håller sig fräscha i flera dagar, och djurhåren slutar fastna.
+
+57. Und sie ist schonend zu allen Teilen der Maschine.
+   (sv 236.8 s) Och den är skonsam mot alla delar i maskinen.
+
+58. Keine Bleiche und keine aggressive Chemie, nur Enzyme, die die ganze Arbeit machen, und genau deshalb vertraue ich ihr.
+   (sv 239.6 s) Inget blekmedel och inga starka kemikalier, bara enzymer som gör jobbet, och det är därför jag litar på den.
+
+59. Sie heißt MachineClean, von ScandiWash.
+   (sv 247.1 s) Den heter Maskinrent, från svenska Norrtvätt.
+
+60. Drei Enzyme, gemacht für Haushalte mit Haustieren.
+   (sv 250.3 s) Tre enzymer, gjorda för hem med husdjur.
+
+61. Über fünfzehntausend Kunden haben schon gewechselt.
+   (sv 253.3 s) Över femton tusen kunder har redan bytt.
+
+62. Gerade jetzt bekommst du vier Packungen zum Preis von zwei, kostenlosen Versand und dreißig Tage Geld-zurück-Garantie.
+   (sv 256.2 s) Just nu får du fyra paket för priset av två, fri frakt och trettio dagars pengarna-tillbaka-garanti.
+

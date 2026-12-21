@@ -1,0 +1,33 @@
+# ScandiWash MachineClean – A2-C4 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Ich dachte, heiße Wäsche mit Essig hält die Maschine sauber.
+   (sv 0.1 s) Jag trodde att varmtvätt med ättika höll maskinen ren.
+
+2. Doch als sie verstopfte, zeigte der Techniker die Wahrheit.
+   (sv 3.6 s) Men när den satte igen visade reparatören sanningen.
+
+3. Schichten aus Tierhaaren, Schlamm und Schmodder, direkt hinter der Trommel.
+   (sv 6.8 s) Lager av djurhår, slam och gegga bakom trumman.
+
+4. Deshalb riecht die Wäsche muffig, sagte er.
+   (sv 10.9 s) Därför luktar tvätten unket, sa han.
+
+5. Und dann empfahl er mir MachineClean von ScandiWash.
+   (sv 13.2 s) Sen tipsade han om Maskinrent från Norrtvätt.
+
+6. Enzyme nach NASA-Standard lösen auf, was Hausmittel nie erreichen.
+   (sv 16.3 s) NASA-klassade enzymer bryter ner det huskurer aldrig når.
+
+7. Nach einer Wäsche roch die Maschine wieder frisch.
+   (sv 20.4 s) Efter en tvätt luktade maskinen fräscht igen.
+
+8. Jetzt nehme ich eine im Monat, seitdem keine Probleme.
+   (sv 23.0 s) Nu kör jag en i månaden, och inga problem sen dess.
+
+9. Mit Haustieren ist das ein Muss.
+   (sv 26.1 s) Har du husdjur är det ett måste.
+
+10. Warte nicht, bis sie kaputtgeht.
+   (sv 28.1 s) Vänta inte tills den går sönder.
+

@@ -1,0 +1,102 @@
+# ScandiWash MachineClean – A3-C5 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Das passiert in deiner Waschmaschine in zweihundert Tagen mit deinem Hund.
+   (sv 0.1 s) Det här händer i tvättmaskinen på tvåhundra dagar med din hund.
+
+2. Tag eins.
+   (sv 4.7 s) Dag ett.
+
+3. In einem normalen Zuhause mit Haustieren.
+   (sv 5.8 s) I ett vanligt hem med husdjur.
+
+4. Nach dreißig Tagen formt sich die Kolonie.
+   (sv 7.9 s) På trettio dagar tar kolonin form.
+
+5. Die Nahrung: Waschmittelreste.
+   (sv 10.5 s) Födan: tvättmedelsrester.
+
+6. Das Baumaterial: Tierhaare.
+   (sv 12.9 s) Byggmaterialet: djurhår.
+
+7. Sie kauft ihren ersten Maschinenreiniger.
+   (sv 15.4 s) Hon köper sitt första rengöringsmedel.
+
+8. An Tag sechzig sitzt die Kolonie dort, wo niemand hinschaut.
+   (sv 18.2 s) Dag sextio har kolonin slagit sig ner där ingen tittar.
+
+9. Essig.
+   (sv 23.0 s) Ättika.
+
+10. Chlorbleiche.
+   (sv 23.9 s) Klorin.
+
+11. Drei verschiedene Tabletten.
+   (sv 24.9 s) Tre olika tabletter.
+
+12. Nichts erreicht die Kolonie.
+   (sv 26.6 s) Inget når kolonin.
+
+13. An Tag hundertachtzig erreicht die Kolonie sie selbst.
+   (sv 28.5 s) Dag hundraåttio når kolonin ut till henne.
+
+14. Jede Wäsche markiert die Kleidung mit einer chemischen Signatur, die sie den ganzen Tag trägt.
+   (sv 31.9 s) Varje tvätt märker kläderna med en kemisk signatur hon bär hela dagen.
+
+15. Sie riecht sie bei der Arbeit.
+   (sv 37.2 s) Hon känner den på jobbet.
+
+16. Und im Auto.
+   (sv 39.2 s) I bilen.
+
+17. Auf der Hundedecke, wenn sie heimkommt.
+   (sv 40.6 s) På hundens filt när hon kommer hem.
+
+18. An Tag hundertneunzig findet sie etwas Neues.
+   (sv 43.3 s) Dag hundranittio hittar hon något nytt.
+
+19. Allem, was sie probiert hatte, fehlten Enzyme.
+   (sv 46.4 s) Allt hon testat saknade enzymer.
+
+20. Der Belag ist gar kein Schmutz, er ist biologisch.
+   (sv 49.1 s) Beläggningen är inte smuts, den är biologisk.
+
+21. Er muss zersetzt werden, nicht einfach weggespült.
+   (sv 52.5 s) Den måste brytas ner, inte sköljas bort.
+
+22. Drei Enzyme.
+   (sv 55.6 s) Tre enzymer.
+
+23. Protease, Lipase und Amylase.
+   (sv 57.0 s) Proteas, lipas och amylas.
+
+24. Sie zersetzen Haare, Fett und Reste an der Quelle.
+   (sv 59.6 s) De bryter ner hår, fett och rester vid källan.
+
+25. Der Nahrungsvorrat bricht zusammen.
+   (sv 63.0 s) Matförrådet kollapsar.
+
+26. Nach dem Programm ist der Belag weg.
+   (sv 65.1 s) Efter programmet är beläggningen borta.
+
+27. Kein Schrubben, keine Wattestäbchen, kein Aufwand.
+   (sv 67.7 s) Ingen skrubbning, inga tops, inget krångel.
+
+28. MachineClean von ScandiWash.
+   (sv 71.1 s) Maskinrent från Norrtvätt.
+
+29. Drei Enzyme in einer Tablette.
+   (sv 73.2 s) Tre enzymer i en tablett.
+
+30. Gemacht für Zuhause mit Haustieren.
+   (sv 75.6 s) Gjord för hem med husdjur.
+
+31. Nimm eine pro Monat.
+   (sv 77.9 s) Kör en i månaden.
+
+32. Denn die Kolonie will immer zurück.
+   (sv 79.7 s) Kolonin vill alltid tillbaka.
+
+33. Nur so bleibt sie weg.
+   (sv 82.2 s) Bara så hålls den borta.
+

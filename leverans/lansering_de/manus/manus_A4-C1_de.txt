@@ -1,0 +1,42 @@
+# ScandiWash MachineClean – A4-C1 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Saubere Wäsche beginnt in der Maschine.
+   (sv 0.1 s) Ren tvätt börjar i tvättmaskinen.
+
+2. Ist die Waschmaschine schmutzig, wird die Kleidung nie richtig sauber.
+   (sv 2.7 s) Om tvättmaskinen är smutsig, blir kläderna aldrig riktigt rena.
+
+3. Mit der Zeit sammeln sich Waschmittel, Ablagerungen, Schmutz und Haare in der Trommel, und das geht nicht weg, wenn du sie nicht gründlich reinigst.
+   (sv 6.6 s) Med tiden byggs tvättmedel, avlagringar, smuts och hår upp i trumman, och det går inte att få bort om du inte rengör den ordentligt.
+
+4. Waschmittel macht es nur schlimmer, es legt noch mehr Schmutz darauf, Schicht für Schicht.
+   (sv 15.0 s) Tvättmedel gör bara problemet värre, det lägger på ännu mer smuts, lager på lager.
+
+5. Ich habe angefangen, die Maschine mit diesen Tabletten zu reinigen.
+   (sv 21.0 s) Jag började rengöra maskinen med de här tabletterna.
+
+6. So praktisch: kein Abmessen, und jede ist einzeln verpackt.
+   (sv 23.9 s) Så smidigt: inget mätande, och de är inslagna en och en.
+
+7. Leg eine in die Trommel und starte ein heißes Programm oder die Trommelreinigung, dann reinigt sie alles für dich.
+   (sv 28.1 s) Lägg en i trumman och kör ett varmt program eller trumrengöring, så rengör den allt åt dig.
+
+8. Sie tötet neunundneunzig Prozent der Bakterien, die schlechten Geruch verursachen.
+   (sv 34.5 s) Den dödar nittionio procent av bakterierna som orsakar dålig lukt.
+
+9. Ein Enzym löst außerdem sanft die Haare in der Maschine.
+   (sv 38.9 s) Ett enzym löser också varsamt upp håret i maskinen.
+
+10. Sie passen in alle Waschmaschinen, Frontlader und Toplader.
+   (sv 42.5 s) De passar alla tvättmaskiner, både frontmatade och toppmatade.
+
+11. Ich habe MachineClean unten verlinkt.
+   (sv 46.7 s) Jag har länkat Maskinrent här nedanför.
+
+12. Gerade jetzt: bis zu fünfzig Prozent Rabatt, kostenloser Versand und dreißig Tage Geld zurück.
+   (sv 49.4 s) Just nu: upp till femtio procent rabatt, fri frakt och pengarna tillbaka i trettio dagar.
+
+13. Du wirst den Unterschied lieben, in der Maschine und an der Kleidung.
+   (sv 55.1 s) Du kommer älska skillnaden, i maskinen och på kläderna.
+

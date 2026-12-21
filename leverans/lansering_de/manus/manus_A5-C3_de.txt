@@ -1,0 +1,72 @@
+# ScandiWash MachineClean – A5-C3 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. So kocht deine schmutzige Waschmaschine deine Kleidung regelrecht in Schimmel, vor allem, wenn du Haustiere hast.
+   (sv 0.1 s) Så långkokar din smutsiga tvättmaskin kläderna i mögel, särskilt om du har husdjur.
+
+2. Hier sind drei häufige Fehler mit der Waschmaschine.
+   (sv 7.0 s) Här är tre vanliga misstag med tvättmaskinen.
+
+3. Fehler Nummer eins: viel zu viel Waschmittel.
+   (sv 10.1 s) Misstag nummer ett: för mycket tvättmedel.
+
+4. Mehr Waschmittel bedeutet nicht, dass es sauberer wird.
+   (sv 13.3 s) Mer tvättmedel betyder inte renare.
+
+5. Es hinterlässt dicke Rückstände, die Schmutz, Bakterien und Tierhaare festhalten.
+   (sv 16.5 s) Det lämnar tjocka rester som fångar smuts, bakterier och djurhår.
+
+6. Irgendwann züchtet die Maschine Schimmel, und du kochst deine Kleidung darin.
+   (sv 21.1 s) Till slut odlar maskinen mögel, och du långkokar kläderna i det.
+
+7. Fehler Nummer zwei: die Tierhaare einfach ignorieren.
+   (sv 25.7 s) Misstag nummer två: att strunta i djurhåren.
+
+8. Auch wenn du sie nicht siehst, setzen sie sich in Filtern und Gummidichtungen fest.
+   (sv 29.3 s) Även om du inte ser dem fastnar de i filter och gummilister.
+
+9. Jede Wäsche drückt den Schmutz nur noch tiefer in die Schläuche hinein.
+   (sv 33.3 s) Varje tvätt trycker bara in smutsen djupare i slangarna.
+
+10. Deshalb riechen die Handtücher muffig, ganz egal, wie oft du sie wäschst.
+   (sv 37.4 s) Därför luktar handdukarna unket, hur ofta du än tvättar.
+
+11. Fehler Nummer drei: die alten Essig-Tricks.
+   (sv 41.6 s) Misstag nummer tre: ättikknep.
+
+12. Es scheint zu helfen, aber Essig löst weder Beläge noch alte Waschmittelreste.
+   (sv 44.6 s) Det verkar hjälpa, men ättika löser inte beläggningar eller tvättmedelsrester.
+
+13. Er überdeckt das Problem höchstens einen Tag.
+   (sv 50.0 s) Den döljer bara problemet en dag, om du har tur.
+
+14. Aber eine Sache hat meine Fehler wirklich behoben: MachineClean von ScandiWash.
+   (sv 53.4 s) Men en sak rättade faktiskt till mina misstag: Maskinrent från Norrtvätt.
+
+15. Sie sieht aus wie eine kleine Tablette, aber in heißem Wasser schäumt sie auf und reinigt ganz tief in der Maschine.
+   (sv 58.7 s) Den ser ut som en liten tablett, men i varmt vatten skummar den upp och rengör djupt inne i maskinen.
+
+16. An allen Stellen, die du nie anfassen willst, unter der Dichtung, hinter der Trommel und rund ums Fach.
+   (sv 65.2 s) Alla ställen du aldrig vill röra, som under gummilisten, bakom trumman och runt facket.
+
+17. Wirf einfach eine rein, starte ein heißes Programm und lass sie die Arbeit machen.
+   (sv 71.2 s) Släng bara i en, kör ett varmt program och låt den göra jobbet.
+
+18. Du merkst den Unterschied schon nach einer Wäsche.
+   (sv 75.5 s) Du känner skillnaden redan efter en tvätt.
+
+19. Sie macht nicht nur frisch, sie löst die eigentliche Ursache für komische Gerüche und all die rätselhaften Reste.
+   (sv 78.3 s) Den fräschar inte bara upp, den löser upp själva orsaken till konstiga lukter och mystiska rester.
+
+20. Und das Beste: wird die Maschine nicht blitzsauber, bekommst du dein Geld komplett zurück.
+   (sv 84.8 s) Och det bästa: blir maskinen inte skinande ren får du pengarna tillbaka.
+
+21. Die Garantie gilt ganze dreißig Tage.
+   (sv 89.9 s) Garantin gäller i 30 dagar.
+
+22. Also tipp unten und teste es.
+   (sv 92.5 s) Så tryck nedan och testa.
+
+23. Frische Kleidung beginnt immer mit einer sauberen Maschine.
+   (sv 94.5 s) Fräscha kläder börjar med en ren maskin.
+

@@ -1,0 +1,258 @@
+# ScandiWash MachineClean – A5-C5 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Vor ungefähr einem Jahr habe ich aufgehört, Tierbesitzern Maschinenreiniger zu empfehlen.
+   (sv 0.1 s) För ett år sen slutade jag be djurägare köra maskinrengörare i sina tvättmaskiner.
+
+2. Riecht deine saubere Wäsche immer noch muffig, egal was du probierst, dann hör zu.
+   (sv 5.5 s) Om din rena tvätt fortfarande luktar unket, vad du än testar, så lyssna nu.
+
+3. Ich bin Danny.
+   (sv 10.6 s) Jag heter Danny.
+
+4. Ich fahre einen Servicewagen und repariere seit neunzehn Jahren Waschmaschinen.
+   (sv 11.5 s) Jag kör en servicebil och har lagat tvättmaskiner i över nitton år nu.
+
+5. Fast jeder Anruf dreht sich um genau dasselbe, vor allem in Haushalten mit Haustieren.
+   (sv 15.5 s) Och nästan varje samtal jag får handlar om samma sak, särskilt i hem med husdjur.
+
+6. Die Wäsche riecht muffig, sie haben schon alles probiert, und jetzt soll ich endlich den Fehler an der Maschine finden.
+   (sv 20.7 s) Tvätten luktar unket, de har testat allt de kan komma på, och nu vill de att jag kommer och hittar felet på maskinen.
+
+7. Und in neun von zehn Fällen fehlt der Maschine gar nichts.
+   (sv 27.5 s) Och nio gånger av tio är det inget fel på maskinen.
+
+8. Mechanisch läuft sie einwandfrei.
+   (sv 30.8 s) Mekaniskt går den alldeles utmärkt.
+
+9. Das Problem ist etwas, von dem die meisten nicht wissen, dass es in ihrer Maschine ist.
+   (sv 33.2 s) Problemet är något som de flesta inte ens vet finns i deras tvättmaskin.
+
+10. Hinter der Trommel ist ein geschlossener Raum, den du nie siehst.
+   (sv 37.6 s) Bakom trumman finns ett slutet utrymme som du aldrig ser.
+
+11. Dort läuft bei jeder einzelnen Wäsche das Wasser durch.
+   (sv 41.7 s) Där rinner vattnet igenom vid varje tvätt.
+
+12. Mit der Zeit setzen sich Waschmittel, Weichspüler, Kalk und Tierhaare dort drinnen fest.
+   (sv 44.7 s) Med tiden fastnar tvättmedel, sköljmedel, kalk och djurhår på ytorna där inne.
+
+13. Und die Tierhaare machen es schlimmer.
+   (sv 50.5 s) Och djurhåren gör det värre.
+
+14. Sie sind mit Hautfett überzogen, mit Talg, der noch mehr Reste anzieht, wie ein Magnet.
+   (sv 52.4 s) De är täckta av hudfett, sebum, som drar till sig ännu mer rester, som en magnet.
+
+15. Der Belag fängt noch mehr Schmutz und schafft die perfekte Umgebung, damit er wächst.
+   (sv 58.0 s) Den fångar ännu mer smuts och skapar den perfekta miljön för beläggningen att växa.
+
+16. Jedes Mal, wenn du wäschst, läuft das Wasser genau durch diesen Raum.
+   (sv 63.1 s) Varje gång du tvättar rinner vattnet genom just det utrymmet.
+
+17. Es spült über den Belag und trägt kleine Partikel zurück in die Kleidung.
+   (sv 67.3 s) Det sköljer över beläggningen och tar med sig små partiklar tillbaka in i kläderna.
+
+18. Daher kommt also der Geruch: nicht von der Wäsche selbst, sondern aus der Maschine.
+   (sv 72.1 s) Det är därifrån lukten kommer: inte från tvätten, utan inifrån maskinen.
+
+19. Und jetzt etwas Wichtiges über alles, was du schon probiert hast.
+   (sv 77.1 s) Och nu måste du förstå en sak om allt du redan har testat.
+
+20. Nichts davon ist dafür gemacht, zu zersetzen, was dort wächst.
+   (sv 80.4 s) Inget av det är gjort för att bryta ner det som faktiskt växer där inne.
+
+21. Ich habe so ziemlich alles getestet, was es gibt: Tabletten, Pulver und auch flüssige Mittel.
+   (sv 84.5 s) Jag har testat i stort sett allt jag har kunnat få tag på: tabletter, pulver och flytande medel.
+
+22. Sie sind für Seifenreste, Waschmittel und Kalk gemacht, und das schaffen sie gut.
+   (sv 90.4 s) Det är gjort för tvålrester, tvättmedel och kalk, och det klarar det rätt bra.
+
+23. Aber das ist nicht, was in Haushalten mit Tieren riecht.
+   (sv 95.1 s) Men det är inte det som luktar i ett hem med djur.
+
+24. Das eigentliche Problem ist die Schicht aus Tierhaaren, Schuppen und biologischem Belag im verborgenen Raum hinter der Trommel.
+   (sv 98.1 s) Det verkliga problemet är lagret av djurhår, mjäll och biologisk beläggning som samlas i det dolda utrymmet bakom trumman.
+
+25. Und sie sind einfach nicht dafür gemacht, das zu zersetzen, was dort lebt.
+   (sv 106.3 s) Och det är helt enkelt inte gjort för att bryta ner det som lever där.
+
+26. Essig ist auch keine Lösung.
+   (sv 110.1 s) Ättika är inte svaret heller.
+
+27. Das ist eine schwache Säure, nie dafür gedacht, eine fettige Schicht voller Tierhaare zu lösen.
+   (sv 112.4 s) Det är en svag syra som aldrig var tänkt att lösa upp ett fett lager fullt av djurhår.
+
+28. Natron hat dasselbe Problem: Es ist nur leicht basisch.
+   (sv 117.8 s) Bikarbonat har samma problem: det är bara milt basiskt.
+
+29. Es läuft durch die Maschine, erreicht den Belag und tut so gut wie nichts.
+   (sv 121.4 s) Det rinner genom maskinen, når beläggningen och gör i stort sett ingenting.
+
+30. Und das Selbstreinigungsprogramm wird am meisten missverstanden.
+   (sv 126.0 s) Och självrengöringsprogrammet är nog det mest missförstådda av allt.
+
+31. Es ist nur heißes Wasser durch dieselben Rohre, und der Belag lebt ohnehin täglich in Wärme und Feuchtigkeit.
+   (sv 129.7 s) Det är bara varmt vatten genom samma rör, och beläggningen lever redan i värme och fukt varje dag.
+
+32. Hitze reicht nicht.
+   (sv 135.4 s) Värme räcker inte.
+
+33. So ist es mit all diesen Lösungen: Sie wurden nie für dieses Problem gebaut.
+   (sv 137.1 s) Så ser det ut med alla de här lösningarna: de byggdes aldrig för just det här problemet.
+
+34. Sie erreichen den Belag, aber zersetzen ihn nicht.
+   (sv 141.6 s) De når beläggningen, men de kan inte bryta ner den.
+
+35. Der Geruch ist ein, zwei Tage weg, mit Glück eine Woche, dann kommt er zurück.
+   (sv 144.7 s) Lukten försvinner en dag eller två, kanske en vecka om du har tur, och sen kommer den tillbaka.
+
+36. Nicht, weil du das falsche Produkt oder Programm hattest.
+   (sv 150.0 s) Inte för att du valde fel produkt eller fel program.
+
+37. Sondern weil keins davon für das eigentliche Problem gemacht war.
+   (sv 152.9 s) Utan för att ingen av produkterna var gjord för att lösa det verkliga problemet.
+
+38. Jahrelang wusste ich das, aber ich hatte keine echte Antwort.
+   (sv 157.2 s) I flera år visste jag allt det här, men jag hade inget riktigt svar att ge.
+
+39. Ich konnte die Verkleidung abschrauben, die Quelle zeigen und erklären, warum nichts wirkte.
+   (sv 161.5 s) Jag kunde skruva loss panelen, visa var lukten kom ifrån och förklara varför inget fungerade.
+
+40. Und dann fuhr ich wieder und ließ sie ohne Lösung zurück.
+   (sv 166.7 s) Och sen fick jag åka därifrån och lämna dem utan en lösning.
+
+41. Das hat mich immer gestört.
+   (sv 170.4 s) Det har alltid stört mig.
+
+42. Aber vor einem Jahr gab mir ein Kollege einen Tipp: Tabletten genau dafür.
+   (sv 172.1 s) Men för ungefär ett år sen tipsade en kollega om tabletter gjorda för just det här.
+
+43. Sie zersetzen den biologischen Belag in den geschlossenen Räumen.
+   (sv 176.8 s) De bryter ner den biologiska beläggningen i de slutna utrymmena.
+
+44. Nicht darüber spülen wie alles andere, sondern ihn wirklich aufbrechen.
+   (sv 180.5 s) Inte skölja över den som allt annat, utan faktiskt bryta isär den.
+
+45. Jetzt muss ich kurz ausholen, denn das hat mich überzeugt.
+   (sv 184.9 s) Och nu vill jag backa lite, för det här är det som fick mig att ta det på allvar.
+
+46. Die Enzyme kommen nicht von einer Putzmittelfirma.
+   (sv 188.6 s) Enzymerna i tabletterna kommer inte från ett städföretag.
+
+47. Sie stammen ursprünglich aus der Forschung der NASA.
+   (sv 192.0 s) De kommer från början från forskning hos NASA.
+
+48. Forscher wollten biologischen Abfall in der Schwerelosigkeit zersetzen, wo starke Chemikalien die Technik beschädigen.
+   (sv 194.9 s) Forskare letade efter sätt att bryta ner biologiskt avfall i tyngdlöshet, där starka kemikalier skadar utrustningen.
+
+49. Genau dasselbe Problem wie in der Waschmaschine: ein geschlossener Raum, biologischer Belag, und nichts davon darf ätzen.
+   (sv 202.2 s) Samma problem som i en tvättmaskin, om man tänker efter: ett slutet utrymme, biologisk beläggning, och inget som får fräta.
+
+50. Also bauten sie Enzyme für jede Art Belag: Protein, Fett und Stärke.
+   (sv 209.7 s) Så de tog fram enzymer som angriper en sorts beläggning var: protein, fett och stärkelse.
+
+51. Jedes Enzym macht nur seine Aufgabe und beschädigt nichts anderes.
+   (sv 215.3 s) Varje enzym gör ett jobb, bara det jobbet, och skadar inget annat.
+
+52. ScandiWash, ein kleines skandinavisches Unternehmen, hat drei dieser Enzyme in eine einzige Tablette gebracht.
+   (sv 219.9 s) Norrtvätt, ett litet svenskt företag, tog fasta på forskningen och fick in tre av enzymerna i en enda tablett.
+
+53. Sie ist genau für das gemacht, was sich in der Maschine aufbaut, und wirkt deshalb, wo alles andere versagt.
+   (sv 227.2 s) Den är gjord för just det som byggs upp i tvättmaskinen, och därför fungerar den där allt annat misslyckas.
+
+54. Die Tablette hat drei Enzyme mit drei Aufgaben.
+   (sv 233.5 s) Tabletten har tre enzymer som gör tre olika jobb.
+
+55. Das erste, Alpha-Amylase, löst den Film aus Waschmittel und Weichspüler, der alles an der Trommel hält.
+   (sv 237.1 s) Det första, alfa-amylas, löser upp hinnan av tvättmedel och sköljmedel som håller fast allt mot trumman.
+
+56. Gibt der Film nach, liegt alles frei, was darin steckte.
+   (sv 243.6 s) När hinnan släpper ligger allt som satt fast i den öppet.
+
+57. Das zweite, Protease, zersetzt das Protein in den Tierhaaren.
+   (sv 247.2 s) Det andra enzymet, proteas, bryter ner proteinet i själva djurhåren.
+
+58. Tierhaar ist Keratin, ein Protein, und weder Essig noch normale Reiniger lösen es.
+   (sv 252.0 s) Djurhår består av keratin, ett protein, och varken ättika eller vanliga rengörare kan lösa upp det.
+
+59. Aber Protease schon, also werden die Haare ausgespült, statt für immer in der Maschine zu bleiben.
+   (sv 258.4 s) Men proteas kan det, så håren spolas ut i stället för att ligga kvar i maskinen för alltid.
+
+60. Das dritte Enzym, Lipase, entfernt die Fettschicht aus Schuppen und Hautfett.
+   (sv 264.1 s) Det tredje enzymet, lipas, tar bort det feta lagret från mjäll och hudfett.
+
+61. Genau von diesem Fett leben die Bakterien, die den Geruch erzeugen.
+   (sv 269.3 s) Det är just det fettet som bakterierna lever av när de skapar lukten.
+
+62. Ohne Fett haben die Bakterien keine Nahrung mehr, und der Geruch kommt nicht mehr zurück.
+   (sv 273.1 s) När fettet är borta förlorar bakterierna sin mat, och lukten slutar komma tillbaka.
+
+63. Ehrlich gesagt war ich skeptisch.
+   (sv 277.9 s) Jag var skeptisk, ärligt talat.
+
+64. Ich habe jeden Maschinenreiniger auf dem Markt getestet, und keiner hatte die richtigen Enzyme. Nur dieser.
+   (sv 280.1 s) Jag har testat varenda maskinrengörare som finns på marknaden, och ingen av dem hade rätt enzymer. Bara den här.
+
+65. Aber nach Vorher-Nachher-Bildern von Kunden bestellte ich am selben Abend eine Packung.
+   (sv 287.0 s) Men efter före- och efterbilder från kunders maskiner beställde jag en ask samma kväll.
+
+66. Ich gab sie meinem allerschlimmsten Fall: einer Frau mit zwei Huskys und einem Frontlader, bei der ich schon dreimal wegen genau desselben Geruchs war.
+   (sv 292.1 s) Jag gav den till det värsta fallet på min lista: en kvinna med två huskys och en frontmatare som jag redan hade besökt tre gånger för samma unkna lukt.
+
+67. Fünf Tage später rief sie an: Die Handtücher rochen nach nichts, nicht mal die Hundehandtücher.
+   (sv 300.7 s) Fem dagar senare ringde hon: handdukarna luktade ingenting, inte ens hundhanddukarna.
+
+68. Ich fuhr hin und schraubte die Verkleidung selbst ab.
+   (sv 306.2 s) Jag åkte dit och skruvade loss panelen själv.
+
+69. Der Belag war fast komplett weg. Nicht lockerer, nicht dünner, sondern einfach zersetzt.
+   (sv 308.6 s) Beläggningen i utrymmet var nästan helt borta. Inte lösare, inte tunnare, utan nedbruten.
+
+70. Ohne dass ich die Maschine zerlegt oder irgendetwas von Hand geschrubbt habe.
+   (sv 315.0 s) Utan att jag tog isär maskinen, och utan att jag skrubbade något för hand.
+
+71. Eine Tablette schaffte, was in neunzehn Jahren nichts anderes auch nur bewegen konnte.
+   (sv 319.1 s) En tablett klarade det som inget annat på nitton år ens kunnat rubba.
+
+72. Also empfahl ich sie jedem Tierbesitzer, den ich besuchte.
+   (sv 323.8 s) Så jag började rekommendera den till varje djurägare jag besökte.
+
+73. Die Frau mit den Huskys erzählte es dann ihrer Schwester, die einen Golden Retriever hat und eine fünf Jahre alte Maschine, die so stark roch, dass sie die Hundebetten nicht mehr darin wuschen.
+   (sv 327.5 s) Huskykvinnan berättade för sin syster, som har en golden retriever och en fem år gammal tvättmaskin som luktade så illa att de hade slutat tvätta hundsängarna i den helt och hållet.
+
+74. Eine Woche später schickte sie ein Foto: die Kinder schlafend in frisch gewaschenen Decken, der Hund dazwischen.
+   (sv 338.0 s) En vecka senare skickade hon en bild på barnen som sov i nytvättade filtar, med hunden mellan sig.
+
+75. Darunter stand: das erste Mal, dass sie nicht nach nassem Hund riechen, danke.
+   (sv 344.2 s) Bildtexten löd: första gången de inte luktar blöt hund, tack.
+
+76. Alle hatten vorher genau dieselbe Liste probiert: Essig, Natron, das Selbstreinigungsprogramm, neues Waschmittel und die Dichtung schrubben.
+   (sv 348.9 s) Varenda en av dem hade testat samma lista först: ättika, bikarbonat, självrengöring, nytt tvättmedel och att skrubba gummilisten.
+
+77. Die ganze Checkliste aus dem Internet, und nichts davon zersetzt, was dort drinnen wächst.
+   (sv 358.2 s) Hela checklistan från nätet, och inget av det var gjort för att bryta ner det som växer där inne.
+
+78. Es heißt MachineClean, von ScandiWash.
+   (sv 363.5 s) Produkten heter Maskinrent, från Norrtvätt.
+
+79. Sie haben erforscht, was in Maschinen passiert, und etwas gebaut, das genau das angreift.
+   (sv 366.4 s) De har följt forskningen om vad som händer inne i maskinerna, och byggt något som angriper just det.
+
+80. Ich habe es Besitzern von Huskys, Golden Retrievern, Schäferhunden und Labradoren gegeben, allen möglichen Hunden.
+   (sv 371.7 s) Jag har gett den till djurägare med huskys, golden retrievers, schäfrar, labradorer, ja, alla sorters hundar.
+
+81. Und das Ergebnis ist immer das gleiche: Der Geruch ist weg, und die Wäsche riecht wieder nach Wäsche.
+   (sv 378.2 s) Och resultatet är alltid detsamma: lukten är borta, och tvätten luktar som tvätt igen.
+
+82. Gerade ist Sale: vier Packungen zum halben Preis, und dazu Gratisversand.
+   (sv 383.9 s) Just nu är det rea: fyra paket till halva priset, och fri frakt.
+
+83. Das reicht deiner Maschine für vier Jahre.
+   (sv 389.3 s) Det räcker till din tvättmaskin i fyra år.
+
+84. Und du kannst es dreißig Tage testen, sonst gibt es dein Geld zurück.
+   (sv 392.1 s) Och du kan prova i trettio dagar, annars får du pengarna tillbaka.
+
+85. Klick auf den Link und sieh selbst.
+   (sv 395.7 s) Klicka på länken och se själv.
+

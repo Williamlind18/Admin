@@ -47,6 +47,12 @@
   `vmake-skill` skill in `.claude/skills/vmake-skill/`. It is a paid API, so ask before uploading. Its keys are
   `MT_AK`/`MT_SK`, in environment variables or the gitignored `scripts/.env`.
 - This repo is public. Never commit API keys or other secrets.
+- **Say exactly what to change in Meta, and on which level** (user, 2026-12-22). In every recommendation or
+  decision list about Meta, name the object and the action together, for example "pausa ad setet", "pausa annonsen
+  (ad setet fortsätter)", "ta bort golvet (min. spend) på ad setet, ad setet fortsätter", "sänk golvet till 100 kr" or
+  "ingen ändring". Never write just "stäng av", "ta bort", "pausa" or "behåll". "C1" can be an ad set (batch 11, 13)
+  or an ad inside an ad set (batch 4, 8, 12), so always say which. Put this rule in the prompt of every subagent,
+  workflow agent and scheduled task that writes such recommendations.
 
 ## The launch set: the 26 videos every new market gets
 

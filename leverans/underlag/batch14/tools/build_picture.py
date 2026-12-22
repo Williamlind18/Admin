@@ -28,7 +28,11 @@ for l in open(f'{W}/edl_{H}.txt'):
     ents.append([t, s, tin])
 ents.sort()
 NOEND = bool(os.environ.get('NO_ENDCARD'))
-ents.append([total if NOEND else vo_end, 'END', 0])
+END_T = total if NOEND else vo_end
+dropped = [e for e in ents if e[0] >= END_T - 0.5]
+if dropped: print('dropped (start after the end):', dropped)
+ents = [e for e in ents if e[0] < END_T - 0.5]
+ents.append([END_T, 'END', 0])
 segs = []
 for (t0, s, tin), (t1, _, _) in zip(ents, ents[1:]):
     f0, f1 = round(t0 * FPS), round(t1 * FPS)

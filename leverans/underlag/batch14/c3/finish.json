@@ -1,0 +1,36 @@
+{
+ "bed": "/home/user/Admin/leverans/underlag/musik_vinnare/musik_b5-C2.mp3",
+ "bed_db": -23,
+ "overlays": [
+  [
+   "gfx/lab_hook_{H}.png",
+   0,
+   "hookend"
+  ],
+  [
+   "gfx/lab_reparator.png",
+   "Jag trodde att det satt|start|-0.12",
+   "Jag trodde att det satt|end|0.25"
+  ],
+  [
+   "gfx/lab_amylas.png",
+   "Det första som händer|start|-0.12",
+   "Det första som händer|end|0.25"
+  ],
+  [
+   "gfx/lab_proteas.png",
+   "När vattnet blir varmare|start|-0.12",
+   "När vattnet blir varmare|end|0.25"
+  ],
+  [
+   "gfx/lab_lipas.png",
+   "Sist tar lipas|start|-0.12",
+   "Sist tar lipas|end|0.25"
+  ],
+  [
+   "gfx/lab_svart.png",
+   "Helt svart, ur en maskin|start|-0.12",
+   "Helt svart, ur en maskin|end|0.25"
+  ]
+ ]
+}

@@ -1,0 +1,314 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Jag fasade för tvättdagen.",
+   "Sen sa en tekniker en mening som jag aldrig glömmer.",
+   "Det var det första teknikern sa till mig.",
+   "Jag trodde att han skämtade.",
+   "Till dig som tvättar handdukarna två gånger för att de ska lukta rent.",
+   "Det här hittade teknikern i min tvättmaskin."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H3",
+   "H3"
+  ],
+  "voice": "N",
+  "prompt": "Jag fasade för tvättdagen. Sen sa en tekniker en mening som jag aldrig glömmer. Det var det första teknikern sa till mig. Jag trodde att han skämtade. Till dig som tvättar handdukarna två gånger för att de ska lukta rent. Det här hittade teknikern i min tvättmaskin."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Det började med handdukarna.",
+   "De luktade rent när jag hängde upp dem och unket så fort de blev fuktiga.",
+   "Sen kom tröjorna, lakanen och till och med underkläderna.",
+   "Jag bytte tvättmedel två gånger.",
+   "Jag skyllde på Molly, för hela huset luktade ju blöt päls.",
+   "Och jag började tvätta om ren tvätt, bara för säkerhets skull."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Det började med handdukarna. De luktade rent när jag hängde upp dem och unket så fort de blev fuktiga. Sen kom tröjorna, lakanen och till och med underkläderna. Jag bytte tvättmedel två gånger. Jag skyllde på Molly, för hela huset luktade ju blöt päls. Och jag började tvätta om ren tvätt, bara för säkerhets skull."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "En dag kramade jag om en väninna, och hon backade ett halvt steg.",
+   "Hon sa ingenting.",
+   "Men jag förstod precis.",
+   "Efter det luktade jag på tröjan innan jag gick hemifrån.",
+   "Barnbarnens lakan tvättade jag två gånger innan de kom.",
+   "Till slut fasade jag för tvättdagen."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "En dag kramade jag om en väninna, och hon backade ett halvt steg. Hon sa ingenting. Men jag förstod precis. Efter det luktade jag på tröjan innan jag gick hemifrån. Barnbarnens lakan tvättade jag två gånger innan de kom. Till slut fasade jag för tvättdagen."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Jag gjorde allt man ska göra.",
+   "Extra sköljning, ättika och klorin på gummilisten.",
+   "Jag körde maskinen tom på nittio grader.",
+   "Och varje månad la jag i en maskinrengörare från butiken.",
+   "Lukten försvann i en dag eller två.",
+   "Sen var den tillbaka.",
+   "Då ringde jag en tekniker, för jag var säker på att maskinen var trasig."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Jag gjorde allt man ska göra. Extra sköljning, ättika och klorin på gummilisten. Jag körde maskinen tom på nittio grader. Och varje månad la jag i en maskinrengörare från butiken. Lukten försvann i en dag eller två. Sen var den tillbaka. Då ringde jag en tekniker, för jag var säker på att maskinen var trasig."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Han hette Danny och hade lagat tvättmaskiner i nitton år.",
+   "Han öppnade luckan, luktade och vände sig mot mig.",
+   "Ja, en hund, sa jag.",
+   "Jag tittade på honom som om han inte var klok.",
+   "Jag hade ju just räknat upp allt jag gjorde för att hålla den ren."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Han hette Danny och hade lagat tvättmaskiner i nitton år. Han öppnade luckan, luktade och vände sig mot mig. Ja, en hund, sa jag. Jag tittade på honom som om han inte var klok. Jag hade ju just räknat upp allt jag gjorde för att hålla den ren."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Han sa inget mer.",
+   "Han drog bara undan gummilisten.",
+   "Under den låg ett tjockt, slemmigt, gråbrunt lager.",
+   "Tvättmedel, sköljmedel och Mollys hår, hoppackat i vecken."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Han sa inget mer. Han drog bara undan gummilisten. Under den låg ett tjockt, slemmigt, gråbrunt lager. Tvättmedel, sköljmedel och Mollys hår, hoppackat i vecken."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Han förklarade att det finns ett slutet utrymme mellan trumman och höljet.",
+   "Det försluts på fabriken, och vattnet forsar igenom det vid varje tvätt.",
+   "I ett hem med hund packas hår, hudfett och mjäll in där, tvätt efter tvätt.",
+   "Bakterier och mögel lever på det.",
+   "Och vattnet bär med sig alltihop ut i kläderna.",
+   "Det var alltså inte tvätten som luktade.",
+   "Det var maskinen."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Han förklarade att det finns ett slutet utrymme mellan trumman och höljet. Det försluts på fabriken, och vattnet forsar igenom det vid varje tvätt. I ett hem med hund packas hår, hudfett och mjäll in där, tvätt efter tvätt. Bakterier och mögel lever på det. Och vattnet bär med sig alltihop ut i kläderna. Det var alltså inte tvätten som luktade. Det var maskinen."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Sen bad han att få se vad jag brukade rengöra med.",
+   "Jag hämtade kartongen, och han vände på den.",
+   "Det var då jag blev arg.",
+   "Inte på Danny, utan på alla år jag hade betalat för skum och parfym.",
+   "Varje gång lukten kom tillbaka hade jag köpt en ny kartong."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Sen bad han att få se vad jag brukade rengöra med. Jag hämtade kartongen, och han vände på den. Det var då jag blev arg. Inte på Danny, utan på alla år jag hade betalat för skum och parfym. Varje gång lukten kom tillbaka hade jag köpt en ny kartong."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Jag frågade om han tänkte skruva isär hela maskinen.",
+   "Han la en liten tablett i den tomma trumman och startade ett varmt program.",
+   "Den fräste till, och skummet letade sig in bakom trumman, in i gummilisten och ner i avloppet.",
+   "Medan programmet gick förklarade han vad som hände där inne.",
+   "Tre enzymer, med varsitt jobb."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Jag frågade om han tänkte skruva isär hela maskinen. Han la en liten tablett i den tomma trumman och startade ett varmt program. Den fräste till, och skummet letade sig in bakom trumman, in i gummilisten och ner i avloppet. Medan programmet gick förklarade han vad som hände där inne. Tre enzymer, med varsitt jobb."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Han sa att samma sorts enzymer togs fram av NASA, för slutna vattensystem där inget starkt fick användas.",
+   "Sjukhus och tvätterier har använt dem i åratal."
+  ],
+  "labels": [
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Han sa att samma sorts enzymer togs fram av NASA, för slutna vattensystem där inget starkt fick användas. Sjukhus och tvätterier har använt dem i åratal."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "När programmet var klart höll han slangen över en hink.",
+   "Vattnet som kom ut var nästan svart.",
+   "Det var varken smuts eller tvål.",
+   "Det var hår, fett och mjäll som hade suttit bakom trumman i månader.",
+   "Jag stod bara och stirrade ner i hinken."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "När programmet var klart höll han slangen över en hink. Vattnet som kom ut var nästan svart. Det var varken smuts eller tvål. Det var hår, fett och mjäll som hade suttit bakom trumman i månader. Jag stod bara och stirrade ner i hinken."
+ },
+ {
+  "take": 12,
+  "tag": null,
+  "lines": [
+   "Morgonen efter tvättade jag handdukar.",
+   "De luktade ingenting.",
+   "Inte unket och inte parfym, bara rent.",
+   "Sen tvättade jag Mollys filt och borrade ner ansiktet i den.",
+   "Den var ren på riktigt, för första gången på flera år.",
+   "Jag ringde Danny bara för att berätta det."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Morgonen efter tvättade jag handdukar. De luktade ingenting. Inte unket och inte parfym, bara rent. Sen tvättade jag Mollys filt och borrade ner ansiktet i den. Den var ren på riktigt, för första gången på flera år. Jag ringde Danny bara för att berätta det."
+ },
+ {
+  "take": 13,
+  "tag": null,
+  "lines": [
+   "Nu kör jag en tablett i månaden, precis som han sa.",
+   "Den är skonsam mot maskinen, utan blekmedel och starka kemikalier.",
+   "Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag som gör den för hem med husdjur.",
+   "Över femtontusen kunder har redan bytt.",
+   "Just nu är det köp två, få två, med fri frakt.",
+   "Det blir runt tvåhundrafemtio kronor paketet, och du har trettio dagars pengarna-tillbaka-garanti.",
+   "Så om du också fasar för tvättdagen: det är inte dig det är fel på, och det är inte hunden.",
+   "Klicka på länken och testa själv."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Nu kör jag en tablett i månaden, precis som han sa. Den är skonsam mot maskinen, utan blekmedel och starka kemikalier. Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag som gör den för hem med husdjur. Över femtontusen kunder har redan bytt. Just nu är det köp två, få två, med fri frakt. Det blir runt tvåhundrafemtio kronor paketet, och du har trettio dagars pengarna-tillbaka-garanti. Så om du också fasar för tvättdagen: det är inte dig det är fel på, och det är inte hunden. Klicka på länken och testa själv."
+ },
+ {
+  "take": 99,
+  "tag": null,
+  "lines": [
+   "Har du hund? Då långkokar du kläderna i mögel.",
+   "Har du djur hemma?",
+   "Då är det inget fel på maskinen. Du långkokar kläderna i mögel.",
+   "Det där är en tredjedel. Resten sitter där du aldrig kommer åt.",
+   "Bakom trumman, i yttertrumman och nere i avloppet.",
+   "Läs innehållet. Syrebaserat blekmedel.",
+   "Det är samma ämne i de tre stora märkena, och formeln är från nittonhundrafyra.",
+   "Det tar tvålrester och kalk. Men hår är protein och mjäll är fett, och det rår blekmedel inte på.",
+   "Nej. Det enda som tar bort källan är enzymer.",
+   "Alfa-amylas löser upp hinnan av tvättmedel och sköljmedel som håller fast allt.",
+   "Proteas bryter ner proteinet i håren, så att de spolas ut i stället för att sitta kvar.",
+   "Och lipas tar bort fettet som bakterierna lever på.",
+   "Ett blottar, ett förstör och ett svälter ut resten.",
+   "Blekmedel hade kunnat gå i ett år utan att få ut det där."
+  ],
+  "labels": [
+   "danny",
+   "danny",
+   "danny",
+   "danny",
+   "danny",
+   "danny",
+   "danny",
+   "danny",
+   "danny",
+   "danny",
+   "danny",
+   "danny",
+   "danny",
+   "danny"
+  ],
+  "voice": "D",
+  "prompt": "Har du hund? Då långkokar du kläderna i mögel. Har du djur hemma? Då är det inget fel på maskinen. Du långkokar kläderna i mögel. Det där är en tredjedel. Resten sitter där du aldrig kommer åt. Bakom trumman, i yttertrumman och nere i avloppet. Läs innehållet. Syrebaserat blekmedel. Det är samma ämne i de tre stora märkena, och formeln är från nittonhundrafyra. Det tar tvålrester och kalk. Men hår är protein och mjäll är fett, och det rår blekmedel inte på. Nej. Det enda som tar bort källan är enzymer. Alfa-amylas löser upp hinnan av tvättmedel och sköljmedel som håller fast allt. Proteas bryter ner proteinet i håren, så att de spolas ut i stället för att sitta kvar. Och lipas tar bort fettet som bakterierna lever på. Ett blottar, ett förstör och ett svälter ut resten. Blekmedel hade kunnat gå i ett år utan att få ut det där."
+ }
+]

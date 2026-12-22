@@ -1,0 +1,36 @@
+{
+ "bed": "/home/user/Admin/leverans/underlag/musik_vinnare/musik_b1-C3.mp3",
+ "bed_db": -23,
+ "overlays": [
+  [
+   "gfx/lab_hook_{H}.png",
+   0,
+   "hookend"
+  ],
+  [
+   "gfx/lab_danny.png",
+   "Han hette Danny|start|-0.12",
+   "Han hette Danny|end|0.25"
+  ],
+  [
+   "gfx/lab_amylas.png",
+   "Alfa-amylas löser upp hinnan|start|-0.12",
+   "Alfa-amylas löser upp hinnan|end|0.25"
+  ],
+  [
+   "gfx/lab_proteas.png",
+   "Proteas bryter ner proteinet|start|-0.12",
+   "Proteas bryter ner proteinet|end|0.25"
+  ],
+  [
+   "gfx/lab_lipas.png",
+   "Och lipas tar bort fettet|start|-0.12",
+   "Och lipas tar bort fettet|end|0.25"
+  ],
+  [
+   "gfx/lab_hink.png",
+   "Vattnet som kom ut|start|-0.12",
+   "Det var varken smuts|end|0.25"
+  ]
+ ]
+}

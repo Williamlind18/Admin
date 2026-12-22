@@ -1,0 +1,120 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Den här tvättmaskinen såg ren ut.",
+   "Efter nitton år som reparatör blev jag ändå förvånad över vad som kom ut.",
+   "Ser din tvättmaskin ren ut, men handdukarna luktar ändå?",
+   "Då sitter det här bakom trumman.",
+   "Det här kom ut ur en tvättmaskin som såg helt ren ut.",
+   "Det enda jag gjorde var att köra en enzymtablett."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H3",
+   "H3"
+  ],
+  "voice": "N",
+  "prompt": "Den här tvättmaskinen såg ren ut. Efter nitton år som reparatör blev jag ändå förvånad över vad som kom ut. Ser din tvättmaskin ren ut, men handdukarna luktar ändå? Då sitter det här bakom trumman. Det här kom ut ur en tvättmaskin som såg helt ren ut. Det enda jag gjorde var att köra en enzymtablett."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Ägaren hade gjort allt rätt.",
+   "Trumman blänkte, gummilisten var avtorkad och luckan stod på glänt mellan tvättarna.",
+   "Ändå luktade handdukarna unket, och hundens filt var värst.",
+   "Hon trodde att det var fel på maskinen.",
+   "Jag trodde att det satt något där hon inte kunde se.",
+   "Så jag la en enzymtablett i den tomma trumman och körde ett varmt program."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Ägaren hade gjort allt rätt. Trumman blänkte, gummilisten var avtorkad och luckan stod på glänt mellan tvättarna. Ändå luktade handdukarna unket, och hundens filt var värst. Hon trodde att det var fel på maskinen. Jag trodde att det satt något där hon inte kunde se. Så jag la en enzymtablett i den tomma trumman och körde ett varmt program."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Det första som händer är att alfa-amylas löser upp tvättmedelshinnan.",
+   "Det är den som håller fast hår, mjäll och bakterier bakom trumman.",
+   "Får du inte bort den först blir inget annat rent.",
+   "När vattnet blir varmare går proteas loss på djurhåren.",
+   "Det bryter ner proteinet i håret, så att stråna löses upp och spolas ut.",
+   "Det är håren du aldrig ser, i gummilisten och i slangarna."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Det första som händer är att alfa-amylas löser upp tvättmedelshinnan. Det är den som håller fast hår, mjäll och bakterier bakom trumman. Får du inte bort den först blir inget annat rent. När vattnet blir varmare går proteas loss på djurhåren. Det bryter ner proteinet i håret, så att stråna löses upp och spolas ut. Det är håren du aldrig ser, i gummilisten och i slangarna."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Sist tar lipas det feta lagret av sköljmedel, hudfett och mjäll.",
+   "Det är det lagret bakterierna lever på.",
+   "När det är borta försvinner lukten vid källan.",
+   "Sen kom vattnet.",
+   "Det var svart.",
+   "Helt svart, ur en maskin som såg ren ut.",
+   "Ägaren sa ingenting på en lång stund.",
+   "Allt det där hade hennes gamla rengörare lämnat kvar."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Sist tar lipas det feta lagret av sköljmedel, hudfett och mjäll. Det är det lagret bakterierna lever på. När det är borta försvinner lukten vid källan. Sen kom vattnet. Det var svart. Helt svart, ur en maskin som såg ren ut. Ägaren sa ingenting på en lång stund. Allt det där hade hennes gamla rengörare lämnat kvar."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "De flesta maskinrengörare är syreblekmedel, och det tar tvålrester, inte djurprotein.",
+   "Och många enzymtabletter klarar inte värmen i ett långt program.",
+   "Den jag använde heter Maskinrent och kommer från Norrtvätt.",
+   "Det är den enda jag har hittat med alla tre enzymerna, framtagen för hem med husdjur.",
+   "Veckan efter hörde hon av sig: handdukarna höll sig fräscha, och hundens filt luktade rent.",
+   "Just nu får du fyra paket för priset av två, med fri frakt och trettio dagars pengarna-tillbaka-garanti.",
+   "Har du aldrig kört en enzymtvätt måste du se vad som kommer ut ur din maskin.",
+   "Klicka på länken medan erbjudandet gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "De flesta maskinrengörare är syreblekmedel, och det tar tvålrester, inte djurprotein. Och många enzymtabletter klarar inte värmen i ett långt program. Den jag använde heter Maskinrent och kommer från Norrtvätt. Det är den enda jag har hittat med alla tre enzymerna, framtagen för hem med husdjur. Veckan efter hörde hon av sig: handdukarna höll sig fräscha, och hundens filt luktade rent. Just nu får du fyra paket för priset av två, med fri frakt och trettio dagars pengarna-tillbaka-garanti. Har du aldrig kört en enzymtvätt måste du se vad som kommer ut ur din maskin. Klicka på länken medan erbjudandet gäller."
+ }
+]

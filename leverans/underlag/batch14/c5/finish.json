@@ -1,0 +1,36 @@
+{
+ "bed": "/home/user/Admin/leverans/underlag/musik_vinnare/musik_b5.1-C3.mp3",
+ "bed_db": -23,
+ "overlays": [
+  [
+   "gfx/lab_hook_{H}.png",
+   0,
+   "hookend"
+  ],
+  [
+   "gfx/lab_reparator.png",
+   "Jag har lagat tvättmaskiner|start|-0.12",
+   "Jag har lagat tvättmaskiner|end|0.25"
+  ],
+  [
+   "gfx/lab_m1.png",
+   "Först ättika|start|-0.12",
+   "Den späds ut|end|0.25"
+  ],
+  [
+   "gfx/lab_m2.png",
+   "Sen en vanlig maskinrengörare|start|-0.12",
+   "Det mesta sitter kvar|end|0.25"
+  ],
+  [
+   "gfx/lab_m3.png",
+   "Till sist en enzymtablett|start|-0.12",
+   "Efter en enda körning|end|0.25"
+  ],
+  [
+   "gfx/lab_split.png",
+   "Det där slipper du|start|-0.12",
+   "Det där slipper du|end|0.25"
+  ]
+ ]
+}

@@ -1,0 +1,141 @@
+0 -0.10 B 119.00  # butikshyllan, maskinrengörare
+0 0.96 B 121.60  # butikshyllan, maskinrengörare
+0 1.79 W 162.85  # butikshyllan, maskinrengörare
+0 2.85 B 120.18  # butikshyllan, maskinrengörare
+1 0.00 B 103.38  # etiketterna
+1 1.60 B 277.38  # etiketterna
+1 3.00 M 158.12  # etiketterna
+2 0.00 A 10.04  # teknikern vid maskinen
+2 1.15 A 11.24  # teknikern vid maskinen
+2 2.99 A 13.10  # teknikern vid maskinen
+3 0.00 A 14.80  # hunden, teknikern
+3 1.71 A 218.11  # hunden, teknikern
+3 3.14 B 142.42  # hunden, teknikern
+4 0.00 A 19.35  # gummilisten, maskinen
+4 1.16 A 145.24  # gummilisten, maskinen
+4 2.19 Q 102.18  # gummilisten, maskinen
+5 0.00 A 219.65  # hund, maskinen
+5 1.92 A 146.33  # hund, maskinen
+6 0.00 A 221.85  # kvinna med hundar, handdukar
+6 1.37 J 72.98  # kvinna med hundar, handdukar
+6 3.25 Z 159.85  # kvinna med hundar, handdukar
+6 4.49 B 284.68  # kvinna med hundar, handdukar
+7 0.00 D 208.12  # vit maskin
+7 1.33 B 37.62  # vit maskin
+8 0.00 A 23.10  # handskar, skruvar
+8 1.68 A 26.76  # handskar, skruvar
+8 2.71 W 118.65  # handskar, skruvar
+8 3.79 T 139.85  # handskar, skruvar
+10 0.00 A 138.99  # ättika, maskinrengörare
+10 1.34 C 14.78  # ättika, maskinrengörare
+11 0.00 A 22.06  # panelen av
+11 0.96 A 24.85  # panelen av
+12 0.00 A 31.50  # yttertrumman
+12 2.41 A 34.13  # yttertrumman
+13 0.00 A 38.70  # trumman lyfts
+13 1.28 B 117.35  # trumman lyfts
+14 0.00 A 39.90  # baksidan av trumman
+15 0.00 A 46.40  # trumkorset
+16 0.00 A 57.62  # brun beläggning
+16 2.20 A 59.89  # brun beläggning
+17 0.00 C 95.68  # hinna
+17 2.36 B 78.18  # hinna
+18 0.00 A 65.26  # hår i beläggningen
+18 1.33 A 68.36  # hår i beläggningen
+18 2.87 A 69.97  # hår i beläggningen
+18 5.53 A 72.70  # hår i beläggningen
+19 0.00 W 145.72  # beläggning på trumkorset
+19 1.00 T 69.22  # beläggning på trumkorset
+20 0.00 A 78.81  # biofilm
+20 1.22 T 231.82  # biofilm
+21 0.00 A 80.51  # vatten forsar
+21 1.23 A 81.91  # vatten forsar
+21 2.29 C 147.48  # vatten forsar
+22 0.00 A 84.35  # beläggning kvar
+22 1.02 A 85.41  # beläggning kvar
+22 2.46 A 86.88  # beläggning kvar
+22 4.10 M 215.12  # beläggning kvar
+23 0.00 C 58.48  # beläggning
+24 0.00 T 341.92  # maskinrengörare
+25 0.00 A 89.99  # pulver
+25 1.43 J 33.52  # pulver
+26 0.00 A 91.49  # skåp med medel
+26 2.55 G 94.18  # skåp med medel
+27 0.00 A 96.26  # medel
+27 1.67 A 97.93  # medel
+27 3.81 A 100.06  # medel
+28 0.00 T 107.35  # kartonger
+28 1.68 B 274.85  # kartonger
+29 0.00 A 103.03  # innehållet
+29 2.37 A 105.40  # innehållet
+30 0.00 A 106.70  # blekmedel
+30 0.97 A 107.74  # blekmedel
+30 2.03 E 161.18  # blekmedel
+31 0.00 A 108.87  # beläggning, hår
+31 1.50 A 110.44  # beläggning, hår
+31 3.23 Z 83.95  # beläggning, hår
+32 0.00 A 112.24  # beläggning sitter kvar
+32 1.20 A 113.51  # beläggning sitter kvar
+33 0.00 A 115.75  # skum över beläggningen
+33 1.09 T 323.45  # skum över beläggningen
+33 2.20 P 41.38  # skum över beläggningen
+33 4.25 B 152.65  # skum över beläggningen
+34 0.00 A 116.91  # trumman
+35 0.00 A 120.45  # maskinen
+35 1.53 M 170.98  # maskinen
+36 0.00 A 122.15  # enzymer
+36 1.20 A 123.42  # enzymer
+37 0.00 A 126.92  # beläggning bryts
+37 1.50 A 128.49  # beläggning bryts
+37 3.37 Z 166.90  # beläggning bryts
+38 0.00 A 130.66  # tablett
+38 1.26 A 131.99  # tablett
+38 4.66 P 28.42  # tablett
+41 0.00 A 137.13  # trumman
+41 1.65 T 100.98  # trumman
+42 0.00 A 148.01  # program går
+42 1.37 A 149.45  # program går
+43 0.00 A 152.48  # hinnan löses
+44 0.00 A 155.69  # hår lossnar
+45 0.00 J 0.78  # fett
+45 1.91 Q 101.08  # fett
+46 0.00 A 162.13  # trumman hel
+46 1.45 A 163.56  # trumman hel
+47 0.00 A 164.96  # skum
+47 1.43 T 39.72  # skum
+48 0.00 E 148.32  # tablett, program
+48 3.11 C 141.95  # tablett, program
+49 0.00 A 167.03  # hinken
+50 0.00 A 170.63  # brunt vatten
+50 1.60 A 158.85  # brunt vatten
+50 2.70 A 160.02  # brunt vatten
+51 0.00 A 172.30  # panelen av igen
+52 0.00 A 181.95  # ren yttertrumma
+53 0.00 T 77.48  # ren trumma
+54 0.00 A 192.76  # ren
+54 1.26 A 194.09  # ren
+55 0.00 A 200.63  # tvättstuga
+56 0.00 A 187.95  # handdukar
+56 1.13 B 233.38  # handdukar
+57 0.00 A 224.39  # glad kvinna
+57 1.19 X7 32.62  # glad kvinna
+57 2.50 Q 43.88  # glad kvinna
+58 0.00 A 199.36  # tablett
+58 1.22 A 203.47  # tablett
+58 2.49 M 121.52  # tablett
+59 0.00 A 225.65  # kvinna i hallen
+59 1.41 B 158.35  # kvinna i hallen
+60 0.00 E 68.12  # kvinna med hundar
+60 1.23 Q 138.45  # kvinna med hundar
+61 0.00 A 204.80  # teknikern
+61 1.73 A 206.60  # teknikern
+62 0.00 E 224.85  # tabletten
+62 1.52 T 119.85  # tabletten
+63 0.00 C 86.58  # hund
+63 1.68 M 396.72  # hund
+64 0.00 A 212.37  # ren tvätt
+64 1.44 A 214.14  # ren tvätt
+65 -0.28 OFFER 0.00  #
+67 0.00 C 98.52  # handdukar
+67 1.47 Z 4.85  # handdukar
+67 2.71 M 328.78  # handdukar

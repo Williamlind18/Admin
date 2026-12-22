@@ -1,0 +1,300 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Det finns tre tecken jag letar efter innan jag säger nej till en ny tvättmaskin på garantin.",
+   "Har du husdjur har du förmodligen minst två av dem hemma.",
+   "I hem med husdjur får jag nästan alltid säga nej till en ny tvättmaskin på garantin.",
+   "Inte för att jag vill.",
+   "Maskinen är aldrig trasig.",
+   "Innan du reklamerar tvättmaskinen för att tvätten luktar: kolla de här tre sakerna själv.",
+   "Det tar två minuter."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H2",
+   "H3",
+   "H3"
+  ],
+  "voice": "N",
+  "prompt": "Det finns tre tecken jag letar efter innan jag säger nej till en ny tvättmaskin på garantin. Har du husdjur har du förmodligen minst två av dem hemma. I hem med husdjur får jag nästan alltid säga nej till en ny tvättmaskin på garantin. Inte för att jag vill. Maskinen är aldrig trasig. Innan du reklamerar tvättmaskinen för att tvätten luktar: kolla de här tre sakerna själv. Det tar två minuter."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag heter Bobby och inspekterar tvättmaskiner vid garantiärenden.",
+   "Innan ett företag betalar ut för en trasig maskin måste någon intyga att den är trasig.",
+   "Det är jag.",
+   "Jag har gjort det i tio år.",
+   "Och i hem med husdjur låter samtalet alltid likadant.",
+   "Maskinen luktar mögel, tvätten luktar unket, och ägaren är säker på att något har gått sönder."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Jag heter Bobby och inspekterar tvättmaskiner vid garantiärenden. Innan ett företag betalar ut för en trasig maskin måste någon intyga att den är trasig. Det är jag. Jag har gjort det i tio år. Och i hem med husdjur låter samtalet alltid likadant. Maskinen luktar mögel, tvätten luktar unket, och ägaren är säker på att något har gått sönder."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Så jag letar efter tre saker.",
+   "Det första tecknet behöver jag inte ens öppna luckan för.",
+   "Jag frågar om lukten försvinner när de har kört en maskinrengöring.",
+   "Svaret är nästan alltid ja, i en dag eller två.",
+   "Sen kommer den tillbaka.",
+   "En trasig maskin beter sig inte så.",
+   "Det gör något som lever i den."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Så jag letar efter tre saker. Det första tecknet behöver jag inte ens öppna luckan för. Jag frågar om lukten försvinner när de har kört en maskinrengöring. Svaret är nästan alltid ja, i en dag eller två. Sen kommer den tillbaka. En trasig maskin beter sig inte så. Det gör något som lever i den."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Det andra tecknet sitter under gummilisten.",
+   "Jag viker undan den och drar med fingret längs vecket.",
+   "Är det en grå, hal hinna där, med hår i, då vet jag vad jag kommer att hitta längre in.",
+   "För det du ser i gummilisten är bara kanten.",
+   "Bakom trumman finns ett slutet utrymme som vattnet forsar igenom vid varje tvätt.",
+   "Du kan inte se det, öppna det eller nå det."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Det andra tecknet sitter under gummilisten. Jag viker undan den och drar med fingret längs vecket. Är det en grå, hal hinna där, med hår i, då vet jag vad jag kommer att hitta längre in. För det du ser i gummilisten är bara kanten. Bakom trumman finns ett slutet utrymme som vattnet forsar igenom vid varje tvätt. Du kan inte se det, öppna det eller nå det."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Det tredje tecknet är handdukarna.",
+   "Luktar de redan innan de har hunnit torka, eller så fort de blir fuktiga igen?",
+   "Då har de tvättats i samma vatten som runnit genom det där utrymmet.",
+   "Stämmer två av tre vet jag att maskinen är hel.",
+   "Och då måste jag säga nej."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Det tredje tecknet är handdukarna. Luktar de redan innan de har hunnit torka, eller så fort de blir fuktiga igen? Då har de tvättats i samma vatten som runnit genom det där utrymmet. Stämmer två av tre vet jag att maskinen är hel. Och då måste jag säga nej."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Så här går det till.",
+   "Tvätt- och sköljmedel lämnar en kladdig hinna bakom trumman.",
+   "Djurhåren fastnar i den och släpper aldrig.",
+   "Mjäll och hudfett lägger sig ovanpå, och för bakterier är det en buffé.",
+   "När de väl har flyttat in bygger de en slemmig sköld över sig.",
+   "Den kallas biofilm.",
+   "I ett hem med husdjur kan den få fäste på ett par veckor, och sen blir den bara tjockare."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Så här går det till. Tvätt- och sköljmedel lämnar en kladdig hinna bakom trumman. Djurhåren fastnar i den och släpper aldrig. Mjäll och hudfett lägger sig ovanpå, och för bakterier är det en buffé. När de väl har flyttat in bygger de en slemmig sköld över sig. Den kallas biofilm. I ett hem med husdjur kan den få fäste på ett par veckor, och sen blir den bara tjockare."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Ett ärende har jag aldrig släppt.",
+   "En mamma med två schäfrar och en golden retriever.",
+   "Alla tre tecknen stämde, så maskinen var hel och jag fick neka henne.",
+   "Jag sa det jag alltid sa på den tiden.",
+   "Ring en tekniker som plockar isär den och rengör den för hand.",
+   "Hon hade redan fått en offert, och den hade hon inte råd med.",
+   "Så hon fick fortsätta leva med lukten."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Ett ärende har jag aldrig släppt. En mamma med två schäfrar och en golden retriever. Alla tre tecknen stämde, så maskinen var hel och jag fick neka henne. Jag sa det jag alltid sa på den tiden. Ring en tekniker som plockar isär den och rengör den för hand. Hon hade redan fått en offert, och den hade hon inte råd med. Så hon fick fortsätta leva med lukten."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Hon hade försökt själv först, som de flesta gör.",
+   "Ättika, men den späds ut för mycket när maskinen fylls.",
+   "Bikarbonat, som knappt hinner lösas upp innan det spolas ut.",
+   "Det varma rengöringsprogrammet, som bara tar det som sitter ytterst.",
+   "Och butikens tabletter.",
+   "Vänd på paketet, så står det syrebaserat blekmedel eller kalklösande syror.",
+   "Inget av det är gjort för biofilm, så det skummar, sköljer över skölden och lämnar kolonin kvar."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Hon hade försökt själv först, som de flesta gör. Ättika, men den späds ut för mycket när maskinen fylls. Bikarbonat, som knappt hinner lösas upp innan det spolas ut. Det varma rengöringsprogrammet, som bara tar det som sitter ytterst. Och butikens tabletter. Vänd på paketet, så står det syrebaserat blekmedel eller kalklösande syror. Inget av det är gjort för biofilm, så det skummar, sköljer över skölden och lämnar kolonin kvar."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Det som bryter sönder en biofilm är enzymer.",
+   "De sköljer inte över skölden.",
+   "Varje enzym angriper ett enda material och släpper inte förrän det är borta.",
+   "Tekniken togs fram av NASA, för att rensa slutna vattensystem i rymden där man inte kan skrubba ett rör.",
+   "Sen tog sjukhus och industritvätterier över den.",
+   "Och nu har ett litet svenskt företag lagt tre sådana enzymer i en tablett för tvättmaskiner."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Det som bryter sönder en biofilm är enzymer. De sköljer inte över skölden. Varje enzym angriper ett enda material och släpper inte förrän det är borta. Tekniken togs fram av NASA, för att rensa slutna vattensystem i rymden där man inte kan skrubba ett rör. Sen tog sjukhus och industritvätterier över den. Och nu har ett litet svenskt företag lagt tre sådana enzymer i en tablett för tvättmaskiner."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Alfa-amylas bryter ner hinnan som håller fast kolonin vid trumman.",
+   "Proteas bryter ner proteinet i håren, så att de spolas ut.",
+   "Och lipas tar bort fettet som bakterierna lever på.",
+   "Första gången jag testade tabletten var det på en frontmatare som jag trodde var bortom räddning.",
+   "Efter ett enda varmt program var vattnet som kom ut nästan svart.",
+   "Flera års hår och gammal biofilm, ute ur maskinen med ett knapptryck."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Alfa-amylas bryter ner hinnan som håller fast kolonin vid trumman. Proteas bryter ner proteinet i håren, så att de spolas ut. Och lipas tar bort fettet som bakterierna lever på. Första gången jag testade tabletten var det på en frontmatare som jag trodde var bortom räddning. Efter ett enda varmt program var vattnet som kom ut nästan svart. Flera års hår och gammal biofilm, ute ur maskinen med ett knapptryck."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Det första jag gjorde efter det var att höra av mig till mamman jag hade nekat.",
+   "Jag tog med en kartong själv.",
+   "En tablett och ett varmt program i månaden, sa jag, inget annat.",
+   "Några dagar senare ringde hon, nästan gråtande.",
+   "Handdukarna luktade ingenting.",
+   "Sen dess har jag alltid en kartong i bilen.",
+   "För ett nej är lättare att ge när jag kan lämna kvar något som faktiskt hjälper."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Det första jag gjorde efter det var att höra av mig till mamman jag hade nekat. Jag tog med en kartong själv. En tablett och ett varmt program i månaden, sa jag, inget annat. Några dagar senare ringde hon, nästan gråtande. Handdukarna luktade ingenting. Sen dess har jag alltid en kartong i bilen. För ett nej är lättare att ge när jag kan lämna kvar något som faktiskt hjälper."
+ },
+ {
+  "take": 12,
+  "tag": null,
+  "lines": [
+   "Ett meddelande har jag sparat i telefonen.",
+   "Det kom från en annan kund, vars dotter hade slutat sova med sin favoritfilt för att den luktade så illa.",
+   "Ett par veckor efter att jag tipsat om tabletterna skickade hon en bild.",
+   "Dottern låg hopkrupen under filten, med hunden vid fötterna.",
+   "Det stod bara: hon ville ha tillbaka den.",
+   "Tack."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Ett meddelande har jag sparat i telefonen. Det kom från en annan kund, vars dotter hade slutat sova med sin favoritfilt för att den luktade så illa. Ett par veckor efter att jag tipsat om tabletterna skickade hon en bild. Dottern låg hopkrupen under filten, med hunden vid fötterna. Det stod bara: hon ville ha tillbaka den. Tack."
+ },
+ {
+  "take": 13,
+  "tag": null,
+  "lines": [
+   "Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag som gör den för hem med husdjur.",
+   "Över femtontusen kunder har redan gjort bytet.",
+   "Just nu är det köp två och få fyrtio procent rabatt, runt trehundra kronor paketet.",
+   "Du har trettio dagars pengarna-tillbaka-garanti, så funkar det inte skickar du tillbaka det.",
+   "Så gå och kolla de tre tecknen innan du reklamerar maskinen.",
+   "Stämmer två av dem är den inte trasig.",
+   "Klicka på länken och testa riskfritt medan erbjudandet gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag som gör den för hem med husdjur. Över femtontusen kunder har redan gjort bytet. Just nu är det köp två och få fyrtio procent rabatt, runt trehundra kronor paketet. Du har trettio dagars pengarna-tillbaka-garanti, så funkar det inte skickar du tillbaka det. Så gå och kolla de tre tecknen innan du reklamerar maskinen. Stämmer två av dem är den inte trasig. Klicka på länken och testa riskfritt medan erbjudandet gäller."
+ }
+]

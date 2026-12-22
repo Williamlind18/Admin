@@ -1,0 +1,189 @@
+0 -0.10 Y 5.30  # Bobby och kunden
+0 2.26 G 94.18  # Bobby och kunden
+1 0.00 Y 7.73  # Bobby
+1 0.86 T 213.62  # Bobby
+2 0.00 A 146.33  # maskinen
+2 1.06 A 139.02  # maskinen
+3 0.00 Y 8.66  # Bobby vid bilen, på väg in
+3 1.37 Y 10.10  # Bobby vid bilen, på väg in
+3 2.40 A 132.01  # Bobby vid bilen, på väg in
+4 0.00 Y 51.53  # Bobby inspekterar
+4 2.00 Y 14.97  # Bobby inspekterar
+4 2.96 D 212.15  # Bobby inspekterar
+4 4.28 G 50.82  # Bobby inspekterar
+5 0.00 Y 11.76  # Bobby
+6 0.00 Y 23.16  # Bobby med kunden
+7 0.00 D 96.68  # hund, kvinna vid maskinen
+7 1.28 E 98.88  # hund, kvinna vid maskinen
+7 2.33 T 262.92  # hund, kvinna vid maskinen
+8 0.00 Y 19.36  # filt, kvinna
+8 1.17 E 68.12  # filt, kvinna
+8 2.88 Q 138.45  # filt, kvinna
+8 4.12 Q 139.78  # filt, kvinna
+9 0.00 Y 13.70  # inspektion
+9 1.06 E 138.75  # inspektion
+10 0.00 Y 0.05  # trumman
+11 0.00 X4 1.18  # maskinrengörare
+11 1.24 T 113.45  # maskinrengörare
+11 2.51 W 77.75  # maskinrengörare
+12 0.00 Y 67.23  # luktar på tröjan
+12 1.46 P 41.38  # luktar på tröjan
+13 0.00 Y 69.70  # grimas
+14 0.00 Y 80.60  # maskinen
+14 1.09 Y 77.50  # maskinen
+15 0.00 Y 94.86  # bakterier
+15 1.03 X7 78.82  # bakterier
+16 0.00 Y 213.73  # gummilisten
+16 1.03 Y 215.97  # gummilisten
+16 2.09 M 323.85  # gummilisten
+17 0.00 Y 225.83  # finger längs vecket
+17 1.76 Y 228.43  # finger längs vecket
+18 0.00 Y 222.96  # beläggning
+18 1.44 Y 221.70  # beläggning
+18 2.64 M 308.75  # beläggning
+19 0.00 Y 142.43  # beläggning längre in
+19 1.68 Y 75.83  # beläggning längre in
+20 0.00 Y 74.70  # yttertrumman
+20 1.06 Y 100.53  # yttertrumman
+20 3.89 W 138.82  # yttertrumman
+21 0.00 Y 81.90  # beläggning
+21 0.99 Y 82.96  # beläggning
+21 2.05 T 170.02  # beläggning
+22 0.00 Y 36.50  # handdukar
+22 1.04 A 221.87  # handdukar
+23 0.00 Y 46.43  # luktar
+23 0.96 Y 104.83  # luktar
+23 2.36 Q 143.32  # luktar
+24 0.00 Y 108.40  # tvätt i trumman
+24 2.26 A 149.47  # tvätt i trumman
+25 0.00 Y 48.86  # Bobby och kunden
+25 2.14 G 180.62  # Bobby och kunden
+26 0.00 M 299.72  # Bobby
+27 0.00 Y 84.20  # trumman
+27 1.06 Y 85.33  # trumman
+28 0.00 Y 44.03  # tvättmedel, hinna
+28 2.39 X4 92.04  # tvättmedel, hinna
+29 0.00 Y 86.73  # hår
+29 1.41 C 84.72  # hår
+30 0.00 A 59.89  # beläggning
+30 2.75 A 137.15  # beläggning
+31 0.00 Y 153.53  # bakterier
+31 1.83 B 164.32  # bakterier
+32 0.00 Y 95.96  # biofilm
+32 1.06 X7 89.58  # biofilm
+33 0.00 B 71.78  # katt, beläggning
+33 3.00 W 265.88  # katt, beläggning
+33 4.05 M 19.62  # katt, beläggning
+34 0.00 Y 47.46  # kvinna
+34 1.33 X4 93.46  # kvinna
+35 0.00 Y 16.53  # hundar
+35 1.06 W 73.05  # hundar
+35 2.12 D 185.42  # hundar
+36 0.00 Y 53.60  # röret, avloppet
+36 1.16 Y 55.23  # röret, avloppet
+36 2.31 J 36.05  # röret, avloppet
+36 3.37 J 3.35  # röret, avloppet
+37 0.00 Y 25.66  # Bobby vid maskinen
+37 1.12 A 11.26  # Bobby vid maskinen
+38 0.00 Y 32.80  # isärplockning
+38 1.23 Y 34.10  # isärplockning
+38 2.32 Y 35.26  # isärplockning
+39 0.00 A 14.83  # tekniker
+39 1.46 A 34.15  # tekniker
+39 2.52 A 23.11  # tekniker
+40 0.00 D 143.42  # kvinna
+41 0.00 Y 113.80  # rengöring
+41 1.38 Y 117.23  # rengöring
+42 0.00 Y 118.66  # ättika
+42 1.63 Y 121.20  # ättika
+42 2.66 Y 123.10  # ättika
+43 0.00 Q 97.78  # bikarbonat
+43 1.05 B 268.98  # bikarbonat
+43 2.69 T 150.95  # bikarbonat
+44 0.00 Y 125.63  # varmt program
+44 2.50 Y 128.73  # varmt program
+45 0.00 Y 132.60  # butikshyllan
+45 1.06 A 90.01  # butikshyllan
+46 0.00 Y 137.70  # innehållet
+46 2.69 T 115.25  # innehållet
+46 4.47 D 6.68  # innehållet
+47 0.00 Y 144.66  # skum över beläggningen
+47 2.03 Y 146.76  # skum över beläggningen
+47 4.30 J 56.48  # skum över beläggningen
+48 0.00 Y 149.10  # enzymer
+49 0.00 Y 156.26  # enzymer
+49 1.08 Y 159.36  # enzymer
+50 0.00 Y 184.50  # enzymer
+50 0.96 Q 91.55  # enzymer
+50 2.30 Q 152.55  # enzymer
+50 3.75 D 105.65  # enzymer
+51 0.00 Y 163.50  # rymden
+51 1.79 Y 165.36  # rymden
+51 3.86 Y 167.50  # rymden
+51 5.23 X7 81.12  # rymden
+52 0.00 Y 173.13  # sjukhus, tvätteri
+52 1.80 Y 178.43  # sjukhus, tvätteri
+53 0.00 Y 181.13  # kartan, tabletten
+53 2.46 Y 190.00  # kartan, tabletten
+53 4.55 M 365.15  # kartan, tabletten
+54 0.00 Y 192.16  # amylas
+54 3.15 Q 63.88  # amylas
+55 0.00 Y 200.56  # proteas
+55 2.58 X7 100.48  # proteas
+56 0.00 Y 203.36  # lipas
+56 1.93 Y 207.16  # lipas
+57 0.00 Y 208.63  # frontmatare, tablett
+57 1.56 Y 210.76  # frontmatare, tablett
+57 2.98 Y 212.50  # frontmatare, tablett
+57 4.04 T 348.98  # frontmatare, tablett
+58 0.00 Y 217.76  # svart vatten
+58 1.07 E 219.35  # svart vatten
+58 2.16 A 26.78  # svart vatten
+58 3.17 B 221.32  # svart vatten
+59 0.00 Y 218.90  # beläggning lossnar
+59 1.56 D 39.35  # beläggning lossnar
+59 3.46 A 163.58  # beläggning lossnar
+60 0.00 Y 244.43  # Bobby
+60 1.45 Y 245.80  # Bobby
+60 2.74 W 40.08  # Bobby
+61 0.00 Y 247.03  # Bobby hos kunden
+61 1.06 Y 248.30  # Bobby hos kunden
+62 0.00 Y 249.76  # tablett i maskinen
+62 0.97 Y 250.80  # tablett i maskinen
+62 2.20 D 156.38  # tablett i maskinen
+63 0.00 Y 257.06  # kvinna med handduk
+63 2.03 Y 259.83  # kvinna med handduk
+64 0.00 Y 261.66  # glad kvinna
+65 0.00 Y 269.76  # Bobby vid bilen
+65 1.15 Y 270.90  # Bobby vid bilen
+66 0.00 Y 273.26  # Bobby, tablett
+66 1.64 Y 272.20  # Bobby, tablett
+66 2.68 W 108.85  # Bobby, tablett
+67 0.00 Y 285.73  # telefon
+68 0.00 Y 288.40  # dottern
+68 3.09 M 9.68  # dottern
+68 4.70 D 25.25  # dottern
+69 0.00 Y 291.56  # tvätt
+69 1.47 Y 293.10  # tvätt
+69 2.97 W 285.95  # tvätt
+70 0.00 Y 297.73  # flickan och hunden
+70 0.89 Y 295.43  # flickan och hunden
+70 2.23 A 218.11  # flickan och hunden
+71 0.00 T 316.78  # filten
+73 0.00 Y 305.53  # tablett
+73 1.26 Y 304.46  # tablett
+73 2.26 A 199.36  # tablett
+73 3.46 A 130.66  # tablett
+73 4.72 E 143.68  # tablett
+73 6.23 J 74.95  # tablett
+74 0.00 Y 253.06  # maskinen
+75 -0.28 OFFER 0.00  #
+77 0.00 Y 310.06  # före/efter, Bobby
+77 1.53 Y 311.66  # före/efter, Bobby
+77 2.43 A 31.50  # före/efter, Bobby
+78 0.00 Y 314.40  # kvinna, maskinen
+78 1.03 Q 43.88  # kvinna, maskinen
+79 0.00 Y 316.50  # ren
+79 0.96 Y 317.53  # ren
+79 2.52 Y 320.10  # ren
+79 3.68 A 216.21  # ren

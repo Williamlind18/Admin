@@ -1,0 +1,159 @@
+0 -0.10 V 80.50  # Danny
+0 2.29 V 77.60  # Danny
+1 0.00 V 29.98  # kvinna vid maskinen
+1 1.11 C 100.95  # kvinna vid maskinen
+2 0.00 E 47.08  # skeptisk min
+2 1.06 E 18.05  # skeptisk min
+3 0.00 J 72.98  # unkna handdukar ur trumman
+4 0.00 V 28.82  # handduk mot ansiktet, grimas
+4 1.22 V 16.35  # handduk mot ansiktet, grimas
+5 0.00 V 31.15  # tröjor, barnets lakan
+5 2.33 B 42.92  # tröjor, barnets lakan
+6 0.00 V 98.35  # tvättmedel i trumman
+6 1.21 C 110.65  # tvättmedel i trumman
+7 0.00 V 100.35  # hund i trumman, kvinna med hund
+7 2.38 V 108.60  # hund i trumman, kvinna med hund
+8 0.00 V 43.60  # sprejar, tvätthög
+8 1.56 V 8.55  # sprejar, tvätthög
+9 0.00 V 38.22  # kram, vännen backar
+9 2.01 V 36.50  # kram, vännen backar
+9 3.67 J 38.95  # kram, vännen backar
+9 4.74 Z 96.01  # kram, vännen backar
+11 0.00 V 40.30  # folk märker lukten
+12 0.00 V 110.70  # kvinna luktar på tröjan
+12 1.34 E 34.95  # kvinna luktar på tröjan
+12 2.40 M 328.78  # kvinna luktar på tröjan
+13 0.00 Q 138.45  # barn i sängen
+13 1.24 Q 141.98  # barn i sängen
+13 2.49 C 55.25  # barn i sängen
+14 0.00 X7 57.08  # tvätthög
+14 1.41 Z 177.20  # tvätthög
+15 0.00 V 104.95  # torkar gummilisten
+15 1.06 E 107.82  # torkar gummilisten
+16 0.00 A 149.47  # sköljprogram, varmt vatten med ättika
+16 2.52 M 83.48  # sköljprogram, varmt vatten med ättika
+17 0.00 B 88.35  # varmt program
+18 0.00 A 105.40  # maskinrengörare
+18 1.31 A 107.74  # maskinrengörare
+18 2.43 D 6.68  # maskinrengörare
+19 0.00 T 296.18  # luktar på tröja
+19 1.42 T 303.65  # luktar på tröja
+20 0.00 E 24.98  # grimas
+21 0.00 V 112.35  # kvinna i telefon vid maskinen
+21 1.74 W 80.05  # kvinna i telefon vid maskinen
+21 3.22 B 22.75  # kvinna i telefon vid maskinen
+22 0.00 V 13.05  # Danny presenterar sig
+22 3.04 T 0.05  # Danny presenterar sig
+23 0.00 V 92.85  # Danny och kvinnan vid maskinen
+23 2.58 W 202.75  # Danny och kvinnan vid maskinen
+24 0.00 V 114.15  # Danny frågar
+25 0.00 V 117.32  # hunden
+25 1.01 W 307.45  # hunden
+26 0.00 V 118.40  # mögel i trumman
+26 2.53 V 19.42  # mögel i trumman
+27 0.00 V 55.82  # skeptisk kvinna
+27 1.75 W 162.85  # skeptisk kvinna
+28 0.00 J 50.28  # allt hon gjort
+28 1.45 A 216.23  # allt hon gjort
+28 2.75 T 65.15  # allt hon gjort
+29 0.00 V 120.99  # drar undan gummilisten
+30 0.00 V 124.75  # gummilisten
+31 0.00 V 128.10  # slemmigt lager
+31 2.53 J 61.18  # slemmigt lager
+32 0.00 V 130.70  # hår i vecken
+32 2.16 X4 75.45  # hår i vecken
+32 3.90 A 19.37  # hår i vecken
+33 0.00 V 132.92  # Danny vid trumman
+33 3.00 G 9.98  # Danny vid trumman
+34 0.00 V 138.25  # yttertrumman, avloppet
+34 2.34 D 84.95  # yttertrumman, avloppet
+35 0.00 V 58.42  # utrymmet bakom trumman
+35 3.40 V 3.12  # utrymmet bakom trumman
+36 0.00 V 62.75  # vatten forsar
+36 3.40 A 80.51  # vatten forsar
+37 0.00 V 70.65  # hår packas
+37 2.10 V 72.60  # hår packas
+37 3.77 T 247.62  # hår packas
+38 0.00 V 74.15  # mögel, bakterier
+39 0.00 V 25.42  # kläder i trumman
+40 0.00 V 5.90  # beläggning
+41 0.00 J 8.25  # beläggning bakom trumman
+42 0.00 V 140.65  # kvinna vid maskinen
+42 2.17 B 96.65  # kvinna vid maskinen
+43 0.00 V 143.22  # kartonger
+43 0.68 V 143.92  # kartonger
+43 1.39 X4 1.18  # kartonger
+44 0.00 V 148.82  # etiketten
+44 2.24 T 115.25  # etiketten
+45 0.00 V 144.65  # tre märken, formel från 1904
+45 3.14 V 151.12  # tre märken, formel från 1904
+46 0.00 V 153.70  # blekmedel, skum
+46 2.66 V 156.42  # blekmedel, skum
+46 4.27 V 158.10  # blekmedel, skum
+47 0.00 V 48.82  # styrelserum
+48 0.00 V 161.50  # skum, parfym
+48 3.40 V 52.45  # skum, parfym
+49 0.00 V 176.12  # köper ännu en, hyllan
+50 0.00 V 184.72  # Danny tar fram tabletten
+50 0.82 V 185.52  # Danny tar fram tabletten
+51 0.00 V 195.90  # enzymer
+51 1.93 E 168.72  # enzymer
+52 0.00 V 187.80  # tablett i trumman
+52 2.76 V 205.90  # tablett i trumman
+53 0.00 V 190.62  # skum bakom trumman, avloppet
+53 2.44 V 193.12  # skum bakom trumman, avloppet
+53 3.05 V 193.80  # skum bakom trumman, avloppet
+53 3.94 V 194.75  # skum bakom trumman, avloppet
+53 5.02 A 128.49  # skum bakom trumman, avloppet
+54 0.00 V 251.10  # skum i trumman
+55 0.00 V 209.15  # enzymer
+56 0.00 V 214.95  # enzym på hinnan
+56 3.40 E 171.95  # enzym på hinnan
+57 0.00 V 219.75  # enzym på hår
+57 3.40 E 178.02  # enzym på hår
+58 0.00 V 225.82  # enzym på fett
+58 2.26 T 259.72  # enzym på fett
+59 0.00 W 206.78  # enzymer
+59 1.78 D 125.35  # enzymer
+60 0.00 V 197.90  # labb, rymdfarkostens rör
+60 2.98 V 200.65  # labb, rymdfarkostens rör
+60 6.09 W 277.78  # labb, rymdfarkostens rör
+61 0.00 V 204.75  # tvätteri
+61 1.08 W 283.15  # tvätteri
+61 2.42 V 179.90  # tvätteri
+62 0.00 V 228.75  # slangen över hinken
+62 2.28 M 295.52  # slangen över hinken
+63 0.00 V 83.05  # hinken
+64 0.00 V 86.62  # hinken
+65 0.00 V 91.02  # beläggning i trumman
+65 1.77 Z 85.33  # beläggning i trumman
+65 3.22 P 35.88  # beläggning i trumman
+66 0.00 V 231.45  # beläggning lossnar
+66 1.44 V 232.95  # beläggning lossnar
+66 2.50 B 78.18  # beläggning lossnar
+67 0.00 A 4.66  # hinken
+67 1.52 A 97.95  # hinken
+68 0.00 M 312.38  # enzymtvätt
+68 1.25 D 39.35  # enzymtvätt
+69 0.00 V 237.10  # kvinna med kudde
+69 3.49 E 65.02  # kvinna med kudde
+71 0.00 V 242.30  # ansiktet i filten
+71 3.03 D 25.25  # ansiktet i filten
+72 0.00 M 49.95  # ren filt, hund
+72 2.71 W 302.68  # ren filt, hund
+73 0.00 V 256.45  # Danny i bilen
+74 0.00 V 247.00  # tablett
+75 0.00 M 396.72  # skum utan blekmedel
+75 1.50 J 0.78  # skum utan blekmedel
+75 3.42 D 176.15  # skum utan blekmedel
+76 0.00 V 262.90  # tabletter i fabriken
+76 1.76 V 264.72  # tabletter i fabriken
+76 4.33 V 259.22  # tabletter i fabriken
+77 0.00 A 212.37  # ren tvätt
+77 1.50 A 214.14  # ren tvätt
+78 -0.28 OFFER 0.00  #
+80 0.00 V 22.45  # kvinna och hund vid maskinen
+80 2.91 B 260.88  # kvinna och hund vid maskinen
+80 4.09 B 256.12  # kvinna och hund vid maskinen
+81 0.00 Q 68.28  # tablett i trumman
+81 2.75 M 237.82  # tablett i trumman

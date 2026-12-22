@@ -1,0 +1,72 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Ättika, butikens tablett och en enzymtablett mot samma beläggning.",
+   "Bara en av dem klarade det.",
+   "Jag testade tre sätt att få bort det här ur en hundägares tvättmaskin.",
+   "Två av dem har du förmodligen redan provat.",
+   "Så här långt kommer du med ättika.",
+   "Och så här långt kommer du med butikens tabletter."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H3",
+   "H3"
+  ],
+  "voice": "N",
+  "prompt": "Ättika, butikens tablett och en enzymtablett mot samma beläggning. Bara en av dem klarade det. Jag testade tre sätt att få bort det här ur en hundägares tvättmaskin. Två av dem har du förmodligen redan provat. Så här långt kommer du med ättika. Och så här långt kommer du med butikens tabletter."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag har lagat tvättmaskiner i nitton år.",
+   "Det här är sex månaders beläggning i en hundägares maskin: hår, hudfett och tvättmedelsrester.",
+   "Först ättika.",
+   "Den späds ut i vattnet och tar bara det översta lagret.",
+   "Sen en vanlig maskinrengörare från butiken.",
+   "Den är syreblekmedel, som löser kalk och tvål men varken protein eller fett.",
+   "Det mesta sitter kvar."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Jag har lagat tvättmaskiner i nitton år. Det här är sex månaders beläggning i en hundägares maskin: hår, hudfett och tvättmedelsrester. Först ättika. Den späds ut i vattnet och tar bara det översta lagret. Sen en vanlig maskinrengörare från butiken. Den är syreblekmedel, som löser kalk och tvål men varken protein eller fett. Det mesta sitter kvar."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Till sist en enzymtablett.",
+   "Ett enzym löser hinnan, ett bryter ner håren och ett tar fettet som bakterierna lever på.",
+   "Efter en enda körning ser det ut så här.",
+   "Det där slipper du tvätta dina kläder i.",
+   "Tabletten heter Maskinrent och kommer från Norrtvätt.",
+   "Just nu är det köp två, få två, med fri frakt och trettio dagars pengarna-tillbaka-garanti.",
+   "Klicka på länken och se vad som kommer ut ur din maskin."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Till sist en enzymtablett. Ett enzym löser hinnan, ett bryter ner håren och ett tar fettet som bakterierna lever på. Efter en enda körning ser det ut så här. Det där slipper du tvätta dina kläder i. Tabletten heter Maskinrent och kommer från Norrtvätt. Just nu är det köp två, få två, med fri frakt och trettio dagars pengarna-tillbaka-garanti. Klicka på länken och se vad som kommer ut ur din maskin."
+ }
+]

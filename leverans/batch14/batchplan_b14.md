@@ -6,7 +6,8 @@ skills `ad-iterations` + `norrtvatt-iterations`. Siffror (spend, köp) står int
 Batch 14 är 15 nya iterationer (5 koncept × 3 hooks) på de svenska vinnarna. "Ny batch 13" är redan namnet på batch
 12-koncepten (Hundfilten m.fl.).
 
-**Status:** manusen är skrivna (version 1, utkast för godkännande). Ingen röst är inläst och ingen video är gjord.
+**Status:** alla 15 annonser är levererade (2026-12-22), var och en med .srt. Filer, namn i Ads Manager och kontroll:
+`README.md` i den här mappen. Röster, klipplistor och verktyg: `leverans/underlag/batch14/`.
 
 ## 1. Märkning: svenska videovinnare
 
@@ -82,7 +83,7 @@ kostar 619 kr och fyrpaketet 999 kr.
   precis som Danny och Bobby redan är.
 - **Inga märken vid namn** i C4, till skillnad från föräldern.
 
-## 7. Produktion (nästa steg, inte påbörjat)
+## 7. Produktion (gjord 2026-12-22)
 
 - **Bild:** förälderns material, klippt om efter det nya manuset (`broll-selection`: inget klipp två gånger, varje rad syns
   i bild, `edl_dry.py` före rendering). Öppningarna får nya klipp, inte förälderns öppningsklipp.

@@ -1,0 +1,85 @@
+# B14 C1 Tvättdagen. V = video52 (Danny) textfri. Candidate shots per line, in order of preference.
+!avoid V 279.10, V 273.25, V 269.95, V 0.05
+H1.0 | V 29.98, V 22.45, ~V 29.98                                   # äldre kvinna med tvätten, kvinna vid maskinen med hund
+H1.1 | V 80.50, V 77.60, ~V 80.50                                   # Danny vid maskinen
+H2.0 | V 80.50, V 77.60, ~V 13.05, ~V 80.50   # Danny
+H2.1 | V 22.45, V 29.98, ~V 22.45                                   # kvinna vid maskinen
+H2.2 | V 57.98, ~V 55.82                                            # skeptisk min
+H3.0 | V 28.82, V 16.35, ~V 28.82                                   # handduk mot ansiktet
+H3.1 | ~V 124.75, V 90.20, ~V 91.02                                 # beläggning i gummilisten
+=Det började med handdukarna | V 96.02, V 96.72, ~V 96.02           # unkna handdukar ur trumman
+=De luktade rent när jag | V 28.82, V 16.35, ~V 28.82               # handduk mot ansiktet, grimas
+=Sen kom tröjorna | V 96.72, V 31.15, ~V 96.72                      # tröjor, barnets lakan
+=Jag bytte tvättmedel | V 97.45, V 98.35, ~V 97.45                  # tvättmedel i trumman
+=Jag skyllde på Molly | V 100.35, V 108.60, ~V 100.35               # hund i trumman, kvinna med hund
+=Och jag började tvätta om | V 43.60, V 8.55, ~V 43.60              # sprejar, tvätthög
+=En dag kramade jag | V 38.22, V 36.50, ~V 38.22                    # kram, vännen backar
+=Men jag förstod precis | V 36.50, V 40.30, ~V 36.50                # folk märker lukten
+=Efter det luktade jag | V 110.70, ~V 110.70                        # kvinna luktar på tröjan
+=Barnbarnens lakan | V 31.15, ~V 31.15                              # barn i sängen
+=Till slut fasade jag | V 8.55, V 16.35, ~V 8.55                    # tvätthög
+=Jag gjorde allt man ska | !V 104.95, V 102.80   # torkar gummilisten
+=Extra sköljning, ättika | V 102.80, V 103.45, V 104.05, ~V 104.05  # sköljprogram, varmt vatten med ättika
+=Jag körde maskinen tom | V 104.05, ~V 102.80                       # varmt program
+=Och varje månad la jag | A 105.40, A 107.74, A 102.47, ~V 106.45   # maskinrengörare
+=Lukten försvann i en dag | V 110.70, ~V 110.70                     # luktar på tröja
+=Sen var den tillbaka | V 16.35, ~V 16.35                           # grimas
+=Då ringde jag en tekniker | V 112.35, ~V 112.35                    # kvinna i telefon vid maskinen
+=Han hette Danny | V 13.05, ~V 13.05                                # Danny presenterar sig
+=Han öppnade luckan | V 92.85, ~V 92.85                             # Danny och kvinnan vid maskinen
+=Har du djur hemma | V 114.15, ~V 114.15                            # Danny frågar
+=Ja, en hund | V 117.32, ~V 117.32                                  # hunden
+=Då är det inget fel | V 118.40, V 19.42, V 25.42, ~V 118.40        # mögel i trumman
+=Jag tittade på honom | V 55.82, V 57.98, ~V 55.82                  # skeptisk kvinna
+=Jag hade ju just räknat | V 106.45, ~V 104.95, ~V 102.80           # allt hon gjort
+=Han sa inget mer | V 120.99, ~V 120.99                             # drar undan gummilisten
+=Han drog bara undan | V 120.99, V 124.75, ~V 124.75                # gummilisten
+=Under den låg ett tjockt | V 124.75, V 128.10, ~V 124.75           # slemmigt lager
+=Tvättmedel, sköljmedel och Mollys | V 130.70, V 128.10, ~V 130.70  # hår i vecken
+=Det där är en tredjedel | V 132.92, ~V 132.92                      # Danny vid trumman
+=Bakom trumman, i yttertrumman | V 137.25, V 138.25, ~V 137.25      # yttertrumman, avloppet
+=Han förklarade att det finns | V 58.42, V 3.12, ~V 58.42           # utrymmet bakom trumman
+=Det försluts på fabriken | !V 62.75, A 80.51, V 70.0-74.0   # vatten forsar
+=I ett hem med hund packas | V 70.65, V 72.60, ~V 70.65             # hår packas
+=Bakterier och mögel lever | V 74.15, V 19.42, ~V 74.15             # mögel, bakterier
+=Och vattnet bär med sig | V 25.42, V 33.35, ~V 25.42               # kläder i trumman
+=Det var alltså inte tvätten | V 5.90, ~V 5.90                      # beläggning
+=Det var maskinen | V 3.12, ~V 3.12                                 # beläggning bakom trumman
+=Sen bad han att få se | V 140.65, ~V 140.65                        # kvinna vid maskinen
+=Jag hämtade kartongen | !V 143.22, !V 143.92, A 101.30, A 102.47   # kartonger
+=Läs innehållet | V 147.85, V 148.42, V 148.82, ~V 148.82           # etiketten
+=Det är samma ämne i de tre | V 144.65, V 151.12, ~V 151.12         # tre märken, formel från 1904
+=Det tar tvålrester och kalk | V 153.70, V 156.42, V 158.10, ~V 156.42  # blekmedel, skum
+=Det var då jag blev arg | V 48.82, V 52.45, ~V 48.82               # styrelserum
+=Inte på Danny, utan på alla år | V 161.50, V 52.45, ~V 161.50      # skum, parfym
+=Varje gång lukten kom tillbaka | V 176.12, V 45.22, V 11.30, ~V 45.22  # köper ännu en, hyllan
+=Jag frågade om han tänkte skruva | !V 184.72, !V 185.52   # Danny tar fram tabletten
+=Nej. Det enda som tar bort | V 195.90, ~V 195.90                   # enzymer
+=Han la en liten tablett | V 187.80, V 205.90, ~V 187.80            # tablett i trumman
+=Den fräste till | !V 190.62, !V 193.12, !V 193.80, !V 194.75, A 128.49   # skum bakom trumman, avloppet
+=Medan programmet gick | V 251.10, V 255.70, ~V 251.10              # skum i trumman
+=Tre enzymer, med varsitt jobb | V 209.15, ~V 209.15                # enzymer
+=Alfa-amylas löser upp hinnan | V 209.15, V 214.95, ~V 209.15       # enzym på hinnan
+=Proteas bryter ner proteinet | V 214.95, V 219.75, ~V 214.95       # enzym på hår
+=Och lipas tar bort fettet | V 219.75, V 225.82, ~V 219.75          # enzym på fett
+=Ett blottar, ett förstör | V 225.82, ~V 225.82                     # enzymer
+=Han sa att samma sorts enzymer | V 197.90, V 200.65, ~V 200.65     # labb, rymdfarkostens rör
+=Sjukhus och tvätterier | V 204.75, ~V 204.75   # tvätteri
+=När programmet var klart | V 0.10, V 228.75, ~V 0.10               # slangen över hinken
+=Vattnet som kom ut | V 83.05, V 86.62, ~V 83.05                    # hinken
+=Det var varken smuts | V 86.62, ~V 86.62                           # hinken
+=Det var hår, fett och mjäll | V 90.20, V 91.02, ~V 90.20           # beläggning i trumman
+=Blekmedel hade kunnat gå | V 231.45, V 232.95, V 234.30, ~V 231.45  # beläggning lossnar
+=Jag stod bara och stirrade | V 228.75, V 234.85, ~V 228.75         # hinken
+=Morgonen efter tvättade jag | V 236.30, V 235.40, ~V 236.30        # enzymtvätt
+=De luktade ingenting | V 237.10, ~V 237.10                         # kvinna med kudde
+=Sen tvättade jag Mollys filt | V 242.30, ~V 242.30                 # ansiktet i filten
+=Den var ren på riktigt | ~V 242.30, ~V 117.32                      # ren filt, hund
+=Jag ringde Danny | V 256.45, ~V 256.45                             # Danny i bilen
+=Nu kör jag en tablett | V 247.00, ~V 247.00                        # tablett
+=Den är skonsam mot maskinen | V 251.10, V 255.70, ~V 251.10        # skum utan blekmedel
+=Tabletten heter Maskinrent | V 262.90, V 264.72, V 259.22, ~V 262.90  # tabletter i fabriken
+=Över femtontusen kunder | A 212.37, A 214.14   # ren tvätt
+=Just nu är det köp två |-0.28| OFFER 0
+=Så om du också fasar | V 22.45, ~V 117.32, ~V 22.45                # kvinna och hund vid maskinen
+=Klicka på länken | ~V 187.80, ~V 247.00                            # tablett i trumman

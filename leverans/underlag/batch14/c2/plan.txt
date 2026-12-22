@@ -1,0 +1,72 @@
+# B14 C2 Tre frågor. A = textfri_b4-C2 (teknikern, video22). Candidate shots per line, in order of preference.
+!avoid A 0.05, A 2.50
+H1.0 | A 198.08, A 123.42, ~A 198.08                                # tablett mellan fingrarna
+H1.1 | A 130.66, A 198.90, ~A 130.66                                # enzymtablett
+H1.2 | !A 140.77, !A 143.67, !A 142.13   # panelen, maskinen
+H2.0 | A 138.99, A 95.36, ~A 138.99                                 # ättika, varmt
+H2.1 | A 4.65, ~A 4.65                                              # beläggning
+H2.2 | A 142.13, A 140.77, ~A 26.76                                 # panelen
+H3.0 | !B 119.0, !B 121.6, A 101.73, A 102.47, ~B 119.0   # butikshyllan, maskinrengörare
+H3.1 | A 102.47, A 107.74, ~A 102.47                                # etiketterna
+=Jag har lagat tvättmaskiner | A 10.04, A 11.24, A 13.10   # teknikern vid maskinen
+=I hem med husdjur får jag | A 52.17, A 14.80, A 218.11   # hunden, teknikern
+=Förra månaden fick jag | A 19.35, A 20.75, A 145.24   # gummilisten, maskinen
+=Kunden hade en hund | A 219.65, A 146.33, ~A 145.24   # hund, maskinen
+=Allt hon tvättade luktade | A 223.28, A 221.85, A 186.87, ~A 221.85  # kvinna med hundar, handdukar
+=Hon bad mig ta maskinen | A 145.24, A 146.33, ~A 145.24            # vit maskin
+=Jag bad henne ställa | A 16.95, A 23.10, A 26.76   # handskar, skruvar
+=Räcker det inte med nittio | A 95.36, A 138.99, ~A 95.36           # ättika, maskinrengörare
+=Jag tog av panelen | A 22.10, A 23.10, A 26.76, A 22.06-31.4   # panelen av
+=Det här är yttertrumman | A 31.50, A 34.13, A 35.37                # yttertrumman
+=Varje tvätt skickar vatten | A 37.73, A 38.70, ~A 37.73            # trumman lyfts
+=Men hit når ingen svamp | A 39.90, A 44.84, ~A 39.90               # baksidan av trumman
+=Utrymmet är förseglat | A 46.00, A 46.40, A 48.90                  # trumkorset
+=Titta på det brunaktiga | A 57.62, A 59.89, ~A 57.62               # brun beläggning
+=Tvättmedel och sköljmedel lämnar | A 62.49, A 62.89, ~A 62.49      # hinna
+=Hundhåren fastnar i hinnan | A 63.89, A 64.43, A 65.26, A 57.6-79.0, A 41.0-56.0   # hår i beläggningen
+=Till slut bygger de en sköld | A 69.97, A 72.70, ~A 69.97          # beläggning på trumkorset
+=Proffsen kallar den biofilm | A 77.91, A 78.81, ~A 77.91           # biofilm
+=Ättikan späds ut | A 80.51, A 81.91, ~A 80.51                      # vatten forsar
+=Och nittio grader tar bara | A 83.35, A 84.35, A 85.41, A 79.8-89.0   # beläggning kvar
+=Hon blev tyst en stund | A 86.88, ~A 86.88                         # beläggning
+=Sen kom andra frågan | A 88.55, A 89.29, ~A 88.55                  # maskinrengörare
+=Men jag kör ju maskinrengöring | A 89.99, A 89.29, ~A 89.99        # pulver
+=Hon öppnade skåpet | A 91.49, A 94.59, ~A 91.49                    # skåp med medel
+=Maskinrengörare, fläckborttagare | !A 96.26, !A 97.93, !A 100.06   # medel
+=Jag tog ner tre kartonger | A 101.30, A 101.73, ~A 101.30          # kartonger
+=Samma ämne i alla tre | A 103.03, A 105.40, ~A 103.03              # innehållet
+=Syreblekmedel är bra på | A 106.70, A 107.74, ~A 106.70            # blekmedel
+=Men det här lagret är protein | A 108.87, A 110.44, ~A 108.87      # beläggning, hår
+=Det rår blekmedlet inte på | A 112.24, A 113.51, ~A 112.24         # beläggning sitter kvar
+=Så månad efter månad | A 114.81, A 115.75, ~A 114.81               # skum över beläggningen
+=Det var inte hennes fel | A 116.91, A 118.68, ~A 116.91            # trumman
+=Inget i det där skåpet | A 120.02, A 120.45, ~A 120.02             # maskinen
+=Det som bryter isär en biofilm | A 122.15, A 123.42, ~A 122.15     # enzymer
+=De sköljer inte över lagret | !A 126.92, !A 128.49, A 126.39   # beläggning bryts
+=Jag tog fram en tablett | A 130.66, A 131.99, ~A 130.66            # tablett
+=Så jag förklarade | A 137.13, A 136.70, ~A 137.13                  # trumman
+=Varje enzym angriper | A 148.01, A 149.45, ~A 148.01               # program går
+=Amylas tar den kladdiga | A 149.45, A 152.48, ~A 152.48            # hinnan löses
+=Proteas tar proteinet | A 155.69, A 152.48, ~A 155.69              # hår lossnar
+=Och lipas tar fettet | ~A 155.69, ~A 152.48                        # fett
+=Gummi, plast och metall | A 162.13, A 163.56, ~A 162.13            # trumman hel
+=Det finns inget blekmedel | A 164.96, ~A 164.96                    # skum
+=Så vi la den i trumman | A 185.08, A 148.01, ~A 185.08             # tablett, program
+=Titta på vad som kom ut | A 166.46, A 167.03, ~A 166.46            # hinken
+=Tre år av det du såg | !A 170.63, !A 158.85, !A 160.02   # brunt vatten
+=Sen tog jag av panelen igen | A 172.30, ~A 172.30                  # panelen av igen
+=Samma panel, samma yttertrumma | A 181.55, A 181.95, ~A 181.55     # ren yttertrumma
+=Plasten är hel | A 185.48, A 185.88, ~A 185.48                     # ren trumma
+=Det enda som är borta | A 192.76, A 194.09, ~A 192.76              # ren
+=Maskinen hon ville skrota | A 216.21, A 200.63, ~A 216.21          # tvättstuga
+=Hon tvättade handdukar samma | !A 187.95, ~A 189.15, ~A 186.88   # handdukar
+=De luktade ingenting | A 189.15, A 224.39, ~A 189.15               # glad kvinna
+=Nu kör hon en tablett | A 199.36, A 203.47, ~A 199.36              # tablett
+=Innan jag gick ställde | A 225.65, ~A 225.65                       # kvinna i hallen
+=Varför har ingen sagt | A 223.28, ~A 223.28                        # kvinna med hundar
+=Det vet jag inte | A 204.80, A 206.60, ~A 204.80                   # teknikern
+=Tabletten heter Maskinrent | A 198.90, ~A 198.08                   # tabletten
+=Tre enzymer, gjorda för hem | A 218.11, A 219.65, ~A 219.65        # hund
+=Över femtontusen kunder | A 212.37, A 214.14, ~A 212.37            # ren tvätt
+=Just nu får du fyra paket |-0.28| OFFER 0
+=Klicka på länken | A 221.85, A 216.0-227.0, ~A 221.85, ~A 189.15   # handdukar

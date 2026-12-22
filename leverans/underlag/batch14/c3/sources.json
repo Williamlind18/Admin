@@ -1,0 +1,70 @@
+{
+ "S": {
+  "path": "/tmp/claude-0/s/088234394265/scratchpad/b14/src/lama/v39.mp4",
+  "cuts": "video39"
+ },
+ "A": {
+  "path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b4-C2.mp4",
+  "cuts": "textfri_b4-C2"
+ },
+ "B": {
+  "path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b1-C3.mp4",
+  "cuts": "textfri_b1-C3"
+ },
+ "C": {
+  "path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b5-C2.mp4",
+  "cuts": "textfri_b5-C2"
+ },
+ "D": {
+  "path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b5.1-C3.mp4",
+  "cuts": "textfri_b5.1-C3"
+ },
+ "E": {
+  "path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b3-C3.mp4",
+  "cuts": "textfri_b3-C3"
+ },
+ "P": {
+  "path": "/home/user/Admin/leverans/underlag/textfri_vinnare/textfri_b5-C5.mp4",
+  "cuts": "textfri_b5-C5"
+ },
+ "T": {
+  "path": "/home/user/Admin/leverans/underlag/textfri/textfri_11_video40.mp4",
+  "cuts": "textfri_11_video40"
+ },
+ "M": {
+  "path": "/home/user/Admin/leverans/underlag/textfri/textfri_08_mr10video37.mp4",
+  "cuts": "textfri_08_mr10video37"
+ },
+ "W": {
+  "path": "/home/user/Admin/leverans/underlag/textfri/textfri_03_vsltvattomat.mp4",
+  "cuts": "textfri_03_vsltvattomat"
+ },
+ "Z": {
+  "path": "/home/user/Admin/leverans/underlag/textfri/textfri_09_vslenzymer.mp4",
+  "cuts": "textfri_09_vslenzymer"
+ },
+ "J": {
+  "path": "/home/user/Admin/leverans/underlag/textfri/textfri_06_video34.mp4",
+  "cuts": "textfri_06_video34"
+ },
+ "Q": {
+  "path": "/home/user/Admin/leverans/underlag/textfri/textfri_05_mr9tvattstuga.mp4",
+  "cuts": "textfri_05_mr9tvattstuga"
+ },
+ "G": {
+  "path": "/home/user/Admin/leverans/underlag/textfri/textfri_10_video45.mp4",
+  "cuts": "textfri_10_video45"
+ },
+ "X7": {
+  "path": "/home/user/Admin/leverans/underlag/textfri/textfri_07_video36.mp4",
+  "cuts": "textfri_07_video36"
+ },
+ "X16": {
+  "path": "/home/user/Admin/leverans/underlag/textfri/textfri_16_video32_slangar.mp4",
+  "cuts": "textfri_16_video32_slangar"
+ },
+ "X4": {
+  "path": "/home/user/Admin/leverans/underlag/textfri/textfri_04_video29.mp4",
+  "cuts": "textfri_04_video29"
+ }
+}

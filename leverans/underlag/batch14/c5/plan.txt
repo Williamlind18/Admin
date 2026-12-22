@@ -1,0 +1,22 @@
+# B14 C5 Tre medel. U = video61 textfri (0-43 s; long shots split at 8.7, 12.7, 20.2, 28.4, 34.4, 39.0 in cuts/video61.txt).
+!avoid U 41.50
+H1.0 | A 95.36, A 198.08, ~A 95.36   # ättika och maskinrengörare, enzymtablett
+H1.1 | U 34.45, ~U 34.45   # slangarna efter
+H2.0 | ~U 6.38, A 4.65   # beläggning
+H2.1 | A 138.99, A 101.73, A 95.36, A 107.74   # ättika, butikens tablett
+H3.0 | !U 12.74, A 138.99   # efter ättikan
+H3.1 | !U 20.24, A 101.73, A 105.40   # efter butikens tablett
+=Jag har lagat tvättmaskiner | U 0.08, ~U 0.08                      # händer vid den öppnade maskinen
+=Det här är sex månaders | U 6.38, U 8.74, ~U 6.38                  # beläggningen, skrapas
+=Först ättika | !U 4.03, !U 4.80   # ättika
+=Den späds ut i vattnet | U 11.08, U 14.46   # ättika hälls på, flaskan
+=Sen en vanlig maskinrengörare | U 15.66, A 101.73, A 100.06, A 105.40   # butikens tablett
+=Den är syreblekmedel | U 17.30, U 18.55, A 103.03, A 106.70   # tabletten löses, beläggningen kvar
+=Det mesta sitter kvar | ~U 18.55, A 4.65   # beläggning kvar
+=Till sist en enzymtablett | U 21.88   # enzymtabletten
+=Ett enzym löser hinnan | U 25.35, X7 86.35, X7 91.25, X7 97.05     # enzymerna
+=Efter en enda körning | U 28.43, ~U 28.43                          # ren trumma
+=Det där slipper du | U 31.93, ~U 31.93                             # före/efter, slangarna
+=Tabletten heter Maskinrent | !U 5.50, ~U 21.88   # tabletten
+=Just nu är det köp två |-0.28| OFFER 0
+=Klicka på länken | U 36.82, U 39.02, A 189.15, A 224.39   # kvinnan vid maskinen

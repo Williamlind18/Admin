@@ -1,0 +1,33 @@
+0 -0.10 C 14.78  # ättika och maskinrengörare, enzymtablett
+0 1.97 X7 42.08  # ättika och maskinrengörare, enzymtablett
+0 3.43 M 28.75  # ättika och maskinrengörare, enzymtablett
+1 0.00 W 185.38  # slangarna efter
+1 1.06 T 65.15  # slangarna efter
+2 0.00 U 0.08  # händer vid den öppnade maskinen
+3 0.00 U 6.38  # beläggningen, skrapas
+3 2.28 C 117.78  # beläggningen, skrapas
+3 4.39 T 100.98  # beläggningen, skrapas
+3 5.44 B 53.35  # beläggningen, skrapas
+4 0.00 U 4.03  # ättika
+4 0.69 U 4.80  # ättika
+5 0.00 U 11.08  # ättika hälls på, flaskan
+5 1.41 U 14.46  # ättika hälls på, flaskan
+5 2.47 Z 116.31  # ättika hälls på, flaskan
+6 0.00 U 15.66  # butikens tablett
+6 1.61 A 100.06  # butikens tablett
+7 0.00 U 17.30  # tabletten löses, beläggningen kvar
+7 1.22 U 18.55  # tabletten löses, beläggningen kvar
+7 2.88 A 103.03  # tabletten löses, beläggningen kvar
+8 0.00 A 163.58  # beläggning kvar
+9 0.00 U 21.88  # enzymtabletten
+10 0.00 U 25.35  # enzymerna
+10 3.22 X7 86.35  # enzymerna
+11 0.00 B 78.18  # ren trumma
+11 1.53 T 308.28  # ren trumma
+12 0.00 U 31.93  # före/efter, slangarna
+13 0.00 U 5.50  # tabletten
+13 0.88 M 221.05  # tabletten
+13 1.96 D 145.75  # tabletten
+14 -0.28 OFFER 0.00  #
+15 0.00 U 36.82  # kvinnan vid maskinen
+15 2.41 A 189.15  # kvinnan vid maskinen

@@ -1,0 +1,55 @@
+0 -0.10 S 31.15  # det som kom ut
+1 0.00 Q 154.38  # enzymtablett
+1 1.18 P 28.42  # enzymtablett
+2 0.00 S 0.08  # maskinen såg ren ut
+2 1.09 M 179.55  # maskinen såg ren ut
+3 0.00 S 5.32  # blank trumma
+3 3.61 B 108.98  # blank trumma
+4 0.00 S 68.66  # filt, handdukar
+4 2.40 M 13.92  # filt, handdukar
+5 0.00 E 59.48  # kvinna vid maskinen
+6 0.00 S 55.62  # gummilisten
+6 1.08 A 49.87  # gummilisten
+7 0.00 S 99.18  # tablett, varmt program
+7 0.93 S 100.10  # tablett, varmt program
+7 2.09 S 9.25  # tablett, varmt program
+8 0.00 S 12.24  # hinnan löses
+8 3.14 M 143.82  # hinnan löses
+9 0.00 S 15.24  # hår, mjäll i hinnan
+9 2.87 Q 63.88  # hår, mjäll i hinnan
+10 0.00 S 19.60  # vatten
+11 0.00 S 22.58  # maskinen värms, hår
+11 1.21 S 23.86  # maskinen värms, hår
+12 0.00 S 27.53  # hår löses, spolas ut
+12 1.40 S 29.00  # hår löses, spolas ut
+12 3.36 A 90.01  # hår löses, spolas ut
+13 0.00 S 34.95  # gummilisten, slangen
+13 2.18 Q 102.18  # gummilisten, slangen
+14 0.00 S 38.10  # fettlagret
+14 3.40 M 36.82  # fettlagret
+15 0.00 A 0.05  # bakterier i fett
+16 0.00 S 45.22  # kvinna luktar
+17 0.00 S 58.56  # svart vatten ur slangen
+19 0.00 S 62.06  # svart vatten i trumman
+20 0.00 S 56.73  # beläggning lossnar
+20 1.77 W 118.65  # beläggning lossnar
+21 0.00 S 52.06  # beläggning, pulver
+22 0.00 S 77.70  # hyllan, kartonger
+22 3.16 S 81.56  # hyllan, kartonger
+22 4.86 A 103.03  # hyllan, kartonger
+23 0.00 S 70.90  # värme, tryck
+23 2.83 S 1.82  # värme, tryck
+24 0.00 B 250.28  # tabletten
+24 2.41 E 224.85  # tabletten
+25 0.00 S 89.63  # enzymer i trumman
+25 3.08 S 93.80  # enzymer i trumman
+25 4.07 J 77.15  # enzymer i trumman
+26 0.00 S 67.36  # handdukar fräscha
+26 1.23 S 65.48  # handdukar fräscha
+26 3.04 M 328.78  # handdukar fräscha
+27 -0.28 OFFER 0.00  #
+28 0.00 S 101.22  # varmt program, ren trumma
+28 1.47 P 43.52  # varmt program, ren trumma
+28 3.11 D 160.65  # varmt program, ren trumma
+29 0.00 D 146.82  # ren
+29 1.74 M 386.82  # ren

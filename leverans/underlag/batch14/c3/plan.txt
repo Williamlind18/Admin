@@ -1,0 +1,35 @@
+# B14 C3 Såg ren ut. S = video39 textfri. Candidate shots per line, in order of preference.
+!avoid S 94.90, S 97.50, S 102.80, S 106.75
+H1.0 | S 22.58, ~S 22.58                                            # ren frontmatare
+H1.1 | S 34.95, S 31.15, ~S 34.95                                   # filtret fullt av beläggning
+H2.0 | S 65.48, S 65.00, ~S 65.48                                   # kvinna luktar på handduk
+H2.1 | S 38.10, ~S 62.08, ~S 38.10                                  # beläggning bakom trumman
+H3.0 | S 31.15, S 3.45, ~S 3.45                                     # det som kom ut
+H3.1 | S 87.95, S 99.18, ~S 87.95                                   # enzymtablett
+=Ägaren hade gjort allt rätt | S 0.08, ~S 0.08                      # maskinen såg ren ut
+=Trumman blänkte | S 5.32, S 93.80, ~S 93.80                        # blank trumma
+=Ändå luktade handdukarna | S 68.66, S 67.36, ~S 68.66              # filt, handdukar
+=Hon trodde att det var fel | ~S 45.22, S 65.00                     # kvinna vid maskinen
+=Jag trodde att det satt något | S 37.58, S 55.62, ~S 37.58         # gummilisten
+=Så jag la en enzymtablett | !S 99.18, !S 100.10, !S 9.25   # tablett, varmt program
+=Det första som händer | S 11.30, S 12.24, ~S 11.30                 # hinnan löses
+=Det är den som håller fast | S 15.24, ~S 15.24                     # hår, mjäll i hinnan
+=Får du inte bort den först | S 19.60, ~S 19.60                     # vatten
+=När vattnet blir varmare | S 22.58, S 23.86, ~S 23.86              # maskinen värms, hår
+=Det bryter ner proteinet | S 27.53, S 29.00, ~S 27.53              # hår löses, spolas ut
+=Det är håren du aldrig ser | S 34.95, S 37.58, ~S 34.95            # gummilisten, slangen
+=Sist tar lipas | S 38.10, ~S 38.10                                 # fettlagret
+=Det är det lagret bakterierna | ~S 38.10, ~S 52.06                 # bakterier i fett
+=När det är borta försvinner | S 45.22, ~S 45.22                    # kvinna luktar
+=Sen kom vattnet | S 58.56, ~S 58.56                                # svart vatten ur slangen
+=Helt svart, ur en maskin | S 62.06, ~S 62.06                       # svart vatten i trumman
+=Ägaren sa ingenting | S 55.62, S 56.73, ~S 55.62                   # beläggning lossnar
+=Allt det där hade hennes | S 52.06, S 48.40, ~S 52.06              # beläggning, pulver
+=De flesta maskinrengörare | S 77.70, S 80.93, S 81.56, S 83.33, S 83.76, S 77.6-86.6, A 101.73, A 103.03   # hyllan, kartonger
+=Och många enzymtabletter | S 70.90, ~S 70.90                       # värme, tryck
+=Den jag använde heter | S 87.13, S 87.95, ~S 87.95                 # tabletten
+=Det är den enda jag har hittat | S 89.63, !S 93.80, ~S 89.63   # enzymer i trumman
+=Veckan efter hörde hon | !S 67.36, !S 65.48, ~S 67.36   # handdukar fräscha
+=Just nu får du fyra paket |-0.28| OFFER 0
+=Har du aldrig kört | S 100.10, S 101.22, ~S 101.22                 # varmt program, ren trumma
+=Klicka på länken | S 101.22, ~S 99.18                              # ren

@@ -1,0 +1,260 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Förstör inte det där maskinen?",
+   "Det frågar nästan alla när jag tar fram en enzymtablett.",
+   "Förra månaden lät jag en kund se svaret själv, bakom panelen.",
+   "Räcker det inte med nittio grader och ättika?",
+   "Nej.",
+   "Och jag kan visa dig varför, bakom den här panelen.",
+   "Jag har redan testat maskinrengöring, säger nästan alla.",
+   "Då öppnar jag skåpet ovanför maskinen och läser etiketterna högt."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H2",
+   "H3",
+   "H3"
+  ],
+  "voice": "N",
+  "prompt": "Förstör inte det där maskinen? Det frågar nästan alla när jag tar fram en enzymtablett. Förra månaden lät jag en kund se svaret själv, bakom panelen. Räcker det inte med nittio grader och ättika? Nej. Och jag kan visa dig varför, bakom den här panelen. Jag har redan testat maskinrengöring, säger nästan alla. Då öppnar jag skåpet ovanför maskinen och läser etiketterna högt."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.",
+   "I hem med husdjur får jag samma tre frågor, nästan varje gång.",
+   "Förra månaden fick jag alla tre på tio minuter.",
+   "Kunden hade en hund och en tre år gammal maskin.",
+   "Allt hon tvättade luktade unket: handdukar, barnens kläder och hundens filtar.",
+   "Hon bad mig ta maskinen och slänga den.",
+   "Jag bad henne ställa sina frågor först, så skulle jag svara med skruvmejseln."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen. I hem med husdjur får jag samma tre frågor, nästan varje gång. Förra månaden fick jag alla tre på tio minuter. Kunden hade en hund och en tre år gammal maskin. Allt hon tvättade luktade unket: handdukar, barnens kläder och hundens filtar. Hon bad mig ta maskinen och slänga den. Jag bad henne ställa sina frågor först, så skulle jag svara med skruvmejseln."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Första frågan kom direkt.",
+   "Räcker det inte med nittio grader och ättika?",
+   "Jag tog av panelen i stället för att svara.",
+   "Det här är yttertrumman, väggen bakom trumman du ser.",
+   "Varje tvätt skickar vatten genom glipan mellan dem.",
+   "Men hit når ingen svamp och inget rengöringsprogram.",
+   "Utrymmet är förseglat från fabriken."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Första frågan kom direkt. Räcker det inte med nittio grader och ättika? Jag tog av panelen i stället för att svara. Det här är yttertrumman, väggen bakom trumman du ser. Varje tvätt skickar vatten genom glipan mellan dem. Men hit når ingen svamp och inget rengöringsprogram. Utrymmet är förseglat från fabriken."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Titta på det brunaktiga lagret som täcker allt.",
+   "Tvättmedel och sköljmedel lämnar en kladdig hinna.",
+   "Hundhåren fastnar i hinnan, mjäll och hudfett lägger sig ovanpå, och bakterierna äter av alltihop.",
+   "Till slut bygger de en sköld över sig själva.",
+   "Proffsen kallar den biofilm.",
+   "Ättikan späds ut i vattnet långt innan den kommer hit.",
+   "Och nittio grader tar bara det som sitter ytterst, så under skölden klarar sig resten."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Titta på det brunaktiga lagret som täcker allt. Tvättmedel och sköljmedel lämnar en kladdig hinna. Hundhåren fastnar i hinnan, mjäll och hudfett lägger sig ovanpå, och bakterierna äter av alltihop. Till slut bygger de en sköld över sig själva. Proffsen kallar den biofilm. Ättikan späds ut i vattnet långt innan den kommer hit. Och nittio grader tar bara det som sitter ytterst, så under skölden klarar sig resten."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Hon blev tyst en stund.",
+   "Sen kom andra frågan.",
+   "Men jag kör ju maskinrengöring varje månad?",
+   "Hon öppnade skåpet ovanför maskinen, och det var fullt.",
+   "Maskinrengörare, fläckborttagare, bikarbonat, allt man ska använda.",
+   "Jag tog ner tre kartonger och läste etiketterna högt.",
+   "Samma ämne i alla tre: syreblekmedel."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Hon blev tyst en stund. Sen kom andra frågan. Men jag kör ju maskinrengöring varje månad? Hon öppnade skåpet ovanför maskinen, och det var fullt. Maskinrengörare, fläckborttagare, bikarbonat, allt man ska använda. Jag tog ner tre kartonger och läste etiketterna högt. Samma ämne i alla tre: syreblekmedel."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Syreblekmedel är bra på tvålrester och kalk.",
+   "Men det här lagret är protein och fett, fullt av hundhår.",
+   "Det rår blekmedlet inte på.",
+   "Så månad efter månad hade hennes rengörare skummat över skölden och runnit ut igen.",
+   "Det var inte hennes fel.",
+   "Inget i det där skåpet var gjort för det här."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Syreblekmedel är bra på tvålrester och kalk. Men det här lagret är protein och fett, fullt av hundhår. Det rår blekmedlet inte på. Så månad efter månad hade hennes rengörare skummat över skölden och runnit ut igen. Det var inte hennes fel. Inget i det där skåpet var gjort för det här."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Det som bryter isär en biofilm är enzymer.",
+   "De sköljer inte över lagret, de bryter ner det bit för bit.",
+   "Jag tog fram en tablett, och då kom tredje frågan.",
+   "Förstör inte det där maskinen?",
+   "Det är en bra fråga.",
+   "Så jag förklarade vad som faktiskt händer där inne."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Det som bryter isär en biofilm är enzymer. De sköljer inte över lagret, de bryter ner det bit för bit. Jag tog fram en tablett, och då kom tredje frågan. Förstör inte det där maskinen? Det är en bra fråga. Så jag förklarade vad som faktiskt händer där inne."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Varje enzym angriper ett enda material och ingenting annat.",
+   "Amylas tar den kladdiga hinnan som håller ihop allt.",
+   "Proteas tar proteinet, alltså hundhåren.",
+   "Och lipas tar fettet som bakterierna lever av.",
+   "Gummi, plast och metall rör de inte.",
+   "Det finns inget blekmedel och inga starka kemikalier i tabletten.",
+   "Så vi la den i trumman och körde ett varmt program, inget annat."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Varje enzym angriper ett enda material och ingenting annat. Amylas tar den kladdiga hinnan som håller ihop allt. Proteas tar proteinet, alltså hundhåren. Och lipas tar fettet som bakterierna lever av. Gummi, plast och metall rör de inte. Det finns inget blekmedel och inga starka kemikalier i tabletten. Så vi la den i trumman och körde ett varmt program, inget annat."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Titta på vad som kom ut i avloppsvattnet.",
+   "Tre år av det du såg bakom panelen, som bryts isär och spolas ut.",
+   "Sen tog jag av panelen igen, så att hon fick se själv.",
+   "Samma panel, samma yttertrumma.",
+   "Plasten är hel och gummit är helt.",
+   "Det enda som är borta är beläggningen."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Titta på vad som kom ut i avloppsvattnet. Tre år av det du såg bakom panelen, som bryts isär och spolas ut. Sen tog jag av panelen igen, så att hon fick se själv. Samma panel, samma yttertrumma. Plasten är hel och gummit är helt. Det enda som är borta är beläggningen."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Maskinen hon ville skrota står kvar hos henne.",
+   "Hon tvättade handdukar samma kväll och ringde dagen efter.",
+   "De luktade ingenting, för första gången på tre år.",
+   "Nu kör hon en tablett i månaden, så att lagret aldrig hinner byggas upp igen.",
+   "Innan jag gick ställde hon en fjärde fråga.",
+   "Varför har ingen sagt det här förut?",
+   "Det vet jag inte, men nu har jag sagt det till dig."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Maskinen hon ville skrota står kvar hos henne. Hon tvättade handdukar samma kväll och ringde dagen efter. De luktade ingenting, för första gången på tre år. Nu kör hon en tablett i månaden, så att lagret aldrig hinner byggas upp igen. Innan jag gick ställde hon en fjärde fråga. Varför har ingen sagt det här förut? Det vet jag inte, men nu har jag sagt det till dig."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
+   "Tre enzymer, gjorda för hem med husdjur.",
+   "Över femtontusen kunder har redan bytt.",
+   "Just nu får du fyra paket för priset av två, med fri frakt.",
+   "Fungerar den inte får du pengarna tillbaka inom trettio dagar, inga frågor.",
+   "Klicka på länken och säkra erbjudandet medan det gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Tabletten heter Maskinrent och kommer från svenska Norrtvätt. Tre enzymer, gjorda för hem med husdjur. Över femtontusen kunder har redan bytt. Just nu får du fyra paket för priset av två, med fri frakt. Fungerar den inte får du pengarna tillbaka inom trettio dagar, inga frågor. Klicka på länken och säkra erbjudandet medan det gäller."
+ }
+]

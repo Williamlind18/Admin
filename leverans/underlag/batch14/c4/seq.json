@@ -1,0 +1,590 @@
+[
+ {
+  "voice": "N",
+  "text": "Det finns tre tecken jag letar efter innan jag säger nej till en ny tvättmaskin på garantin.",
+  "label": "H1",
+  "take": 1,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Har du husdjur har du förmodligen minst två av dem hemma.",
+  "label": "H1",
+  "take": 1,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "I hem med husdjur får jag nästan alltid säga nej till en ny tvättmaskin på garantin.",
+  "label": "H2",
+  "take": 1,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Inte för att jag vill.",
+  "label": "H2",
+  "take": 1,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Maskinen är aldrig trasig.",
+  "label": "H2",
+  "take": 1,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Innan du reklamerar tvättmaskinen för att tvätten luktar: kolla de här tre sakerna själv.",
+  "label": "H3",
+  "take": 1,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det tar två minuter.",
+  "label": "H3",
+  "take": 1,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Jag heter Bobby och inspekterar tvättmaskiner vid garantiärenden.",
+  "label": "body",
+  "take": 2,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Innan ett företag betalar ut för en trasig maskin måste någon intyga att den är trasig.",
+  "label": "body",
+  "take": 2,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Det är jag.",
+  "label": "body",
+  "take": 2,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Jag har gjort det i tio år.",
+  "label": "body",
+  "take": 2,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Och i hem med husdjur låter samtalet alltid likadant.",
+  "label": "body",
+  "take": 2,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Maskinen luktar mögel, tvätten luktar unket, och ägaren är säker på att något har gått sönder.",
+  "label": "body",
+  "take": 2,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Så jag letar efter tre saker.",
+  "label": "body",
+  "take": 3,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Det första tecknet behöver jag inte ens öppna luckan för.",
+  "label": "body",
+  "take": 3,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Jag frågar om lukten försvinner när de har kört en maskinrengöring.",
+  "label": "body",
+  "take": 3,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Svaret är nästan alltid ja, i en dag eller två.",
+  "label": "body",
+  "take": 3,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Sen kommer den tillbaka.",
+  "label": "body",
+  "take": 3,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "En trasig maskin beter sig inte så.",
+  "label": "body",
+  "take": 3,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det gör något som lever i den.",
+  "label": "body",
+  "take": 3,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Det andra tecknet sitter under gummilisten.",
+  "label": "body",
+  "take": 4,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Jag viker undan den och drar med fingret längs vecket.",
+  "label": "body",
+  "take": 4,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Är det en grå, hal hinna där, med hår i, då vet jag vad jag kommer att hitta längre in.",
+  "label": "body",
+  "take": 4,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "För det du ser i gummilisten är bara kanten.",
+  "label": "body",
+  "take": 4,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Bakom trumman finns ett slutet utrymme som vattnet forsar igenom vid varje tvätt.",
+  "label": "body",
+  "take": 4,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Du kan inte se det, öppna det eller nå det.",
+  "label": "body",
+  "take": 4,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det tredje tecknet är handdukarna.",
+  "label": "body",
+  "take": 5,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Luktar de redan innan de har hunnit torka, eller så fort de blir fuktiga igen?",
+  "label": "body",
+  "take": 5,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Då har de tvättats i samma vatten som runnit genom det där utrymmet.",
+  "label": "body",
+  "take": 5,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Stämmer två av tre vet jag att maskinen är hel.",
+  "label": "body",
+  "take": 5,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Och då måste jag säga nej.",
+  "label": "body",
+  "take": 5,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Så här går det till.",
+  "label": "body",
+  "take": 6,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Tvätt- och sköljmedel lämnar en kladdig hinna bakom trumman.",
+  "label": "body",
+  "take": 6,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Djurhåren fastnar i den och släpper aldrig.",
+  "label": "body",
+  "take": 6,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Mjäll och hudfett lägger sig ovanpå, och för bakterier är det en buffé.",
+  "label": "body",
+  "take": 6,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "När de väl har flyttat in bygger de en slemmig sköld över sig.",
+  "label": "body",
+  "take": 6,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Den kallas biofilm.",
+  "label": "body",
+  "take": 6,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "I ett hem med husdjur kan den få fäste på ett par veckor, och sen blir den bara tjockare.",
+  "label": "body",
+  "take": 6,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Ett ärende har jag aldrig släppt.",
+  "label": "body",
+  "take": 7,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "En mamma med två schäfrar och en golden retriever.",
+  "label": "body",
+  "take": 7,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Alla tre tecknen stämde, så maskinen var hel och jag fick neka henne.",
+  "label": "body",
+  "take": 7,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Jag sa det jag alltid sa på den tiden.",
+  "label": "body",
+  "take": 7,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Ring en tekniker som plockar isär den och rengör den för hand.",
+  "label": "body",
+  "take": 7,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Hon hade redan fått en offert, och den hade hon inte råd med.",
+  "label": "body",
+  "take": 7,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Så hon fick fortsätta leva med lukten.",
+  "label": "body",
+  "take": 7,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Hon hade försökt själv först, som de flesta gör.",
+  "label": "body",
+  "take": 8,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Ättika, men den späds ut för mycket när maskinen fylls.",
+  "label": "body",
+  "take": 8,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Bikarbonat, som knappt hinner lösas upp innan det spolas ut.",
+  "label": "body",
+  "take": 8,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Det varma rengöringsprogrammet, som bara tar det som sitter ytterst.",
+  "label": "body",
+  "take": 8,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Och butikens tabletter.",
+  "label": "body",
+  "take": 8,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Vänd på paketet, så står det syrebaserat blekmedel eller kalklösande syror.",
+  "label": "body",
+  "take": 8,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Inget av det är gjort för biofilm, så det skummar, sköljer över skölden och lämnar kolonin kvar.",
+  "label": "body",
+  "take": 8,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Det som bryter sönder en biofilm är enzymer.",
+  "label": "body",
+  "take": 9,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "De sköljer inte över skölden.",
+  "label": "body",
+  "take": 9,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Varje enzym angriper ett enda material och släpper inte förrän det är borta.",
+  "label": "body",
+  "take": 9,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Tekniken togs fram av NASA, för att rensa slutna vattensystem i rymden där man inte kan skrubba ett rör.",
+  "label": "body",
+  "take": 9,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Sen tog sjukhus och industritvätterier över den.",
+  "label": "body",
+  "take": 9,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Och nu har ett litet svenskt företag lagt tre sådana enzymer i en tablett för tvättmaskiner.",
+  "label": "body",
+  "take": 9,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Alfa-amylas bryter ner hinnan som håller fast kolonin vid trumman.",
+  "label": "body",
+  "take": 10,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Proteas bryter ner proteinet i håren, så att de spolas ut.",
+  "label": "body",
+  "take": 10,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Och lipas tar bort fettet som bakterierna lever på.",
+  "label": "body",
+  "take": 10,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Första gången jag testade tabletten var det på en frontmatare som jag trodde var bortom räddning.",
+  "label": "body",
+  "take": 10,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Efter ett enda varmt program var vattnet som kom ut nästan svart.",
+  "label": "body",
+  "take": 10,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Flera års hår och gammal biofilm, ute ur maskinen med ett knapptryck.",
+  "label": "body",
+  "take": 10,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det första jag gjorde efter det var att höra av mig till mamman jag hade nekat.",
+  "label": "body",
+  "take": 11,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Jag tog med en kartong själv.",
+  "label": "body",
+  "take": 11,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "En tablett och ett varmt program i månaden, sa jag, inget annat.",
+  "label": "body",
+  "take": 11,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Några dagar senare ringde hon, nästan gråtande.",
+  "label": "body",
+  "take": 11,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Handdukarna luktade ingenting.",
+  "label": "body",
+  "take": 11,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Sen dess har jag alltid en kartong i bilen.",
+  "label": "body",
+  "take": 11,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "För ett nej är lättare att ge när jag kan lämna kvar något som faktiskt hjälper.",
+  "label": "body",
+  "take": 11,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Ett meddelande har jag sparat i telefonen.",
+  "label": "body",
+  "take": 12,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Det kom från en annan kund, vars dotter hade slutat sova med sin favoritfilt för att den luktade så illa.",
+  "label": "body",
+  "take": 12,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Ett par veckor efter att jag tipsat om tabletterna skickade hon en bild.",
+  "label": "body",
+  "take": 12,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Dottern låg hopkrupen under filten, med hunden vid fötterna.",
+  "label": "body",
+  "take": 12,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Det stod bara: hon ville ha tillbaka den.",
+  "label": "body",
+  "take": 12,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Tack.",
+  "label": "body",
+  "take": 12,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag som gör den för hem med husdjur.",
+  "label": "body",
+  "take": 13,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Över femtontusen kunder har redan gjort bytet.",
+  "label": "body",
+  "take": 13,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Just nu är det köp två och få fyrtio procent rabatt, runt trehundra kronor paketet.",
+  "label": "body",
+  "take": 13,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Du har trettio dagars pengarna-tillbaka-garanti, så funkar det inte skickar du tillbaka det.",
+  "label": "body",
+  "take": 13,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Så gå och kolla de tre tecknen innan du reklamerar maskinen.",
+  "label": "body",
+  "take": 13,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Stämmer två av dem är den inte trasig.",
+  "label": "body",
+  "take": 13,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Klicka på länken och testa riskfritt medan erbjudandet gäller.",
+  "label": "body",
+  "take": 13,
+  "k": 6
+ }
+]

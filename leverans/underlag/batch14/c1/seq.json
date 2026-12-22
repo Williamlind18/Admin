@@ -1,0 +1,604 @@
+[
+ {
+  "voice": "N",
+  "text": "Jag fasade för tvättdagen.",
+  "label": "H1",
+  "take": 1,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Sen sa en tekniker en mening som jag aldrig glömmer.",
+  "label": "H1",
+  "take": 1,
+  "k": 1
+ },
+ {
+  "voice": "D",
+  "text": "Har du hund? Då långkokar du kläderna i mögel.",
+  "label": "H2",
+  "take": 99,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Det var det första teknikern sa till mig.",
+  "label": "H2",
+  "take": 1,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Jag trodde att han skämtade.",
+  "label": "H2",
+  "take": 1,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Till dig som tvättar handdukarna två gånger för att de ska lukta rent.",
+  "label": "H3",
+  "take": 1,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Det här hittade teknikern i min tvättmaskin.",
+  "label": "H3",
+  "take": 1,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det började med handdukarna.",
+  "label": "body",
+  "take": 2,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "De luktade rent när jag hängde upp dem och unket så fort de blev fuktiga.",
+  "label": "body",
+  "take": 2,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Sen kom tröjorna, lakanen och till och med underkläderna.",
+  "label": "body",
+  "take": 2,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Jag bytte tvättmedel två gånger.",
+  "label": "body",
+  "take": 2,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Jag skyllde på Molly, för hela huset luktade ju blöt päls.",
+  "label": "body",
+  "take": 2,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Och jag började tvätta om ren tvätt, bara för säkerhets skull.",
+  "label": "body",
+  "take": 2,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "En dag kramade jag om en väninna, och hon backade ett halvt steg.",
+  "label": "body",
+  "take": 3,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Hon sa ingenting.",
+  "label": "body",
+  "take": 3,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Men jag förstod precis.",
+  "label": "body",
+  "take": 3,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Efter det luktade jag på tröjan innan jag gick hemifrån.",
+  "label": "body",
+  "take": 3,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Barnbarnens lakan tvättade jag två gånger innan de kom.",
+  "label": "body",
+  "take": 3,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Till slut fasade jag för tvättdagen.",
+  "label": "body",
+  "take": 3,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Jag gjorde allt man ska göra.",
+  "label": "body",
+  "take": 4,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Extra sköljning, ättika och klorin på gummilisten.",
+  "label": "body",
+  "take": 4,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Jag körde maskinen tom på nittio grader.",
+  "label": "body",
+  "take": 4,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Och varje månad la jag i en maskinrengörare från butiken.",
+  "label": "body",
+  "take": 4,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Lukten försvann i en dag eller två.",
+  "label": "body",
+  "take": 4,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Sen var den tillbaka.",
+  "label": "body",
+  "take": 4,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Då ringde jag en tekniker, för jag var säker på att maskinen var trasig.",
+  "label": "body",
+  "take": 4,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Han hette Danny och hade lagat tvättmaskiner i nitton år.",
+  "label": "body",
+  "take": 5,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Han öppnade luckan, luktade och vände sig mot mig.",
+  "label": "body",
+  "take": 5,
+  "k": 1
+ },
+ {
+  "voice": "D",
+  "text": "Har du djur hemma?",
+  "label": "body",
+  "take": 99,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Ja, en hund, sa jag.",
+  "label": "body",
+  "take": 5,
+  "k": 2
+ },
+ {
+  "voice": "D",
+  "text": "Då är det inget fel på maskinen. Du långkokar kläderna i mögel.",
+  "label": "body",
+  "take": 99,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Jag tittade på honom som om han inte var klok.",
+  "label": "body",
+  "take": 5,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Jag hade ju just räknat upp allt jag gjorde för att hålla den ren.",
+  "label": "body",
+  "take": 5,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Han sa inget mer.",
+  "label": "body",
+  "take": 6,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Han drog bara undan gummilisten.",
+  "label": "body",
+  "take": 6,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Under den låg ett tjockt, slemmigt, gråbrunt lager.",
+  "label": "body",
+  "take": 6,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Tvättmedel, sköljmedel och Mollys hår, hoppackat i vecken.",
+  "label": "body",
+  "take": 6,
+  "k": 3
+ },
+ {
+  "voice": "D",
+  "text": "Det där är en tredjedel. Resten sitter där du aldrig kommer åt.",
+  "label": "body",
+  "take": 99,
+  "k": 3
+ },
+ {
+  "voice": "D",
+  "text": "Bakom trumman, i yttertrumman och nere i avloppet.",
+  "label": "body",
+  "take": 99,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Han förklarade att det finns ett slutet utrymme mellan trumman och höljet.",
+  "label": "body",
+  "take": 7,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Det försluts på fabriken, och vattnet forsar igenom det vid varje tvätt.",
+  "label": "body",
+  "take": 7,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "I ett hem med hund packas hår, hudfett och mjäll in där, tvätt efter tvätt.",
+  "label": "body",
+  "take": 7,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Bakterier och mögel lever på det.",
+  "label": "body",
+  "take": 7,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Och vattnet bär med sig alltihop ut i kläderna.",
+  "label": "body",
+  "take": 7,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Det var alltså inte tvätten som luktade.",
+  "label": "body",
+  "take": 7,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det var maskinen.",
+  "label": "body",
+  "take": 7,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Sen bad han att få se vad jag brukade rengöra med.",
+  "label": "body",
+  "take": 8,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Jag hämtade kartongen, och han vände på den.",
+  "label": "body",
+  "take": 8,
+  "k": 1
+ },
+ {
+  "voice": "D",
+  "text": "Läs innehållet. Syrebaserat blekmedel.",
+  "label": "body",
+  "take": 99,
+  "k": 5
+ },
+ {
+  "voice": "D",
+  "text": "Det är samma ämne i de tre stora märkena, och formeln är från nittonhundrafyra.",
+  "label": "body",
+  "take": 99,
+  "k": 6
+ },
+ {
+  "voice": "D",
+  "text": "Det tar tvålrester och kalk. Men hår är protein och mjäll är fett, och det rår blekmedel inte på.",
+  "label": "body",
+  "take": 99,
+  "k": 7
+ },
+ {
+  "voice": "N",
+  "text": "Det var då jag blev arg.",
+  "label": "body",
+  "take": 8,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Inte på Danny, utan på alla år jag hade betalat för skum och parfym.",
+  "label": "body",
+  "take": 8,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Varje gång lukten kom tillbaka hade jag köpt en ny kartong.",
+  "label": "body",
+  "take": 8,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Jag frågade om han tänkte skruva isär hela maskinen.",
+  "label": "body",
+  "take": 9,
+  "k": 0
+ },
+ {
+  "voice": "D",
+  "text": "Nej. Det enda som tar bort källan är enzymer.",
+  "label": "body",
+  "take": 99,
+  "k": 8
+ },
+ {
+  "voice": "N",
+  "text": "Han la en liten tablett i den tomma trumman och startade ett varmt program.",
+  "label": "body",
+  "take": 9,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Den fräste till, och skummet letade sig in bakom trumman, in i gummilisten och ner i avloppet.",
+  "label": "body",
+  "take": 9,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Medan programmet gick förklarade han vad som hände där inne.",
+  "label": "body",
+  "take": 9,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Tre enzymer, med varsitt jobb.",
+  "label": "body",
+  "take": 9,
+  "k": 4
+ },
+ {
+  "voice": "D",
+  "text": "Alfa-amylas löser upp hinnan av tvättmedel och sköljmedel som håller fast allt.",
+  "label": "body",
+  "take": 99,
+  "k": 9
+ },
+ {
+  "voice": "D",
+  "text": "Proteas bryter ner proteinet i håren, så att de spolas ut i stället för att sitta kvar.",
+  "label": "body",
+  "take": 99,
+  "k": 10
+ },
+ {
+  "voice": "D",
+  "text": "Och lipas tar bort fettet som bakterierna lever på.",
+  "label": "body",
+  "take": 99,
+  "k": 11
+ },
+ {
+  "voice": "D",
+  "text": "Ett blottar, ett förstör och ett svälter ut resten.",
+  "label": "body",
+  "take": 99,
+  "k": 12
+ },
+ {
+  "voice": "N",
+  "text": "Han sa att samma sorts enzymer togs fram av NASA, för slutna vattensystem där inget starkt fick användas.",
+  "label": "body",
+  "take": 10,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Sjukhus och tvätterier har använt dem i åratal.",
+  "label": "body",
+  "take": 10,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "När programmet var klart höll han slangen över en hink.",
+  "label": "body",
+  "take": 11,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Vattnet som kom ut var nästan svart.",
+  "label": "body",
+  "take": 11,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Det var varken smuts eller tvål.",
+  "label": "body",
+  "take": 11,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Det var hår, fett och mjäll som hade suttit bakom trumman i månader.",
+  "label": "body",
+  "take": 11,
+  "k": 3
+ },
+ {
+  "voice": "D",
+  "text": "Blekmedel hade kunnat gå i ett år utan att få ut det där.",
+  "label": "body",
+  "take": 99,
+  "k": 13
+ },
+ {
+  "voice": "N",
+  "text": "Jag stod bara och stirrade ner i hinken.",
+  "label": "body",
+  "take": 11,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Morgonen efter tvättade jag handdukar.",
+  "label": "body",
+  "take": 12,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "De luktade ingenting.",
+  "label": "body",
+  "take": 12,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Inte unket och inte parfym, bara rent.",
+  "label": "body",
+  "take": 12,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Sen tvättade jag Mollys filt och borrade ner ansiktet i den.",
+  "label": "body",
+  "take": 12,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Den var ren på riktigt, för första gången på flera år.",
+  "label": "body",
+  "take": 12,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Jag ringde Danny bara för att berätta det.",
+  "label": "body",
+  "take": 12,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Nu kör jag en tablett i månaden, precis som han sa.",
+  "label": "body",
+  "take": 13,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Den är skonsam mot maskinen, utan blekmedel och starka kemikalier.",
+  "label": "body",
+  "take": 13,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag som gör den för hem med husdjur.",
+  "label": "body",
+  "take": 13,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Över femtontusen kunder har redan bytt.",
+  "label": "body",
+  "take": 13,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Just nu är det köp två, få två, med fri frakt.",
+  "label": "body",
+  "take": 13,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Det blir runt tvåhundrafemtio kronor paketet, och du har trettio dagars pengarna-tillbaka-garanti.",
+  "label": "body",
+  "take": 13,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Så om du också fasar för tvättdagen: det är inte dig det är fel på, och det är inte hunden.",
+  "label": "body",
+  "take": 13,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Klicka på länken och testa själv.",
+  "label": "body",
+  "take": 13,
+  "k": 7
+ }
+]

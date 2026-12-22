@@ -1,0 +1,37 @@
+{
+ "bed": "/home/user/Admin/leverans/underlag/musik_vinnare/musik_b3-C3.mp3",
+ "bed_ss": 20,
+ "bed_db": -23,
+ "overlays": [
+  [
+   "gfx/lab_hook_{H}.png",
+   0,
+   "hookend"
+  ],
+  [
+   "gfx/lab_tekniker.png",
+   "Jag har lagat tvättmaskiner|start|-0.12",
+   "Jag har lagat tvättmaskiner|end|0.25"
+  ],
+  [
+   "gfx/lab_q1.png",
+   "Första frågan kom direkt|start|-0.12",
+   "Jag tog av panelen|start|-0.1"
+  ],
+  [
+   "gfx/lab_q2.png",
+   "Sen kom andra frågan|start|-0.12",
+   "Hon öppnade skåpet|start|-0.1"
+  ],
+  [
+   "gfx/lab_q3.png",
+   "Jag tog fram en tablett|start|-0.12",
+   "Det är en bra fråga|start|-0.1"
+  ],
+  [
+   "gfx/lab_hink.png",
+   "Titta på vad som kom ut|start|-0.12",
+   "Tre år av det du såg|end|0.25"
+  ]
+ ]
+}

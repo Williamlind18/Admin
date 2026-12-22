@@ -1,0 +1,142 @@
+[
+ {
+  "voice": "N",
+  "text": "Ättika, butikens tablett och en enzymtablett mot samma beläggning.",
+  "label": "H1",
+  "take": 1,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Bara en av dem klarade det.",
+  "label": "H1",
+  "take": 1,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Jag testade tre sätt att få bort det här ur en hundägares tvättmaskin.",
+  "label": "H2",
+  "take": 1,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Två av dem har du förmodligen redan provat.",
+  "label": "H2",
+  "take": 1,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Så här långt kommer du med ättika.",
+  "label": "H3",
+  "take": 1,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Och så här långt kommer du med butikens tabletter.",
+  "label": "H3",
+  "take": 1,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Jag har lagat tvättmaskiner i nitton år.",
+  "label": "body",
+  "take": 2,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Det här är sex månaders beläggning i en hundägares maskin: hår, hudfett och tvättmedelsrester.",
+  "label": "body",
+  "take": 2,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Först ättika.",
+  "label": "body",
+  "take": 2,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Den späds ut i vattnet och tar bara det översta lagret.",
+  "label": "body",
+  "take": 2,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Sen en vanlig maskinrengörare från butiken.",
+  "label": "body",
+  "take": 2,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Den är syreblekmedel, som löser kalk och tvål men varken protein eller fett.",
+  "label": "body",
+  "take": 2,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det mesta sitter kvar.",
+  "label": "body",
+  "take": 2,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Till sist en enzymtablett.",
+  "label": "body",
+  "take": 3,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Ett enzym löser hinnan, ett bryter ner håren och ett tar fettet som bakterierna lever på.",
+  "label": "body",
+  "take": 3,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Efter en enda körning ser det ut så här.",
+  "label": "body",
+  "take": 3,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Det där slipper du tvätta dina kläder i.",
+  "label": "body",
+  "take": 3,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Tabletten heter Maskinrent och kommer från Norrtvätt.",
+  "label": "body",
+  "take": 3,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Just nu är det köp två, få två, med fri frakt och trettio dagars pengarna-tillbaka-garanti.",
+  "label": "body",
+  "take": 3,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Klicka på länken och se vad som kommer ut ur din maskin.",
+  "label": "body",
+  "take": 3,
+  "k": 6
+ }
+]

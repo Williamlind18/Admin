@@ -1,0 +1,84 @@
+# B14 C4 Tre tecken. Y = textfri_video70 (Bobby). Only shots of at least ~1 s; hooks use shots the body leaves free.
+!avoid Y 267.45, Y 274.90, Y 277.65, Y 278.86, Y 279.73, Y 281.03, Y 284.46, Y 298.63, Y 301.70, Y 302.76, Y 325.96
+H1.0 | Y 3.30, Y 5.30, Y 48.86   # Bobby och kunden
+H1.1 | ~D 96.70, A 219.65, A 218.11   # hundar
+H2.0 | Y 3.30, Y 5.30, Y 48.86   # Bobby och kunden
+H2.1 | !Y 7.73, Y 0.05                                              # Bobby
+H2.2 | Y 86.73, Y 77.50, Y 0.05, A 145.24, A 146.33   # maskinen
+H3.0 | Y 37.56, Y 38.60, Y 40.40                                    # luktar på tvätten
+H3.1 | Y 224.46, !Y 215.23                                          # gummilisten
+=Jag heter Bobby | Y 8.66, Y 10.10                                  # Bobby vid bilen, på väg in
+=Innan ett företag betalar | Y 51.53, Y 14.97                       # Bobby inspekterar
+=Det är jag | Y 11.76                                               # Bobby
+=Jag har gjort det i tio år | Y 23.16                               # Bobby med kunden
+=Och i hem med husdjur låter | ~D 96.70, Y 17.70                    # hund, kvinna vid maskinen
+=Maskinen luktar mögel | Y 19.36, ~A 223.28                         # filt, kvinna
+=Så jag letar efter tre saker | Y 13.70, Y 14.97                    # inspektion
+=Det första tecknet behöver | Y 0.05                                # trumman
+=Jag frågar om lukten försvinner | Y 136.53, Y 134.06               # maskinrengörare
+=Svaret är nästan alltid ja | Y 67.23                               # luktar på tröjan
+=Sen kommer den tillbaka | Y 69.70                                  # grimas
+=En trasig maskin beter sig | Y 80.60, Y 77.50                      # maskinen
+=Det gör något som lever | Y 94.86                        # bakterier
+=Det andra tecknet sitter | Y 213.73, Y 215.97                      # gummilisten
+=Jag viker undan den | Y 225.83, Y 228.43                           # finger längs vecket
+=Är det en grå, hal hinna | Y 222.96, Y 221.70                      # beläggning
+=För det du ser i gummilisten | Y 142.43, Y 75.83                   # beläggning längre in
+=Bakom trumman finns ett slutet | Y 74.70, Y 100.53                 # yttertrumman
+=Du kan inte se det | Y 81.90, Y 82.96                              # beläggning
+=Det tredje tecknet är handdukarna | Y 36.50, ~A 221.85             # handdukar
+=Luktar de redan innan | Y 46.43, Y 104.83                          # luktar
+=Då har de tvättats i samma | Y 108.40                   # tvätt i trumman
+=Stämmer två av tre vet jag | Y 48.86                               # Bobby och kunden
+=Och då måste jag säga nej | Y 51.53                                # Bobby
+=Så här går det till | Y 84.20, Y 85.33                             # trumman
+=Tvätt- och sköljmedel lämnar | Y 44.03, Y 88.20                    # tvättmedel, hinna
+=Djurhåren fastnar i den | Y 86.73                        # hår
+=Mjäll och hudfett lägger sig | A 59.89                   # beläggning
+=När de väl har flyttat in | Y 153.53                     # bakterier
+=Den kallas biofilm | Y 95.96                             # biofilm
+=I ett hem med husdjur kan den | Y 98.70, Y 100.53                  # katt, beläggning
+=Ett ärende har jag aldrig | Y 47.46                                # kvinna
+=En mamma med två schäfrar | Y 16.53, ~D 96.70                      # hundar
+=Alla tre tecknen stämde | Y 53.60, Y 55.23                         # röret, avloppet
+=Jag sa det jag alltid sa | Y 25.66                                 # Bobby vid maskinen
+=Ring en tekniker som plockar | Y 32.80, Y 34.10, Y 35.26           # isärplockning
+=Hon hade redan fått en offert | Y 57.70, ~A 14.80                  # tekniker
+=Så hon fick fortsätta leva | ~A 223.28                   # kvinna
+=Hon hade försökt själv först | Y 113.80, Y 117.23                  # rengöring
+=Ättika, men den späds ut | Y 118.66, Y 115.0-125.0                 # ättika
+=Bikarbonat, som knappt | Y 120.0-125.5                             # bikarbonat
+=Det varma rengöringsprogrammet | Y 125.63, Y 125.6-131.9           # varmt program
+=Och butikens tabletter | Y 132.0-136.4                             # butikshyllan
+=Vänd på paketet | Y 137.70                                         # innehållet
+=Inget av det är gjort för biofilm | Y 144.66, Y 146.76             # skum över beläggningen
+=Det som bryter sönder en biofilm | Y 149.10                        # enzymer
+=De sköljer inte över skölden | Y 156.26, Y 159.36                  # enzymer
+=Varje enzym angriper | Y 184.5-188.7                               # enzymer
+=Tekniken togs fram av NASA | Y 163.50, Y 165.36, Y 167.50          # rymden
+=Sen tog sjukhus och industritvätterier | Y 173.13, Y 175.63, Y 178.43  # sjukhus, tvätteri
+=Och nu har ett litet svenskt | Y 181.13, Y 190.00                  # kartan, tabletten
+=Alfa-amylas bryter ner hinnan | Y 192.16                           # amylas
+=Proteas bryter ner proteinet | Y 200.56                            # proteas
+=Och lipas tar bort fettet | Y 203.36, Y 207.16                     # lipas
+=Första gången jag testade | Y 208.63, Y 210.76, Y 212.50, A 185.08   # frontmatare, tablett
+=Efter ett enda varmt program | Y 217.76                 # svart vatten
+=Flera års hår och gammal | Y 218.90                     # beläggning lossnar
+=Det första jag gjorde efter | Y 244.43, Y 245.80                   # Bobby
+=Jag tog med en kartong själv | Y 247.03, Y 248.30                  # Bobby hos kunden
+=En tablett och ett varmt program | Y 249.76, Y 250.80              # tablett i maskinen
+=Några dagar senare ringde | Y 257.06, Y 259.83                     # kvinna med handduk
+=Handdukarna luktade ingenting | Y 261.66                           # glad kvinna
+=Sen dess har jag alltid en kartong | Y 269.76, Y 270.90            # Bobby vid bilen
+=För ett nej är lättare | Y 273.26, Y 272.20   # Bobby, tablett
+=Ett meddelande har jag sparat | Y 285.73                           # telefon
+=Det kom från en annan kund | Y 288.40, A 223.28   # dottern
+=Ett par veckor efter att jag | Y 291.56, Y 293.10                  # tvätt
+=Dottern låg hopkrupen | !Y 297.73, Y 295.43, A 218.11   # flickan och hunden
+=Det stod bara | A 223.28, ~D 96.70                                # filten
+=Tabletten heter Maskinrent | Y 305.53, Y 304.46, A 198.08, A 199.36, A 203.47, A 130.66   # tablett
+=Över femtontusen kunder | Y 253.06                      # maskinen
+=Just nu är det köp två |-0.28| OFFER 0
+=Så gå och kolla de tre tecknen | Y 310.06, !Y 311.66, Y 22.23, A 31.50   # före/efter, Bobby
+=Stämmer två av dem är den | Y 312.63, Y 314.40, A 145.24   # kvinna, maskinen
+=Klicka på länken | Y 316.50, Y 317.53, Y 320.10, A 216.21   # ren

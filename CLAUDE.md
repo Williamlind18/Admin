@@ -53,6 +53,11 @@
   "ingen ändring". Never write just "stäng av", "ta bort", "pausa" or "behåll". "C1" can be an ad set (batch 11, 13)
   or an ad inside an ad set (batch 4, 8, 12), so always say which. Put this rule in the prompt of every subagent,
   workflow agent and scheduled task that writes such recommendations.
+- **When to pause an ad set** (user, 2026-12-22). Pause only ad sets that get real spend and clearly leak a lot of
+  money. Ad sets that leak only a little stay on, so the campaign has enough to work with. Ads help each other: one
+  ad can start a journey that the winner closes. Before suggesting a pause, check whether it opens journeys for others
+  (Ark first click above last click, the first-click ad set on orders that another ad set closes, Meta's 1d_view as
+  a weak signal). For an ad set that leaks but helps others, take away its floor rather than pausing it.
 
 ## The launch set: the 26 videos every new market gets
 

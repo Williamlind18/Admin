@@ -1,0 +1,50 @@
+Norrtvätt Maskinrent – ny batch 14, C5 "Tre medel" (I1 av b9 C3), svenskt manus, VERSION 1 (utkast för godkännande, 2026-12-22)
+Förälder: b9 C3 (video61, tre medel mot beläggningen, 0:51). Ärvs: demon med samma beläggning och tre medel (ättika,
+butikens tablett, Maskinrent), före/efter, erbjudandet.
+Nytt: formatbyte. Föräldern har två röstrader och resten som text i bild; här berättar en reparatör hela testet och
+förklarar i en mening varför varje medel lyckas eller inte. Manuset är nyskrivet.
+Röst (bekräftas före inläsning): reparatören OvO33bxTqNfwQfoR6mVh (samma röst som förälderns två rader), eleven_v4,
+language_code sv, inga regi-taggar. Två tagningar efter hooktagningen.
+Erbjudande (samma som föräldern, gäller i butiken 2026-12-22): köp två, få två (fyra paket 999 kr), fri frakt, 30 dagar.
+Annonsnamn: nb14_C5_H1_I1-b9C3_sv, _H2_, _H3_. Annonsgrupp: ny batch 14 – C5 (I1 av b9 C3).
+Bild: video61 (behöver en textfri version; förälderns textrutor tas bort). Längd cirka 55–60 s: enzymraden får ett kort
+enzymklipp ur biblioteket, eftersom originalet bara är 51 s.
+
+TAGNING 1 – tre hooks (alla leder in i "Jag har lagat tvättmaskiner i nitton år.")
+
+H1 (resultatet):
+Ättika, butikens tablett och en enzymtablett mot samma beläggning.
+Bara en av dem klarade det.
+
+H2 (auktoritet, avataren):
+Jag testade tre sätt att få bort det här ur en hundägares tvättmaskin.
+Två av dem har du förmodligen redan provat.
+
+H3 (beviset först):
+Så här långt kommer du med ättika.
+Och så här långt kommer du med butikens tabletter.
+
+Bild: H1 de tre medlen på rad framför beläggningen; H2 beläggningen i närbild; H3 klippen efter ättikan och efter
+butikens tablett direkt (förälderns klipp vid 11–21 s), utan förälderns textrutor.
+
+TAGNING 2 – testet
+Jag har lagat tvättmaskiner i nitton år.
+Det här är sex månaders beläggning i en hundägares maskin: hår, hudfett och tvättmedelsrester.
+Först ättika.
+Den späds ut i vattnet och tar bara det översta lagret.
+Sen en vanlig maskinrengörare från butiken.
+Den är syreblekmedel, som löser kalk och tvål men varken protein eller fett.
+Det mesta sitter kvar.
+Bild: förälderns klipp vid 6–11 s (beläggningen), 11–16 s (ättikan) och 16–22 s (butikens tablett).
+
+TAGNING 3 – enzymerna och erbjudandet
+Till sist en enzymtablett.
+Ett enzym löser hinnan, ett bryter ner håren och ett tar fettet som bakterierna lever på.
+Efter en enda körning ser det ut så här.
+Det där slipper du tvätta dina kläder i.
+Tabletten heter Maskinrent och kommer från Norrtvätt.
+Just nu är det köp två, få två, med fri frakt och trettio dagars pengarna-tillbaka-garanti.
+Klicka på länken och se vad som kommer ut ur din maskin.
+Bild: förälderns klipp vid 22–26 s (Maskinrent-körningen), ett kort enzymklipp ur biblioteket, 32–36 s (före/efter med
+skyltarna FÖRE / EFTER), sedan EN erbjudandebild (NORRTVÄTT-loggan, förpackningen, KÖP 2 FÅ 2, FRI FRAKT, 30 DAGAR,
+4,8/5 · 15 000+ nöjda kunder). Slutar på erbjudandebilden; ingen extra slutbild.

@@ -59,11 +59,12 @@ Manus: `lansering_<språk>/manus/manus_<annons>_<språk>.txt`, varje mening med 
 - **Musik** som i den svenska annonsen, i samma läge och med samma nivå mot rösten; ljudstyrkan matchad mot den svenska.
 - **Undertexter:** 1–3 ord i Montserrat ExtraBold, på samma höjd som de svenska.
 
-## Att kontrollera före publicering
+## Påståenden
 
-- Korten i A5 C5 och skylten i A4 C4 visar **"4,8 av 5" och "+15 000 kunder"**, siffror från Sverige. Stämmer de för
-  ScandiWash i de nya länderna, eller ska de bort?
-- A3 C3 och A5 C5 nämner NASA-forskningen, och A3 C1 och A3 C2 att tabletterna är säkra för enskilda avlopp, precis som de svenska.
+- Korten i A5 C5 och skylten i A4 C4 visar **"4,8 av 5" och "+15 000 kunder"**, samma siffror som i Sverige. De behålls
+  i de nya länderna (beslut 2026-12-22).
+- A3 C3 och A5 C5 nämner NASA-forskningen, och A3 C1 och A3 C2 att tabletterna är säkra för enskilda avlopp, precis som
+  de svenska.
 
 ## Flödesspärr (`check_vo_flow`)
 

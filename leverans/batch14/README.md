@@ -10,10 +10,10 @@ Varje annons ligger som full kvalitet (1080x1920, under 100 MB) med en .srt bred
 
 | Koncept | Förälder | Mapp | H1 | H2 | H3 |
 |---|---|---|---|---|---|
-| C1 Tvättdagen | b8.1 C2 (video52, Danny) | `C1_tvattdagen/` | 4:52 | 4:53 | 4:53 |
+| C1 Tvättdagen | b8.1 C2 (video52, Danny) | `C1_tvattdagen/` | 4:53 | 4:54 | 4:54 |
 | C2 Tre frågor | b4 C2 (video22, teknikern) | `C2_tre-fragor/` | 3:50 | 3:47 | 3:49 |
 | C3 Såg ren ut | b5 C6 (video39, "det här kom ut") | `C3_sag-ren-ut/` | 1:56 | 1:55 | 1:55 |
-| C4 Tre tecken | b12.1 C5 (video70, Bobby) | `C4_tre-tecken/` | 4:43 | 4:42 | 4:41 |
+| C4 Tre tecken | b12.1 C5 (video70, Bobby) | `C4_tre-tecken/` | 4:44 | 4:43 | 4:42 |
 | C5 Tre medel | b9 C3 (video61, tre medel) | `C5_tre-medel/` | 0:58 | 0:58 | 0:56 |
 
 Filnamn: `nb14_C<n>_H<m>_I<k>-<förälder>_sv.mp4`, t.ex. `nb14_C4_H2_I1-b12.1C5_sv.mp4`.

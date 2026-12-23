@@ -54,3 +54,21 @@ och `manus_b14_c*.txt`. Kedjan är batch 12:s (`../batch12/README.md`) med de ä
 - Musik: C1 b1 C3 från 0 s, C2 b3 C3 från 20 s, C3 b5 C2, C4 b4 C2 (loopad), C5 b5.1 C3.
 - Undertexter: `capfix.json` per koncept från `tools/capsplit.py` (1–3 ord, aldrig före en verbpartikel som "ut",
   "ner", "upp").
+
+## Omrensning av textrester (2026-12-23)
+Användaren såg rester av gamla texter. Alla 818 källavsnitt som de 15 annonserna använder söktes igenom med OCR
+(`tools/scan_text.py`, tesseract med `OMP_THREAD_LIMIT=1`; utan den tog varje bild 40 s) och med kontaktark. Fynd och åtgärd:
+- **video52 och video39:** vita Uproot-piller som den första LaMa-omgången missade (piller på ljus botten, och "right
+  enzyme" låg på y 0,85, utanför masken). Vmake `SKM0002` kördes på originalen; `tools/remnant_masks.py` tar de ytor där
+  Vmake ändrade originalet men vår version inte gjorde det, bara centrerade enradiga piller med mörk text på ljus botten
+  (så att förpackningstext som affresh-ingredienserna inte rörs), och LaMa rensar dem. 15 ställen i video52, 2 i video39.
+- **De textfria vinnarna:** Vmakes suddiga fläckar där de svenska captionsen låg; i b4 C2 också bandet där de engelska
+  captionsen suddades redan i den svenska annonsen (hittades genom att para varje bildruta med Uproots original,
+  `tools/align_frames.py` + `tools/diff_masks.py`). Se `leverans/underlag/textfri_vinnare/README.md`.
+- **Gamla svenska skyltar i biblioteksklipp:** ALFA-AMYLAS (textfri_07), "Ett litet / svenskt företag" och en vit rand på
+  kartan (textfri_08), rubrikrutan på affresh-kartongen (textfri_04); fasta masker och LaMa. Dessutom det grå bandet
+  över benen i första klippet av textfri_11 och hookbandet överst i b4 C2:s första 6,6 s (hittades vid kontrollsökningen
+  efter första omrenderingen; C1, C2 H2, C3, C4 och C5 H2 renderades om igen).
+- **Kvar med flit:** text på förpackningar och maskiner (användaren 2026-12-11), "Veo"-märket i hörnet på ett AI-klipp.
+- Alla 15 annonser renderades om med de rensade källorna (`run_clean.sh`; segmentcachen måste tömmas när en källa byts,
+  eftersom nyckeln bara är källbokstav, startpunkt, längd och tempo).

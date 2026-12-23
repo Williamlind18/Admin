@@ -57,4 +57,6 @@ Filnamn: `nb14_C<n>_H<m>_I<k>-<förälder>_sv.mp4`, t.ex. `nb14_C4_H2_I1-b12.1C5
 
 C4 har många korta klipp eftersom förälderns Bobby-film är snabbklippt (de flesta av dess klipp är under en sekund).
 
-**Kvar i bilden:** en liten "Veo"-märkning i hörnet på ett AI-klipp ur video39 (C3, under alfa-amylas), samma som i föräldern.
+**Textrester borttagna 2026-12-23:** kvarglömda engelska textpiller (C1, C3), Vmakes suddiga fläckar på captionhöjden (mest C2) och tre gamla svenska skyltar (C1, C4, C5) är borta och alla 15 är omrenderade. Se `leverans/underlag/batch14/README.md`.
+
+**Kvar i bilden med flit:** text på förpackningar och maskiner, och en liten "Veo"-märkning i hörnet på ett AI-klipp ur video39 (C3, under alfa-amylas), samma som i föräldern.

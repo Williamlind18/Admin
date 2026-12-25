@@ -1,0 +1,86 @@
+# ScandiWash MachineClean – A3-C4 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Na bijna twintig jaar als wasmachinemonteur kan ik je muffe was verklaren met drie redenen.
+   (sv 0.1 s) Efter snart tjugo år som tvättmaskinsreparatör kan jag förklara din unkna tvätt med tre anledningar.
+
+2. Heb je huisdieren en ruiken je kleren naar schimmel elke keer dat ze uit de was komen, dan verbeeld je je dat niet.
+   (sv 6.2 s) Har du husdjur och luktar kläderna mögel varje gång de kommer ur tvätten så inbillar du dig inte.
+
+3. Ik heb alles gezien.
+   (sv 11.4 s) Jag har sett allt.
+
+4. En er zijn drie redenen waarom je de geur nooit kwijtraakt, hoe hard je het ook probeert.
+   (sv 12.8 s) Och det finns tre anledningar till att du aldrig blir av med lukten hur mycket du än försöker.
+
+5. Reden nummer één. De geur komt niet van je kleren.
+   (sv 17.8 s) Anledning nummer ett. Lukten kommer inte från dina kläder.
+
+6. Hij komt uit een afgesloten ruimte die achter de trommel zit.
+   (sv 21.5 s) Den kommer från ett stängt utrymme bakom trumman.
+
+7. Je ziet het niet, je kunt er niet bij en het droogt nooit.
+   (sv 24.6 s) Du ser det inte, du når det inte och det torkar aldrig.
+
+8. Daar groeit bij elke was een biologische laag, en stukjes daarvan komen terug in je kleren.
+   (sv 28.1 s) Där växer ett biologiskt lager för varje tvätt och bitar av beläggningen följer med tillbaka in i kläderna.
+
+9. Met huisdieren groeit het nog sneller, want het huidvet in de dierenharen werkt als een natuurlijke lijm.
+   (sv 34.1 s) Har du husdjur växer det ännu fortare, för hudfettet i djurhåren fungerar som ett naturligt lim.
+
+10. Het plakt de haren vast in de trommel en voedt de bacteriën die de geur veroorzaken.
+   (sv 39.9 s) Det klistrar fast håret i trumman och ger mat åt bakterierna som orsakar lukten.
+
+11. Reden nummer twee. De meeste reinigingstabletten zijn waardeloos tegen dierenhaar.
+   (sv 44.6 s) Anledning nummer två. De flesta rengöringstabletter är värdelösa mot djurhår.
+
+12. De tabletten uit de winkel zijn zuurstofbleekmiddel.
+   (sv 49.4 s) Tabletterna du köper i butiken är syreblekmedel.
+
+13. Dat lost zeepresten en kalk op, maar kan niet op tegen de keratine en het huidvet in dierenhaar.
+   (sv 52.5 s) Det löser upp tvålrester och kalk men rår inte på keratinet och hudfettet i djurhåren.
+
+14. In plaats daarvan spoelt het alleen over de aanslag en brengt het de stank terug naar je kleren.
+   (sv 58.0 s) I stället sköljer det bara över beläggningen och för stanken tillbaka till kläderna.
+
+15. Parfum kan de geur een paar dagen maskeren, maar binnen een week is hij terug alsof hij nooit weg was.
+   (sv 62.4 s) Doft kan dölja lukten ett par dagar men inom en vecka är den tillbaka som om den aldrig försvunnit.
+
+16. Reden nummer drie. Maar één ding lost het eiwit en het vet in dierenhaar op: enzymen.
+   (sv 67.8 s) Anledning nummer tre. Bara en sak löser upp proteinet och fettet i djurhår och det är enzymer.
+
+17. Amylase lost de laag van wasmiddel en wasverzachter op.
+   (sv 74.0 s) Amylas löser upp hinnan av tvättmedel och sköljmedel.
+
+18. Protease breekt het eiwit in de dierenharen af.
+   (sv 77.3 s) Proteas bryter ner proteinet i djurhåren.
+
+19. Lipase verwijdert het vet waarvan geurbacteriën leven.
+   (sv 80.1 s) Lipas tar bort fettet som luktbakterierna lever av.
+
+20. Samen zijn ze een echte knock-out voor maanden aan dierenhaar in de machine.
+   (sv 83.5 s) Tillsammans blir de en knockout mot månader av djurhår i maskinen.
+
+21. Dit liep na één enzymwas uit een machine van een jaar oud.
+   (sv 87.6 s) Det här rann ut ur en ettårig maskin efter en enda enzymtvätt.
+
+22. Daarom kozen ruim vijftienduizend klanten voor MachineClean van ScandiWash, en ze komen terug.
+   (sv 91.9 s) Därför har över femton tusen kunder valt Maskinrent från Norrtvätt och de kommer tillbaka.
+
+23. Het is maar één tablet en een heet programma, één keer per maand.
+   (sv 97.2 s) Det är bara en tablett och ett varmt program en gång i månaden.
+
+24. Eén euro zevenentachtig per tablet, voor was die nooit meer muf ruikt.
+   (sv 100.7 s) Runt tjugo kronor per tablett för tvätt du aldrig mer behöver lukttesta.
+
+25. Elke bestelling heeft dertig dagen geld-terug-garantie.
+   (sv 104.9 s) Varje beställning har trettio dagars pengarna-tillbaka-garanti.
+
+26. En nu krijg je vier verpakkingen voor de prijs van twee, plus gratis verzending.
+   (sv 108.4 s) Och just nu får du fyra paket för priset av två plus fri frakt.
+
+27. Klik op de link en pak de aanbieding zolang die geldt.
+   (sv 112.6 s) Klicka på länken nu och säkra erbjudandet medan det gäller.
+
+28. En ben je niet onder de indruk, dan krijg je al je geld terug. Zonder vragen.
+   (sv 116.1 s) Och är du inte imponerad får du hela pengarna tillbaka. Inga frågor.

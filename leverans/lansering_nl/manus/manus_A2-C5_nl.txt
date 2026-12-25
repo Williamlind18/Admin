@@ -1,0 +1,20 @@
+# ScandiWash MachineClean – A2-C5 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Wat, stopt de sale vandaag?
+   (sv 0.1 s) Vadå, slutar rean idag?
+
+2. Ja, de sale stopt vandaag!
+   (sv 1.9 s) Ja, rean slutar idag!
+
+3. Dit is je laatste kans om MachineClean te kopen in de beste sale van ScandiWash ooit.
+   (sv 3.9 s) Det här är sista chansen att köpa Maskinrent på Norrtvätts bästa rea någonsin.
+
+4. Koop er vandaag twee, want dit zijn de laatste uren.
+   (sv 9.2 s) Passa på och köp två idag, för det här är de sista timmarna.
+
+5. Dit is je laatste kans.
+   (sv 12.8 s) Det här är din sista chans.
+
+6. Zo'n aanbieding vind je heel lang niet meer.
+   (sv 14.9 s) Ett sånt här erbjudande hittar du inte på väldigt länge.

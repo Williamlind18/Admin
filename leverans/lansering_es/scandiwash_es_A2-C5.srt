@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:02,109
+¿Cómo? ¿Las rebajas terminan hoy?
+
+2
+00:00:02,187 --> 00:00:04,222
+¡Sí, las rebajas terminan hoy!
+
+3
+00:00:04,272 --> 00:00:05,935
+Es la última oportunidad de comprar
+
+4
+00:00:05,909 --> 00:00:07,870
+MachineClean en las mejores rebajas de
+
+5
+00:00:07,844 --> 00:00:08,763
+ScandiWash.
+
+6
+00:00:09,243 --> 00:00:11,502
+Aprovecha y compra dos hoy, porque son las
+
+7
+00:00:11,476 --> 00:00:12,469
+últimas horas.
+
+8
+00:00:12,869 --> 00:00:14,420
+Es tu última oportunidad.
+
+9
+00:00:14,929 --> 00:00:16,667
+Una oferta así no la vas a ver en mucho
+
+10
+00:00:16,641 --> 00:00:17,262
+tiempo.

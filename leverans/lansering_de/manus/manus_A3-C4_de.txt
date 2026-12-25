@@ -1,0 +1,86 @@
+# ScandiWash MachineClean – A3-C4 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Nach fast zwanzig Jahren als Waschmaschinentechniker erkläre ich dir deine muffige Wäsche mit drei Gründen.
+   (sv 0.1 s) Efter snart tjugo år som tvättmaskinsreparatör kan jag förklara din unkna tvätt med tre anledningar.
+
+2. Hast du Haustiere und riecht die Kleidung nach jeder Wäsche nach Schimmel, bildest du dir das nicht ein.
+   (sv 6.2 s) Har du husdjur och luktar kläderna mögel varje gång de kommer ur tvätten så inbillar du dig inte.
+
+3. Ich kenne alles.
+   (sv 11.4 s) Jag har sett allt.
+
+4. Und es gibt drei Gründe, warum du den Geruch nie loswirst, egal was du versuchst.
+   (sv 12.8 s) Och det finns tre anledningar till att du aldrig blir av med lukten hur mycket du än försöker.
+
+5. Grund Nummer eins. Der Geruch kommt nicht von deiner Kleidung.
+   (sv 17.8 s) Anledning nummer ett. Lukten kommer inte från dina kläder.
+
+6. Er kommt aus einem geschlossenen Raum hinter der Trommel.
+   (sv 21.5 s) Den kommer från ett stängt utrymme bakom trumman.
+
+7. Unsichtbar, unerreichbar und nie trocken.
+   (sv 24.6 s) Du ser det inte, du når det inte och det torkar aldrig.
+
+8. Dort wächst mit jeder Wäsche eine biologische Schicht, und Stücke davon landen wieder in deiner Kleidung.
+   (sv 28.1 s) Där växer ett biologiskt lager för varje tvätt och bitar av beläggningen följer med tillbaka in i kläderna.
+
+9. Mit Haustieren geht es noch schneller, denn das Hautfett in den Tierhaaren wirkt wie ein natürlicher Klebstoff.
+   (sv 34.1 s) Har du husdjur växer det ännu fortare, för hudfettet i djurhåren fungerar som ett naturligt lim.
+
+10. Es klebt die Haare an die Trommel und füttert die Bakterien, die den Geruch machen.
+   (sv 39.9 s) Det klistrar fast håret i trumman och ger mat åt bakterierna som orsakar lukten.
+
+11. Grund Nummer zwei. Die meisten Reinigungstabletten helfen nicht gegen Tierhaare.
+   (sv 44.6 s) Anledning nummer två. De flesta rengöringstabletter är värdelösa mot djurhår.
+
+12. Die Tabletten aus dem Laden sind Sauerstoffbleiche.
+   (sv 49.4 s) Tabletterna du köper i butiken är syreblekmedel.
+
+13. Sie lösen Seifenreste und Kalk, kommen aber nicht gegen das Keratin und Hautfett der Tierhaare an.
+   (sv 52.5 s) Det löser upp tvålrester och kalk men rår inte på keratinet och hudfettet i djurhåren.
+
+14. Sie spülen nur über den Belag und bringen den Gestank zurück in die Kleidung.
+   (sv 58.0 s) I stället sköljer det bara över beläggningen och för stanken tillbaka till kläderna.
+
+15. Duft überdeckt den Geruch ein paar Tage, doch nach einer Woche ist er wieder da, als wäre nichts gewesen.
+   (sv 62.4 s) Doft kan dölja lukten ett par dagar men inom en vecka är den tillbaka som om den aldrig försvunnit.
+
+16. Grund Nummer drei. Nur Enzyme können das Protein und das Fett in den Tierhaaren wirklich auflösen.
+   (sv 67.8 s) Anledning nummer tre. Bara en sak löser upp proteinet och fettet i djurhår och det är enzymer.
+
+17. Amylase löst den Film aus Waschmittel und Weichspüler.
+   (sv 74.0 s) Amylas löser upp hinnan av tvättmedel och sköljmedel.
+
+18. Protease baut das Protein der Tierhaare ab.
+   (sv 77.3 s) Proteas bryter ner proteinet i djurhåren.
+
+19. Lipase entfernt das Fett, von dem die Bakterien leben.
+   (sv 80.1 s) Lipas tar bort fettet som luktbakterierna lever av.
+
+20. Zusammen ein Knockout gegen Monate voller Tierhaare.
+   (sv 83.5 s) Tillsammans blir de en knockout mot månader av djurhår i maskinen.
+
+21. Das kam nach einer Enzymwäsche aus einer einjährigen Maschine.
+   (sv 87.6 s) Det här rann ut ur en ettårig maskin efter en enda enzymtvätt.
+
+22. Darum wählen über fünfzehntausend Kunden MachineClean von ScandiWash, und sie kommen wieder.
+   (sv 91.9 s) Därför har över femton tusen kunder valt Maskinrent från Norrtvätt och de kommer tillbaka.
+
+23. Nur eine Tablette und ein heißes Programm im Monat.
+   (sv 97.2 s) Det är bara en tablett och ett varmt program en gång i månaden.
+
+24. Ein Euro siebenundachtzig pro Tablette, für Wäsche ohne Schnuppertest.
+   (sv 100.7 s) Runt tjugo kronor per tablett för tvätt du aldrig mer behöver lukttesta.
+
+25. Jede Bestellung hat dreißig Tage Geld-zurück-Garantie.
+   (sv 104.9 s) Varje beställning har trettio dagars pengarna-tillbaka-garanti.
+
+26. Und gerade gibt es vier Packungen zum Preis von zwei, mit Gratisversand.
+   (sv 108.4 s) Och just nu får du fyra paket för priset av två plus fri frakt.
+
+27. Klick auf den Link und sichere dir das Angebot.
+   (sv 112.6 s) Klicka på länken nu och säkra erbjudandet medan det gäller.
+
+28. Bist du nicht beeindruckt, bekommst du dein ganzes Geld zurück. Ohne Fragen.
+   (sv 116.1 s) Och är du inte imponerad får du hela pengarna tillbaka. Inga frågor.

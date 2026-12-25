@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:01,841
+Wat, stopt de sale vandaag?
+
+2
+00:00:01,971 --> 00:00:04,153
+Ja, de sale stopt vandaag!
+
+3
+00:00:04,241 --> 00:00:06,233
+Dit is je laatste kans om MachineClean te
+
+4
+00:00:06,171 --> 00:00:08,277
+kopen in de beste sale van ScandiWash
+
+5
+00:00:08,253 --> 00:00:08,731
+ooit.
+
+6
+00:00:09,202 --> 00:00:11,195
+Koop er vandaag twee, want dit zijn de
+
+7
+00:00:11,132 --> 00:00:12,251
+laatste uren.
+
+8
+00:00:12,755 --> 00:00:14,467
+Dit is je laatste kans.
+
+9
+00:00:14,921 --> 00:00:16,648
+Zo'n aanbieding vind je heel lang niet
+
+10
+00:00:16,624 --> 00:00:17,102
+meer.

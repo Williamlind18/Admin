@@ -1,0 +1,20 @@
+# ScandiWash MachineClean – A2-C5 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Moment, der Sale endet heute?
+   (sv 0.1 s) Vadå, slutar rean idag?
+
+2. Ja, der Sale endet heute!
+   (sv 1.9 s) Ja, rean slutar idag!
+
+3. Das ist die letzte Chance, MachineClean im besten Sale von ScandiWash zu kaufen.
+   (sv 3.9 s) Det här är sista chansen att köpa Maskinrent på Norrtvätts bästa rea någonsin.
+
+4. Greif zu und kauf heute zwei, denn das sind die letzten Stunden.
+   (sv 9.2 s) Passa på och köp två idag, för det här är de sista timmarna.
+
+5. Das ist deine letzte Chance.
+   (sv 12.8 s) Det här är din sista chans.
+
+6. So ein Angebot findest du so bald nicht wieder.
+   (sv 14.9 s) Ett sånt här erbjudande hittar du inte på väldigt länge.

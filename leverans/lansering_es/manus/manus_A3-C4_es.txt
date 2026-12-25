@@ -1,0 +1,86 @@
+# ScandiWash MachineClean – A3-C4 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Después de casi veinte años reparando lavadoras, puedo explicarte tu ropa con olor a humedad con tres razones.
+   (sv 0.1 s) Efter snart tjugo år som tvättmaskinsreparatör kan jag förklara din unkna tvätt med tre anledningar.
+
+2. Si tienes mascotas y tu ropa huele a moho cada vez que sale de la lavadora, no son imaginaciones tuyas.
+   (sv 6.2 s) Har du husdjur och luktar kläderna mögel varje gång de kommer ur tvätten så inbillar du dig inte.
+
+3. Lo he visto todo.
+   (sv 11.4 s) Jag har sett allt.
+
+4. Y hay tres razones por las que nunca te libras del olor, por mucho que lo intentes.
+   (sv 12.8 s) Och det finns tre anledningar till att du aldrig blir av med lukten hur mycket du än försöker.
+
+5. Razón número uno. El olor no viene de tu ropa.
+   (sv 17.8 s) Anledning nummer ett. Lukten kommer inte från dina kläder.
+
+6. Viene de un espacio cerrado que hay detrás del tambor.
+   (sv 21.5 s) Den kommer från ett stängt utrymme bakom trumman.
+
+7. No lo ves, no llegas a él y nunca llega a secarse.
+   (sv 24.6 s) Du ser det inte, du når det inte och det torkar aldrig.
+
+8. Ahí crece una capa biológica con cada lavado, y trozos de esa capa vuelven a meterse en tu ropa.
+   (sv 28.1 s) Där växer ett biologiskt lager för varje tvätt och bitar av beläggningen följer med tillbaka in i kläderna.
+
+9. Con mascotas crece todavía más rápido, porque la grasa de la piel en el pelo funciona como un pegamento natural.
+   (sv 34.1 s) Har du husdjur växer det ännu fortare, för hudfettet i djurhåren fungerar som ett naturligt lim.
+
+10. Pega el pelo al tambor y da de comer a las bacterias que causan el mal olor.
+   (sv 39.9 s) Det klistrar fast håret i trumman och ger mat åt bakterierna som orsakar lukten.
+
+11. Razón número dos. La mayoría de pastillas limpiadoras no sirven contra el pelo de mascota.
+   (sv 44.6 s) Anledning nummer två. De flesta rengöringstabletter är värdelösa mot djurhår.
+
+12. Las pastillas que compras en la tienda son blanqueador de oxígeno.
+   (sv 49.4 s) Tabletterna du köper i butiken är syreblekmedel.
+
+13. Disuelven restos de jabón y cal, pero no pueden con la queratina ni con la grasa del pelo.
+   (sv 52.5 s) Det löser upp tvålrester och kalk men rår inte på keratinet och hudfettet i djurhåren.
+
+14. En vez de eso solo enjuagan por encima de la capa y devuelven la peste a tu ropa.
+   (sv 58.0 s) I stället sköljer det bara över beläggningen och för stanken tillbaka till kläderna.
+
+15. El perfume tapa el olor un par de días, pero en una semana vuelve como si nunca se hubiera ido.
+   (sv 62.4 s) Doft kan dölja lukten ett par dagar men inom en vecka är den tillbaka som om den aldrig försvunnit.
+
+16. Razón número tres. Solo una cosa disuelve la proteína y la grasa del pelo de mascota, y son las enzimas.
+   (sv 67.8 s) Anledning nummer tre. Bara en sak löser upp proteinet och fettet i djurhår och det är enzymer.
+
+17. La amilasa disuelve la película de detergente y suavizante.
+   (sv 74.0 s) Amylas löser upp hinnan av tvättmedel och sköljmedel.
+
+18. La proteasa descompone la proteína del pelo.
+   (sv 77.3 s) Proteas bryter ner proteinet i djurhåren.
+
+19. La lipasa elimina la grasa de la que viven las bacterias del olor.
+   (sv 80.1 s) Lipas tar bort fettet som luktbakterierna lever av.
+
+20. Juntas son un golpe definitivo contra meses de pelo en la lavadora.
+   (sv 83.5 s) Tillsammans blir de en knockout mot månader av djurhår i maskinen.
+
+21. Esto salió de una lavadora de un año después de un solo lavado con enzimas.
+   (sv 87.6 s) Det här rann ut ur en ettårig maskin efter en enda enzymtvätt.
+
+22. Por eso más de quince mil clientes han elegido MachineClean de ScandiWash, y repiten.
+   (sv 91.9 s) Därför har över femton tusen kunder valt Maskinrent från Norrtvätt och de kommer tillbaka.
+
+23. Es solo una pastilla y un programa caliente una vez al mes.
+   (sv 97.2 s) Det är bara en tablett och ett varmt program en gång i månaden.
+
+24. Solo un euro con ochenta y siete por pastilla, para ropa que nunca más tendrás que oler.
+   (sv 100.7 s) Runt tjugo kronor per tablett för tvätt du aldrig mer behöver lukttesta.
+
+25. Cada pedido tiene treinta días de garantía de devolución.
+   (sv 104.9 s) Varje beställning har trettio dagars pengarna-tillbaka-garanti.
+
+26. Y ahora mismo tienes cuatro paquetes al precio de dos, más envío gratis.
+   (sv 108.4 s) Och just nu får du fyra paket för priset av två plus fri frakt.
+
+27. Haz clic en el enlace ahora y asegura la oferta mientras dure.
+   (sv 112.6 s) Klicka på länken nu och säkra erbjudandet medan det gäller.
+
+28. Y si no te convence, te devolvemos todo tu dinero. Sin preguntas.
+   (sv 116.1 s) Och är du inte imponerad får du hela pengarna tillbaka. Inga frågor.

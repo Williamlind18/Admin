@@ -1,0 +1,194 @@
+# ScandiWash MachineClean – A5-C4 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Een ruimtevaartuig kan geen water meenemen voor de hele reis, dus het wordt hergebruikt.
+   (sv 0.1 s) En rymdfarkost kan inte ta med vatten för en hel resa, så vattnet återanvänds.
+
+2. Het vuile water loopt in een afgesloten tank, vol huidvet en vuil.
+   (sv 4.8 s) Smutsvattnet rinner ner i en sluten tank, fullt av hudfett och smuts.
+
+3. Dat moet eruit voordat het water weer bruikbaar is.
+   (sv 9.4 s) Allt det måste bort innan vattnet kan användas igen.
+
+4. Bleekmiddel helpt niet, want bleekmiddel haalt niets weg.
+   (sv 12.1 s) Blekmedel hjälper inte, för blekmedel tar inte bort något.
+
+5. Het haalt alleen de kleur weg, het vuil blijft liggen.
+   (sv 15.8 s) Det tar bara bort färgen, smutsen ligger kvar.
+
+6. Je hebt het in je eigen machine gezien.
+   (sv 18.5 s) Du har sett det i din egen maskin.
+
+7. Veeg bleekmiddel over de grijze laag in de rubberen rand, en die vervaagt binnen een minuut.
+   (sv 20.3 s) Torka blekmedel över den grå hinnan i gummilisten, så bleknar den på en minut.
+
+8. Maar haal je vinger over die plek. Nog steeds glibberig.
+   (sv 25.3 s) Men dra fingret över samma ställe. Det är fortfarande halt.
+
+9. De kleur is weg, de laag bleef.
+   (sv 28.6 s) Färgen försvann, men hinnan blev kvar.
+
+10. In de ruimte is dat ook niet goed genoeg.
+   (sv 31.1 s) I rymden duger inte det heller.
+
+11. Er was iets nodig dat het vet afbreekt en het uit de tank haalt.
+   (sv 33.0 s) Man behövde något som bryter ner fettet och för ut det ur tanken.
+
+12. Na jaren zoeken vond men het eindelijk.
+   (sv 36.6 s) Efter flera års letande hittade man det.
+
+13. En dat is precies wat je wasmachine heeft gemist.
+   (sv 39.3 s) Och det är precis det din tvättmaskin har saknat.
+
+14. Net als de tank is je machine een afgesloten, vochtige ruimte vol vet.
+   (sv 42.0 s) Precis som tanken är din maskin ett slutet, fuktigt utrymme där fett samlas.
+
+15. Rond de trommel zit een buitenkuip, met een spleet ertussen.
+   (sv 46.7 s) Runt trumman sitter en yttre behållare, med en springa mellan dem.
+
+16. Bij elke was wordt water door de spleet geperst.
+   (sv 50.3 s) Vattnet pressas genom springan vid varje tvätt.
+
+17. Je kunt er niet in kijken, en er niet bij met een doekje.
+   (sv 53.2 s) Du ser inte in där, och du kommer inte åt med en trasa.
+
+18. En omdat de deur goed afsluit, droogt het nooit uit.
+   (sv 56.3 s) Och eftersom luckan sluter tätt torkar det aldrig ut.
+
+19. Met een hond in huis komen daar drie dingen samen.
+   (sv 59.3 s) I ett hem med hund samlas tre saker där.
+
+20. Dierenhaar uit de kleren.
+   (sv 61.9 s) Djurhår från kläderna.
+
+21. Talg, het huidvet dat de hond aanmaakt om zijn vacht te beschermen.
+   (sv 63.5 s) Sebum, hudfettet som hunden bildar för att skydda pälsen.
+
+22. En wasmiddel en wasverzachter die nooit helemaal wegspoelen, maar als laag opdrogen.
+   (sv 67.2 s) Och tvättmedel och sköljmedel som aldrig sköljs ur helt, utan torkar fast som en hinna.
+
+23. Het vet plakt de haren in die laag vast, zo ontstaat een vette laag in de spleet.
+   (sv 72.4 s) Fettet klistrar fast håren i hinnan, och det blir ett fett lager i hela springan.
+
+24. Dierenhaar is eiwit. Talg is vet.
+   (sv 77.1 s) Djurhår är protein. Sebum är fett.
+
+25. Dezelfde twee dingen als in de tank in de ruimte.
+   (sv 80.2 s) Samma två saker som i tanken i rymden.
+
+26. Daarom kunnen gewone machinereinigers die laag niet aan.
+   (sv 83.1 s) Därför klarar vanliga maskinrengörare inte det lagret.
+
+27. De meeste zijn eigenlijk hetzelfde: zuurstofbleekmiddel.
+   (sv 86.3 s) De flesta är samma sak: syrebaserat blekmedel.
+
+28. Het haalt zeepresten en kalk weg van de trommel die je ziet, dus de machine lijkt schoon.
+   (sv 89.8 s) Det tar bort tvålrester och kalk från trumman du ser, så maskinen ser ren ut.
+
+29. Het water brengt het ook in de spleet, dus het bereikt de vetlaag.
+   (sv 94.5 s) Vattnet för in det i springan också, så det når fettlagret.
+
+30. Maar het kan eiwit en vet niet afbreken, dus alles blijft zitten.
+   (sv 98.2 s) Men det kan inte bryta ner protein eller fett, så allt ligger kvar.
+
+31. En het is die vetlaag die je was laat ruiken.
+   (sv 101.9 s) Och det är fettlagret som får tvätten att lukta.
+
+32. In de laag leven bacteriën die het vet eten.
+   (sv 104.5 s) I lagret lever bakterier som äter fettet.
+
+33. Niets heeft het vet weggehaald, dus ze vermenigvuldigen zich, en wat ze afgeven is die muffe geur.
+   (sv 107.5 s) Inget har tagit bort fettet, så de förökar sig, och det de avger är den unkna lukten.
+
+34. Elke was brengt de geur terug in je kleren.
+   (sv 113.3 s) Varje tvätt för tillbaka lukten in i kläderna.
+
+35. Daarom ruiken je handdoeken muf, zelfs als je ze drie keer opnieuw hebt gewassen.
+   (sv 116.3 s) Därför luktar handdukarna unket, även när du tvättat om dem tre gånger.
+
+36. Wat NASA gebruikt om het vet weg te krijgen, zijn enzymen.
+   (sv 120.8 s) Det NASA använder för att få bort fettet är enzymer.
+
+37. Alles wat je tot nu toe gebruikte, spoelt alleen over het vuil.
+   (sv 124.1 s) Allt du kört hittills sköljer bara över smutsen.
+
+38. Een enzym is gemaakt om één stof af te breken.
+   (sv 127.0 s) Ett enzym är byggt för att bryta ner ett enda ämne.
+
+39. Het vindt elk stukje en knipt het op tot het helemaal wegspoelt.
+   (sv 130.3 s) Det hittar varje bit av ämnet och delar det tills det spolas ut.
+
+40. Zo kreeg men het vet uit de tank in de ruimte.
+   (sv 134.4 s) Så fick man ut fettet ur tanken i rymden.
+
+41. De laag achter de trommel bestaat uit drie stoffen, dus zijn er drie enzymen nodig.
+   (sv 137.0 s) Lagret bakom trumman är tre ämnen, så det krävs tre enzymer, ett för varje.
+
+42. Alfa-amylase lost de laag wasmiddel en verzachter op.
+   (sv 142.2 s) Alfa-amylas löser upp hinnan av tvättmedel och sköljmedel.
+
+43. Die laag is de lijm, dus als die oplost, laten haren en vet los.
+   (sv 145.4 s) Hinnan är limmet i lagret, så när den löses upp släpper håren och fettet.
+
+44. Protease breekt eiwit af.
+   (sv 150.7 s) Proteas bryter ner protein.
+
+45. Dierenhaar is eiwit, en daar kan zuurstofbleekmiddel niet tegen.
+   (sv 153.1 s) Djurhår är protein, som syrebaserat blekmedel inte rår på.
+
+46. Protease breekt de haren af, zodat ze wegspoelen in plaats van steeds vaster te zitten.
+   (sv 157.5 s) Proteas bryter ner håren, så de spolas ut i stället för att packas allt hårdare.
+
+47. Lipase breekt talg af, en dat is precies waar de bacteriën van leven.
+   (sv 162.8 s) Lipas bryter ner sebum, och det är just det bakterierna lever på.
+
+48. Zonder het vet hebben de bacteriën niets te eten en sterven ze, dus er blijft niets over dat ruikt.
+   (sv 167.4 s) Utan fettet har bakterierna inget att äta och dör, så det finns inget kvar som luktar.
+
+49. Gebruik alle drie in een hete was, en de hele laag laat los en spoelt weg.
+   (sv 172.7 s) Kör alla tre i en varm tvätt, så släpper hela lagret och spolas ut.
+
+50. De tablet met alle drie de enzymen heet MachineClean, van ScandiWash.
+   (sv 177.4 s) Tabletten med alla tre enzymerna heter Maskinrent, från Norrtvätt.
+
+51. Hij ontkalkt tegelijk ook je machine.
+   (sv 181.9 s) Den avkalkar också maskinen på samma gång.
+
+52. En hij past in elke wasmachine, voorladers en bovenladers.
+   (sv 184.9 s) Och den passar alla tvättmaskiner, både frontmatade och toppmatade.
+
+53. Leg een tablet in een lege trommel en start een heet programma.
+   (sv 189.4 s) Lägg en tablett i en tom trumma och kör ett varmt program.
+
+54. Het water dat eruit loopt is bijna zwart. Dat is de vetlaag die de machine verlaat.
+   (sv 193.1 s) Vattnet som rinner ut är nästan svart. Det är fettlagret som lämnar maskinen.
+
+55. Is je machine ouder dan vijf jaar, dan heb je misschien nog een tablet nodig.
+   (sv 198.1 s) Är maskinen äldre än fem år kan du behöva köra en tablett till.
+
+56. Daarna is één tablet per maand genoeg, en je was komt er zonder geur uit.
+   (sv 202.2 s) Sen räcker en tablett i månaden, och tvätten kommer ut helt utan lukt.
+
+57. Hij ruikt ook niet naar lavendel of vers gewassen. Hij ruikt naar niets.
+   (sv 207.0 s) Den luktar inte lavendel eller nytvättat heller. Den luktar ingenting.
+
+58. Meer dan vijftienduizend klanten hebben MachineClean al in hun machine gebruikt.
+   (sv 211.5 s) Över femtontusen kunder har redan kört Maskinrent i sina maskiner.
+
+59. Een machine van tien jaar oud heeft misschien twee wasbeurten nodig, als de laag tien jaar is gegroeid.
+   (sv 216.1 s) En tio år gammal maskin kan behöva två tvättar, när lagret byggts upp i ett decennium.
+
+60. Erika, die twee honden heeft, merkte de eerste keer al verschil. Nu ruiken machine en was allebei fris.
+   (sv 221.8 s) Erika, som har två hundar, märkte skillnad redan första gången. Nu luktar både maskin och tvätt fräscht.
+
+61. Nu is er een sale die bijna afloopt: vier verpakkingen met vijfenvijftig procent korting, en gratis verzending.
+   (sv 228.5 s) Just nu är det rea som snart avslutas: fyra paket till halva priset, och fri frakt.
+
+62. Dat is maar één euro zevenentachtig per tablet.
+   (sv 234.9 s) Det blir bara tjugo kronor per tablett.
+
+63. Je kunt het dertig dagen proberen, anders krijg je je geld terug.
+   (sv 237.5 s) Du kan prova i trettio dagar, annars får du pengarna tillbaka.
+
+64. Klik op de link en pak de aanbieding voordat die afloopt.
+   (sv 241.4 s) Klicka på länken och säkra erbjudandet innan det tar slut.

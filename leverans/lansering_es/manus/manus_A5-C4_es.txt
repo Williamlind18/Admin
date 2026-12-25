@@ -1,0 +1,194 @@
+# ScandiWash MachineClean – A5-C4 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Una nave espacial no puede llevar agua para todo el viaje, así que la reutiliza.
+   (sv 0.1 s) En rymdfarkost kan inte ta med vatten för en hel resa, så vattnet återanvänds.
+
+2. El agua sucia baja a un tanque cerrado, lleno de grasa de la piel y suciedad.
+   (sv 4.8 s) Smutsvattnet rinner ner i en sluten tank, fullt av hudfett och smuts.
+
+3. Todo eso debe salir antes de reutilizar el agua.
+   (sv 9.4 s) Allt det måste bort innan vattnet kan användas igen.
+
+4. El blanqueador no sirve, porque el blanqueador no elimina nada.
+   (sv 12.1 s) Blekmedel hjälper inte, för blekmedel tar inte bort något.
+
+5. Solo quita el color, la suciedad se queda.
+   (sv 15.8 s) Det tar bara bort färgen, smutsen ligger kvar.
+
+6. Lo has visto en tu propia lavadora.
+   (sv 18.5 s) Du har sett det i din egen maskin.
+
+7. Pasa blanqueador por la película gris de la goma de la puerta, y en un minuto se aclara del todo.
+   (sv 20.3 s) Torka blekmedel över den grå hinnan i gummilisten, så bleknar den på en minut.
+
+8. Pero pasa el dedo por el mismo sitio. Sigue resbaladizo.
+   (sv 25.3 s) Men dra fingret över samma ställe. Det är fortfarande halt.
+
+9. El color se fue, pero la película se quedó.
+   (sv 28.6 s) Färgen försvann, men hinnan blev kvar.
+
+10. En el espacio eso tampoco sirve.
+   (sv 31.1 s) I rymden duger inte det heller.
+
+11. Hacía falta algo que descompusiera la grasa y la sacara del tanque.
+   (sv 33.0 s) Man behövde något som bryter ner fettet och för ut det ur tanken.
+
+12. Tras años de búsqueda, por fin lo encontraron.
+   (sv 36.6 s) Efter flera års letande hittade man det.
+
+13. Y es justo lo que le ha faltado a tu lavadora.
+   (sv 39.3 s) Och det är precis det din tvättmaskin har saknat.
+
+14. Igual que el tanque, tu lavadora es un espacio cerrado y húmedo donde se acumula grasa.
+   (sv 42.0 s) Precis som tanken är din maskin ett slutet, fuktigt utrymme där fett samlas.
+
+15. Alrededor del tambor hay una cuba, con una rendija entre ambos.
+   (sv 46.7 s) Runt trumman sitter en yttre behållare, med en springa mellan dem.
+
+16. En cada lavado, el agua pasa por esa rendija.
+   (sv 50.3 s) Vattnet pressas genom springan vid varje tvätt.
+
+17. No puedes ver dentro, ni llegar con un trapo.
+   (sv 53.2 s) Du ser inte in där, och du kommer inte åt med en trasa.
+
+18. Y como la puerta cierra bien, nunca se seca.
+   (sv 56.3 s) Och eftersom luckan sluter tätt torkar det aldrig ut.
+
+19. Con perro en casa, ahí se acumulan tres cosas.
+   (sv 59.3 s) I ett hem med hund samlas tre saker där.
+
+20. Pelo que viene de la ropa.
+   (sv 61.9 s) Djurhår från kläderna.
+
+21. Sebo, la grasa que el perro produce para proteger el pelaje.
+   (sv 63.5 s) Sebum, hudfettet som hunden bildar för att skydda pälsen.
+
+22. Y detergente y suavizante que nunca se aclaran del todo y se secan como una película.
+   (sv 67.2 s) Och tvättmedel och sköljmedel som aldrig sköljs ur helt, utan torkar fast som en hinna.
+
+23. La grasa pega el pelo a la película, y se forma una capa grasienta en la rendija.
+   (sv 72.4 s) Fettet klistrar fast håren i hinnan, och det blir ett fett lager i hela springan.
+
+24. El pelo es proteína. El sebo es grasa.
+   (sv 77.1 s) Djurhår är protein. Sebum är fett.
+
+25. Las mismas dos cosas que en el tanque del espacio.
+   (sv 80.2 s) Samma två saker som i tanken i rymden.
+
+26. Por eso los limpiadores normales no pueden con esa capa.
+   (sv 83.1 s) Därför klarar vanliga maskinrengörare inte det lagret.
+
+27. La mayoría son exactamente lo mismo: blanqueador de oxígeno.
+   (sv 86.3 s) De flesta är samma sak: syrebaserat blekmedel.
+
+28. Quita restos de jabón y cal del tambor que ves, así que la lavadora parece limpia.
+   (sv 89.8 s) Det tar bort tvålrester och kalk från trumman du ser, så maskinen ser ren ut.
+
+29. El agua también lo lleva a la rendija, hasta la capa de grasa.
+   (sv 94.5 s) Vattnet för in det i springan också, så det når fettlagret.
+
+30. Pero no descompone proteína ni grasa, así que todo se queda.
+   (sv 98.2 s) Men det kan inte bryta ner protein eller fett, så allt ligger kvar.
+
+31. Y esa capa es la que hace oler la ropa.
+   (sv 101.9 s) Och det är fettlagret som får tvätten att lukta.
+
+32. Y en esa capa viven bacterias que se comen la grasa.
+   (sv 104.5 s) I lagret lever bakterier som äter fettet.
+
+33. Nada ha quitado la grasa, así que se multiplican, y lo que sueltan es ese olor a humedad tan típico.
+   (sv 107.5 s) Inget har tagit bort fettet, så de förökar sig, och det de avger är den unkna lukten.
+
+34. Y con cada lavado, el olor vuelve otra vez a la ropa.
+   (sv 113.3 s) Varje tvätt för tillbaka lukten in i kläderna.
+
+35. Por eso las toallas huelen a humedad, aunque las hayas vuelto a lavar tres veces.
+   (sv 116.3 s) Därför luktar handdukarna unket, även när du tvättat om dem tre gånger.
+
+36. Lo que usa la NASA para quitar la grasa son enzimas.
+   (sv 120.8 s) Det NASA använder för att få bort fettet är enzymer.
+
+37. Todo lo que has usado hasta ahora solo pasa por encima.
+   (sv 124.1 s) Allt du kört hittills sköljer bara över smutsen.
+
+38. Una enzima está hecha para descomponer una sola sustancia.
+   (sv 127.0 s) Ett enzym är byggt för att bryta ner ett enda ämne.
+
+39. Encuentra cada trocito y lo parte hasta que se va con el agua del lavado.
+   (sv 130.3 s) Det hittar varje bit av ämnet och delar det tills det spolas ut.
+
+40. Así sacaron la grasa del tanque en el espacio.
+   (sv 134.4 s) Så fick man ut fettet ur tanken i rymden.
+
+41. La capa detrás del tambor son tres sustancias, así que hacen falta tres enzimas.
+   (sv 137.0 s) Lagret bakom trumman är tre ämnen, så det krävs tre enzymer, ett för varje.
+
+42. La alfa-amilasa disuelve el detergente y el suavizante.
+   (sv 142.2 s) Alfa-amylas löser upp hinnan av tvättmedel och sköljmedel.
+
+43. Esa película es el pegamento de la capa: al disolverse, el pelo y la grasa se sueltan.
+   (sv 145.4 s) Hinnan är limmet i lagret, så när den löses upp släpper håren och fettet.
+
+44. La proteasa descompone la proteína.
+   (sv 150.7 s) Proteas bryter ner protein.
+
+45. El pelo es proteína, con la que el blanqueador de oxígeno no puede.
+   (sv 153.1 s) Djurhår är protein, som syrebaserat blekmedel inte rår på.
+
+46. La proteasa deshace el pelo, para que se vaya con el agua en vez de apelmazarse cada vez más.
+   (sv 157.5 s) Proteas bryter ner håren, så de spolas ut i stället för att packas allt hårdare.
+
+47. La lipasa descompone el sebo, y justo de eso viven las bacterias.
+   (sv 162.8 s) Lipas bryter ner sebum, och det är just det bakterierna lever på.
+
+48. Sin la grasa, las bacterias no tienen qué comer y mueren, así que no queda nada que huela.
+   (sv 167.4 s) Utan fettet har bakterierna inget att äta och dör, så det finns inget kvar som luktar.
+
+49. Usa las tres en un lavado caliente, y toda la capa se suelta y se va con el agua.
+   (sv 172.7 s) Kör alla tre i en varm tvätt, så släpper hela lagret och spolas ut.
+
+50. La pastilla con las tres enzimas se llama MachineClean, de la marca ScandiWash.
+   (sv 177.4 s) Tabletten med alla tre enzymerna heter Maskinrent, från Norrtvätt.
+
+51. También descalcifica la lavadora al mismo tiempo.
+   (sv 181.9 s) Den avkalkar också maskinen på samma gång.
+
+52. Y sirve para todas las lavadoras, tanto de carga frontal como de carga superior.
+   (sv 184.9 s) Och den passar alla tvättmaskiner, både frontmatade och toppmatade.
+
+53. Pon una pastilla en el tambor vacío y un programa caliente.
+   (sv 189.4 s) Lägg en tablett i en tom trumma och kör ett varmt program.
+
+54. El agua que sale es casi negra. Es la capa de grasa saliendo de la lavadora.
+   (sv 193.1 s) Vattnet som rinner ut är nästan svart. Det är fettlagret som lämnar maskinen.
+
+55. Si tiene más de cinco años, quizá necesites otra pastilla.
+   (sv 198.1 s) Är maskinen äldre än fem år kan du behöva köra en tablett till.
+
+56. Después basta con una pastilla al mes, y tu ropa sale sin ningún tipo de olor.
+   (sv 202.2 s) Sen räcker en tablett i månaden, och tvätten kommer ut helt utan lukt.
+
+57. Tampoco huele a lavanda ni a recién lavado. No huele absolutamente a nada.
+   (sv 207.0 s) Den luktar inte lavendel eller nytvättat heller. Den luktar ingenting.
+
+58. Más de quince mil clientes ya han usado MachineClean en sus propias lavadoras.
+   (sv 211.5 s) Över femtontusen kunder har redan kört Maskinrent i sina maskiner.
+
+59. Una lavadora de diez años puede necesitar dos lavados, si la capa lleva una década creciendo.
+   (sv 216.1 s) En tio år gammal maskin kan behöva två tvättar, när lagret byggts upp i ett decennium.
+
+60. Erika, que tiene dos perros, notó la diferencia la primera vez. Ahora la lavadora y la ropa huelen a limpio.
+   (sv 221.8 s) Erika, som har två hundar, märkte skillnad redan första gången. Nu luktar både maskin och tvätt fräscht.
+
+61. Ahora hay rebajas que terminan pronto: cuatro paquetes al cincuenta y cinco por ciento, envío gratis.
+   (sv 228.5 s) Just nu är det rea som snart avslutas: fyra paket till halva priset, och fri frakt.
+
+62. Solo un euro con ochenta y siete la pastilla.
+   (sv 234.9 s) Det blir bara tjugo kronor per tablett.
+
+63. Puedes probarlo treinta días, y si no, te devolvemos el dinero.
+   (sv 237.5 s) Du kan prova i trettio dagar, annars får du pengarna tillbaka.
+
+64. Haz clic en el enlace y asegura la oferta antes de que termine.
+   (sv 241.4 s) Klicka på länken och säkra erbjudandet innan det tar slut.

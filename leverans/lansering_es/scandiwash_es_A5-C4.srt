@@ -1,0 +1,523 @@
+1
+00:00:00,077 --> 00:00:02,134
+Una nave espacial no puede llevar agua
+
+2
+00:00:02,110 --> 00:00:04,807
+para todo el viaje, así que la reutiliza.
+
+3
+00:00:04,857 --> 00:00:06,990
+El agua sucia baja a un tanque cerrado,
+
+4
+00:00:06,965 --> 00:00:09,022
+lleno de grasa de la piel y suciedad.
+
+5
+00:00:09,392 --> 00:00:11,750
+Todo eso debe salir antes de reutilizar el
+
+6
+00:00:11,726 --> 00:00:12,127
+agua.
+
+7
+00:00:12,176 --> 00:00:13,857
+El blanqueador no sirve, porque el
+
+8
+00:00:13,832 --> 00:00:15,362
+blanqueador no elimina nada.
+
+9
+00:00:15,745 --> 00:00:18,179
+Solo quita el color, la suciedad se queda.
+
+10
+00:00:18,526 --> 00:00:20,094
+Lo has visto en tu propia lavadora.
+
+11
+00:00:20,255 --> 00:00:22,011
+Pasa blanqueador por la película gris de
+
+12
+00:00:21,986 --> 00:00:24,044
+la goma de la puerta, y en un minuto se
+
+13
+00:00:24,019 --> 00:00:25,022
+aclara del todo.
+
+14
+00:00:25,260 --> 00:00:27,374
+Pero pasa el dedo por el mismo sitio.
+
+15
+00:00:27,464 --> 00:00:28,552
+Sigue resbaladizo.
+
+16
+00:00:28,647 --> 00:00:30,495
+El color se fue, pero la película se
+
+17
+00:00:30,433 --> 00:00:30,799
+quedó.
+
+18
+00:00:30,921 --> 00:00:33,073
+En el espacio eso tampoco sirve.
+
+19
+00:00:33,122 --> 00:00:34,818
+Hacía falta algo que descompusiera la
+
+20
+00:00:34,794 --> 00:00:36,414
+grasa y la sacara del tanque.
+
+21
+00:00:36,605 --> 00:00:38,529
+Tras años de búsqueda, por fin lo
+
+22
+00:00:38,505 --> 00:00:39,327
+encontraron.
+
+23
+00:00:39,381 --> 00:00:41,001
+Y es justo lo que le ha faltado a tu
+
+24
+00:00:40,977 --> 00:00:41,533
+lavadora.
+
+25
+00:00:41,903 --> 00:00:43,561
+Igual que el tanque, tu lavadora es un
+
+26
+00:00:43,499 --> 00:00:45,651
+espacio cerrado y húmedo donde se acumula
+
+27
+00:00:45,627 --> 00:00:46,183
+grasa.
+
+28
+00:00:46,523 --> 00:00:49,114
+Alrededor del tambor hay una cuba, con una
+
+29
+00:00:49,131 --> 00:00:50,476
+rendija entre ambos.
+
+30
+00:00:50,526 --> 00:00:52,650
+En cada lavado, el agua pasa por esa
+
+31
+00:00:52,667 --> 00:00:53,195
+rendija.
+
+32
+00:00:53,461 --> 00:00:55,390
+No puedes ver dentro, ni llegar con un
+
+33
+00:00:55,329 --> 00:00:55,818
+trapo.
+
+34
+00:00:56,195 --> 00:00:58,241
+Y como la puerta cierra bien, nunca se
+
+35
+00:00:58,219 --> 00:00:58,630
+seca.
+
+36
+00:00:59,000 --> 00:01:01,280
+Con perro en casa, ahí se acumulan tres
+
+37
+00:01:01,257 --> 00:01:01,980
+cosas.
+
+38
+00:01:02,030 --> 00:01:03,372
+Pelo que viene de la ropa.
+
+39
+00:01:03,543 --> 00:01:05,893
+Sebo, la grasa que el perro produce para
+
+40
+00:01:05,871 --> 00:01:06,902
+proteger el pelaje.
+
+41
+00:01:07,272 --> 00:01:09,390
+Y detergente y suavizante que nunca se
+
+42
+00:01:09,367 --> 00:01:11,330
+aclaran del todo y se secan como una
+
+43
+00:01:11,307 --> 00:01:11,873
+película.
+
+44
+00:01:12,257 --> 00:01:14,685
+La grasa pega el pelo a la película, y se
+
+45
+00:01:14,662 --> 00:01:16,702
+forma una capa grasienta en la rendija.
+
+46
+00:01:17,072 --> 00:01:20,276
+El pelo es proteína. El sebo es grasa.
+
+47
+00:01:20,326 --> 00:01:22,093
+Las mismas dos cosas que en el tanque del
+
+48
+00:01:22,069 --> 00:01:22,472
+espacio.
+
+49
+00:01:22,842 --> 00:01:25,594
+Por eso los limpiadores normales no pueden
+
+50
+00:01:25,570 --> 00:01:26,351
+con esa capa.
+
+51
+00:01:26,401 --> 00:01:28,698
+La mayoría son exactamente lo mismo:
+
+52
+00:01:28,636 --> 00:01:29,910
+blanqueador de oxígeno.
+
+53
+00:01:29,960 --> 00:01:31,954
+Quita restos de jabón y cal del tambor que
+
+54
+00:01:31,930 --> 00:01:34,303
+ves, así que la lavadora parece limpia.
+
+55
+00:01:34,533 --> 00:01:36,679
+El agua también lo lleva a la rendija,
+
+56
+00:01:36,617 --> 00:01:37,967
+hasta la capa de grasa.
+
+57
+00:01:38,185 --> 00:01:40,592
+Pero no descompone proteína ni grasa, así
+
+58
+00:01:40,566 --> 00:01:41,857
+que todo se queda.
+
+59
+00:01:41,914 --> 00:01:44,209
+Y esa capa es la que hace oler la ropa.
+
+60
+00:01:44,473 --> 00:01:46,657
+Y en esa capa viven bacterias que se comen
+
+61
+00:01:46,631 --> 00:01:47,401
+la grasa.
+
+62
+00:01:47,509 --> 00:01:49,469
+Nada ha quitado la grasa, así que se
+
+63
+00:01:49,444 --> 00:01:51,925
+multiplican, y lo que sueltan es ese olor
+
+64
+00:01:51,862 --> 00:01:53,339
+a humedad tan típico.
+
+65
+00:01:53,396 --> 00:01:55,468
+Y con cada lavado, el olor vuelve otra vez
+
+66
+00:01:55,405 --> 00:01:56,286
+a la ropa.
+
+67
+00:01:56,488 --> 00:01:58,300
+Por eso las toallas huelen a humedad,
+
+68
+00:01:58,237 --> 00:01:59,714
+aunque las hayas vuelto a lavar tres
+
+69
+00:01:59,688 --> 00:02:00,309
+veces.
+
+70
+00:02:00,679 --> 00:02:02,518
+Lo que usa la NASA para quitar la grasa
+
+71
+00:02:02,494 --> 00:02:03,804
+son enzimas.
+
+72
+00:02:03,952 --> 00:02:05,640
+Todo lo que has usado hasta ahora solo
+
+73
+00:02:05,578 --> 00:02:06,921
+pasa por encima.
+
+74
+00:02:07,004 --> 00:02:09,259
+Una enzima está hecha para descomponer una
+
+75
+00:02:09,235 --> 00:02:10,393
+sola sustancia.
+
+76
+00:02:10,443 --> 00:02:12,660
+Encuentra cada trocito y lo parte hasta
+
+77
+00:02:12,598 --> 00:02:14,324
+que se va con el agua del lavado.
+
+78
+00:02:14,452 --> 00:02:16,177
+Así sacaron la grasa del tanque en el
+
+79
+00:02:16,153 --> 00:02:16,896
+espacio.
+
+80
+00:02:17,109 --> 00:02:18,797
+La capa detrás del tambor son tres
+
+81
+00:02:18,735 --> 00:02:20,990
+sustancias, así que hacen falta tres
+
+82
+00:02:20,965 --> 00:02:21,784
+enzimas.
+
+83
+00:02:22,167 --> 00:02:24,384
+La alfa-amilasa disuelve el detergente y
+
+84
+00:02:24,322 --> 00:02:25,330
+el suavizante.
+
+85
+00:02:25,400 --> 00:02:27,768
+Esa película es el pegamento de la capa:
+
+86
+00:02:27,706 --> 00:02:29,734
+al disolverse, el pelo y la grasa se
+
+87
+00:02:29,710 --> 00:02:30,339
+sueltan.
+
+88
+00:02:30,700 --> 00:02:32,814
+La proteasa descompone la proteína.
+
+89
+00:02:33,185 --> 00:02:35,221
+El pelo es proteína, con la que el
+
+90
+00:02:35,160 --> 00:02:36,925
+blanqueador de oxígeno no puede.
+
+91
+00:02:37,395 --> 00:02:39,741
+La proteasa deshace el pelo, para que se
+
+92
+00:02:39,692 --> 00:02:41,677
+vaya con el agua en vez de apelmazarse
+
+93
+00:02:41,616 --> 00:02:42,451
+cada vez más.
+
+94
+00:02:42,920 --> 00:02:45,498
+La lipasa descompone el sebo, y justo de
+
+95
+00:02:45,476 --> 00:02:46,892
+eso viven las bacterias.
+
+96
+00:02:47,303 --> 00:02:49,417
+Sin la grasa, las bacterias no tienen qué
+
+97
+00:02:49,394 --> 00:02:52,050
+comer y mueren, así que no queda nada que
+
+98
+00:02:51,988 --> 00:02:52,514
+huela.
+
+99
+00:02:52,574 --> 00:02:55,094
+Usa las tres en un lavado caliente, y toda
+
+100
+00:02:55,072 --> 00:02:57,279
+la capa se suelta y se va con el agua.
+
+101
+00:02:57,329 --> 00:02:59,380
+La pastilla con las tres enzimas se llama
+
+102
+00:02:59,436 --> 00:03:02,034
+MachineClean, de la marca ScandiWash.
+
+103
+00:03:02,084 --> 00:03:03,901
+También descalcifica la lavadora al mismo
+
+104
+00:03:03,879 --> 00:03:04,486
+tiempo.
+
+105
+00:03:04,861 --> 00:03:07,146
+Y sirve para todas las lavadoras, tanto de
+
+106
+00:03:07,124 --> 00:03:09,215
+carga frontal como de carga superior.
+
+107
+00:03:09,650 --> 00:03:11,623
+Pon una pastilla en el tambor vacío y un
+
+108
+00:03:11,601 --> 00:03:12,716
+programa caliente.
+
+109
+00:03:13,182 --> 00:03:16,162
+El agua que sale es casi negra. Es la capa
+
+110
+00:03:16,102 --> 00:03:17,682
+de grasa saliendo de la lavadora.
+
+111
+00:03:18,148 --> 00:03:20,088
+Si tiene más de cinco años, quizá
+
+112
+00:03:20,028 --> 00:03:21,368
+necesites otra pastilla.
+
+113
+00:03:21,833 --> 00:03:24,173
+Después basta con una pastilla al mes, y
+
+114
+00:03:24,153 --> 00:03:26,493
+tu ropa sale sin ningún tipo de olor.
+
+115
+00:03:26,898 --> 00:03:28,678
+Tampoco huele a lavanda ni a recién
+
+116
+00:03:28,658 --> 00:03:31,558
+lavado. No huele absolutamente a nada.
+
+117
+00:03:31,643 --> 00:03:33,663
+Más de 15.000 clientes ya han usado
+
+118
+00:03:33,763 --> 00:03:35,743
+MachineClean en sus propias lavadoras.
+
+119
+00:03:36,128 --> 00:03:38,548
+Una lavadora de diez años puede necesitar
+
+120
+00:03:38,608 --> 00:03:41,028
+dos lavados, si la capa lleva una década
+
+121
+00:03:41,008 --> 00:03:41,668
+creciendo.
+
+122
+00:03:41,757 --> 00:03:44,017
+Erika, que tiene dos perros, notó la
+
+123
+00:03:43,997 --> 00:03:46,077
+diferencia la primera vez. Ahora la
+
+124
+00:03:46,057 --> 00:03:48,237
+lavadora y la ropa huelen a limpio.
+
+125
+00:03:48,607 --> 00:03:50,947
+Ahora hay rebajas que terminan pronto:
+
+126
+00:03:50,927 --> 00:03:54,307
+cuatro paquetes al 55 %, envío gratis.
+
+127
+00:03:54,777 --> 00:03:57,114
+Solo 1,87 € la pastilla.
+
+128
+00:03:57,460 --> 00:03:59,800
+Puedes probarlo 30 días, y si no, te
+
+129
+00:03:59,780 --> 00:04:01,240
+devolvemos el dinero.
+
+130
+00:04:01,417 --> 00:04:03,557
+Haz clic en el enlace y asegura la oferta
+
+131
+00:04:03,537 --> 00:04:04,757
+antes de que termine.

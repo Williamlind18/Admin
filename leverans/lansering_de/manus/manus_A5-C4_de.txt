@@ -1,0 +1,194 @@
+# ScandiWash MachineClean – A5-C4 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Ein Raumschiff kann nicht für die ganze Reise Wasser mitnehmen, also wird es wiederverwendet.
+   (sv 0.1 s) En rymdfarkost kan inte ta med vatten för en hel resa, så vattnet återanvänds.
+
+2. Das Schmutzwasser läuft in einen geschlossenen Tank, voller Hautfett und Schmutz.
+   (sv 4.8 s) Smutsvattnet rinner ner i en sluten tank, fullt av hudfett och smuts.
+
+3. All das muss raus, bevor man das Wasser nutzt.
+   (sv 9.4 s) Allt det måste bort innan vattnet kan användas igen.
+
+4. Bleiche hilft nicht, denn Bleiche entfernt gar nichts.
+   (sv 12.1 s) Blekmedel hjälper inte, för blekmedel tar inte bort något.
+
+5. Sie nimmt nur die Farbe weg, der Schmutz bleibt.
+   (sv 15.8 s) Det tar bara bort färgen, smutsen ligger kvar.
+
+6. Du kennst das von deiner Maschine.
+   (sv 18.5 s) Du har sett det i din egen maskin.
+
+7. Wisch Bleiche über den grauen Film in der Gummidichtung, und er verblasst in einer Minute.
+   (sv 20.3 s) Torka blekmedel över den grå hinnan i gummilisten, så bleknar den på en minut.
+
+8. Aber fahr mit dem Finger drüber. Immer noch glitschig.
+   (sv 25.3 s) Men dra fingret över samma ställe. Det är fortfarande halt.
+
+9. Die Farbe ist weg, aber der Film bleibt.
+   (sv 28.6 s) Färgen försvann, men hinnan blev kvar.
+
+10. Im All reicht das auch nicht.
+   (sv 31.1 s) I rymden duger inte det heller.
+
+11. Man brauchte etwas, das das Fett abbaut und aus dem Tank bringt.
+   (sv 33.0 s) Man behövde något som bryter ner fettet och för ut det ur tanken.
+
+12. Nach Jahren der Suche fand man es endlich.
+   (sv 36.6 s) Efter flera års letande hittade man det.
+
+13. Und genau das hat deiner Waschmaschine gefehlt.
+   (sv 39.3 s) Och det är precis det din tvättmaskin har saknat.
+
+14. Wie der Tank ist deine Maschine ein geschlossener, feuchter Raum voller Fett.
+   (sv 42.0 s) Precis som tanken är din maskin ett slutet, fuktigt utrymme där fett samlas.
+
+15. Um die Trommel sitzt ein Außenbehälter, mit Spalt dazwischen.
+   (sv 46.7 s) Runt trumman sitter en yttre behållare, med en springa mellan dem.
+
+16. Bei jeder Wäsche wird Wasser durch den Spalt gedrückt.
+   (sv 50.3 s) Vattnet pressas genom springan vid varje tvätt.
+
+17. Du siehst nicht hinein und kommst mit keinem Tuch ran.
+   (sv 53.2 s) Du ser inte in där, och du kommer inte åt med en trasa.
+
+18. Und weil die Tür dicht ist, trocknet es nie.
+   (sv 56.3 s) Och eftersom luckan sluter tätt torkar det aldrig ut.
+
+19. Bei Hundehaltern sammeln sich dort drei Dinge.
+   (sv 59.3 s) I ett hem med hund samlas tre saker där.
+
+20. Tierhaare aus der Kleidung.
+   (sv 61.9 s) Djurhår från kläderna.
+
+21. Talg, das Hautfett, das der Hund zum Schutz des Fells bildet.
+   (sv 63.5 s) Sebum, hudfettet som hunden bildar för att skydda pälsen.
+
+22. Und Waschmittel und Weichspüler, die nie ganz rausgehen, sondern als Film antrocknen.
+   (sv 67.2 s) Och tvättmedel och sköljmedel som aldrig sköljs ur helt, utan torkar fast som en hinna.
+
+23. Das Fett klebt die Haare in den Film, so entsteht eine Fettschicht im Spalt.
+   (sv 72.4 s) Fettet klistrar fast håren i hinnan, och det blir ett fett lager i hela springan.
+
+24. Haare sind Protein. Talg ist Fett.
+   (sv 77.1 s) Djurhår är protein. Sebum är fett.
+
+25. Dieselben zwei Dinge wie im Tank im All.
+   (sv 80.2 s) Samma två saker som i tanken i rymden.
+
+26. Darum schaffen normale Maschinenreiniger diese Schicht nicht.
+   (sv 83.1 s) Därför klarar vanliga maskinrengörare inte det lagret.
+
+27. Die meisten sind im Grunde dasselbe: Sauerstoffbleiche.
+   (sv 86.3 s) De flesta är samma sak: syrebaserat blekmedel.
+
+28. Sie entfernt Seifenreste und Kalk von der sichtbaren Trommel, die Maschine wirkt sauber.
+   (sv 89.8 s) Det tar bort tvålrester och kalk från trumman du ser, så maskinen ser ren ut.
+
+29. Das Wasser trägt sie auch in den Spalt, bis zur Fettschicht.
+   (sv 94.5 s) Vattnet för in det i springan också, så det når fettlagret.
+
+30. Aber sie baut weder Protein noch Fett ab, also bleibt alles.
+   (sv 98.2 s) Men det kan inte bryta ner protein eller fett, så allt ligger kvar.
+
+31. Und genau die Fettschicht lässt die Wäsche riechen.
+   (sv 101.9 s) Och det är fettlagret som får tvätten att lukta.
+
+32. In der Schicht leben Bakterien, die das Fett fressen.
+   (sv 104.5 s) I lagret lever bakterier som äter fettet.
+
+33. Nichts hat das Fett entfernt, also vermehren sie sich, und was sie abgeben, ist der muffige Geruch.
+   (sv 107.5 s) Inget har tagit bort fettet, så de förökar sig, och det de avger är den unkna lukten.
+
+34. Jede Wäsche bringt den Geruch zurück in die Kleidung.
+   (sv 113.3 s) Varje tvätt för tillbaka lukten in i kläderna.
+
+35. Darum riechen die Handtücher muffig, selbst wenn du sie dreimal gewaschen hast.
+   (sv 116.3 s) Därför luktar handdukarna unket, även när du tvättat om dem tre gånger.
+
+36. Die NASA nutzt gegen das Fett Enzyme.
+   (sv 120.8 s) Det NASA använder för att få bort fettet är enzymer.
+
+37. Alles, was du bisher nahmst, spült nur über den Schmutz.
+   (sv 124.1 s) Allt du kört hittills sköljer bara över smutsen.
+
+38. Ein Enzym ist dafür gebaut, genau einen Stoff abzubauen.
+   (sv 127.0 s) Ett enzym är byggt för att bryta ner ett enda ämne.
+
+39. Es findet jedes Stück davon und zerlegt es, bis es ausgespült wird.
+   (sv 130.3 s) Det hittar varje bit av ämnet och delar det tills det spolas ut.
+
+40. So kam das Fett aus dem Tank im All.
+   (sv 134.4 s) Så fick man ut fettet ur tanken i rymden.
+
+41. Die Schicht hinter der Trommel hat drei Stoffe, also braucht es drei Enzyme, eins pro Stoff.
+   (sv 137.0 s) Lagret bakom trumman är tre ämnen, så det krävs tre enzymer, ett för varje.
+
+42. Alpha-Amylase löst den Film aus Waschmittel und Weichspüler.
+   (sv 142.2 s) Alfa-amylas löser upp hinnan av tvättmedel och sköljmedel.
+
+43. Der Film ist der Klebstoff der Schicht, löst er sich, lassen Haare und Fett los.
+   (sv 145.4 s) Hinnan är limmet i lagret, så när den löses upp släpper håren och fettet.
+
+44. Protease baut Protein ab.
+   (sv 150.7 s) Proteas bryter ner protein.
+
+45. Tierhaare sind Protein, und daran scheitert Sauerstoffbleiche.
+   (sv 153.1 s) Djurhår är protein, som syrebaserat blekmedel inte rår på.
+
+46. Protease zerlegt die Haare, damit sie ausgespült werden, statt sich immer fester zu packen.
+   (sv 157.5 s) Proteas bryter ner håren, så de spolas ut i stället för att packas allt hårdare.
+
+47. Lipase baut Talg ab, und genau davon leben die Bakterien hier.
+   (sv 162.8 s) Lipas bryter ner sebum, och det är just det bakterierna lever på.
+
+48. Ohne das Fett haben die Bakterien nichts zu fressen und sterben, und nichts bleibt, was riecht.
+   (sv 167.4 s) Utan fettet har bakterierna inget att äta och dör, så det finns inget kvar som luktar.
+
+49. Nimm alle drei in einer heißen Wäsche, und die ganze Schicht löst sich.
+   (sv 172.7 s) Kör alla tre i en varm tvätt, så släpper hela lagret och spolas ut.
+
+50. Die Tablette mit allen drei Enzymen heißt MachineClean, von ScandiWash.
+   (sv 177.4 s) Tabletten med alla tre enzymerna heter Maskinrent, från Norrtvätt.
+
+51. Sie entkalkt die Maschine gleich mit.
+   (sv 181.9 s) Den avkalkar också maskinen på samma gång.
+
+52. Und sie passt in jede Waschmaschine, Frontlader wie Toplader.
+   (sv 184.9 s) Och den passar alla tvättmaskiner, både frontmatade och toppmatade.
+
+53. Leg eine Tablette in die leere Trommel und starte ein heißes Programm.
+   (sv 189.4 s) Lägg en tablett i en tom trumma och kör ett varmt program.
+
+54. Das Wasser, das rausläuft, ist fast schwarz. Das ist die Fettschicht.
+   (sv 193.1 s) Vattnet som rinner ut är nästan svart. Det är fettlagret som lämnar maskinen.
+
+55. Ist die Maschine über fünf Jahre alt, brauchst du vielleicht eine zweite.
+   (sv 198.1 s) Är maskinen äldre än fem år kan du behöva köra en tablett till.
+
+56. Danach reicht eine Tablette im Monat, und die Wäsche kommt ganz ohne Geruch heraus.
+   (sv 202.2 s) Sen räcker en tablett i månaden, och tvätten kommer ut helt utan lukt.
+
+57. Sie riecht nicht nach Lavendel oder frisch gewaschen. Sie riecht nach nichts.
+   (sv 207.0 s) Den luktar inte lavendel eller nytvättat heller. Den luktar ingenting.
+
+58. Über fünfzehntausend Kunden haben MachineClean schon in ihren Maschinen benutzt.
+   (sv 211.5 s) Över femtontusen kunder har redan kört Maskinrent i sina maskiner.
+
+59. Eine zehn Jahre alte Maschine braucht vielleicht zwei Wäschen, nach einem Jahrzehnt Belag.
+   (sv 216.1 s) En tio år gammal maskin kan behöva två tvättar, när lagret byggts upp i ett decennium.
+
+60. Erika mit zwei Hunden merkte es schon beim ersten Mal. Jetzt riechen Maschine und Wäsche wieder frisch.
+   (sv 221.8 s) Erika, som har två hundar, märkte skillnad redan första gången. Nu luktar både maskin och tvätt fräscht.
+
+61. Gerade läuft ein Sale, der bald endet: vier Packungen mit fünfundfünfzig Prozent Rabatt, gratis Versand.
+   (sv 228.5 s) Just nu är det rea som snart avslutas: fyra paket till halva priset, och fri frakt.
+
+62. Nur ein Euro siebenundachtzig pro Tablette.
+   (sv 234.9 s) Det blir bara tjugo kronor per tablett.
+
+63. Teste es dreißig Tage lang, sonst gibt es dein Geld zurück.
+   (sv 237.5 s) Du kan prova i trettio dagar, annars får du pengarna tillbaka.
+
+64. Klick auf den Link und sichere dir das Angebot, bevor es endet.
+   (sv 241.4 s) Klicka på länken och säkra erbjudandet innan det tar slut.

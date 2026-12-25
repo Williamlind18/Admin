@@ -1,0 +1,299 @@
+1
+00:00:00,000 --> 00:00:02,159
+¿Tienes mascotas y tus toallas huelen a
+
+2
+00:00:02,084 --> 00:00:03,077
+perro mojado?
+
+3
+00:00:03,127 --> 00:00:05,013
+Aquí tienes tres errores que veo cada
+
+4
+00:00:04,987 --> 00:00:05,720
+semana.
+
+5
+00:00:05,770 --> 00:00:08,326
+Llevo más de 19 años reparando lavadoras.
+
+6
+00:00:08,376 --> 00:00:10,014
+Casi todas las llamadas de dueños de
+
+7
+00:00:09,939 --> 00:00:12,495
+mascotas son por los mismos tres errores.
+
+8
+00:00:12,544 --> 00:00:14,653
+Si cometes uno, la ropa huele a humedad
+
+9
+00:00:14,777 --> 00:00:15,918
+hagas lo que hagas.
+
+10
+00:00:16,289 --> 00:00:17,059
+Error uno.
+
+11
+00:00:17,198 --> 00:00:19,084
+Crees que el olor viene de la ropa.
+
+12
+00:00:19,229 --> 00:00:20,669
+Pues no, no es así.
+
+13
+00:00:20,718 --> 00:00:22,678
+Detrás del tambor hay un espacio cerrado
+
+14
+00:00:22,653 --> 00:00:24,092
+por donde pasa el agua.
+
+15
+00:00:24,399 --> 00:00:26,880
+Ahí se acumulan detergente, caspa y pelo
+
+16
+00:00:26,854 --> 00:00:27,847
+con grasa.
+
+17
+00:00:28,084 --> 00:00:29,995
+Cada lavado lo devuelve otra vez a toda la
+
+18
+00:00:29,969 --> 00:00:30,739
+ropa.
+
+19
+00:00:31,124 --> 00:00:32,862
+No es la ropa la que huele, es la
+
+20
+00:00:32,836 --> 00:00:33,531
+lavadora.
+
+21
+00:00:33,700 --> 00:00:36,371
+Error dos: vinagre, bicarbonato o el
+
+22
+00:00:36,346 --> 00:00:37,610
+programa de limpieza.
+
+23
+00:00:37,767 --> 00:00:39,894
+El vinagre es un ácido débil que se diluye
+
+24
+00:00:39,869 --> 00:00:40,682
+demasiado.
+
+25
+00:00:40,882 --> 00:00:43,234
+El bicarbonato pasa y casi no hace nada.
+
+26
+00:00:43,467 --> 00:00:45,219
+El programa de limpieza es solo agua
+
+27
+00:00:45,194 --> 00:00:47,171
+caliente, donde la capa está a gusto.
+
+28
+00:00:47,368 --> 00:00:49,570
+Llegan a ella, pero no la descomponen.
+
+29
+00:00:49,620 --> 00:00:52,114
+Error tres: los limpiadores de las grandes
+
+30
+00:00:52,089 --> 00:00:52,638
+marcas.
+
+31
+00:00:53,008 --> 00:00:54,604
+En el fondo, son iguales.
+
+32
+00:00:54,654 --> 00:00:56,774
+Blanqueador de oxígeno, hecho para la cal
+
+33
+00:00:56,824 --> 00:00:58,196
+y los restos de jabón.
+
+34
+00:00:58,499 --> 00:01:00,644
+Pero con mascotas, el olor viene del pelo
+
+35
+00:01:00,693 --> 00:01:01,688
+y la grasa.
+
+36
+00:01:01,746 --> 00:01:04,203
+El pelo es queratina, que es una proteína.
+
+37
+00:01:04,379 --> 00:01:06,356
+Y el blanqueador de oxígeno no puede
+
+38
+00:01:06,331 --> 00:01:08,196
+descomponer proteína ni grasa.
+
+39
+00:01:08,246 --> 00:01:10,223
+Solo da vueltas y deja la fuente del olor
+
+40
+00:01:10,198 --> 00:01:10,523
+ahí.
+
+41
+00:01:10,687 --> 00:01:12,739
+El olor se va un día y luego vuelve.
+
+42
+00:01:13,119 --> 00:01:15,096
+Lo único que descompone la capa son las
+
+43
+00:01:15,071 --> 00:01:15,960
+enzimas.
+
+44
+00:01:16,010 --> 00:01:17,687
+Y ahora viene lo increíble.
+
+45
+00:01:17,737 --> 00:01:19,682
+La NASA desarrolló las enzimas para
+
+46
+00:01:19,659 --> 00:01:21,297
+descomponer residuos en la estación
+
+47
+00:01:21,274 --> 00:01:22,104
+espacial.
+
+48
+00:01:22,154 --> 00:01:24,253
+Allí no podían desmontar las tuberías.
+
+49
+00:01:24,322 --> 00:01:25,845
+Lo mismo pasa en tu lavadora.
+
+50
+00:01:26,113 --> 00:01:27,366
+Hay tres que importan.
+
+51
+00:01:27,748 --> 00:01:29,848
+La alfa-amilasa disuelve la película del
+
+52
+00:01:29,824 --> 00:01:31,770
+tambor y destapa lo de debajo.
+
+53
+00:01:32,152 --> 00:01:34,175
+La proteasa descompone la queratina del
+
+54
+00:01:34,152 --> 00:01:36,327
+pelo, para que por fin se vaya con el agua
+
+55
+00:01:36,266 --> 00:01:37,019
+del lavado.
+
+56
+00:01:37,389 --> 00:01:39,366
+Y la lipasa elimina la grasa de la que
+
+57
+00:01:39,341 --> 00:01:41,168
+viven las bacterias del olor, para que el
+
+58
+00:01:41,143 --> 00:01:42,294
+olor desaparezca.
+
+59
+00:01:42,500 --> 00:01:44,327
+Probé una pastilla con las tres en mi
+
+60
+00:01:44,302 --> 00:01:45,303
+propia lavadora.
+
+61
+00:01:45,550 --> 00:01:47,902
+Por primera vez en años, las toallas no
+
+62
+00:01:47,878 --> 00:01:49,102
+olían a nada.
+
+63
+00:01:49,151 --> 00:01:51,053
+Lo conté en internet, y ya lo han probado
+
+64
+00:01:50,991 --> 00:01:53,602
+más de 15.000 personas que dicen lo mismo.
+
+65
+00:01:53,768 --> 00:01:56,008
+Se llama MachineClean, de la escandinava
+
+66
+00:01:55,983 --> 00:01:56,984
+ScandiWash.
+
+67
+00:01:57,034 --> 00:01:58,948
+Hecha justo para la capa que crean las
+
+68
+00:01:58,885 --> 00:01:59,741
+mascotas.
+
+69
+00:01:59,791 --> 00:02:01,856
+Con el enlace tienes cuatro paquetes por
+
+70
+00:02:01,831 --> 00:02:05,785
+89,95 €, dos gratis, y envío gratis.
+
+71
+00:02:05,835 --> 00:02:08,806
+1,87 € por pastilla, y 30 días de
+
+72
+00:02:08,782 --> 00:02:09,411
+devolución.
+
+73
+00:02:09,836 --> 00:02:11,523
+Deja de cometer los errores que hacen que
+
+74
+00:02:11,498 --> 00:02:12,807
+tu ropa huela a humedad.
+
+75
+00:02:13,190 --> 00:02:15,028
+Haz clic ahora en el enlace de abajo.

@@ -1,0 +1,131 @@
+# ScandiWash MachineClean – A4-C5 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. ¿Tienes mascotas y tus toallas huelen a perro mojado?
+   (sv 0.1 s) Har du husdjur och luktar handdukarna blöt hund?
+
+2. Aquí tienes tres errores que veo cada semana.
+   (sv 3.4 s) Här är tre misstag jag ser varje vecka.
+
+3. Llevo más de diecinueve años reparando lavadoras.
+   (sv 5.6 s) Jag har lagat tvättmaskiner i över nitton år.
+
+4. Casi todas las llamadas de dueños de mascotas son por los mismos tres errores.
+   (sv 8.3 s) Nästan varje samtal från husdjursägare gäller samma tre misstag.
+
+5. Si cometes uno, la ropa huele a humedad hagas lo que hagas.
+   (sv 12.3 s) Gör du något av dem luktar tvätten unket, vad du än gör.
+
+6. Error uno.
+   (sv 16.4 s) Misstag ett.
+
+7. Crees que el olor viene de la ropa.
+   (sv 17.2 s) Du tror att lukten kommer från tvätten.
+
+8. Pues no, no es así.
+   (sv 19.4 s) Det gör den inte.
+
+9. Detrás del tambor hay un espacio cerrado por donde pasa el agua.
+   (sv 20.5 s) Bakom trumman finns ett slutet utrymme som vattnet forsar igenom.
+
+10. Ahí se acumulan detergente, caspa y pelo con grasa.
+   (sv 24.4 s) Där samlas tvättmedelsrester, mjäll och djurhår med fet talg.
+
+11. Cada lavado lo devuelve otra vez a toda la ropa.
+   (sv 28.1 s) Varje tvätt för det tillbaka till kläderna.
+
+12. No es la ropa la que huele, es la lavadora.
+   (sv 31.1 s) Det är inte tvätten som luktar, utan maskinen.
+
+13. Error dos: vinagre, bicarbonato o el programa de limpieza.
+   (sv 33.7 s) Misstag två: ättika, bikarbonat eller rengöringsprogrammet.
+
+14. El vinagre es un ácido débil que se diluye demasiado.
+   (sv 37.8 s) Ättika är en svag syra som blir för utspädd.
+
+15. El bicarbonato pasa y casi no hace nada.
+   (sv 40.9 s) Bikarbonat rinner förbi och gör nästan inget.
+
+16. El programa de limpieza es solo agua caliente, donde la capa está a gusto.
+   (sv 43.5 s) Rengöringsprogrammet är bara varmt vatten, som beläggningen trivs i.
+
+17. Llegan a ella, pero no la descomponen.
+   (sv 47.4 s) De når den, men bryter inte ner den.
+
+18. Error tres: los limpiadores de las grandes marcas.
+   (sv 49.6 s) Misstag tre: de stora märkenas maskinrengörare.
+
+19. En el fondo, son iguales.
+   (sv 53.0 s) De är i grunden samma sak.
+
+20. Blanqueador de oxígeno, hecho para la cal y los restos de jabón.
+   (sv 54.6 s) Syrebaserat blekmedel, gjort för kalk och tvålrester.
+
+21. Pero con mascotas, el olor viene del pelo y la grasa.
+   (sv 58.5 s) Men hos husdjursägare kommer lukten från djurhår och fett.
+
+22. El pelo es queratina, que es una proteína.
+   (sv 61.7 s) Djurhår är keratin, ett protein.
+
+23. Y el blanqueador de oxígeno no puede descomponer proteína ni grasa.
+   (sv 64.4 s) Och syrebaserat blekmedel kan inte bryta ner protein eller fett.
+
+24. Solo da vueltas y deja la fuente del olor ahí.
+   (sv 68.2 s) Det sköljer runt och lämnar källan kvar.
+
+25. El olor se va un día y luego vuelve.
+   (sv 70.7 s) Lukten försvinner en dag och kommer tillbaka.
+
+26. Lo único que descompone la capa son las enzimas.
+   (sv 73.2 s) Det enda som bryter ner beläggningen är enzymer.
+
+27. Y ahora viene lo increíble.
+   (sv 76.1 s) Och här kommer det galna.
+
+28. La NASA desarrolló las enzimas para descomponer residuos en la estación espacial.
+   (sv 77.6 s) Enzymerna togs fram av NASA för att bryta ner avfall på rymdstationen.
+
+29. Allí no podían desmontar las tuberías.
+   (sv 82.1 s) Där kunde de ju inte plocka isär rören.
+
+30. Lo mismo pasa en tu lavadora.
+   (sv 84.3 s) Samma sak i din maskin.
+
+31. Hay tres que importan.
+   (sv 85.9 s) Det finns tre som spelar roll.
+
+32. La alfa-amilasa disuelve la película del tambor y destapa lo de debajo.
+   (sv 87.6 s) Alfa-amylas löser upp hinnan som håller fast allt mot trumman, så det under blottas.
+
+33. La proteasa descompone la queratina del pelo, para que por fin se vaya con el agua del lavado.
+   (sv 92.4 s) Proteas bryter ner keratinet i djurhåren, så de äntligen spolas ut.
+
+34. Y la lipasa elimina la grasa de la que viven las bacterias del olor, para que el olor desaparezca.
+   (sv 97.5 s) Och lipas tar bort fettet som luktbakterierna lever av, så lukten försvinner.
+
+35. Probé una pastilla con las tres en mi propia lavadora.
+   (sv 102.5 s) Jag testade en tablett med alla tre i min egen maskin.
+
+36. Por primera vez en años, las toallas no olían a nada.
+   (sv 105.6 s) För första gången på år luktade handdukarna ingenting.
+
+37. Lo conté en internet, y ya lo han probado más de quince mil personas que dicen lo mismo.
+   (sv 109.1 s) Jag skrev om det på nätet, och nu har över 15 000 provat och säger samma sak.
+
+38. Se llama MachineClean, de la escandinava ScandiWash.
+   (sv 114.1 s) Den heter Maskinrent, från svenska Norrtvätt.
+
+39. Hecha justo para la capa que crean las mascotas.
+   (sv 116.8 s) Gjord just för beläggningen som husdjur skapar.
+
+40. Con el enlace tienes cuatro paquetes por ochenta y nueve euros con noventa y cinco, dos gratis, y envío gratis.
+   (sv 119.7 s) Via länken får du fyra paket för 999 kronor, två på köpet, och fri frakt.
+
+41. Un euro con ochenta y siete por pastilla, y treinta días de devolución.
+   (sv 125.7 s) Runt 20 kronor per tablett, och trettio dagars pengarna tillbaka.
+
+42. Deja de cometer los errores que hacen que tu ropa huela a humedad.
+   (sv 129.8 s) Sluta göra misstagen som får tvätten att lukta unket.
+
+43. Haz clic ahora en el enlace de abajo.
+   (sv 133.3 s) Klicka på länken nedan nu.

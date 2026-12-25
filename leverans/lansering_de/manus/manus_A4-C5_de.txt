@@ -1,0 +1,131 @@
+# ScandiWash MachineClean – A4-C5 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Hast du Haustiere und riechen die Handtücher nach nassem Hund?
+   (sv 0.1 s) Har du husdjur och luktar handdukarna blöt hund?
+
+2. Drei Fehler, die ich jede Woche sehe.
+   (sv 3.4 s) Här är tre misstag jag ser varje vecka.
+
+3. Ich repariere seit über neunzehn Jahren Maschinen.
+   (sv 5.6 s) Jag har lagat tvättmaskiner i över nitton år.
+
+4. Fast jeder Anruf von Tierbesitzern betrifft dieselben drei Fehler.
+   (sv 8.3 s) Nästan varje samtal från husdjursägare gäller samma tre misstag.
+
+5. Machst du einen, riecht die Wäsche muffig, egal was du tust.
+   (sv 12.3 s) Gör du något av dem luktar tvätten unket, vad du än gör.
+
+6. Fehler eins.
+   (sv 16.4 s) Misstag ett.
+
+7. Du glaubst, der Geruch kommt von der Wäsche.
+   (sv 17.2 s) Du tror att lukten kommer från tvätten.
+
+8. Tut er nicht.
+   (sv 19.4 s) Det gör den inte.
+
+9. Hinter der Trommel ist ein geschlossener Raum, durch den das Wasser strömt.
+   (sv 20.5 s) Bakom trumman finns ett slutet utrymme som vattnet forsar igenom.
+
+10. Dort sammeln sich Waschmittel, Schuppen und fettige Tierhaare.
+   (sv 24.4 s) Där samlas tvättmedelsrester, mjäll och djurhår med fet talg.
+
+11. Jede Wäsche bringt das wieder zurück in die Kleidung.
+   (sv 28.1 s) Varje tvätt för det tillbaka till kläderna.
+
+12. Nicht die Wäsche riecht, sondern die Maschine.
+   (sv 31.1 s) Det är inte tvätten som luktar, utan maskinen.
+
+13. Fehler zwei: Essig, Natron oder das Reinigungsprogramm.
+   (sv 33.7 s) Misstag två: ättika, bikarbonat eller rengöringsprogrammet.
+
+14. Essig ist eine schwache Säure, die zu verdünnt wird.
+   (sv 37.8 s) Ättika är en svag syra som blir för utspädd.
+
+15. Natron läuft vorbei und bewirkt fast nichts.
+   (sv 40.9 s) Bikarbonat rinner förbi och gör nästan inget.
+
+16. Das Reinigungsprogramm ist nur heißes Wasser, in dem sich der Belag wohlfühlt.
+   (sv 43.5 s) Rengöringsprogrammet är bara varmt vatten, som beläggningen trivs i.
+
+17. Sie erreichen ihn, aber bauen ihn nicht ab.
+   (sv 47.4 s) De når den, men bryter inte ner den.
+
+18. Fehler drei: die Maschinenreiniger der großen Marken.
+   (sv 49.6 s) Misstag tre: de stora märkenas maskinrengörare.
+
+19. Im Grunde alle gleich.
+   (sv 53.0 s) De är i grunden samma sak.
+
+20. Sauerstoffbleiche, gemacht für Kalk und Seifenreste.
+   (sv 54.6 s) Syrebaserat blekmedel, gjort för kalk och tvålrester.
+
+21. Aber bei Tierhaltern kommt der Geruch von Haaren und Fett.
+   (sv 58.5 s) Men hos husdjursägare kommer lukten från djurhår och fett.
+
+22. Tierhaare sind Keratin, ein Protein.
+   (sv 61.7 s) Djurhår är keratin, ett protein.
+
+23. Und Sauerstoffbleiche baut weder Protein noch Fett ab.
+   (sv 64.4 s) Och syrebaserat blekmedel kan inte bryta ner protein eller fett.
+
+24. Sie spült herum und lässt die Quelle zurück.
+   (sv 68.2 s) Det sköljer runt och lämnar källan kvar.
+
+25. Der Geruch geht einen Tag und kommt zurück.
+   (sv 70.7 s) Lukten försvinner en dag och kommer tillbaka.
+
+26. Nur Enzyme bauen den Belag ab.
+   (sv 73.2 s) Det enda som bryter ner beläggningen är enzymer.
+
+27. Jetzt kommt das Verrückte.
+   (sv 76.1 s) Och här kommer det galna.
+
+28. Die NASA entwickelte die Enzyme, um Abfall auf der Raumstation abzubauen.
+   (sv 77.6 s) Enzymerna togs fram av NASA för att bryta ner avfall på rymdstationen.
+
+29. Die Rohre dort konnte man ja nicht zerlegen.
+   (sv 82.1 s) Där kunde de ju inte plocka isär rören.
+
+30. Wie in deiner Maschine.
+   (sv 84.3 s) Samma sak i din maskin.
+
+31. Drei davon sind entscheidend.
+   (sv 85.9 s) Det finns tre som spelar roll.
+
+32. Alpha-Amylase löst den Film an der Trommel und legt frei, was darunter ist.
+   (sv 87.6 s) Alfa-amylas löser upp hinnan som håller fast allt mot trumman, så det under blottas.
+
+33. Protease baut das Keratin der Tierhaare ab, damit sie endlich rausgehen.
+   (sv 92.4 s) Proteas bryter ner keratinet i djurhåren, så de äntligen spolas ut.
+
+34. Und Lipase nimmt den Geruchsbakterien ihr Fett, so verschwindet der Geruch.
+   (sv 97.5 s) Och lipas tar bort fettet som luktbakterierna lever av, så lukten försvinner.
+
+35. Ich testete eine Tablette mit allen drei in meiner Maschine.
+   (sv 102.5 s) Jag testade en tablett med alla tre i min egen maskin.
+
+36. Zum ersten Mal seit Jahren rochen die Handtücher nach nichts.
+   (sv 105.6 s) För första gången på år luktade handdukarna ingenting.
+
+37. Ich schrieb online darüber, über fünfzehntausend haben es probiert und sagen dasselbe.
+   (sv 109.1 s) Jag skrev om det på nätet, och nu har över 15 000 provat och säger samma sak.
+
+38. Es heißt MachineClean, von ScandiWash.
+   (sv 114.1 s) Den heter Maskinrent, från svenska Norrtvätt.
+
+39. Gemacht für den Belag, den Haustiere machen.
+   (sv 116.8 s) Gjord just för beläggningen som husdjur skapar.
+
+40. Über den Link: vier Packungen für neunundachtzig Euro fünfundneunzig, zwei gratis, plus Gratisversand.
+   (sv 119.7 s) Via länken får du fyra paket för 999 kronor, två på köpet, och fri frakt.
+
+41. Ein Euro siebenundachtzig pro Tablette, dreißig Tage Geld zurück.
+   (sv 125.7 s) Runt 20 kronor per tablett, och trettio dagars pengarna tillbaka.
+
+42. Hör auf mit den Fehlern, durch die deine Wäsche muffig riecht.
+   (sv 129.8 s) Sluta göra misstagen som får tvätten att lukta unket.
+
+43. Klick jetzt hier unten auf den Link.
+   (sv 133.3 s) Klicka på länken nedan nu.

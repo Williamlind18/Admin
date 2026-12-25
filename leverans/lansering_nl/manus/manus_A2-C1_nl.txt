@@ -1,0 +1,116 @@
+# ScandiWash MachineClean – A2-C1 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Ruiken je handdoeken na de was naar natte hond?
+   (sv 0.1 s) Luktar handdukarna blöt hund efter tvätten?
+
+2. Hier zijn drie fouten die ik elke week zie.
+   (sv 3.2 s) Här är tre misstag jag ser varenda vecka.
+
+3. Ik ben Danny.
+   (sv 6.0 s) Jag heter Danny.
+
+4. Ik repareer al negentien jaar wasmachines, en bijna alle huisdiereigenaren die bellen maken dezelfde fouten.
+   (sv 7.0 s) Jag har lagat tvättmaskiner i nitton år, och nästan alla husdjursägare som ringer gör samma misstag.
+
+5. Maak je er één van, dan ruikt je was muf, wat je ook doet.
+   (sv 13.3 s) Gör du något av dem, luktar tvätten instängt vad du än gör.
+
+6. Fout één: de was de schuld geven.
+   (sv 17.6 s) Misstag ett: att skylla på tvätten.
+
+7. Achter de trommel zit een afgesloten ruimte waar het water doorheen loopt.
+   (sv 20.3 s) Bakom trumman finns ett slutet utrymme där vattnet rinner.
+
+8. Daar blijven wasmiddel, huidschilfers en vette dierenharen hangen, die nog meer vuil verzamelen.
+   (sv 23.9 s) Där fastnar tvättmedel, mjäll och fettiga djurhår som samlar mer smuts.
+
+9. Elke was brengt dat allemaal weer terug in je kleren.
+   (sv 29.2 s) Varje tvätt för det tillbaka in i kläderna.
+
+10. Het is de machine zelf die ruikt.
+   (sv 32.0 s) Det är maskinen som luktar.
+
+11. Fout twee: azijn, baking soda of het reinigingsprogramma van je machine.
+   (sv 33.9 s) Misstag två: ättika, bikarbonat eller rengöringsprogrammet.
+
+12. Azijn is veel te verdund om echt iets te doen.
+   (sv 39.1 s) Ättika blir för utspädd för att göra nytta.
+
+13. Baking soda loopt gewoon langs het vuil heen.
+   (sv 42.0 s) Bikarbonat rinner bara förbi smutsen.
+
+14. Het reinigingsprogramma is gewoon heet water.
+   (sv 44.9 s) Rengöringsprogrammet är bara varmt vatten.
+
+15. Ze bereiken het vuil wel, maar breken het niet echt af.
+   (sv 47.8 s) De når smutsen, men bryter inte ner den.
+
+16. Fout nummer drie: blind vertrouwen op de machinereinigers uit de winkel.
+   (sv 50.9 s) Misstag tre: att lita på maskinrengörare från butiken.
+
+17. Ze zijn allemaal gewoon zuurstofbleekmiddel tegen kalk.
+   (sv 55.3 s) Alla är syrebaserat blekmedel för kalk.
+
+18. Maar de geur komt van dierenhaar en vet daar binnenin.
+   (sv 58.8 s) Men lukten kommer från djurhår och fett därinne.
+
+19. Dierenhaar is eiwit, en bleekmiddel doet helemaal niets tegen eiwit of tegen vet.
+   (sv 62.3 s) Djurhår är protein, och blekmedel biter inte på protein eller fett.
+
+20. De geur is een dag weg, en dan is hij gewoon weer terug.
+   (sv 67.6 s) Lukten försvinner en dag, sen är den tillbaka.
+
+21. Het enige wat hem echt afbreekt, dat zijn enzymen.
+   (sv 70.7 s) Det enda som bryter ner den är enzymer.
+
+22. En nu komt het echt gekke.
+   (sv 73.9 s) Och här kommer det galna.
+
+23. De enzymen zijn ontwikkeld door NASA om afval af te breken in het ruimtestation.
+   (sv 75.5 s) Enzymerna togs fram av NASA för att bryta ner avfall på rymdstationen.
+
+24. Daar haal je de leidingen niet uit elkaar.
+   (sv 80.7 s) De kunde ju inte plocka isär rören där uppe.
+
+25. In jouw machine doen drie enzymen samen het werk.
+   (sv 83.1 s) I din maskin gör tre enzymer jobbet.
+
+26. Alfa-amylase lost eerst de laag op, zodat het vuil eronder vrijkomt.
+   (sv 86.3 s) Alfa-amylas löser upp filmen, så att smutsen under kommer fram.
+
+27. Protease breekt het eiwit in dierenhaar af, zodat het eindelijk helemaal wegspoelt.
+   (sv 91.1 s) Proteas bryter ner proteinet i djurhåren, så att de äntligen spolas ut.
+
+28. En lipase verwijdert het vet waar de geurbacteriën van leven, zodat de geur niet terugkomt.
+   (sv 96.5 s) Och lipas tar bort fettet som luktbakterierna lever av, så lukten inte kommer tillbaka.
+
+29. Ik heb thuis een tablet met alle drie de enzymen getest.
+   (sv 102.4 s) Jag testade en tablett med alla tre hemma.
+
+30. Voor het eerst in jaren roken de handdoeken helemaal nergens meer naar.
+   (sv 105.5 s) För första gången på åratal luktade handdukarna ingenting.
+
+31. Ik deelde het online, en nu hebben vijftienduizend klanten het getest.
+   (sv 110.0 s) Jag delade det på nätet, och nu har femtontusen kunder testat.
+
+32. Het heet MachineClean en komt van ScandiWash.
+   (sv 114.3 s) Den heter Maskinrent, från svenska Norrtvätt.
+
+33. Het is speciaal gemaakt voor huisdiereigenaren.
+   (sv 117.8 s) Den är framtagen för husdjursägare.
+
+34. Ik sprak ze, en nu krijg je vier verpakkingen met vijfenvijftig procent korting en gratis verzending.
+   (sv 120.4 s) Jag pratade med dem, och nu får du fyra paket till halva priset, plus fri frakt.
+
+35. Maar één euro zevenentachtig per tablet, met dertig dagen geld-terug-garantie.
+   (sv 126.1 s) Bara tjugo kronor per tablett, med trettio dagars pengarna-tillbaka-garanti.
+
+36. Echt waanzinnig.
+   (sv 131.3 s) Helt galet.
+
+37. Stop vandaag nog met de drie fouten waardoor je was steeds gaat ruiken.
+   (sv 132.7 s) Sluta göra de tre misstagen som får tvätten att lukta.
+
+38. Klik hieronder op de link en bekijk het meteen!
+   (sv 136.7 s) Klicka på länken nedan och kolla in den nu!

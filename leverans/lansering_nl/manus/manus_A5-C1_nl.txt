@@ -1,0 +1,209 @@
+# ScandiWash MachineClean – A5-C1 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Ruikt je was muf, dan zit dit er waarschijnlijk in je machine.
+   (sv 0.1 s) Luktar tvätten unket, gömmer sig det här troligen i din maskin.
+
+2. Na negentien jaar als monteur laat ik de NASA-truc zien die het weghaalt.
+   (sv 4.2 s) Efter nitton år som reparatör visar jag NASA-knepet som tar bort det.
+
+3. Kijk hier.
+   (sv 8.3 s) Titta här.
+
+4. Het is geen vuil en geen wasmiddel.
+   (sv 8.9 s) Det är varken smuts eller tvättmedel.
+
+5. Een levende laag van dierenhaar, vet en huidschilfers, maandenlang achter de trommel van mijn klant.
+   (sv 11.1 s) Det är ett levande lager av djurhår, fett och mjäll som suttit bakom kundens trumma i månader.
+
+6. Daarom bleef haar was maar naar natte hond ruiken.
+   (sv 16.4 s) Därför slutade hennes tvätt aldrig lukta blöt hund.
+
+7. Elke was spoelde water door de aanslag en bracht bacteriën en schimmel terug naar de kleren.
+   (sv 19.6 s) Varje tvätt spolade vatten genom beläggningen och förde bakterier och mögel tillbaka till kläderna.
+
+8. Ze merkte alleen de geur.
+   (sv 25.0 s) Lukten var bara det hon märkte.
+
+9. Wat ze niet zag, was dat alles wat ze droeg eruit kwam met wat daarbinnen groeide.
+   (sv 26.9 s) Det hon inte såg var att allt hon bar kom ut med det som växte där inne.
+
+10. Ik repareer al negentien jaar wasmachines, en nu laat ik de truc zien die ik haar liet zien.
+   (sv 31.2 s) Jag har lagat tvättmaskiner i nitton år, och nu visar jag samma knep som jag visade henne.
+
+11. Huisdiereigenaren bellen me altijd over hetzelfde: natte hond aan een vers gewassen trui.
+   (sv 36.2 s) Husdjursägare ringer mig alltid om samma sak, lukten av blöt hund på en nytvättad tröja.
+
+12. En bijna iedereen vreest stilletjes dat anderen het ook ruiken.
+   (sv 42.0 s) Och nästan alla oroar sig tyst för att andra också känner den.
+
+13. Negen van de tien keer is er niets mis met de machine.
+   (sv 45.6 s) Nio gånger av tio är det inget fel på maskinen.
+
+14. Het probleem is iets levends dat daarbinnen groeit.
+   (sv 48.5 s) Problemet är något levande som växer där inne.
+
+15. Sara was geen uitzondering.
+   (sv 51.1 s) Sara var inget undantag.
+
+16. Ze wisselde van wasmiddel, gebruikte azijn, chloor en elke maand een machinetablet.
+   (sv 52.9 s) Hon bytte tvättmedel, körde ättika, använde klorin och en maskintablett i månaden.
+
+17. Niets hielp.
+   (sv 58.1 s) Inget hjälpte.
+
+18. Ik zei dat ze haar kleren in schimmel kookte, en ze dacht dat ik gek was.
+   (sv 59.1 s) Jag sa att hon kokade kläderna i mögel, och hon trodde att jag var galen.
+
+19. Dus ik liet het haar zien.
+   (sv 63.2 s) Så jag visade henne.
+
+20. Achter de trommel zit een verzegelde ruimte waar het water doorheen stroomt, maar die je nooit ziet of bereikt.
+   (sv 64.4 s) Bakom trumman finns ett förseglat utrymme som vattnet forsar igenom, men som du aldrig ser eller når.
+
+21. Met huisdieren verzamelen wasmiddel, wasverzachter, vet en dierenhaar zich daar en verdwijnen nooit meer.
+   (sv 70.2 s) Med husdjur samlas tvättmedel, sköljmedel, fett och djurhår där bak och försvinner aldrig.
+
+22. En dan gebeurt het enge.
+   (sv 76.0 s) Och sen händer det otäcka.
+
+23. In het vocht trekken bacteriën en schimmel erin, bouwen een slijmerig schild over zichzelf en verstoppen zich eronder.
+   (sv 77.8 s) I fukten flyttar bakterier och mögel in, bygger en slemmig sköld över sig själva och gömmer sig under den.
+
+24. Dat heet biofilm, en het werkt als een harnas.
+   (sv 83.5 s) Den kallas biofilm, och den fungerar som en rustning.
+
+25. Daarom overleeft de geur werkelijk alles.
+   (sv 86.6 s) Därför överlever lukten allt du försöker med.
+
+26. Het zet zich in twee weken vast in een nieuwe machine, en met huisdieren krijgt het steeds voedsel.
+   (sv 89.4 s) Den kan få fäste i en ny maskin på två veckor, och med husdjur får den mat hela tiden.
+
+27. Achter Sara's trommel leefde dus een kolonie die elke was overleefde.
+   (sv 94.4 s) Bakom Saras trumma levde alltså en koloni som överlevt varje tvätt.
+
+28. Toen legde ik uit waarom niets wat ze probeerde had gewerkt.
+   (sv 98.7 s) Sen förklarade jag varför inget hon testat hade bitit.
+
+29. Azijn raakt te verdund zodra de machine vol water loopt.
+   (sv 101.8 s) Ättika blir för utspädd så fort maskinen fylls med vatten.
+
+30. Chloor laat alleen de oppervlakte een dag beter ruiken, terwijl de kolonie blijft.
+   (sv 105.2 s) Klorin får bara ytan att lukta bättre en dag, medan kolonin ligger kvar.
+
+31. Elke machinetablet in de winkel werkt gewoon met zuurstofbleekmiddel.
+   (sv 109.4 s) Varenda maskintablett i butiken bygger på syrebaserat blekmedel.
+
+32. Een chemische stof uit negentienhonderdvier, omdat hij het goedkoopst is.
+   (sv 113.5 s) En kemikalie från nittonhundrafyra, som används för att den är billigast.
+
+33. Het kan zeepresten aan, maar dierenhaar is eiwit, huidschilfers vet, de biofilm ook.
+   (sv 117.3 s) Den klarar tvålrester, men djurhår är protein, mjäll är fett, och biofilmen är samma sak.
+
+34. Bleekmiddel kan eiwit en vet niet afbreken, dus het reinigt alleen rond de biofilm.
+   (sv 123.1 s) Blekmedel kan inte bryta ner protein eller fett, så det rengör bara runt biofilmen.
+
+35. Sara schrobde dus alleen de oppervlakte, de bron bleef.
+   (sv 127.9 s) Sara skrubbade alltså bara ytan, medan källan låg orörd.
+
+36. Toen pakte ik een tablet, liet hem erin vallen en startte een heet programma.
+   (sv 131.8 s) Då tog jag fram en tablett, släppte i den och startade ett varmt program.
+
+37. Hij begon te bruisen en stuurde schuim achter de trommel en de afvoer in.
+   (sv 136.0 s) Den fräste till och skickade skum in bakom trumman och ner i avloppet.
+
+38. Ik geef toe dat ik dit deel leuk vind.
+   (sv 140.4 s) Jag erkänner att jag gillar den här delen.
+
+39. Het enige wat een biofilm afbreekt, zijn enzymen, die lossen het schild op.
+   (sv 142.8 s) Det enda som bryter ner en biofilm är enzymer, de löser upp skölden.
+
+40. En dit komt uit onderzoek van NASA.
+   (sv 147.3 s) Och det här kommer från NASA:s forskning.
+
+41. Dezelfde biofilm groeit in de waterleidingen van ruimteschepen, waar niets agressiefs mag.
+   (sv 149.4 s) Samma biofilm växer i rymdskeppens vattenledningar, där inget starkt får användas.
+
+42. Ziekenhuizen en wasserijen gebruiken enzymen, geen bleekmiddel.
+   (sv 155.0 s) Sjukhus och tvätterier använder enzymer, inte blekmedel.
+
+43. De professionals weten het al decennia, maar niemand vertelde het jou.
+   (sv 158.9 s) Proffsen har vetat i årtionden, men ingen har berättat det för dig.
+
+44. Deze tablet heeft de drie enzymen die ertoe doen.
+   (sv 162.8 s) Den här tabletten har de tre enzymerna som spelar roll.
+
+45. Alfa-amylase lost de laag op die de biofilm vasthoudt, zodat alles eronder vrijkomt.
+   (sv 165.6 s) Alfa-amylas löser upp hinnan som håller fast biofilmen, så att allt under blottas.
+
+46. Protease breekt het eiwit in dierenhaar af, zodat het wegspoelt.
+   (sv 170.6 s) Proteas bryter ner proteinet i djurhåren, så att de spolas ut.
+
+47. En lipase haalt de vette laag weg waar bacteriën van leven, zodat de geur nooit meer terugkomt.
+   (sv 174.4 s) Och lipas tar bort det feta lagret som bakterierna lever av, så lukten inte kommer tillbaka.
+
+48. Blootleggen, vernietigen, uithongeren.
+   (sv 180.4 s) Ett blottar, ett förstör, och ett svälter ut resten.
+
+49. De tablet heet MachineClean, van ScandiWash.
+   (sv 183.1 s) Tabletten heter Maskinrent, från svenska Norrtvätt.
+
+50. Nu: tot vijfenvijftig procent korting, gratis verzending en dertig dagen garantie.
+   (sv 186.8 s) Just nu får du upp till femtio procent rabatt, fri frakt och trettio dagars garanti.
+
+51. Huisdieren en muffe was? De link staat hieronder.
+   (sv 191.7 s) Har du husdjur och unken tvätt, finns länken här nedanför.
+
+52. Toen het programma klaar was, zag het water eruit zoals aan het begin van de video.
+   (sv 195.0 s) När programmet var klart såg vattnet ut som i början av videon.
+
+53. Bleekmiddel kreeg het er in een jaar niet uit, een enzymprogramma in één was.
+   (sv 199.0 s) Blekmedel hade inte fått ut det på ett år, men ett enzymprogram klarade det på en tvätt.
+
+54. De volgende ochtend belde ze bijna geschokt, helemaal geen geur, geen lavendel, geen zeebries, niets.
+   (sv 203.8 s) Nästa morgon ringde hon nästan chockad, ingen lukt alls, inte lavendel, inte havsbris, ingenting.
+
+55. Ze waste de hondendeken, drukte haar gezicht ertegen en zei: eindelijk schoon.
+   (sv 210.7 s) Hon tvättade hundens filt, tryckte ansiktet mot den och sa att den äntligen var ren.
+
+56. Nu zet ik alle huisdiereigenaren op dezelfde routine, één tablet per maand.
+   (sv 215.7 s) Nu sätter jag alla husdjursägare på samma rutin, en tablett i månaden.
+
+57. De geur laat los na de eerste was, is na een paar weken weg, en niemand belde me er nog over.
+   (sv 219.9 s) Lukten släpper efter första tvätten och är borta efter ett par veckor, och ingen har ringt mig om den igen.
+
+58. Ik gaf het aan de klant die het het hardst nodig had, met twee herders en een Duitse dog.
+   (sv 225.2 s) Jag gav den till min kund som behövde den mest, en mamma med två schäfrar och en grand danois.
+
+59. Haar machine had alles meegemaakt.
+   (sv 229.8 s) Hennes maskin hade varit med om allt.
+
+60. De dagen daarna belde ze: de handdoeken roken nergens naar.
+   (sv 232.1 s) Dagarna efter ringde hon: handdukarna luktade ingenting.
+
+61. Ze had eraan gesnuffeld als een gek.
+   (sv 235.6 s) Hon hade sniffat på dem som en galning.
+
+62. Bij een ander gezin wilde de dochter haar deken niet meer, omdat hij rook.
+   (sv 238.0 s) Hos en annan familj vägrade dottern sova med sin filt, den luktade.
+
+63. Al snel kwam er een foto van haar onder de deken, de hond aan haar voeten.
+   (sv 242.6 s) Snart kom en bild på henne under filten, hunden vid fötterna.
+
+64. Ze wilde hem terug. Dank je.
+   (sv 246.6 s) Hon ville ha den tillbaka. Tack.
+
+65. Het heet ScandiWash MachineClean, gemaakt voor wat groeit in machines van huisdiereigenaren.
+   (sv 248.3 s) Den heter Norrtvätt Maskinrent och är gjord för det som växer i husdjursägares maskiner.
+
+66. Het lost haar, vet en geur op en is mild voor alles.
+   (sv 253.8 s) Den löser hår, fett och lukt och är skonsam mot alla ytor.
+
+67. Ruim vijftienduizend klanten zijn al overgestapt.
+   (sv 256.8 s) Över femton tusen kunder har redan bytt.
+
+68. Nu is er sale met gratis verzending, en met vier pakken kost het maar één euro zevenentachtig per tablet.
+   (sv 260.4 s) Just nu är det höstrea med fri frakt, och med fyrpacket blir det bara tjugo kronor per tablett.
+
+69. Werkt het niet, dan krijg je binnen dertig dagen je geld terug.
+   (sv 265.6 s) Och fungerar den inte får du pengarna tillbaka inom trettio dagar.

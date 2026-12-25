@@ -1,0 +1,101 @@
+# ScandiWash MachineClean – A4-C3 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Wenn ein Kunde das Wort muffig sagt, hören wir Techniker auf, die Wäsche anzufassen.
+   (sv 0.1 s) När en kund säger ordet unken, slutar vi tekniker att röra tvätten.
+
+2. Für manche ist es nur ein Geruch.
+   (sv 4.8 s) För vissa är det bara en lukt.
+
+3. Für uns ist es eine Warnung, denn wir wissen, was er bedeutet.
+   (sv 6.7 s) För oss är det en varning, för vi vet vad det betyder.
+
+4. Riecht deine Wäsche so, zeigt der UV-Test, warum du sie meiden solltest.
+   (sv 10.6 s) Luktar din tvätt så, visar UV-testet varför du ska låta bli den.
+
+5. Ich repariere seit zehn Jahren Waschmaschinen, und das prüfen nur wenige.
+   (sv 15.8 s) Jag har lagat tvättmaskiner i tio år, och här är något få kollar.
+
+6. Hier ist ein Handtuch direkt aus der Wäsche.
+   (sv 19.9 s) Här är en handduk direkt ur tvätten.
+
+7. Es riecht okay und sieht sauber aus.
+   (sv 22.4 s) Den luktar okej och ser ren ut.
+
+8. Aber schau es unter UV-Licht an.
+   (sv 24.6 s) Men titta under UV-ljus.
+
+9. Was da leuchtet, sind Hautschuppen von Tieren, Hautfett und Bakterien aus der Trommel.
+   (sv 27.1 s) Det som lyser är djurmjäll, hudfett och bakterier från trumman.
+
+10. Manches davon ist Jahre alt.
+   (sv 32.1 s) En del är flera år gammalt.
+
+11. Warum übersieht man das also?
+   (sv 34.1 s) Så varför missar man det?
+
+12. In jeder Maschine sitzt ein Belag hinter der Trommel, unter der Gummidichtung und in den Schläuchen.
+   (sv 35.9 s) I varje maskin sitter en beläggning bakom trumman, under gummilisten och i slangarna.
+
+13. Jede Wäsche trägt Schmutz von dort in die Kleidung.
+   (sv 41.8 s) Varje tvätt för smuts därifrån till kläderna.
+
+14. Essig spült nur darüber hinweg.
+   (sv 45.4 s) Ättika sköljer bara över den.
+
+15. Chlor ist aufgebraucht, bevor es dort ankommt.
+   (sv 47.4 s) Klorin tar slut innan det når in.
+
+16. Das Reinigungsprogramm spült nur heißes Wasser durch den Schmutz.
+   (sv 50.0 s) Rengöringsprogrammet spolar bara hett vatten genom smutsen.
+
+17. Das gießt die Bakterien nur.
+   (sv 53.9 s) Det vattnar bara bakterierna.
+
+18. Was ihn löst, sind Enzyme.
+   (sv 55.5 s) Det som löser upp den är enzymer.
+
+19. Spezialproteine, die in drei Schritten zuschlagen.
+   (sv 58.1 s) Specialproteiner som slår till i tre steg.
+
+20. Das erste löst die Waschmittelreste, an denen Geruchsbakterien haften.
+   (sv 61.4 s) Det första löser tvättmedelsresterna där luktbakterier fastnar.
+
+21. Das zweite baut das Keratin der Tierhaare ab, damit sie ausgespült werden.
+   (sv 65.4 s) Det andra bryter ner djurhårens keratin, så de spolas ut.
+
+22. Das dritte löst das Fett, von dem die Bakterien leben.
+   (sv 69.6 s) Det tredje löser fettet som bakterierna äter.
+
+23. So sollte ein sauberes Handtuch aussehen.
+   (sv 72.9 s) Så här ska en ren handduk se ut.
+
+24. So wird es nach einer einzigen Wäsche mit MachineClean von ScandiWash.
+   (sv 75.3 s) Så blir den efter en enda tvätt med Maskinrent från Norrtvätt.
+
+25. Das lief nach einer Enzymwäsche heraus.
+   (sv 80.0 s) Det här rann ut efter en enzymtvätt.
+
+26. Vergleich das mit einem normalen Heißprogramm.
+   (sv 82.5 s) Jämför med ett vanligt varmprogram.
+
+27. UV-Licht lügt nicht.
+   (sv 84.6 s) UV-ljuset ljuger inte.
+
+28. Das Abwasser auch nicht.
+   (sv 86.7 s) Inte avloppsvattnet heller.
+
+29. Eine Tablette für zwei Euro neunundzwanzig löst Monate an Tierhaaren.
+   (sv 88.3 s) En tablett för 25 kronor tar bort månader av djurhår.
+
+30. Zwei Jahre kosten jetzt vierundfünfzig Euro fünfundneunzig.
+   (sv 92.1 s) Två års tabletter kostar nu 619 kronor.
+
+31. Tippe unten und sieh, was herauskommt.
+   (sv 95.7 s) Tryck nedan och se vad som kommer ut.
+
+32. Nicht zufrieden in dreißig Tagen?
+   (sv 98.2 s) Inte nöjd inom 30 dagar?
+
+33. Geld zurück.
+   (sv 100.5 s) Pengarna tillbaka.

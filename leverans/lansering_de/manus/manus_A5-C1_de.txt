@@ -1,0 +1,209 @@
+# ScandiWash MachineClean – A5-C1 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Riecht die Wäsche muffig, versteckt sich das hier wohl in deiner Maschine.
+   (sv 0.1 s) Luktar tvätten unket, gömmer sig det här troligen i din maskin.
+
+2. Nach neunzehn Jahren als Techniker zeige ich den NASA-Trick, der es entfernt.
+   (sv 4.2 s) Efter nitton år som reparatör visar jag NASA-knepet som tar bort det.
+
+3. Schau.
+   (sv 8.3 s) Titta här.
+
+4. Das ist weder Schmutz noch Waschmittel.
+   (sv 8.9 s) Det är varken smuts eller tvättmedel.
+
+5. Eine lebende Schicht aus Tierhaaren, Fett und Schuppen, monatelang hinter der Trommel der Kundin.
+   (sv 11.1 s) Det är ett levande lager av djurhår, fett och mjäll som suttit bakom kundens trumma i månader.
+
+6. Darum roch ihre Wäsche nie mehr nach nassem Hund.
+   (sv 16.4 s) Därför slutade hennes tvätt aldrig lukta blöt hund.
+
+7. Jede Wäsche spülte Wasser durch den Belag und trug Bakterien und Schimmel in die Kleidung.
+   (sv 19.6 s) Varje tvätt spolade vatten genom beläggningen och förde bakterier och mögel tillbaka till kläderna.
+
+8. Den Geruch hat sie nur bemerkt.
+   (sv 25.0 s) Lukten var bara det hon märkte.
+
+9. Was sie nicht sah: Alles, was sie trug, kam mit dem heraus, was dort wuchs.
+   (sv 26.9 s) Det hon inte såg var att allt hon bar kom ut med det som växte där inne.
+
+10. Ich repariere seit neunzehn Jahren Waschmaschinen und zeige dir den Trick, den ich ihr zeigte.
+   (sv 31.2 s) Jag har lagat tvättmaskiner i nitton år, och nu visar jag samma knep som jag visade henne.
+
+11. Tierbesitzer rufen mich immer wegen derselben Sache an: nasser Hund am frischen Pulli.
+   (sv 36.2 s) Husdjursägare ringer mig alltid om samma sak, lukten av blöt hund på en nytvättad tröja.
+
+12. Und fast alle sorgen sich heimlich, dass andere es auch riechen.
+   (sv 42.0 s) Och nästan alla oroar sig tyst för att andra också känner den.
+
+13. Neun von zehn Mal ist die Maschine in Ordnung.
+   (sv 45.6 s) Nio gånger av tio är det inget fel på maskinen.
+
+14. Das Problem ist etwas Lebendiges darin.
+   (sv 48.5 s) Problemet är något levande som växer där inne.
+
+15. Sara war keine Ausnahme.
+   (sv 51.1 s) Sara var inget undantag.
+
+16. Sie wechselte das Waschmittel, nahm Essig, Chlor und monatlich eine Tablette.
+   (sv 52.9 s) Hon bytte tvättmedel, körde ättika, använde klorin och en maskintablett i månaden.
+
+17. Nichts half.
+   (sv 58.1 s) Inget hjälpte.
+
+18. Ich sagte, sie kocht ihre Kleidung in Schimmel, sie hielt mich für verrückt.
+   (sv 59.1 s) Jag sa att hon kokade kläderna i mögel, och hon trodde att jag var galen.
+
+19. Ich zeigte es ihr.
+   (sv 63.2 s) Så jag visade henne.
+
+20. Hinter der Trommel ist ein versiegelter Raum, durch den Wasser strömt, den du nie siehst.
+   (sv 64.4 s) Bakom trumman finns ett förseglat utrymme som vattnet forsar igenom, men som du aldrig ser eller når.
+
+21. Mit Haustieren sammeln sich dort Waschmittel, Weichspüler, Fett und Haare und bleiben.
+   (sv 70.2 s) Med husdjur samlas tvättmedel, sköljmedel, fett och djurhår där bak och försvinner aldrig.
+
+22. Dann wird es eklig.
+   (sv 76.0 s) Och sen händer det otäcka.
+
+23. In der Feuchtigkeit ziehen Bakterien und Schimmel ein, bauen einen Schleimschild und verstecken sich darunter.
+   (sv 77.8 s) I fukten flyttar bakterier och mögel in, bygger en slemmig sköld över sig själva och gömmer sig under den.
+
+24. Er heißt Biofilm und wirkt wie eine Rüstung.
+   (sv 83.5 s) Den kallas biofilm, och den fungerar som en rustning.
+
+25. Darum übersteht der Geruch alles.
+   (sv 86.6 s) Därför överlever lukten allt du försöker med.
+
+26. Er setzt sich in zwei Wochen in einer neuen Maschine fest, mit Tieren hat er ständig Futter.
+   (sv 89.4 s) Den kan få fäste i en ny maskin på två veckor, och med husdjur får den mat hela tiden.
+
+27. Hinter Saras Trommel lebte also eine Kolonie, die jede Wäsche überstand.
+   (sv 94.4 s) Bakom Saras trumma levde alltså en koloni som överlevt varje tvätt.
+
+28. Dann erklärte ich, warum nichts half.
+   (sv 98.7 s) Sen förklarade jag varför inget hon testat hade bitit.
+
+29. Essig ist zu verdünnt, sobald sich die Maschine mit Wasser füllt.
+   (sv 101.8 s) Ättika blir för utspädd så fort maskinen fylls med vatten.
+
+30. Chlor macht nur die Oberfläche einen Tag frischer, die Kolonie bleibt.
+   (sv 105.2 s) Klorin får bara ytan att lukta bättre en dag, medan kolonin ligger kvar.
+
+31. Jede Maschinentablette im Laden basiert auf Sauerstoffbleiche.
+   (sv 109.4 s) Varenda maskintablett i butiken bygger på syrebaserat blekmedel.
+
+32. Eine Chemikalie von neunzehnhundertvier, weil sie am billigsten ist.
+   (sv 113.5 s) En kemikalie från nittonhundrafyra, som används för att den är billigast.
+
+33. Sie schafft Seifenreste, aber Tierhaare sind Protein, Schuppen Fett, der Biofilm auch.
+   (sv 117.3 s) Den klarar tvålrester, men djurhår är protein, mjäll är fett, och biofilmen är samma sak.
+
+34. Bleiche baut weder Protein noch Fett ab, sie reinigt nur um den Biofilm herum.
+   (sv 123.1 s) Blekmedel kan inte bryta ner protein eller fett, så det rengör bara runt biofilmen.
+
+35. Sara schrubbte nur die Oberfläche, die Quelle blieb.
+   (sv 127.9 s) Sara skrubbade alltså bara ytan, medan källan låg orörd.
+
+36. Dann warf ich eine Tablette hinein und startete ein heißes Programm.
+   (sv 131.8 s) Då tog jag fram en tablett, släppte i den och startade ett varmt program.
+
+37. Sie zischte los und schickte Schaum hinter die Trommel und hinunter in den Abfluss.
+   (sv 136.0 s) Den fräste till och skickade skum in bakom trumman och ner i avloppet.
+
+38. Ich gebe zu, diesen Teil mag ich.
+   (sv 140.4 s) Jag erkänner att jag gillar den här delen.
+
+39. Nur Enzyme bauen einen Biofilm ab, sie lösen den Schild auf.
+   (sv 142.8 s) Det enda som bryter ner en biofilm är enzymer, de löser upp skölden.
+
+40. Und das stammt aus der Forschung der NASA.
+   (sv 147.3 s) Och det här kommer från NASA:s forskning.
+
+41. Derselbe Biofilm wächst in den Wasserleitungen von Raumschiffen, wo nichts Aggressives erlaubt ist.
+   (sv 149.4 s) Samma biofilm växer i rymdskeppens vattenledningar, där inget starkt får användas.
+
+42. Krankenhäuser und Wäschereien nutzen Enzyme, keine Bleiche.
+   (sv 155.0 s) Sjukhus och tvätterier använder enzymer, inte blekmedel.
+
+43. Profis wissen es seit Jahrzehnten, nur dir sagte es keiner.
+   (sv 158.9 s) Proffsen har vetat i årtionden, men ingen har berättat det för dig.
+
+44. Diese Tablette hat die drei Enzyme, die zählen.
+   (sv 162.8 s) Den här tabletten har de tre enzymerna som spelar roll.
+
+45. Alpha-Amylase löst den Film, der den Biofilm hält, und legt alles darunter frei.
+   (sv 165.6 s) Alfa-amylas löser upp hinnan som håller fast biofilmen, så att allt under blottas.
+
+46. Protease baut das Protein der Tierhaare ab, damit sie rausgehen.
+   (sv 170.6 s) Proteas bryter ner proteinet i djurhåren, så att de spolas ut.
+
+47. Und Lipase entfernt die Fettschicht, von der Bakterien leben, damit der Geruch für immer wegbleibt.
+   (sv 174.4 s) Och lipas tar bort det feta lagret som bakterierna lever av, så lukten inte kommer tillbaka.
+
+48. Freilegen, zerstören, aushungern.
+   (sv 180.4 s) Ett blottar, ett förstör, och ett svälter ut resten.
+
+49. Sie heißt MachineClean, von ScandiWash aus Skandinavien.
+   (sv 183.1 s) Tabletten heter Maskinrent, från svenska Norrtvätt.
+
+50. Gerade: bis zu fünfundfünfzig Prozent, Gratisversand, dreißig Tage Garantie.
+   (sv 186.8 s) Just nu får du upp till femtio procent rabatt, fri frakt och trettio dagars garanti.
+
+51. Tiere und muffige Wäsche? Der Link ist hier unten.
+   (sv 191.7 s) Har du husdjur och unken tvätt, finns länken här nedanför.
+
+52. Nach dem Programm sah das Wasser aus wie am Anfang des Videos.
+   (sv 195.0 s) När programmet var klart såg vattnet ut som i början av videon.
+
+53. Bleiche schaffte das in einem Jahr nicht, ein Enzymprogramm in einer Wäsche.
+   (sv 199.0 s) Blekmedel hade inte fått ut det på ett år, men ett enzymprogram klarade det på en tvätt.
+
+54. Am nächsten Morgen rief sie fast schockiert an: kein Geruch, kein Lavendel, keine Meeresbrise, nichts.
+   (sv 203.8 s) Nästa morgon ringde hon nästan chockad, ingen lukt alls, inte lavendel, inte havsbris, ingenting.
+
+55. Sie wusch die Hundedecke, drückte ihr Gesicht hinein und sagte: endlich sauber.
+   (sv 210.7 s) Hon tvättade hundens filt, tryckte ansiktet mot den och sa att den äntligen var ren.
+
+56. Jetzt gebe ich allen Tierhaltern dieselbe Routine: eine Tablette im Monat.
+   (sv 215.7 s) Nu sätter jag alla husdjursägare på samma rutin, en tablett i månaden.
+
+57. Der Geruch löst sich nach der ersten Wäsche, ist nach Wochen weg, und keiner rief mehr an.
+   (sv 219.9 s) Lukten släpper efter första tvätten och är borta efter ett par veckor, och ingen har ringt mig om den igen.
+
+58. Ich gab sie der Kundin, die sie am meisten brauchte: zwei Schäferhunde, eine Dogge.
+   (sv 225.2 s) Jag gav den till min kund som behövde den mest, en mamma med två schäfrar och en grand danois.
+
+59. Ihre Maschine hatte alles erlebt.
+   (sv 229.8 s) Hennes maskin hade varit med om allt.
+
+60. Danach rief sie an: Die Handtücher rochen nach nichts.
+   (sv 232.1 s) Dagarna efter ringde hon: handdukarna luktade ingenting.
+
+61. Sie hatte wie verrückt geschnüffelt.
+   (sv 235.6 s) Hon hade sniffat på dem som en galning.
+
+62. Bei einer anderen Familie mied die Tochter ihre Decke, weil sie roch.
+   (sv 238.0 s) Hos en annan familj vägrade dottern sova med sin filt, den luktade.
+
+63. Bald kam ein Foto: sie unter der Decke, mit dem Hund.
+   (sv 242.6 s) Snart kom en bild på henne under filten, hunden vid fötterna.
+
+64. Sie wollte sie zurück. Danke.
+   (sv 246.6 s) Hon ville ha den tillbaka. Tack.
+
+65. Es heißt ScandiWash MachineClean, gemacht für Maschinen von Tierhaltern.
+   (sv 248.3 s) Den heter Norrtvätt Maskinrent och är gjord för det som växer i husdjursägares maskiner.
+
+66. Löst Haare, Fett und Geruch, schonend.
+   (sv 253.8 s) Den löser hår, fett och lukt och är skonsam mot alla ytor.
+
+67. Über fünfzehntausend Kunden haben schon zu MachineClean gewechselt.
+   (sv 256.8 s) Över femton tusen kunder har redan bytt.
+
+68. Gerade ist Sale mit Gratisversand, im Viererpack nur ein Euro siebenundachtzig pro Tablette.
+   (sv 260.4 s) Just nu är det höstrea med fri frakt, och med fyrpacket blir det bara tjugo kronor per tablett.
+
+69. Wirkt es nicht, gibt es binnen dreißig Tagen dein Geld zurück.
+   (sv 265.6 s) Och fungerar den inte får du pengarna tillbaka inom trettio dagar.

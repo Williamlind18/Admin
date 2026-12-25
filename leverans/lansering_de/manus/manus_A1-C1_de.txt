@@ -1,0 +1,221 @@
+# ScandiWash MachineClean – A1-C1 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. In deiner Maschine lebt gerade etwas.
+   (sv 0.1 s) Det bor något i din tvättmaskin just nu.
+
+2. Nach neunzehn Jahren als Techniker weiß ich: Kein Mittel im Regal kommt dagegen an.
+   (sv 2.6 s) Efter nitton år som reparatör vet jag att inget medel på hyllan rår på det.
+
+3. Und kaum ein Tierbesitzer kennt den Trick, der es in einer Wäsche entfernt.
+   (sv 7.1 s) Och få husdjursägare känner till knepet som tar bort det på en enda tvätt.
+
+4. Ich habe über tausend Maschinen zerlegt, und bei Tierhaltern höre ich immer dasselbe.
+   (sv 11.6 s) Jag har plockat isär över tusen maskiner, och i husdjurshem är samtalet alltid detsamma.
+
+5. Handtücher, die muffig riechen, bevor sie trocken sind.
+   (sv 16.9 s) Handdukar som luktar unket innan de ens torkat.
+
+6. Ein Hauch von nassem Hund im frisch gewaschenen Pulli.
+   (sv 20.2 s) Den svaga doften av blöt hund i en nytvättad tröja.
+
+7. Du schämst dich heimlich und fragst dich, ob du es bist.
+   (sv 23.8 s) Du skäms i smyg och undrar om det är du som luktar.
+
+8. Also wechselst du das Waschmittel, nimmst Essig und monatlich eine Tablette.
+   (sv 27.0 s) Så du byter tvättmedel, kör ättika och tar en maskintablett i månaden.
+
+9. Der Geruch ist einen Tag weg, dann kriecht er zurück.
+   (sv 31.4 s) Lukten försvinner en dag, sen kryper den tillbaka.
+
+10. Aber das hier überrascht alle.
+   (sv 34.5 s) Men här är det som överraskar alla.
+
+11. Neun von zehn Mal ist die Maschine völlig in Ordnung.
+   (sv 36.9 s) Nio gånger av tio är maskinen helt felfri.
+
+12. Der Geruch kommt von etwas, das lebt.
+   (sv 40.2 s) Lukten kommer från något som lever.
+
+13. Hinter der Trommel ist ein versiegelter Raum, durch den das Wasser strömt, den du aber nie siehst oder erreichst.
+   (sv 42.4 s) Bakom trumman finns ett förseglat utrymme som vattnet forsar genom, men som du aldrig ser eller når.
+
+14. Er wird im Werk verschlossen, und keiner sagt dir, dass dort die Probleme beginnen.
+   (sv 48.3 s) Det försluts på fabriken, och ingen berättar att det är där problemen börjar.
+
+15. Waschmittel und Weichspüler hinterlassen dort einen klebrigen Film.
+   (sv 53.0 s) Tvättmedel och sköljmedel lämnar en kladdig hinna på allt där bakom.
+
+16. Tierhaare bleiben hängen, Schuppen und Hautfett legen sich darüber.
+   (sv 57.5 s) Djurhår fastnar för gott, och mjäll och hudfett lägger sig ovanpå.
+
+17. Dann kommen Bakterien, für die das alles Futter ist.
+   (sv 62.1 s) Sen kommer bakterierna, som ser allt det där som mat.
+
+18. Sie bauen einen Schleimschild und verstecken sich darunter.
+   (sv 65.3 s) Och de bygger en slemmig sköld och gömmer sig under den.
+
+19. Der Schild heißt Biofilm, und darum übersteht er alles.
+   (sv 68.4 s) Skölden kallas biofilm, och därför överlever den allt du försöker med.
+
+20. Mit Haustieren setzt er sich in zwei Wochen in einer neuen Maschine fest und wächst jeden Monat.
+   (sv 72.8 s) Med husdjur kan den få fäste i en ny maskin på två veckor, och växer sen varje månad.
+
+21. Hinter deiner Trommel lebt also eine Kolonie, unter einer selbst gebauten Rüstung.
+   (sv 78.0 s) Så just nu lever det en koloni bakom din trumma, under en rustning den byggt själv.
+
+22. Sie überlebt jede Wäsche und macht den Geruch.
+   (sv 82.8 s) Den har överlevt varje tvätt och ger lukten i dina kläder.
+
+23. Der Geruch zeigt, dass Bakterien und Schimmel mitkommen und sich in deine Kleidung setzen.
+   (sv 86.3 s) Lukten är en signal om att bakterier och mögel följer med ut och sätter sig i allt du bär.
+
+24. Die Wäsche war nie schmutzig, sie wurde in der Kolonie gewaschen.
+   (sv 91.7 s) Tvätten var aldrig smutsig, den har tvättats i kolonin hela tiden.
+
+25. Und darum hat nichts funktioniert, was du versucht hast.
+   (sv 95.8 s) Och det är därför inget du testat har fungerat.
+
+26. Essig ist eine schwache Säure, in einer vollen Maschine viel zu verdünnt, um etwas zu tun.
+   (sv 98.7 s) Ättika är en svag syra, och i en full maskin blir den för utspädd för att göra något.
+
+27. Natron hat keine Chance, es löst sich kaum in kaltem Wasser und wird weggespült.
+   (sv 104.0 s) Bikarbonat får aldrig chansen, den löser sig knappt i kallt vatten och spolas bort direkt.
+
+28. Das Programm ist nur heißes Wasser, und die Maschine ist eh warm und feucht.
+   (sv 109.4 s) Rengöringsprogrammet är bara varmt vatten, men maskinen är ju alltid varm och fuktig.
+
+29. Die Kolonie lebte immer in warmem Wasser, das hält sie aus.
+   (sv 114.4 s) Kolonin har levt i varmt vatten hela livet, det tål den.
+
+30. Dann kommt, was ich den größten Skandal der Branche nenne.
+   (sv 118.3 s) Sen har vi det jag kallar branschens största skandal.
+
+31. Dreh die Packungen der großen Marken um und lies, was drin ist.
+   (sv 121.6 s) Vänd på de stora märkenas paket och läs vad som finns i.
+
+32. Überall dieselbe Chemikalie drin: Sauerstoffbleiche.
+   (sv 125.2 s) Det är samma kemikalie i allihop, syrebaserat blekmedel.
+
+33. Andere Packungen und Preise, aber dieselbe Formel von neunzehnhundertvier.
+   (sv 129.3 s) Olika förpackningar och priser, men samma formel från nittonhundrafyra.
+
+34. Sie kann die Haut reizen, kommt aber trotzdem nicht durch Biofilm.
+   (sv 134.1 s) Den kan irritera huden, men bryter ändå inte igenom biofilm.
+
+35. Ohne Haustiere ist das weniger wichtig, dann hat eine Kolonie kaum Futter.
+   (sv 138.1 s) Utan husdjur spelar det mindre roll, då finns knappt mat för en koloni.
+
+36. Aber ein Zuhause mit Tieren ist eine andere Welt.
+   (sv 142.5 s) Men ett hem med husdjur är en helt annan värld.
+
+37. Tierhaare sind Protein, Schuppen sind Fett, und der Schild ist dasselbe.
+   (sv 145.2 s) Djurhår är protein, mjäll är fett, och skölden är samma sak.
+
+38. Und Bleiche baut weder Protein noch Fett ab, das ist reine Chemie.
+   (sv 149.6 s) Och blekmedlet kan inte bryta ner protein eller fett, det är ren kemi.
+
+39. Sie schäumt, spült über den Schild und lässt die Kolonie zurück.
+   (sv 154.0 s) Det skummar bara, sköljer över skölden och lämnar kolonin kvar.
+
+40. Der Geruch kommt wieder, und du denkst, du hast falsch gekauft.
+   (sv 157.8 s) Lukten kommer tillbaka, och du tror att du köpt fel produkt.
+
+41. Aber keines davon war je dafür gemacht.
+   (sv 161.2 s) Men inget av dem var någonsin gjort för det här.
+
+42. Biofilm bauen keine Chemikalien ab, sondern Enzyme.
+   (sv 164.0 s) Det som bryter ner biofilm är inte kemikalier, utan enzymer.
+
+43. Enzyme lösen den Schild, weil jedes Enzym einen bestimmten Stoff abbaut.
+   (sv 168.2 s) Enzymer löser upp skölden, eftersom varje enzym bryter ner ett specifikt ämne.
+
+44. Das ist keine Verschwörung, das ist Forschung der NASA.
+   (sv 173.4 s) Det är ingen konspiration, det kommer från NASA:s forskning.
+
+45. In Raumschiffen wächst Biofilm in den Leitungen, wo nichts Aggressives erlaubt ist.
+   (sv 176.6 s) I rymdskepp växer biofilm i ledningarna, där inget starkt får användas.
+
+46. Also entwickelte man Enzyme, die nur den Biofilm abbauen.
+   (sv 181.2 s) Så de tog fram enzymer som bara bryter ner biofilmen.
+
+47. Krankenhäuser und Wäschereien zogen nach, und keine nutzt Bleiche.
+   (sv 184.9 s) Sen tog sjukhus och tvätterier efter, och ingen av dem använder blekmedel.
+
+48. Profis wissen es seit Jahrzehnten, nur dir sagte es keiner.
+   (sv 189.5 s) Proffsen har vetat i årtionden, men du har aldrig fått höra det.
+
+49. Denn Bleiche ist billig herzustellen und bringt im Regal Geld.
+   (sv 193.5 s) För blekmedel är billigt att tillverka och tjänar pengar på hyllan.
+
+50. Darum hatten kaum Tierbesitzer je eine saubere Maschine.
+   (sv 197.3 s) Därför har få husdjursägare haft en ren maskin eller rena kläder.
+
+51. Aber jetzt gibt es die drei wichtigen Enzyme in einer einzigen Tablette.
+   (sv 201.5 s) Men nu finns de tre enzymerna som spelar roll i en enda tablett.
+
+52. Alpha-Amylase löst den Film, der die Kolonie hält, und legt alles darunter frei.
+   (sv 206.0 s) Alfa-amylas löser upp hinnan som håller fast kolonin, så att allt under blottas.
+
+53. Protease baut das Protein der Tierhaare ab, an dem Bleiche scheitert, damit die Haare rausgehen.
+   (sv 211.2 s) Proteas bryter ner proteinet i djurhåren, det blekmedel inte rår på, så att håren spolas ut.
+
+54. Und Lipase entfernt die Fettschicht, von der die Bakterien leben, damit der Geruch für immer wegbleibt.
+   (sv 217.3 s) Och lipas tar bort det feta lagret som bakterierna lever av, så lukten inte kommer tillbaka.
+
+55. Freilegen, zerstören, aushungern.
+   (sv 223.7 s) Ett blottar, ett förstör, och ett svälter ut resten.
+
+56. Ich gab sie der Kundin, die sie am meisten brauchte: Mutter, zwei Schäferhunde und eine Dogge.
+   (sv 226.6 s) Jag gav den till min kund som behövde den mest, en mamma med två schäfrar och en grand danois.
+
+57. Sie hatte alles versucht, ich war dreimal da.
+   (sv 231.7 s) Hon hade testat allt, jag hade varit där tre gånger.
+
+58. In den Tagen danach rief sie an: Die Handtücher rochen nach nichts.
+   (sv 235.0 s) Dagarna efter ringde hon: handdukarna luktade ingenting.
+
+59. Sie hatte wie verrückt daran geschnüffelt.
+   (sv 238.8 s) Hon hade sniffat på dem som en galning.
+
+60. Also schraubte ich die Verkleidung selbst ab.
+   (sv 241.2 s) Så jag skruvade loss panelen själv.
+
+61. Die Schicht war nicht gelöst, sie war komplett weggespült.
+   (sv 243.2 s) Lagret var inte lossat, det var helt bortspolat.
+
+62. Eine Tablette schaffte, was neunzehn Jahre nichts schaffte.
+   (sv 246.7 s) En tablett klarade det inget annat klarat på nitton år.
+
+63. Seitdem empfehle ich es jedem Tierhalter.
+   (sv 250.4 s) Sen dess tipsar jag alla husdjursägare.
+
+64. Bei einer Familie mied die Tochter ihre Decke, sie roch.
+   (sv 252.9 s) Hos en familj vägrade dottern sova med filten, den luktade.
+
+65. Bald kam ein Foto: sie unter der Decke, mit dem Hund.
+   (sv 256.8 s) Snart kom en bild på henne under filten, hunden vid fötterna.
+
+66. Sie wollte sie zurück. Danke.
+   (sv 260.5 s) Hon ville ha den tillbaka. Tack.
+
+67. Es heißt MachineClean, von ScandiWash.
+   (sv 262.5 s) Den heter Maskinrent, från svenska Norrtvätt.
+
+68. Gemacht für Tierhalter: löst Haare, Fett und Geruch, schont die Maschine.
+   (sv 265.8 s) Den är gjord för husdjursägare och löser hår, fett och lukt utan att skada maskinen.
+
+69. Über fünfzehntausend Kunden haben schon gewechselt.
+   (sv 270.9 s) Över femton tusen kunder har redan bytt.
+
+70. Jetzt Sale: bis zu fünfundfünfzig Prozent, gratis Versand, ab ein Euro siebenundachtzig pro Tablette.
+   (sv 273.6 s) Just nu är det höstrea med upp till femtio procent rabatt och fri frakt, från tjugo kronor per tablett.
+
+71. Und du hast dreißig Tage Geld-zurück-Garantie.
+   (sv 279.4 s) Och du har trettio dagars pengarna-tillbaka-garanti.
+
+72. Tiere und muffige Wäsche? Schluss mit Mitteln, die nie für Biofilm gemacht waren.
+   (sv 282.2 s) Har du husdjur och unken tvätt, sluta med medel som aldrig var gjorda för biofilm.
+
+73. Klick auf den Link, solange der Sale läuft.
+   (sv 287.1 s) Klicka på länken medan rean pågår.

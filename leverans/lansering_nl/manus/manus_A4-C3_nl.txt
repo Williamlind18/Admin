@@ -1,0 +1,101 @@
+# ScandiWash MachineClean – A4-C3 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Als een klant het woord muf zegt, raken wij monteurs de was niet meer aan.
+   (sv 0.1 s) När en kund säger ordet unken, slutar vi tekniker att röra tvätten.
+
+2. Voor sommigen is het gewoon een geur.
+   (sv 4.8 s) För vissa är det bara en lukt.
+
+3. Voor ons is het een waarschuwing, want we weten wat het betekent.
+   (sv 6.7 s) För oss är det en varning, för vi vet vad det betyder.
+
+4. Ruikt je was zo, dan laat de UV-test zien waarom je er beter vanaf kunt blijven.
+   (sv 10.6 s) Luktar din tvätt så, visar UV-testet varför du ska låta bli den.
+
+5. Ik repareer al tien jaar wasmachines, en dit controleren maar weinig mensen.
+   (sv 15.8 s) Jag har lagat tvättmaskiner i tio år, och här är något få kollar.
+
+6. Hier is een handdoek die net uit de wasmachine komt.
+   (sv 19.9 s) Här är en handduk direkt ur tvätten.
+
+7. Hij ruikt oké en ziet er schoon uit.
+   (sv 22.4 s) Den luktar okej och ser ren ut.
+
+8. Maar kijk er eens naar onder UV-licht.
+   (sv 24.6 s) Men titta under UV-ljus.
+
+9. Wat daar oplicht, zijn huidschilfers van dieren, huidvet en bacteriën uit de trommel.
+   (sv 27.1 s) Det som lyser är djurmjäll, hudfett och bakterier från trumman.
+
+10. Een deel ervan is al jaren oud.
+   (sv 32.1 s) En del är flera år gammalt.
+
+11. Dus waarom mis je het?
+   (sv 34.1 s) Så varför missar man det?
+
+12. In elke machine zit een aanslag achter de trommel, onder de rubberen rand en binnenin de slangen.
+   (sv 35.9 s) I varje maskin sitter en beläggning bakom trumman, under gummilisten och i slangarna.
+
+13. Bij elke was komt er vuil van daar in je kleren.
+   (sv 41.8 s) Varje tvätt för smuts därifrån till kläderna.
+
+14. Azijn spoelt er alleen maar overheen.
+   (sv 45.4 s) Ättika sköljer bara över den.
+
+15. Chloor is al op voordat het er aankomt.
+   (sv 47.4 s) Klorin tar slut innan det når in.
+
+16. Het reinigingsprogramma spoelt alleen maar heet water door het vuil.
+   (sv 50.0 s) Rengöringsprogrammet spolar bara hett vatten genom smutsen.
+
+17. Dat geeft ze alleen water.
+   (sv 53.9 s) Det vattnar bara bakterierna.
+
+18. Wat het wel oplost, zijn enzymen.
+   (sv 55.5 s) Det som löser upp den är enzymer.
+
+19. Speciale eiwitten die in drie stappen toeslaan.
+   (sv 58.1 s) Specialproteiner som slår till i tre steg.
+
+20. De eerste lost de wasmiddelresten op waar geurbacteriën aan vastzitten.
+   (sv 61.4 s) Det första löser tvättmedelsresterna där luktbakterier fastnar.
+
+21. De tweede breekt de keratine van dierenhaar af, zodat het wegspoelt.
+   (sv 65.4 s) Det andra bryter ner djurhårens keratin, så de spolas ut.
+
+22. De derde lost het vet op waar de bacteriën van eten.
+   (sv 69.6 s) Det tredje löser fettet som bakterierna äter.
+
+23. Zo hoort een echt schone handdoek eruit te zien.
+   (sv 72.9 s) Så här ska en ren handduk se ut.
+
+24. Zo wordt hij na één enkele was met MachineClean van ScandiWash.
+   (sv 75.3 s) Så blir den efter en enda tvätt med Maskinrent från Norrtvätt.
+
+25. Dit liep eruit na één enkele enzymwas.
+   (sv 80.0 s) Det här rann ut efter en enzymtvätt.
+
+26. Vergelijk het eens met een gewoon heet programma.
+   (sv 82.5 s) Jämför med ett vanligt varmprogram.
+
+27. Want UV-licht liegt niet.
+   (sv 84.6 s) UV-ljuset ljuger inte.
+
+28. En het afvalwater ook niet.
+   (sv 86.7 s) Inte avloppsvattnet heller.
+
+29. Eén tablet voor twee euro vijftig haalt maanden aan dierenhaar weg.
+   (sv 88.3 s) En tablett för 25 kronor tar bort månader av djurhår.
+
+30. Twee jaar tabletten kosten nu negenenvijftig euro vijfennegentig.
+   (sv 92.1 s) Två års tabletter kostar nu 619 kronor.
+
+31. Tik hieronder en kijk wat eruit komt.
+   (sv 95.7 s) Tryck nedan och se vad som kommer ut.
+
+32. Niet tevreden binnen dertig dagen?
+   (sv 98.2 s) Inte nöjd inom 30 dagar?
+
+33. Dan krijg je je geld terug.
+   (sv 100.5 s) Pengarna tillbaka.

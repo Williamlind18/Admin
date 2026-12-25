@@ -1,0 +1,209 @@
+# ScandiWash MachineClean – A5-C1 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Si tu ropa huele a humedad, probablemente esto se esconde en tu lavadora.
+   (sv 0.1 s) Luktar tvätten unket, gömmer sig det här troligen i din maskin.
+
+2. Después de diecinueve años como técnico, te enseño el truco de la NASA que lo elimina.
+   (sv 4.2 s) Efter nitton år som reparatör visar jag NASA-knepet som tar bort det.
+
+3. Mira.
+   (sv 8.3 s) Titta här.
+
+4. No es suciedad ni detergente.
+   (sv 8.9 s) Det är varken smuts eller tvättmedel.
+
+5. Es una capa viva de pelo, grasa y caspa que llevaba meses detrás del tambor de mi clienta.
+   (sv 11.1 s) Det är ett levande lager av djurhår, fett och mjäll som suttit bakom kundens trumma i månader.
+
+6. Por eso su ropa nunca dejaba de oler a perro mojado.
+   (sv 16.4 s) Därför slutade hennes tvätt aldrig lukta blöt hund.
+
+7. Cada lavado pasaba agua por esa capa y devolvía bacterias y moho a la ropa.
+   (sv 19.6 s) Varje tvätt spolade vatten genom beläggningen och förde bakterier och mögel tillbaka till kläderna.
+
+8. El olor era solo lo que ella notaba.
+   (sv 25.0 s) Lukten var bara det hon märkte.
+
+9. Lo que no veía es que todo lo que se ponía salía con lo que crecía ahí dentro.
+   (sv 26.9 s) Det hon inte såg var att allt hon bar kom ut med det som växte där inne.
+
+10. Llevo diecinueve años reparando lavadoras, y ahora te enseño el mismo truco que le enseñé a ella.
+   (sv 31.2 s) Jag har lagat tvättmaskiner i nitton år, och nu visar jag samma knep som jag visade henne.
+
+11. Los dueños de mascotas siempre me llaman por lo mismo: olor a perro mojado en un jersey limpio.
+   (sv 36.2 s) Husdjursägare ringer mig alltid om samma sak, lukten av blöt hund på en nytvättad tröja.
+
+12. Y casi todos temen en silencio que los demás lo noten.
+   (sv 42.0 s) Och nästan alla oroar sig tyst för att andra också känner den.
+
+13. Nueve de cada diez veces la lavadora está bien.
+   (sv 45.6 s) Nio gånger av tio är det inget fel på maskinen.
+
+14. El problema es algo vivo que crece ahí dentro.
+   (sv 48.5 s) Problemet är något levande som växer där inne.
+
+15. Sara no era una excepción.
+   (sv 51.1 s) Sara var inget undantag.
+
+16. Cambió de detergente, probó con vinagre, lejía y una pastilla limpiadora cada mes.
+   (sv 52.9 s) Hon bytte tvättmedel, körde ättika, använde klorin och en maskintablett i månaden.
+
+17. Nada funcionó.
+   (sv 58.1 s) Inget hjälpte.
+
+18. Le dije que estaba cociendo su ropa en moho, y pensó que estaba loco.
+   (sv 59.1 s) Jag sa att hon kokade kläderna i mögel, och hon trodde att jag var galen.
+
+19. Así que se lo enseñé.
+   (sv 63.2 s) Så jag visade henne.
+
+20. Detrás del tambor hay un espacio sellado por el que pasa el agua, pero que nunca ves ni alcanzas.
+   (sv 64.4 s) Bakom trumman finns ett förseglat utrymme som vattnet forsar igenom, men som du aldrig ser eller når.
+
+21. Con mascotas, el detergente, el suavizante, la grasa y el pelo se acumulan ahí y nunca se van.
+   (sv 70.2 s) Med husdjur samlas tvättmedel, sköljmedel, fett och djurhår där bak och försvinner aldrig.
+
+22. Y luego pasa lo realmente asqueroso.
+   (sv 76.0 s) Och sen händer det otäcka.
+
+23. Con la humedad llegan bacterias y moho, construyen un escudo viscoso encima y se esconden debajo.
+   (sv 77.8 s) I fukten flyttar bakterier och mögel in, bygger en slemmig sköld över sig själva och gömmer sig under den.
+
+24. Se llama biopelícula, y funciona igual que una armadura.
+   (sv 83.5 s) Den kallas biofilm, och den fungerar som en rustning.
+
+25. Por eso el olor sobrevive a todo lo que pruebas.
+   (sv 86.6 s) Därför överlever lukten allt du försöker med.
+
+26. Se agarra a una lavadora nueva en dos semanas, y con mascotas siempre tiene comida.
+   (sv 89.4 s) Den kan få fäste i en ny maskin på två veckor, och med husdjur får den mat hela tiden.
+
+27. Detrás del tambor de Sara vivía una colonia que sobrevivió a cada lavado.
+   (sv 94.4 s) Bakom Saras trumma levde alltså en koloni som överlevt varje tvätt.
+
+28. Luego le expliqué por qué nada de lo que probó funcionó.
+   (sv 98.7 s) Sen förklarade jag varför inget hon testat hade bitit.
+
+29. El vinagre se diluye demasiado en cuanto la lavadora se llena.
+   (sv 101.8 s) Ättika blir för utspädd så fort maskinen fylls med vatten.
+
+30. La lejía solo perfuma la superficie un día, y la colonia sigue ahí.
+   (sv 105.2 s) Klorin får bara ytan att lukta bättre en dag, medan kolonin ligger kvar.
+
+31. Todas las pastillas de la tienda usan blanqueador a base de oxígeno.
+   (sv 109.4 s) Varenda maskintablett i butiken bygger på syrebaserat blekmedel.
+
+32. Un químico de mil novecientos cuatro, usado porque es el más barato.
+   (sv 113.5 s) En kemikalie från nittonhundrafyra, som används för att den är billigast.
+
+33. Puede con el jabón, pero el pelo es proteína, la caspa es grasa, y la biopelícula también.
+   (sv 117.3 s) Den klarar tvålrester, men djurhår är protein, mjäll är fett, och biofilmen är samma sak.
+
+34. El blanqueador no descompone proteína ni grasa, así que solo limpia alrededor.
+   (sv 123.1 s) Blekmedel kan inte bryta ner protein eller fett, så det rengör bara runt biofilmen.
+
+35. Sara solo frotaba la superficie, y la fuente seguía intacta.
+   (sv 127.9 s) Sara skrubbade alltså bara ytan, medan källan låg orörd.
+
+36. Entonces saqué una pastilla, la eché dentro y puse un programa caliente.
+   (sv 131.8 s) Då tog jag fram en tablett, släppte i den och startade ett varmt program.
+
+37. Empezó a burbujear y mandó espuma detrás del tambor y hacia el desagüe.
+   (sv 136.0 s) Den fräste till och skickade skum in bakom trumman och ner i avloppet.
+
+38. Lo reconozco, esta parte me encanta.
+   (sv 140.4 s) Jag erkänner att jag gillar den här delen.
+
+39. Lo único que descompone una biopelícula son las enzimas, que disuelven el escudo.
+   (sv 142.8 s) Det enda som bryter ner en biofilm är enzymer, de löser upp skölden.
+
+40. Y esto viene de la investigación de la NASA.
+   (sv 147.3 s) Och det här kommer från NASA:s forskning.
+
+41. La misma biopelícula crece en las tuberías de agua de las naves, donde no se permite nada agresivo.
+   (sv 149.4 s) Samma biofilm växer i rymdskeppens vattenledningar, där inget starkt får användas.
+
+42. Los hospitales y las lavanderías usan enzimas, no blanqueador.
+   (sv 155.0 s) Sjukhus och tvätterier använder enzymer, inte blekmedel.
+
+43. Los profesionales lo saben hace décadas, pero nadie te lo contó.
+   (sv 158.9 s) Proffsen har vetat i årtionden, men ingen har berättat det för dig.
+
+44. Esta pastilla tiene las tres enzimas que importan.
+   (sv 162.8 s) Den här tabletten har de tre enzymerna som spelar roll.
+
+45. La alfa-amilasa disuelve la película que sujeta la biopelícula y destapa lo de debajo.
+   (sv 165.6 s) Alfa-amylas löser upp hinnan som håller fast biofilmen, så att allt under blottas.
+
+46. La proteasa descompone la proteína del pelo y se va con el agua.
+   (sv 170.6 s) Proteas bryter ner proteinet i djurhåren, så att de spolas ut.
+
+47. Y la lipasa elimina la grasa de la que viven las bacterias, para que el olor no vuelva nunca más.
+   (sv 174.4 s) Och lipas tar bort det feta lagret som bakterierna lever av, så lukten inte kommer tillbaka.
+
+48. Destapar, destruir y matar de hambre.
+   (sv 180.4 s) Ett blottar, ett förstör, och ett svälter ut resten.
+
+49. La pastilla se llama MachineClean, de ScandiWash.
+   (sv 183.1 s) Tabletten heter Maskinrent, från svenska Norrtvätt.
+
+50. Ahora tienes hasta un cincuenta y cinco por ciento, envío gratis y treinta días de garantía.
+   (sv 186.8 s) Just nu får du upp till femtio procent rabatt, fri frakt och trettio dagars garanti.
+
+51. ¿Mascotas y ropa con olor? El enlace está aquí abajo.
+   (sv 191.7 s) Har du husdjur och unken tvätt, finns länken här nedanför.
+
+52. Cuando terminó el programa, el agua se veía como al principio del vídeo.
+   (sv 195.0 s) När programmet var klart såg vattnet ut som i början av videon.
+
+53. El blanqueador no lo habría sacado en un año; un programa con enzimas lo logró en uno.
+   (sv 199.0 s) Blekmedel hade inte fått ut det på ett år, men ett enzymprogram klarade det på en tvätt.
+
+54. A la mañana siguiente me llamó casi en shock: ningún olor, ni lavanda, ni brisa marina, nada.
+   (sv 203.8 s) Nästa morgon ringde hon nästan chockad, ingen lukt alls, inte lavendel, inte havsbris, ingenting.
+
+55. Lavó la manta del perro, hundió la cara en ella y dijo que por fin estaba limpia.
+   (sv 210.7 s) Hon tvättade hundens filt, tryckte ansiktet mot den och sa att den äntligen var ren.
+
+56. Ahora pongo a todos los dueños de mascotas con la misma rutina: una al mes.
+   (sv 215.7 s) Nu sätter jag alla husdjursägare på samma rutin, en tablett i månaden.
+
+57. El olor se suelta con el primer lavado, desaparece en semanas, y nadie me ha vuelto a llamar.
+   (sv 219.9 s) Lukten släpper efter första tvätten och är borta efter ett par veckor, och ingen har ringt mig om den igen.
+
+58. Se la di a mi clienta más necesitada: dos pastores alemanes y un gran danés.
+   (sv 225.2 s) Jag gav den till min kund som behövde den mest, en mamma med två schäfrar och en grand danois.
+
+59. Su lavadora lo había vivido todo.
+   (sv 229.8 s) Hennes maskin hade varit med om allt.
+
+60. A los pocos días me llamó: las toallas no olían a nada.
+   (sv 232.1 s) Dagarna efter ringde hon: handdukarna luktade ingenting.
+
+61. Las había olido como una auténtica loca.
+   (sv 235.6 s) Hon hade sniffat på dem som en galning.
+
+62. En otra familia, la hija no quería dormir con su manta favorita, porque olía mal.
+   (sv 238.0 s) Hos en annan familj vägrade dottern sova med sin filt, den luktade.
+
+63. Al poco tiempo llegó una foto de ella bajo la manta, abrazada al perro.
+   (sv 242.6 s) Snart kom en bild på henne under filten, hunden vid fötterna.
+
+64. La quería de vuelta. Gracias.
+   (sv 246.6 s) Hon ville ha den tillbaka. Tack.
+
+65. Se llama ScandiWash MachineClean y está hecha para lo que crece en las lavadoras de los dueños de mascotas.
+   (sv 248.3 s) Den heter Norrtvätt Maskinrent och är gjord för det som växer i husdjursägares maskiner.
+
+66. Quita pelo, grasa y olor, con suavidad.
+   (sv 253.8 s) Den löser hår, fett och lukt och är skonsam mot alla ytor.
+
+67. Más de quince mil clientes ya se han cambiado a MachineClean.
+   (sv 256.8 s) Över femton tusen kunder har redan bytt.
+
+68. Ahora hay rebajas con envío gratis, y en el pack de cuatro, un euro con ochenta y siete la pastilla.
+   (sv 260.4 s) Just nu är det höstrea med fri frakt, och med fyrpacket blir det bara tjugo kronor per tablett.
+
+69. Y si no funciona, te devolvemos el dinero en treinta días.
+   (sv 265.6 s) Och fungerar den inte får du pengarna tillbaka inom trettio dagar.

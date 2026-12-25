@@ -1,0 +1,116 @@
+# ScandiWash MachineClean – A2-C1 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. ¿Las toallas huelen a perro mojado después de lavarlas?
+   (sv 0.1 s) Luktar handdukarna blöt hund efter tvätten?
+
+2. Aquí tienes tres errores que veo cada semana.
+   (sv 3.2 s) Här är tre misstag jag ser varenda vecka.
+
+3. Yo me llamo Danny.
+   (sv 6.0 s) Jag heter Danny.
+
+4. Llevo diecinueve años reparando lavadoras, y casi todos los dueños de mascotas que me llaman cometen los mismos errores.
+   (sv 7.0 s) Jag har lagat tvättmaskiner i nitton år, och nästan alla husdjursägare som ringer gör samma misstag.
+
+5. Si cometes uno de ellos, la ropa huele a cerrado hagas lo que hagas.
+   (sv 13.3 s) Gör du något av dem, luktar tvätten instängt vad du än gör.
+
+6. Error número uno: echarle la culpa a la ropa.
+   (sv 17.6 s) Misstag ett: att skylla på tvätten.
+
+7. Detrás del tambor hay un espacio cerrado por donde corre el agua.
+   (sv 20.3 s) Bakom trumman finns ett slutet utrymme där vattnet rinner.
+
+8. Ahí se quedan detergente, caspa y pelos grasientos que acumulan más suciedad.
+   (sv 23.9 s) Där fastnar tvättmedel, mjäll och fettiga djurhår som samlar mer smuts.
+
+9. Cada lavado lo devuelve otra vez a tu ropa.
+   (sv 29.2 s) Varje tvätt för det tillbaka in i kläderna.
+
+10. Lo que huele es la lavadora.
+   (sv 32.0 s) Det är maskinen som luktar.
+
+11. Error número dos: el vinagre, el bicarbonato o el programa de limpieza.
+   (sv 33.9 s) Misstag två: ättika, bikarbonat eller rengöringsprogrammet.
+
+12. El vinagre queda demasiado diluido para servir.
+   (sv 39.1 s) Ättika blir för utspädd för att göra nytta.
+
+13. El bicarbonato solo pasa de largo junto a la suciedad.
+   (sv 42.0 s) Bikarbonat rinner bara förbi smutsen.
+
+14. El programa de limpieza no es más que agua caliente.
+   (sv 44.9 s) Rengöringsprogrammet är bara varmt vatten.
+
+15. Llegan a la suciedad, pero no la descomponen.
+   (sv 47.8 s) De når smutsen, men bryter inte ner den.
+
+16. Error número tres: fiarse de los limpiadores de lavadora de la tienda.
+   (sv 50.9 s) Misstag tre: att lita på maskinrengörare från butiken.
+
+17. Todos son blanqueador de oxígeno pensado para la cal.
+   (sv 55.3 s) Alla är syrebaserat blekmedel för kalk.
+
+18. Pero el olor viene del pelo y la grasa de ahí dentro.
+   (sv 58.8 s) Men lukten kommer från djurhår och fett därinne.
+
+19. El pelo es proteína, y el blanqueador no puede con la proteína ni con la grasa.
+   (sv 62.3 s) Djurhår är protein, och blekmedel biter inte på protein eller fett.
+
+20. El olor se va durante un día y luego vuelve otra vez.
+   (sv 67.6 s) Lukten försvinner en dag, sen är den tillbaka.
+
+21. Lo único que lo descompone son las enzimas.
+   (sv 70.7 s) Det enda som bryter ner den är enzymer.
+
+22. Y ahora viene lo más increíble.
+   (sv 73.9 s) Och här kommer det galna.
+
+23. Las enzimas las desarrolló la NASA para descomponer residuos en la estación espacial.
+   (sv 75.5 s) Enzymerna togs fram av NASA för att bryta ner avfall på rymdstationen.
+
+24. Allí no podían desmontar las tuberías.
+   (sv 80.7 s) De kunde ju inte plocka isär rören där uppe.
+
+25. En tu lavadora, tres enzimas hacen el trabajo.
+   (sv 83.1 s) I din maskin gör tre enzymer jobbet.
+
+26. La alfa-amilasa disuelve la película, para que salga la suciedad de debajo.
+   (sv 86.3 s) Alfa-amylas löser upp filmen, så att smutsen under kommer fram.
+
+27. La proteasa descompone la proteína del pelo, para que por fin se vaya con el agua.
+   (sv 91.1 s) Proteas bryter ner proteinet i djurhåren, så att de äntligen spolas ut.
+
+28. Y la lipasa elimina la grasa de la que viven las bacterias del olor, para que el olor no vuelva nunca.
+   (sv 96.5 s) Och lipas tar bort fettet som luktbakterierna lever av, så lukten inte kommer tillbaka.
+
+29. Probé en casa una pastilla que lleva las tres enzimas.
+   (sv 102.4 s) Jag testade en tablett med alla tre hemma.
+
+30. Por primera vez en años, las toallas no olían absolutamente a nada.
+   (sv 105.5 s) För första gången på åratal luktade handdukarna ingenting.
+
+31. Lo compartí en internet, y desde entonces ya lo han probado quince mil clientes.
+   (sv 110.0 s) Jag delade det på nätet, och nu har femtontusen kunder testat.
+
+32. Se llama MachineClean, de la escandinava ScandiWash.
+   (sv 114.3 s) Den heter Maskinrent, från svenska Norrtvätt.
+
+33. Está pensada para dueños de mascotas.
+   (sv 117.8 s) Den är framtagen för husdjursägare.
+
+34. Hablé con ellos: cuatro paquetes con un cincuenta y cinco por ciento de descuento y envío gratis.
+   (sv 120.4 s) Jag pratade med dem, och nu får du fyra paket till halva priset, plus fri frakt.
+
+35. Solo un euro con ochenta y siete por pastilla, con treinta días de garantía de devolución.
+   (sv 126.1 s) Bara tjugo kronor per tablett, med trettio dagars pengarna-tillbaka-garanti.
+
+36. Una locura.
+   (sv 131.3 s) Helt galet.
+
+37. Deja de cometer los tres errores que hacen que tu ropa huela mal.
+   (sv 132.7 s) Sluta göra de tre misstagen som får tvätten att lukta.
+
+38. ¡Haz clic en el enlace de abajo y échale un vistazo ya!
+   (sv 136.7 s) Klicka på länken nedan och kolla in den nu!

@@ -1,0 +1,101 @@
+# ScandiWash MachineClean – A4-C3 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Cuando un cliente dice la palabra humedad, los técnicos dejamos de tocar la ropa.
+   (sv 0.1 s) När en kund säger ordet unken, slutar vi tekniker att röra tvätten.
+
+2. Para algunos es solo un olor.
+   (sv 4.8 s) För vissa är det bara en lukt.
+
+3. Para nosotros es una advertencia, porque sabemos lo que significa.
+   (sv 6.7 s) För oss är det en varning, för vi vet vad det betyder.
+
+4. Si tu ropa huele así, la prueba UV te enseña por qué es mejor no tocarla.
+   (sv 10.6 s) Luktar din tvätt så, visar UV-testet varför du ska låta bli den.
+
+5. Llevo diez años reparando lavadoras, y esto lo revisan muy pocos.
+   (sv 15.8 s) Jag har lagat tvättmaskiner i tio år, och här är något få kollar.
+
+6. Aquí hay una toalla recién salida de la lavadora.
+   (sv 19.9 s) Här är en handduk direkt ur tvätten.
+
+7. Huele bien y parece totalmente limpia.
+   (sv 22.4 s) Den luktar okej och ser ren ut.
+
+8. Pero ahora mírala bajo la luz UV.
+   (sv 24.6 s) Men titta under UV-ljus.
+
+9. Lo que brilla es caspa de mascota, grasa de la piel y bacterias que vienen del tambor.
+   (sv 27.1 s) Det som lyser är djurmjäll, hudfett och bakterier från trumman.
+
+10. Parte de ello tiene varios años.
+   (sv 32.1 s) En del är flera år gammalt.
+
+11. ¿Y por qué nadie lo ve?
+   (sv 34.1 s) Så varför missar man det?
+
+12. En cada lavadora hay una capa detrás del tambor, bajo la goma de la puerta y dentro de las mangueras.
+   (sv 35.9 s) I varje maskin sitter en beläggning bakom trumman, under gummilisten och i slangarna.
+
+13. Cada lavado lleva la suciedad de ahí directamente a la ropa.
+   (sv 41.8 s) Varje tvätt för smuts därifrån till kläderna.
+
+14. El vinagre solo pasa por encima de ella.
+   (sv 45.4 s) Ättika sköljer bara över den.
+
+15. La lejía se agota antes de llegar hasta ahí.
+   (sv 47.4 s) Klorin tar slut innan det når in.
+
+16. El programa de limpieza solo pasa agua caliente por la suciedad.
+   (sv 50.0 s) Rengöringsprogrammet spolar bara hett vatten genom smutsen.
+
+17. Eso solo riega las bacterias.
+   (sv 53.9 s) Det vattnar bara bakterierna.
+
+18. Lo que de verdad la disuelve son las enzimas.
+   (sv 55.5 s) Det som löser upp den är enzymer.
+
+19. Proteínas especiales que actúan en tres pasos.
+   (sv 58.1 s) Specialproteiner som slår till i tre steg.
+
+20. La primera disuelve los restos de detergente donde se pegan las bacterias del olor.
+   (sv 61.4 s) Det första löser tvättmedelsresterna där luktbakterier fastnar.
+
+21. La segunda descompone la queratina del pelo, para que se vaya con el agua.
+   (sv 65.4 s) Det andra bryter ner djurhårens keratin, så de spolas ut.
+
+22. La tercera disuelve la grasa de la que comen las bacterias.
+   (sv 69.6 s) Det tredje löser fettet som bakterierna äter.
+
+23. Así es como debería verse una toalla limpia.
+   (sv 72.9 s) Så här ska en ren handduk se ut.
+
+24. Así es como queda después de un solo lavado con MachineClean de ScandiWash.
+   (sv 75.3 s) Så blir den efter en enda tvätt med Maskinrent från Norrtvätt.
+
+25. Esto salió después de un lavado con enzimas.
+   (sv 80.0 s) Det här rann ut efter en enzymtvätt.
+
+26. Compáralo con un programa caliente normal.
+   (sv 82.5 s) Jämför med ett vanligt varmprogram.
+
+27. La luz UV nunca miente.
+   (sv 84.6 s) UV-ljuset ljuger inte.
+
+28. Ni el agua del desagüe.
+   (sv 86.7 s) Inte avloppsvattnet heller.
+
+29. Una pastilla de dos euros con veintinueve quita meses de pelo.
+   (sv 88.3 s) En tablett för 25 kronor tar bort månader av djurhår.
+
+30. Dos años de pastillas cuestan ahora cincuenta y cuatro con noventa y cinco.
+   (sv 92.1 s) Två års tabletter kostar nu 619 kronor.
+
+31. Toca abajo y mira tú mismo lo que sale.
+   (sv 95.7 s) Tryck nedan och se vad som kommer ut.
+
+32. ¿No estás satisfecho en treinta días?
+   (sv 98.2 s) Inte nöjd inom 30 dagar?
+
+33. Te devolvemos el dinero.
+   (sv 100.5 s) Pengarna tillbaka.

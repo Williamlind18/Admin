@@ -72,14 +72,19 @@
   `MT_AK`/`MT_SK`, in environment variables or the gitignored `scripts/.env`.
 - This repo is public. Never commit API keys or other secrets.
 
-## The launch set: the 26 videos every new market gets
+## The launch set: the 26 videos every new market gets (plus the four other winners)
 
 These are the Norwegian ads in Ads Manager: "Ad account 3", campaign "CBO - Norrtvätt NO", ad sets A1 - Hero and
 A2-A5 with ads C1-C5. That is 25 ads and 26 videos, because A2 C5 runs one ad in two formats. They were matched to
 their files by length on 2026-11-19. Don't search Ads Manager or GitHub for them again.
 
-- **Before every launch in a new market or language, make exactly these 26 first, and nothing else,** unless the
-  user names more. "Gör alla annonser på <språk>" and "gör lanseringsannonserna för <land>" mean these 26.
+- **Before every launch in a new market or language, make these 26 and the four other Swedish winners first, and
+  nothing else,** unless the user names more. "Gör alla annonser på <språk>" and "gör lanseringsannonserna för
+  <land>" mean these 30 videos.
+  - The launch set holds only three of the seven winners (A1 C1-C3). The other four are b4 C2, b5 C2, b5.1 C3 and
+    b5 C5 (next section). Every new market gets all seven winners (user, 2026-12-26).
+  - Why: the first Danish launch had all seven in A1 - Hero (C1-C7). DE/NL/ES first got only three, and the user
+    caught it.
 - **Same ad, new language.** Keep the footage, content, offer and structure. Change only the language, brand
   name, currency and domain. Translate from the Swedish script, and use the Norwegian one as support. Scripts and
   .srt files sit next to the videos (`manus_*.txt`, same name `.srt`).
@@ -90,6 +95,11 @@ their files by length on 2026-11-19. Don't search Ads Manager or GitHub for them
   product names, the price in local currency and the domain.
 - **Already in Danish:** all 26 (2026-11-20), in `leverans/danmark/` on `claude/funny-rubin-truuco`: A1 C1-C3 are the
   winners b1 C3, b3 C3 and b3.1 C8, the other 22 are `nordvask_dk_<A?-C?>_da.mp4`. Only A2 C5's 9:16 version is missing.
+- **Already in German, Dutch (NL + BE) and Spanish** (ScandiWash, EUR; 2026-12-26):
+  - What: the 25 launch-set ads (A2 C5 only in 4:5) and the four other winners, 29 videos per language.
+  - Where: `leverans/lansering_{de,nl,es}/scandiwash_<lang>_<A?-C?|b4-C2|b5-C2|b5.1-C3|b5-C5>.mp4` on
+    `claude/funny-rubin-truuco`.
+  - README: `leverans/lansering_de_nl_es_README.md`.
 
 | Meta | Ad | Norwegian delivery (`leverans/`) @ branch | Swedish source (`leverans/`) @ branch | Length |
 |---|---|---|---|---|
@@ -137,8 +147,13 @@ Take the 30 s one from `claude/focused-hamilton-930j6d` (A2 C4) and the 4-minute
 
 ## The seven Swedish winners
 
-When the user asks for "the winners" or "all winning ads", use exactly these seven. For a launch in a new market,
-use the launch set above. Three of the seven are in it, and the notes below apply when they are made. The seven
+When the user asks for "the winners" or "all winning ads", use exactly these seven.
+
+A launch in a new market gets all seven (user, 2026-12-26):
+- b1 C3, b3 C3 and b3.1 C8 are already in the launch set as A1 C1-C3.
+- Make b4 C2, b5 C2, b5.1 C3 and b5 C5 together with the launch set.
+
+The notes below apply to all seven. The seven
 were checked against the live ads in Ads Manager on 2026-11-19, and the length and content match. Don't search
 Ads Manager or GitHub for them again. Each source is a finished Swedish delivery: footage, Swedish voice, music
 and burned-in captions. Fetch it with `git show <branch>:<path>`. The script and the .srt sit next to the mp4
@@ -172,9 +187,14 @@ and burned-in captions. Fetch it with `git show <branch>:<path>`. The script and
     image.
   - b5.1 C3 ends on a Swedish closing card (3:47.5 to the end). Replace it with a closing card in the market's
     language.
+  - In `textfri_b4-C2`, Vmake smeared the text on the packaging in the footage. Use
+    `leverans/underlag/textfri/textfri_37_b4-C2_forpackningar.mp4` instead: it is the Swedish footage, with the
+    Vmake version only in the caption bands.
 - **Caption height** (`--y`): b4 C2 0.714, b5 C2 0.652, b5.1 C3 0.645, the rest 0.75.
-- **Method:** see "Danish versions" in `.claude/skills/ad-video-localizer/references/lessons.md`. The Danish
-  delivery is `leverans/danmark/`.
+- **Method:** see "Danish versions" in `.claude/skills/ad-video-localizer/references/lessons.md`.
+  - The Danish delivery is `leverans/danmark/`.
+  - The tools for the DE/NL/ES versions (overlays, the b4 C2 composite, mixing, rendering) are in
+    `leverans/underlag/lansering_de_nl_es/vinnare/`.
 
 ## Before any work on an existing Swedish ad
 
@@ -219,8 +239,10 @@ next 15 from that order without asking which ones, and update the file afterward
     up as "ny batch 13 – C1 (Hundfilten)" … "ny batch 13 – C5 (Näsblind)" (user, 2026-12-20), with their own landing pages.
     The 14 videos titled "Maskinrent SE Ny batch 13 - C1–C14" in Norrtvatt 1 are not those: they are re-uploads of
     ny batch 12, 12.1 and 12.2 (same lengths to the millisecond).
-- **A new market:** the 26 launch-set ads first (section below), then the same Swedish order from the top of the file,
-  skipping ads the launch set already covers, Black Friday, K1-K4 and duplicates. Note each market's progress in the file.
+- **A new market:**
+  - First, the 26 launch-set ads and the four other winners (b4 C2, b5 C2, b5.1 C3, b5 C5; both sections above).
+  - Then the same Swedish order from the top of the file. Skip ads already made, Black Friday, K1-K4 and duplicates.
+  - Note each market's progress in the file.
 - **Say it straight away when concept ads with their own landing pages and primary texts are up** (user, 2026-12-20,
   "detta är viktigt"). Before starting any batch, check whether it holds such ads, and if it does, tell the user in the
   first reply, before production starts, so they can have the market's landing pages and primary texts made in time.

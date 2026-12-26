@@ -11,8 +11,8 @@ KPI-mål: inget uttalat mål finns sparat, så en annons "når KPI" här när de
 
 | Annons | Film | Andel av spenden | Ruta |
 |---|---|---|---|
-| b8.1 C2 | video52, Danny teknikern | 37 % | **Genombrott** (bäst ROAS av de stora) |
-| b4 C2 | video22, teknikern plockar isär maskinen | 31 % | **Genombrott** |
+| b8.1 C2 | video52, Danny teknikern | 36 % | **Genombrott** (bäst ROAS av de stora) |
+| b4 C2 | video22, teknikern plockar isär maskinen | 30 % | **Genombrott** |
 | b5 C6 | video39, "Det här kom ut" | 10 % | Spendvinnare: får spend, säljer under snittet, och sämre för varje vecka |
 | b4 C1 | video23, tre enzymprogram | 4 % | Förlorare med spend (pausad) |
 | b7 C4 H1 | kortversion av b4 C2 | 2 % | Förlorare med spend |
@@ -22,7 +22,7 @@ KPI-mål: inget uttalat mål finns sparat, så en annons "når KPI" här när de
 | b11 C1 H1 | 30-gradersfällan | 1 % | Förlorare med spend |
 | b12.1 C5, b12.1 C1, b5 C4, b9 C3 | Bobby, lagerrensningen, Dannys tre misstag, tre medel | under 0,5 % var | Når KPI, men på under tio köp var: inte bevisat |
 
-Tre annonser tar 79 % av spenden. Resten delas av över 150 annonser.
+Tre annonser tar tre fjärdedelar av spenden. Resten delas av över 150 annonser.
 
 ## 2. Tre fynd som väger tyngre än enskilda annonser
 

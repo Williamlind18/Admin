@@ -1,0 +1,551 @@
+1
+00:00:00,000 --> 00:00:02,117
+Jeg arbejder i en hvidevareforretning og
+
+2
+00:00:02,043 --> 00:00:04,056
+må fortælle dig noget om din vaskemaskine,
+
+3
+00:00:04,111 --> 00:00:05,914
+som ingen sælger må sige.
+
+4
+00:00:06,045 --> 00:00:07,891
+Mindst én gang om ugen kommer der nogen
+
+5
+00:00:07,830 --> 00:00:09,365
+ind og siger, at de har brug for en ny
+
+6
+00:00:09,342 --> 00:00:11,614
+vaskemaskine, fordi den, de har, lugter
+
+7
+00:00:11,592 --> 00:00:13,709
+indelukket, og intet hjælper.
+
+8
+00:00:14,023 --> 00:00:16,411
+De har prøvet eddike, maskinrens og klor
+
+9
+00:00:16,467 --> 00:00:18,506
+og tørret gummilisten af, men lugten
+
+10
+00:00:18,483 --> 00:00:20,445
+kommer hele tiden igen, så de tror, at
+
+11
+00:00:20,423 --> 00:00:21,759
+maskinen er færdig.
+
+12
+00:00:22,242 --> 00:00:23,893
+Som regel er maskinen fin.
+
+13
+00:00:24,215 --> 00:00:25,595
+De har ikke brug for en ny.
+
+14
+00:00:25,785 --> 00:00:27,812
+De skal rengøre den, de har, med noget,
+
+15
+00:00:27,751 --> 00:00:29,149
+der faktisk virker.
+
+16
+00:00:29,589 --> 00:00:30,633
+Jeg hedder Jonas.
+
+17
+00:00:30,929 --> 00:00:33,152
+Jeg har solgt vaskemaskiner, tørretumblere
+
+18
+00:00:33,092 --> 00:00:35,354
+og opvaskemaskiner i over ti år.
+
+19
+00:00:35,611 --> 00:00:37,572
+Jeg har solgt tusindvis af maskiner,
+
+20
+00:00:37,511 --> 00:00:39,460
+håndteret hundredvis af returneringer og
+
+21
+00:00:39,438 --> 00:00:41,642
+garantisager og talt med de reparatører,
+
+22
+00:00:41,581 --> 00:00:42,740
+der servicerer dem.
+
+23
+00:00:43,120 --> 00:00:44,898
+Jeg ser hele kredsløbet.
+
+24
+00:00:44,948 --> 00:00:46,512
+Jeg sælger maskinen til dig.
+
+25
+00:00:46,561 --> 00:00:47,841
+Du bruger den i nogle år.
+
+26
+00:00:48,144 --> 00:00:49,474
+Lugten begynder.
+
+27
+00:00:49,524 --> 00:00:50,930
+Du prøver at løse det.
+
+28
+00:00:50,981 --> 00:00:52,077
+Intet virker.
+
+29
+00:00:52,233 --> 00:00:53,369
+Du køber en ny.
+
+30
+00:00:53,802 --> 00:00:55,439
+Eller du ringer til reparatøren, der
+
+31
+00:00:55,378 --> 00:00:57,437
+siger, at pumpen er stoppet af belægning,
+
+32
+00:00:57,414 --> 00:00:59,509
+som burde være fjernet for længe siden.
+
+33
+00:00:59,941 --> 00:01:01,771
+Maskinerne går ikke i stykker.
+
+34
+00:01:01,824 --> 00:01:03,077
+Plejen svigter.
+
+35
+00:01:03,327 --> 00:01:05,387
+Og ingen i branchen fortæller hvorfor.
+
+36
+00:01:05,827 --> 00:01:08,086
+Den mest almindelige klage fra dyreejere
+
+37
+00:01:08,063 --> 00:01:09,705
+er den indelukkede lugt.
+
+38
+00:01:09,843 --> 00:01:11,794
+Den begynder efter et år eller to.
+
+39
+00:01:11,844 --> 00:01:13,679
+Efter tre år er den så slem, at de
+
+40
+00:01:13,656 --> 00:01:15,375
+begynder at lede efter løsninger.
+
+41
+00:01:15,425 --> 00:01:17,723
+Efter fire eller fem år står de i butikken
+
+42
+00:01:17,777 --> 00:01:19,033
+og kigger på nye.
+
+43
+00:01:19,118 --> 00:01:21,242
+Før sagde jeg som alle sælgere.
+
+44
+00:01:21,597 --> 00:01:23,435
+Kør et rengøringsprogram én gang om
+
+45
+00:01:23,414 --> 00:01:23,988
+måneden.
+
+46
+00:01:24,039 --> 00:01:26,507
+Brug producentens anbefalede tablet.
+
+47
+00:01:26,563 --> 00:01:28,757
+Og lad lågen stå åben mellem vaskene.
+
+48
+00:01:28,807 --> 00:01:30,250
+Jeg holdt op med at sige det for to år
+
+49
+00:01:30,229 --> 00:01:32,305
+siden, for de samme kunder kom tilbage
+
+50
+00:01:32,284 --> 00:01:34,675
+atten måneder senere med den samme klage,
+
+51
+00:01:34,654 --> 00:01:36,650
+for at købe en ny maskine eller indlevere
+
+52
+00:01:36,629 --> 00:01:38,151
+den gamle til reparation.
+
+53
+00:01:38,603 --> 00:01:40,360
+Tabletterne virkede ikke.
+
+54
+00:01:40,672 --> 00:01:42,787
+Rådene virkede heller ikke, og de samme
+
+55
+00:01:42,766 --> 00:01:44,841
+kunder gik rundt i det samme kredsløb med
+
+56
+00:01:44,820 --> 00:01:46,026
+nogle års mellemrum.
+
+57
+00:01:46,946 --> 00:01:48,406
+Til sidst lærte jeg det her af
+
+58
+00:01:48,346 --> 00:01:49,326
+reparatørerne.
+
+59
+00:01:50,238 --> 00:01:52,578
+Alle almindelige maskinrensetabletter,
+
+60
+00:01:52,558 --> 00:01:54,418
+også de store mærkers, bygger på
+
+61
+00:01:54,438 --> 00:01:55,615
+iltblegemiddel.
+
+62
+00:01:56,538 --> 00:01:58,838
+Iltblegemiddel opløser vaskemiddelrester
+
+63
+00:01:58,818 --> 00:01:59,718
+og kalk.
+
+64
+00:02:00,537 --> 00:02:02,114
+Det er dét, det kan klare.
+
+65
+00:02:02,200 --> 00:02:04,260
+Men i et hjem med kæledyr er belægningen
+
+66
+00:02:04,240 --> 00:02:07,060
+mest protein fra dyrehår, fedt fra skæl og
+
+67
+00:02:07,040 --> 00:02:08,740
+de bakterier, der lever af det hele
+
+68
+00:02:08,720 --> 00:02:09,380
+sammen.
+
+69
+00:02:10,005 --> 00:02:12,368
+Iltblegemiddel kan ikke opløse protein
+
+70
+00:02:12,346 --> 00:02:13,227
+eller fedt.
+
+71
+00:02:13,526 --> 00:02:15,460
+Det renser rundt om kilden til lugten og
+
+72
+00:02:15,412 --> 00:02:16,475
+lader den blive.
+
+73
+00:02:16,666 --> 00:02:18,522
+Derfor kommer lugten igen et par dage
+
+74
+00:02:18,500 --> 00:02:19,849
+efter hver rengøring.
+
+75
+00:02:20,197 --> 00:02:22,587
+Og derfor står kunderne i butikken igen og
+
+76
+00:02:22,565 --> 00:02:24,265
+tror, de skal have en ny maskine.
+
+77
+00:02:24,315 --> 00:02:26,054
+For to år siden begyndte en af vores
+
+78
+00:02:25,993 --> 00:02:28,161
+reparatører at tage en anden tablet med.
+
+79
+00:02:28,212 --> 00:02:30,010
+Den havde enzymer, ikke kun
+
+80
+00:02:29,987 --> 00:02:32,017
+iltblegemiddel, og var lavet til hjem med
+
+81
+00:02:31,994 --> 00:02:32,635
+dyr.
+
+82
+00:02:32,991 --> 00:02:34,558
+Han kørte den i en tre år gammel
+
+83
+00:02:34,612 --> 00:02:36,487
+frontlæsser, som en kunde ville returnere
+
+84
+00:02:36,426 --> 00:02:37,644
+på grund af lugten.
+
+85
+00:02:37,777 --> 00:02:39,999
+Én tablet, ét varmt program.
+
+86
+00:02:40,084 --> 00:02:42,306
+Vandet, der løb ud, var mørkebrunt.
+
+87
+00:02:42,501 --> 00:02:44,685
+Tre års belægning, selv med maskinrens
+
+88
+00:02:44,624 --> 00:02:45,920
+hver eneste måned.
+
+89
+00:02:46,427 --> 00:02:48,096
+Han åbnede lågen næste morgen.
+
+90
+00:02:48,516 --> 00:02:49,361
+Ingen lugt.
+
+91
+00:02:49,637 --> 00:02:51,620
+Kunden hentede maskinen og er ikke kommet
+
+92
+00:02:51,599 --> 00:02:52,640
+tilbage siden.
+
+93
+00:02:53,010 --> 00:02:54,875
+Jeg begyndte at anbefale den til alle, der
+
+94
+00:02:54,815 --> 00:02:56,758
+klagede over lugten, før de brugte otte
+
+95
+00:02:56,737 --> 00:02:58,249
+tusind kroner på en ny.
+
+96
+00:02:58,472 --> 00:03:00,494
+De fleste behøvede ikke en ny maskine.
+
+97
+00:03:00,544 --> 00:03:02,096
+De skulle bare bruge en pakke til omkring
+
+98
+00:03:02,074 --> 00:03:03,586
+to hundrede og halvtreds kroner, der
+
+99
+00:03:03,526 --> 00:03:05,234
+faktisk rensede den, de havde.
+
+100
+00:03:05,284 --> 00:03:07,384
+Den har tre enzymer, som almindelige
+
+101
+00:03:07,444 --> 00:03:08,504
+tabletter mangler.
+
+102
+00:03:08,621 --> 00:03:11,081
+Alfa-amylase opløser vaskemiddelhinden,
+
+103
+00:03:11,061 --> 00:03:13,239
+der holder alt fast inde i maskinen.
+
+104
+00:03:13,653 --> 00:03:16,313
+Protease nedbryder keratinen i dyrehårene,
+
+105
+00:03:16,253 --> 00:03:18,313
+så de skylles ud i stedet for at cirkulere
+
+106
+00:03:18,293 --> 00:03:18,953
+rundt.
+
+107
+00:03:19,275 --> 00:03:21,335
+Lipase fjerner fedtet fra skæl, som
+
+108
+00:03:21,315 --> 00:03:23,175
+bakterierne lever af, og som giver den
+
+109
+00:03:23,155 --> 00:03:24,134
+sure lugt.
+
+110
+00:03:24,535 --> 00:03:26,755
+Uden alle tre renser du kun overfladen
+
+111
+00:03:26,735 --> 00:03:29,315
+hver måned, mens lagene af protein og fedt
+
+112
+00:03:29,255 --> 00:03:29,955
+vokser.
+
+113
+00:03:30,690 --> 00:03:33,350
+Det kredsløb så jeg i butikken i flere år,
+
+114
+00:03:33,290 --> 00:03:35,350
+før jeg forstod, hvad der egentlig skete.
+
+115
+00:03:36,270 --> 00:03:38,450
+Tabletten hedder Maskinren, og den kommer
+
+116
+00:03:38,430 --> 00:03:40,610
+fra Nordvask, som er et lille firma, der
+
+117
+00:03:40,590 --> 00:03:42,170
+udelukkende laver den til hjem, hvor der
+
+118
+00:03:42,110 --> 00:03:43,169
+er kæledyr.
+
+119
+00:03:44,120 --> 00:03:46,580
+Ikke iltblegemiddel med parfume, men flere
+
+120
+00:03:46,600 --> 00:03:48,767
+enzymer, der faktisk når den belægning,
+
+121
+00:03:48,693 --> 00:03:50,899
+jeg ser i de maskiner, der kommer tilbage.
+
+122
+00:03:51,844 --> 00:03:54,464
+Én tablet, ét varmt program, én gang om
+
+123
+00:03:54,404 --> 00:03:55,181
+måneden.
+
+124
+00:03:55,782 --> 00:03:57,842
+Det har reddet flere kunders maskiner end
+
+125
+00:03:57,782 --> 00:03:59,922
+noget andet råd, jeg har givet i alle mine
+
+126
+00:03:59,902 --> 00:04:01,042
+ti år som sælger.
+
+127
+00:04:02,318 --> 00:04:04,771
+Lige nu kører de køb to, få to helt
+
+128
+00:04:04,749 --> 00:04:07,280
+gratis, plus fri fragt og tredive dages
+
+129
+00:04:07,259 --> 00:04:08,927
+fuld pengene-tilbage-garanti.
+
+130
+00:04:10,098 --> 00:04:12,041
+Før du bruger otte tusind kroner på en ny
+
+131
+00:04:11,980 --> 00:04:14,394
+vaskemaskine, fordi den lugter indelukket,
+
+132
+00:04:14,333 --> 00:04:16,001
+så prøv en pakke til omkring to hundrede
+
+133
+00:04:15,941 --> 00:04:17,998
+og halvtreds kroner, det kan være nok.
+
+134
+00:04:18,869 --> 00:04:20,496
+Maskinen er sikkert helt fin.
+
+135
+00:04:21,031 --> 00:04:22,503
+Det var kemien i tabletten, der var
+
+136
+00:04:22,482 --> 00:04:23,285
+problemet.
+
+137
+00:04:23,586 --> 00:04:25,360
+Klik på linket herunder, mens tilbuddet
+
+138
+00:04:25,299 --> 00:04:25,830
+gælder.

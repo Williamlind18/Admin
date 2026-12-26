@@ -1,0 +1,41 @@
+{
+ "key": "v51",
+ "sv": "clean/v51_lab.mp4",
+ "clean": "clean/v51_lab_da.mp4",
+ "fps": 23.976023976023978,
+ "labels": [
+  {
+   "name": "fragt",
+   "f0": 5330,
+   "f1": 5400,
+   "rect": [
+    395,
+    935,
+    712,
+    1020
+   ],
+   "noangle": true,
+   "lines": [
+    {
+     "sv": "FRAKT",
+     "no": "FRAKT",
+     "da": "FRAGT",
+     "italic": 0.2,
+     "shadow": false,
+     "fill": [
+      [
+       160,
+       30,
+       85
+      ],
+      [
+       130,
+       18,
+       70
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

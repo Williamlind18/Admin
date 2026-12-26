@@ -1,0 +1,15 @@
+C1	mr7tvatt	b4.1 C9	origin/claude/ecstatic-thompson-it7k4c	leverans/norrtvatt_maskinrent7_tvattomat_sv	leverans/manus_maskinrent7_tvattomat.txt
+C2	mr8knep	b5 C1	origin/claude/ecstatic-thompson-it7k4c	leverans/norrtvatt_maskinrent8_tvattknep_sv	leverans/manus_maskinrent8_tvattknep.txt
+C3	v50	b8.1 C1	origin/claude/funny-rubin-truuco	leverans/uproot_sv/Maskinrent video50 sv	leverans/uproot_sv/manus/manus_video50_sv.txt
+C4	v52	b8.1 C2	origin/claude/focused-hamilton-930j6d	leverans/norrtvatt_video52_danny_tekniker_sv	leverans/manus_video52_danny_tekniker.txt
+C5	v51	b8.1 C3	origin/claude/quirky-mayer-tsglxb	leverans/norrtvatt_video51_sv	leverans/manus_video51.txt
+C6	v58	b8.1 C4	origin/claude/inspiring-feynman-uo7z24	leverans/norrtvatt_maskinrent_video58_sv	leverans/manus_norrtvatt_video58.txt
+C7	v57	b8.1 C5	origin/claude/ecstatic-thompson-it7k4c	leverans/norrtvatt_video57_danny_slutade_sv	leverans/manus_video57_danny_slutade.txt
+C8	v60	b9 C1	origin/claude/inspiring-feynman-uo7z24	leverans/norrtvatt_maskinrent_video60_sv	leverans/manus_norrtvatt_video60.txt
+C9	v63	b9 C2	origin/claude/ecstatic-thompson-it7k4c	leverans/norrtvatt_video63_tre_knep_sv	leverans/manus_video63_tre_knep.txt
+C10	v61	b9 C3	origin/claude/focused-hamilton-930j6d	leverans/norrtvatt_video61_tre_medel_sv	leverans/manus_video61_tre_medel.txt
+C11	v64	b9 C4	origin/claude/quirky-mayer-tsglxb	leverans/norrtvatt_video64_sv	leverans/manus_video64.txt
+C12	v62	b9 C5	origin/claude/zealous-dijkstra-nzvyw0	leverans/norrtvatt_video62_tekniker_sv	leverans/manus_video62_tekniker.txt
+C13	v59	b9.1 C1	origin/claude/funny-rubin-truuco	leverans/uproot_sv/Maskinrent video59 sv	leverans/uproot_sv/manus/manus_video59_sv.txt
+C14	v67	b9.1 C2	origin/claude/quirky-mayer-tsglxb	leverans/norrtvatt_video67_sv	leverans/manus_video67.txt
+C15	v65	b9.1 C3	origin/claude/inspiring-feynman-uo7z24	leverans/norrtvatt_maskinrent_video65_sv	leverans/manus_norrtvatt_video65.txt

@@ -1,0 +1,305 @@
+{
+ "key": "v51",
+ "sv": "clean/v51_clean.mp4",
+ "clean": "clean/v51_lab.mp4",
+ "fps": 23.976023976023978,
+ "labels": [
+  {
+   "name": "title",
+   "f0": 0,
+   "f1": 193,
+   "rect": [
+    80,
+    340,
+    1010,
+    578
+   ],
+   "lines": [
+    {
+     "sv": "DIN TVÄTTMASKIN ÄR REDAN",
+     "no": "VASKEMASKINEN DIN ER ALLEREDE",
+     "da": "DIN VASKEMASKINE ER ALLEREDE",
+     "font": "x",
+     "fill": [
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255
+      ]
+     ]
+    },
+    {
+     "sv": "FÖRORENAD",
+     "no": "FORURENSET",
+     "da": "FORURENET",
+     "fill": [
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "pa",
+   "f0": 740,
+   "f1": 838,
+   "rect": [
+    40,
+    410,
+    335,
+    528
+   ],
+   "maxw": 600,
+   "lines": [
+    {
+     "sv": "PÅ BARA",
+     "no": "PÅ BARE",
+     "da": "PÅ KUN",
+     "font": "x",
+     "fill": [
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "uker",
+   "f0": 740,
+   "f1": 838,
+   "rect": [
+    40,
+    575,
+    830,
+    712
+   ],
+   "lines": [
+    {
+     "sv": "2 VECKOR",
+     "no": "2 UKER",
+     "da": "2 UGER",
+     "fill": [
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "hur",
+   "f0": 2299,
+   "f1": 2411,
+   "rect": [
+    60,
+    632,
+    1020,
+    920
+   ],
+   "lines": [
+    {
+     "sv": "HUR BRYTER DU",
+     "no": "HVORDAN BRYTER DU",
+     "da": "HVORDAN BRYDER DU",
+     "fill": [
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255
+      ]
+     ]
+    },
+    {
+     "sv": "NER DET?",
+     "no": "DET NED?",
+     "da": "DET NED?",
+     "fill": [
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       255,
+       255,
+       255
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "alfa",
+   "f0": 2813,
+   "f1": 2904,
+   "rect": [
+    230,
+    375,
+    905,
+    612
+   ],
+   "lines": [
+    {
+     "sv": "ALFA-AMYLAS",
+     "no": "ALFA-AMYLASE",
+     "da": "ALFA-AMYLASE",
+     "fill": [
+      [
+       240,
+       255,
+       255
+      ],
+      [
+       200,
+       250,
+       255
+      ]
+     ],
+     "glow": [
+      40,
+      220,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "name": "proth",
+   "f0": 3306,
+   "f1": 3379,
+   "rect": [
+    50,
+    445,
+    1050,
+    655
+   ],
+   "lines": [
+    {
+     "sv": "PROTEAS",
+     "no": "PROTEASE",
+     "da": "PROTEASE",
+     "fill": [
+      [
+       255,
+       236,
+       150
+      ],
+      [
+       255,
+       188,
+       55
+      ]
+     ],
+     "glow": [
+      255,
+      150,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "protr",
+   "f0": 3380,
+   "f1": 3463,
+   "rect": [
+    30,
+    395,
+    1065,
+    805
+   ],
+   "lines": [
+    {
+     "sv": "PROTEAS",
+     "no": "PROTEASE",
+     "da": "PROTEASE",
+     "fill": [
+      [
+       255,
+       236,
+       150
+      ],
+      [
+       255,
+       188,
+       55
+      ]
+     ],
+     "glow": [
+      255,
+      150,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "lipa",
+   "f0": 3834,
+   "f1": 3885,
+   "rect": [
+    290,
+    395,
+    970,
+    690
+   ],
+   "lines": [
+    {
+     "sv": "LIPAS",
+     "no": "LIPASE",
+     "da": "LIPASE",
+     "fill": [
+      [
+       255,
+       236,
+       150
+      ],
+      [
+       255,
+       188,
+       55
+      ]
+     ],
+     "glow": [
+      255,
+      150,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

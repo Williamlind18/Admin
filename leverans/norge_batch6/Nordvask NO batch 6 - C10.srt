@@ -1,0 +1,11 @@
+1
+00:00:00,269 --> 00:00:02,129
+Dette sitter i vaskemaskinen til en
+
+2
+00:00:02,109 --> 00:00:03,327
+dyreeier nå.
+
+3
+00:00:03,744 --> 00:00:06,004
+Se tre midler prøve å få det bort.

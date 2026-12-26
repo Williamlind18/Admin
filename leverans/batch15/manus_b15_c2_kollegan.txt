@@ -11,13 +11,16 @@ Röst (bekräftas före inläsning): förälderns röst OvO33bxTqNfwQfoR6mVh ("�
 inga regi-taggar. Varje stycke är en tagning.
 Erbjudande (gäller i butiken 2026-12-26): fyra paket för priset av två (999 kr), fri frakt, 30 dagar.
 Annonsnamn: nb15_C2_H1_I2-b3C3_sv, _H2_, _H3_. Annonsgrupp: ny batch 15 – C2 (I2 av b3 C3).
-Bild: textfri_b3-C3 (video11) för reparatören, gummilisten, tabletten och vattnet. Jobbscener som finns i biblioteket:
-video11 42,8–45,8 s (kramen, den oroliga blicken, kvinnan på kontoret som håller för näsan), video52 40,3 s (kontoret med
-kollegorna) och video33 18,7–20,6 s (reparatören med telefonen). Biblioteket har inget mötesrum.
-Nya klipp som behövs (Higgsfield, kostar krediter, görs först efter godkännande), tre stycken:
-1. en kvinna som sitter för sig själv längst bort vid ett mötesbord
-2. en kollega som tar henne åt sidan i korridoren och säger något lågt
-3. samma kvinna mitt bland kollegorna vid mötesbordet
+Bild: textfri_b3-C3 (video11) för reparatören, gummilisten, tabletten och vattnet. Jobbscenerna finns i biblioteket
+(kontrollerat 2026-12-26), utan text i textfri_30_video52 (Dannys film), på samma tider som i releasen:
+- mötesrummet sett genom dörren, 48,8–52,4 s
+- kaffemuggen längst bort på mötesbordet, 52,4–55,8 s
+- kollegorna på rad på mötet, med en kvinna i mitten, 36,5–38,2 s
+- mötet vid tavlan, 172,2–176,1 s
+- kontoret med kollegorna, 40,3–42,5 s
+- kramen där väninnan lutar sig bakåt, 38,2–40,3 s
+Ur video11: kvinnan på kontoret som håller för näsan (44,7–45,8 s) och den oroliga blicken (42,8–44,7 s). Reparatören
+med telefonen: video33 18,7–20,6 s. Inga nya klipp behövs.
 Längd: kroppen 574 ord, med hook 600–608 ord. Ungefär 4:05 i förälderns taltempo (cirka 148 ord per minut).
 
 TAGNING 1 – tre hooks (alla leder in i "Förra månaden kom jag hem till en kvinna som knappt ville säga varför hon ringt.")
@@ -37,9 +40,10 @@ Efter nitton år som reparatör vet jag vad som får folk att ringa mig.
 Det är inte lukten.
 Det är att någon annan har känt den.
 
-Bild: H1 kvinnan längst bort vid mötesbordet (nytt klipp 1), sedan gummilisten som dras undan; H2 hunden och
+Bild: H1 mötesrummet sett genom dörren (video52 48,8 s), sedan gummilisten som dras undan; H2 hunden och
 tvättmaskinen, sedan kontoret med kollegorna (video52 40,3 s); H3 reparatören med telefonen (video33 18,7 s), sedan
-kvinnan på kontoret som håller för näsan (video11 44,7 s). Inget klipp i hooken används igen i kroppen.
+kvinnan på kontoret som håller för näsan (video11 44,7 s). Inget klipp i hooken används igen i kroppen: i H2- och
+H3-versionerna byts det klipp som hooken redan har visat mot mötesrummet genom dörren, som då är ledigt.
 
 TAGNING 2 – samtalet
 Förra månaden kom jag hem till en kvinna som knappt ville säga varför hon ringt.
@@ -49,8 +53,9 @@ Dina kläder luktar lite fuktigt, hade kollegan sagt, så vänligt hon kunde.
 Sedan dess satte hon sig längst bort i rummet.
 Hon hade slutat krama sina vänner.
 Och det värsta var att hon själv inte kände någonting.
-Bild: reparatören kommer in (video11 3,9–5,8 s), kollegan som tar henne åt sidan (nytt klipp 2), kvinnan längst bort
-vid mötesbordet (nytt klipp 1, annan del än i hooken), kramen och den oroliga blicken (video11 42,8–44,7 s).
+Bild: reparatören kommer in (video11 3,9–5,8 s), mötet vid tavlan (video52 172,2 s) vid "efter ett möte", kvinnan som
+håller för näsan (video11 44,7 s) vid kollegans replik, kaffemuggen längst bort på mötesbordet (video52 52,4 s), kramen
+där väninnan lutar sig bakåt (video52 38,2 s), den oroliga blicken (video11 42,8 s).
 
 TAGNING 3 – allt hon hade testat
 Hon tvättade ju hela tiden.
@@ -80,8 +85,7 @@ Näsan vänjer sig vid det du har omkring dig varje dag.
 Men den som sitter bredvid dig på jobbet har ingen sådan vana.
 Det var därför kollegan kände det före henne.
 Bild: förälderns klipp vid "det var bara en tredjedel" till "hur hårt du än skrubbar"; kvinnan som luktar på tvätten
-(förälderns klipp vid 27 s); kontoret med kollegorna (video52 40,3 s). I H2-versionen, där hooken redan har visat
-kontoret, används kvinnan som håller för näsan (video11 44,7 s), och i H3-versionen tvärtom.
+(förälderns klipp vid 27 s); kontoret med kollegorna (video52 40,3 s).
 
 TAGNING 6 – därför hade inget fungerat
 Sen förklarade jag varför inget hade fungerat.
@@ -120,9 +124,9 @@ Och kollegan som sa till henne har bett om namnet på tabletten.
 Jag sa åt henne att köra en tablett i månaden.
 Det är rutinen jag ger alla hem med husdjur.
 Den är skonsam mot maskinen, utan blekmedel och starka kemikalier.
-Bild: reparatören med telefonen (video33 19,4 s; annan del än i H3-hooken), kvinnan mitt bland kollegorna (nytt
-klipp 3), sedan förälderns klipp vid "Jag sa åt henne att köra en tablett i månaden" till "det är därför jag litar på
-den".
+Bild: reparatören med telefonen (video33 19,4 s; annan del än i H3-hooken), kollegorna på rad med kvinnan i mitten
+(video52 36,5 s), sedan förälderns klipp vid "Jag sa åt henne att köra en tablett i månaden" till "det är därför jag
+litar på den".
 
 TAGNING 10 – erbjudandet
 Den heter Maskinrent och kommer från svenska Norrtvätt.

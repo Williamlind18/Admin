@@ -17,8 +17,14 @@ Bild: textfri_b3.1-C8 (video16). Det är samma tekniker och samma isärplockning
 med en annan klippning, så att C4 inte får samma bild som b4 C2, b14 C2 och C5. Ur biblioteket: textfri_31_video70
 16,0 s (teknikern med ett äldre par), video33 177 s (mannen och kvinnan i garaget), video65 93,4–96,2 s (mannen i
 telefon), video53 85,7 s (rena handdukar), video16 49,4 s (hunden i soffan bland tvätten).
-Nytt klipp som behövs (Higgsfield, kostar krediter, görs först efter godkännande), ett: en ny tvättmaskin i kartong i
-hallen. Biblioteket har ingen ny maskin, bara tvättomater.
+Den nya maskinen finns i biblioteket (kontrollerat 2026-12-26), utan text i textfri_44_video59, på samma tider som i
+releasen video59:
+- en kvinna som packar upp en ny tvättmaskin hemma, 78,5–80,6 s
+- en ny maskin i plast med manualen på locket, 30,5–34,0 s
+- en ny maskin som packas upp ur kartong och frigolit, 77,5–78,5 s
+- säljaren i vitvarubutiken bland nya tvättmaskiner, 96,7–100,1 s
+- montören som skruvar i kartongen, 46,4–47,9 s
+video59 är 9:16 och beskärs till 4:5. Inga nya klipp behövs.
 Längd: kroppen 548 ord, med hook 572–573 ord. Ungefär 3:52 i förälderns taltempo (cirka 148 ord per minut).
 
 TAGNING 1 – tre hooks (alla leder in i "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.")
@@ -38,9 +44,9 @@ Innan du byter tvättmaskin för att tvätten luktar, titta bakom panelen på de
 Ägarna trodde att den var slut.
 Den var bara igenväxt.
 
-Bild: H1 den nya maskinen i kartong (nytt klipp), sedan paret med teknikern (video70 16,0 s); H2 teknikern som välter
-ner maskinen på uppfarten (video16 32,6 s), sedan trumman; H3 panelen som tas av och yttertrumman med beläggningen.
-Inget klipp i hooken används igen i kroppen.
+Bild: H1 den nya maskinen i plast och kartong (video59 30,5 s och 77,5 s), sedan paret med teknikern (video70 16,0 s);
+H2 teknikern som välter ner maskinen på uppfarten (video16 32,6 s), sedan trumman; H3 panelen som tas av och
+yttertrumman med beläggningen. Inget klipp i hooken används igen i kroppen.
 
 TAGNING 2 – paret
 Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.
@@ -50,8 +56,8 @@ Den gamla var fyra år.
 Jag frågade vad det var för fel på den.
 Inget, sa mannen, men allt vi tvättar luktar unket.
 Handdukarna, lakanen och hundens filtar.
-Bild: förälderns klipp vid "Förra månaden bad en kund mig ta hennes och skrota den" till "hundens filtar"; mannen och
-kvinnan (video33 177 s).
+Bild: förälderns klipp vid "Förra månaden bad en kund mig ta hennes och skrota den" till "hundens filtar"; säljaren i
+vitvarubutiken (video59 96,7 s) vid "Den nya var redan beställd"; mannen och kvinnan (video33 177 s).
 
 TAGNING 3 – skåpet
 Hans fru öppnade skåpet ovanför maskinen.
@@ -88,7 +94,7 @@ Om ett par år hade de stått där igen, åtta tusen kronor fattigare.
 Så vi hade köpt samma problem en gång till, sa mannen.
 Ja, sa jag.
 Lukten sitter inte i maskinens ålder, den sitter i beläggningen.
-Bild: den nya maskinen (nytt klipp, annan del än i hooken), hunden i soffan bland tvätten (video16 49,4 s), paret
+Bild: den nya maskinen som packas upp hemma (video59 78,5 s), hunden i soffan bland tvätten (video16 49,4 s), paret
 (video33 177 s, annan del än i tagning 2), närbild på beläggningen (förälderns klipp vid "Den lever, den är pansrad").
 
 TAGNING 7 – etiketterna

@@ -16,7 +16,10 @@ Bild: textfri_30_video52 för Danny, gummilisten, kartongerna, tabletten och vat
 video28 142,8–148,4 s (barn i pyjamas med hunden), video60 256,6–259,9 s (mamma och barn med filt), video27 230,9–234 s
 (flickan med filten), video18 36–38,6 s och video5 198,9 s (mamman luktar på tvätten), video28 20,5 s (tvättkorgen),
 och barnkläderna utan barn i bild som gjordes till batch 11 C4 (leverans/underlag/batch11/c4/higgsfield/).
-Inga nya klipp behövs om hunden i hallen (video60 141,7 s) räcker för raden om barnens rum; annars ett nytt klipp.
+Fler träffar vid omsökningen 2026-12-26: barnet som sover i sängen med hunden bredvid sig (video72 213,3–216,7 s),
+småbarnet med filten på sängen (textfri_30_video52 31,1–33,3 s), flickan som kramar filten (video27 237,8–238,8 s),
+hunden vid ytterdörren (video60 141,7 s) och hunden som sitter vid dörren (video56 25,8 s). video72, video60 och video56
+har engelska textremsor som rensas innan klippen används. Inga nya klipp behövs.
 Längd: kroppen 625 ord, med hook 647–651 ord. Ungefär 4:23 i förälderns taltempo (cirka 148 ord per minut).
 
 TAGNING 1 – tre hooks (alla leder in i "Om du inte känner mig: jag är Danny och har lagat tvättmaskiner i nitton år.")
@@ -59,7 +62,7 @@ Hon körde till och med en maskinrengörare varje månad.
 Till slut fick hunden inte sova i barnens rum längre.
 Det hjälpte inte det heller.
 Bild: förälderns klipp vid "Hon skyllde på tvättmedlet och bytte märke två gånger" till "Lukten försvann en dag eller
-två"; hunden i hallen vid dörren (video60 141,7 s, kort; annars ett nytt klipp).
+två"; hunden som sitter vid dörren (video56 25,8 s) och hunden vid ytterdörren (video60 141,7 s).
 
 TAGNING 4 – gummilisten
 Så jag frågade var hundens filtar tvättas.
@@ -132,8 +135,9 @@ På bilden hon skickade låg dottern under sin filt, med hunden vid fötterna.
 Han får sova i barnens rum igen.
 Jag sa åt henne att köra en tablett i månaden.
 Det är min rutin för alla djurhem nu.
-Bild: mamma och barn med filten (video60 256,6 s), flickan med filten (video27 230,9 s), barnet och hunden (video28
-145 s, annan del än i hooken), sedan förälderns klipp vid "Jag sa åt henne att köra en tablett i månaden".
+Bild: mamma och barn med filten (video60 256,6 s), flickan med filten (video27 230,9 s), barnet som sover i sängen med
+hunden bredvid sig (video72 213,3 s) vid "låg dottern under sin filt", barnet och hunden (video28 145 s, annan del än i
+hooken), sedan förälderns klipp vid "Jag sa åt henne att köra en tablett i månaden".
 
 TAGNING 11 – erbjudandet
 Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag.

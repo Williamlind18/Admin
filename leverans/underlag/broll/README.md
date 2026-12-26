@@ -4,6 +4,8 @@ Byggd 2026-12-11 efter användarens önskemål: använd hela materialet på GitH
 b-rolls och visar det manuset säger. Reglerna står i skillen `.claude/skills/broll-selection/`.
 
 Innehåll (klart 2026-12-11): 94 källor, 9 495 scener, 10 595 sökbara bilder, cirka 5,1 timmar film.
+Påfyllt 2026-12-26 med de tolv releaser som saknades (video68 och video71–video81; video69 är samma film som video56):
+107 källor och 11 931 sökbara bilder.
 
 | Fil | Vad |
 |---|---|

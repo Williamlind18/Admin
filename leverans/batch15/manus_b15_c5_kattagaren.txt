@@ -1,4 +1,4 @@
-Norrtvätt Maskinrent – ny batch 15, C5 "Kattägaren" (I7 av b4 C2), svenskt manus, VERSION 1 (utkast för godkännande, 2026-12-26)
+Norrtvätt Maskinrent – ny batch 15, C5 "Kattägaren" (I7 av b4 C2), svenskt manus, VERSION 2 (godkänd 2026-12-26, utan nya klipp)
 Förälder: b4 C2 (video22, teknikern plockar isär maskinen, 3:48), kampanjens näst största annons.
 Ärvs: teknikern (nitton år, över tusen maskiner), den tre år gamla maskinen, panelen av, biofilmen, skåpet med rengörare,
 etiketterna, de tre enzymerna, avloppsvattnet, panelen av igen, samtalet dagen efter, erbjudandet.
@@ -23,14 +23,10 @@ Finns också: filtar som läggs i maskinen (textfri_14_b6c1h2 164,5 s, textfri_0
 på mörkt tyg och på fleece (video30 63,7 s, video26 23,0 s, video65 312,9 s), soffan med filtarna utan katt (video64
 6,6 s) och kvinnan som skakar en filt utomhus (video64 8,0 s).
 Finns inte: katter som sover på en filt i soffan, en katt på ren tvätt, en klädroller och en katt på en nytvättad filt.
-Nya klipp som behövs om manuset behålls ordagrant (Higgsfield, kostar krediter, görs först efter godkännande), fyra:
-1. två innekatter som sover på en fleecefilt i soffan
-2. en katt som ligger ovanpå ren, vikt tvätt i en tvättkorg
-3. en kvinna som rullar en filt med klädroller
-4. en katt som lägger sig på en nytvättad filt
-Utan nya klipp: tre rader skrivs om efter det som finns ("rullade filtarna med klädroller" blir att hon skakade dem
-ute, "ovanpå den rena tvätten" blir "i tvättkorgen och till och med i trumman", och "hade redan lagt sig på dem igen"
-blir att katterna satt och väntade vid maskinen), och H1 öppnar på katten som går genom rummet.
+Användaren valde 2026-12-26 att inte göra nya klipp. Tre rader är därför omskrivna efter det som finns (VERSION 2): hon
+skakar filtarna ute i stället för att rulla dem, katterna ligger "framför tvättmaskinen och till och med i trumman" i
+stället för "i sängen och ovanpå den rena tvätten", och dagen efter "satt katterna redan och väntade vid maskinen".
+Inga nya klipp behövs.
 Längd: kroppen 568 ord, med hook 588–603 ord. Ungefär 4:01 i förälderns taltempo (cirka 148 ord per minut).
 
 TAGNING 1 – tre hooks (alla leder in i "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.")
@@ -50,7 +46,7 @@ Alla pratar om hundar och tvättmaskiner.
 Men katthemmen ser precis likadana ut bakom panelen.
 Kattägarna får bara veta det sist.
 
-Bild: H1 katterna på filten (nytt klipp 1), sedan panelen som tas av; H2 filtarna som läggs i maskinen
+Bild: H1 katten som går genom rummet (video33 22,7 s), sedan panelen som tas av; H2 filtarna som läggs i maskinen
 (textfri_14_b6c1h2 164,5 s),
 sedan yttertrumman med beläggningen; H3 hunden vid tvättmaskinen (video22 187,9 s), katten i hallen (video12 45,8 s),
 sedan panelen. Inget klipp i hooken används igen i kroppen.
@@ -64,26 +60,26 @@ Bara två innekatter, sa hon, och katter luktar ju inte.
 Det har hon rätt i.
 Men det var inte katterna som luktade.
 Bild: förälderns klipp vid "Förra månaden bad en kund mig att ta hennes och slänga den" till "allt hon tvättade luktade
-unket"; katten som går genom rummet (video33 22,7 s), kattungen i lådan (video70 313,6 s).
+unket"; kattungen i lådan (video70 313,6 s) vid "två innekatter".
 
 TAGNING 3 – var katterna sover
 Jag bad henne visa var katterna sover.
-På filtarna i soffan, i sängen och ovanpå den rena tvätten.
+På filtarna i soffan, framför tvättmaskinen och till och med i trumman.
 Alltihop går i maskinen, minst en gång i veckan.
 Katthår är fint och lätt, så du ser det knappt när du lyfter ur tvätten.
 Men allt åker inte ut med vattnet.
 En del stannar kvar i maskinen, tvätt efter tvätt.
-Bild: soffan med filtarna (video64 6,6 s), nytt klipp 2 (katten på den rena tvätten), håren på fleecefilten (video26
-23,0 s), hår på mörkt tyg (video30 63,7 s), kattungen i trumman (textfri_08 19,6 s).
+Bild: soffan med filtarna (video64 6,6 s), katten vid tvättmaskinens lucka (video33 23,9 s), kattungen i trumman
+(textfri_08 19,6 s), håren på fleecefilten (video26 23,0 s), hår på mörkt tyg (video30 63,7 s).
 
 TAGNING 4 – hon hade gjort allt rätt
 Hon hade gjort allt som går.
-Hon rullade filtarna med klädroller innan de gick i maskinen.
+Hon skakade filtarna ute innan de gick i maskinen.
 Hon tvättade dem oftare, och på högre värme.
 Hon hällde i extra sköljmedel för att det skulle lukta gott.
 Och sköljmedlet gjorde det bara värre.
 Det lägger en hinna i maskinen, och i den fastnar håren.
-Bild: nytt klipp 3 (klädrollern), filtarna som läggs i maskinen (textfri_02_panelen 181,9 s), sköljmedlet som hälls i
+Bild: kvinnan som skakar filten ute (video64 8,0 s), filtarna som läggs i maskinen (textfri_02_panelen 181,9 s), sköljmedlet som hälls i
 facket (video6 31,8 s), hinnan på yttertrumman (förälderns klipp vid "Tvätt- och sköljmedel lämnar en kladdig hinna").
 
 TAGNING 5 – panelen av
@@ -137,13 +133,13 @@ Bild: förälderns klipp vid "Titta nu på vad som kom ut i avloppsvattnet" till
 TAGNING 10 – dagen efter
 Hon tvättade filtarna samma kväll och ringde dagen efter.
 De luktade ingenting, för första gången på tre år.
-Katterna hade redan lagt sig på dem igen, sa hon.
+Katterna satt redan och väntade vid maskinen, sa hon.
 Nu kör hon en tablett i månaden, så att lagret aldrig hinner byggas upp.
 Katterna får ligga var de vill.
 Och hon har slutat undra vad gästerna känner när de kommer in i hallen.
-Bild: förälderns klipp vid "Hon tvättade handdukar och ringde dagen efter", nytt klipp 4 (katten på den nytvättade
-filten), förälderns klipp vid "Nu kör hon en tablett i månaden", katten vid tvättmaskinens lucka (video33 23,9 s),
-katten i hallen (video12, annan del än i hooken).
+Bild: förälderns klipp vid "Hon tvättade handdukar och ringde dagen efter", katten som står mot luckan på den
+vita maskinen (video70 98,7 s), förälderns klipp vid "Nu kör hon en tablett i månaden", katten i hallen (video12, annan
+del än i hooken).
 
 TAGNING 11 – erbjudandet
 Tabletten heter Maskinrent och kommer från svenska Norrtvätt.

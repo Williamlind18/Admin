@@ -1,0 +1,52 @@
+Nordvask DK batch 6 - C2: b5 C1 – Maskinrent 8, tvättknep (video35), dansk version
+Svensk källa: leverans/norrtvatt_maskinrent8_tvattknep_sv.mp4 @ claude/ecstatic-thompson-it7k4c
+Röst: dansk kvinna 30-40 år (V0yHo4Uc035mmE6kOCLc), ElevenLabs eleven_v4, språkkod da, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.35 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Her er tre vaskemaskinetricks, du måske gør helt forkert.
+    (sv: Tre tvättmaskinsknep som du kanske gör helt fel.)
+ 2. Vi retter tre af de mest almindelige fejl, som folk laver med deres vaskemaskine.
+    (sv: Vi fixar tre av de vanligaste misstagen folk gör med sina tvättmaskiner.)
+ 3. Fejl nummer et: Du bruger alt for meget vaskemiddel.
+    (sv: Misstag nummer ett: för mycket tvättmedel.)
+ 4. Mere vaskemiddel betyder ikke renere tøj.
+    (sv: Mer tvättmedel betyder inte renare.)
+ 5. Det efterlader tykke rester, der fanger snavs, bakterier og endda dyrehår inde i selve maskinen.
+    (sv: Det lämnar tjocka rester som fångar smuts, bakterier och till och med djurhår.)
+ 6. Til sidst begynder både maskinen og tøjet at lugte af mug.
+    (sv: Till slut börjar både maskinen och kläderna lukta mögel.)
+ 7. Fejl nummer to: at du ignorerer alle dyrehårene.
+    (sv: Misstag nummer två: att strunta i djurhåren.)
+ 8. Selv om du ikke kan se dem, sætter de sig fast i maskinens filter og gummilister.
+    (sv: Även om du inte ser dem fastnar de i maskinens filter och gummilister.)
+ 9. Hver eneste vask presser bare snavset endnu dybere ind i slangerne.
+    (sv: Varje tvätt trycker bara in smutsen djupare i slangarna.)
+10. Derfor begynder håndklæderne at lugte indelukket, uanset hvor mange gange du vasker dem.
+    (sv: Därför börjar handdukarna lukta unket, hur många gånger du än tvättar dem.)
+11. Fejl nummer tre: tricks med eddike.
+    (sv: Misstag nummer tre: ättikknep.)
+12. Ja, de ser ud til at hjælpe, men eddike hverken opløser belægninger eller skyller rester af vaskemiddel væk.
+    (sv: Visst verkar de hjälpa, men ättika löser inte upp beläggningar eller sköljer bort tvättmedelsrester.)
+13. Den skjuler bare problemet i en dag.
+    (sv: Den döljer bara problemet en dag.)
+14. Men én ting rettede faktisk op på alle mine fejl, og det var tabletten Maskinren fra Nordvask.
+    (sv: Men en sak rättade faktiskt till mina misstag: Maskinrent från Norrtvätt.)
+15. Den ligner en helt almindelig lille tablet, men i varmt vand skummer den op og renser dybt inde i maskinen.
+    (sv: Den ser ut som en liten tablett, men i varmt vatten skummar den upp och rengör djupt inne i maskinen.)
+16. Alle de steder, du aldrig har lyst til at røre ved, som under gummilisten, bag tromlen og rundt om sæbeskuffen.
+    (sv: Alla ställen du aldrig vill röra, som under gummilisten, bakom trumman och runt facket.)
+17. Smid bare én tablet i, kør et varmt program, og lad den klare resten af arbejdet.
+    (sv: Släng bara i en, kör ett varmt program och låt den göra jobbet.)
+18. Du mærker forskellen allerede efter én vask.
+    (sv: Du känner skillnaden redan efter en tvätt.)
+19. Den friskner ikke bare op, den opløser faktisk selve årsagen til alle de mærkelige lugte og mystiske rester.
+    (sv: Den fräschar inte bara upp, den löser upp själva orsaken till konstiga lukter och mystiska rester.)
+20. Og det allerbedste: Bliver maskinen ikke skinnende ren, får du pengene tilbage.
+    (sv: Och det bästa: blir maskinen inte skinande ren får du pengarna tillbaka.)
+21. Garantien gælder i tredive dage, og er du ikke tilfreds, får du hele beløbet tilbage.
+    (sv: Garantin gäller i 30 dagar, och är du inte nöjd får du hela beloppet tillbaka.)
+22. Så tryk herunder, og prøv den selv.
+    (sv: Så tryck nedan och testa.)
+23. Friskt tøj starter med en ren maskine.
+    (sv: Fräscha kläder börjar med en ren maskin.)

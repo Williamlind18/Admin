@@ -1,0 +1,10 @@
+Nordvask NO batch 6 - C10: b9 C3 – video61, tre medel, norsk version
+Svensk källa: leverans/norrtvatt_video61_tre_medel_sv.mp4 @ claude/focused-hamilton-930j6d
+Röst: "Norsk äldre man 55-60 år" (iWsqLB1KXhKYZqry79ma), ElevenLabs eleven_v4, språkkod no, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.25 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Dette sitter i vaskemaskinen til en dyreeier nå.
+    (sv: Det här sitter inuti en djurägares tvättmaskin just nu.)
+ 2. Se tre midler prøve å få det bort.
+    (sv: Se tre olika medel försöka få bort det.)

@@ -32,6 +32,9 @@ Underlag för `leverans/norge_batch6/` och `leverans/danmark_batch6/`. Arbetskat
   - Överstrykningarnas svep mäts i den svenska och spelas upp i samma takt på de nya fraserna.
   - I inzoomningarna är kommentarskortet helt täckande (döljer det överbländade svenska lagret) och ritat i 6x.
   - `mr7_nasa.py` gör artikelrubriken.
+  - Inzoomningen till kommentarerna (131,0–131,5 s) tappade ECC bort skärmdumpen; `mr7_fix3.py` ersätter s- och c-spåren där
+    med en jämn zoom (spline genom de säkra rutorna på båda sidor, finjusterad med mallmatchning av knappremsan), och
+    `mr7_fb.py` visar skärmdumpens rader bara där den svenska fortfarande visar dem (texten beskärs bort först, sedan klipps den).
 - **video51 (C5)**: rubriker och kvarglömda svenska ordtexter på andra höjder rensades med LaMa (`specs/v51g.json`),
   VECKA/MÅNAD-rutorna med `relabel.py` (även de engelska "TWO/THREE"-blixtarna täcks), DA får FRI FRAGT.
   Den svenska har ett glapp i bildrutorna 1200–1202 (50,04 s) där "TVÅ" ligger ovanför "TWO"; där läggs ytan från

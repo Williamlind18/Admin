@@ -1,0 +1,202 @@
+Nordvask NO batch 6 - C6: b8.1 C4 – video58 (mannen som lagade maskiner), norsk version
+Svensk källa: leverans/norrtvatt_maskinrent_video58_sv.mp4 @ claude/inspiring-feynman-uo7z24
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.44 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Mannen min fikset vaskemaskiner som hobby.
+    (sv: Min man lagade tvättmaskiner som hobby.)
+ 2. Dette sa han at jeg skulle gjøre med lukten.
+    (sv: Så här sa han att jag skulle göra åt lukten.)
+ 3. I månedsvis skjønte jeg ikke hvorfor tøyet kom ut og luktet surt.
+    (sv: I månader förstod jag inte varför all tvätt kom ut och luktade unket.)
+ 4. Håndklær, gensere, til og med undertøy.
+    (sv: Handdukar, tröjor, till och med underkläder.)
+ 5. Ingenting luktet rent lenger.
+    (sv: Inget luktade rent längre.)
+ 6. Først skyldte jeg på vaskemiddelet.
+    (sv: Först skyllde jag på tvättmedlet.)
+ 7. Byttet merke to ganger.
+    (sv: Bytte märke två gånger.)
+ 8. Så skyldte jeg på katten.
+    (sv: Sen skyllde jag på katten.)
+ 9. For ærlig talt, hva annet skal man skylde på når huset lukter våt pels?
+    (sv: För ärligt talat, vad ska man annars skylla på när huset luktar blöt päls?)
+10. Jeg kjørte ekstra skyllinger.
+    (sv: Jag körde extra sköljningar.)
+11. Jeg kjørte varmt vann med eddik.
+    (sv: Jag körde varmt vatten med ättika.)
+12. Jeg tørket gummilisten med klor.
+    (sv: Jag torkade gummilisten med klorin.)
+13. Jeg kjøpte til og med maskinrens i butikken og kjørte den hver måned.
+    (sv: Jag köpte till och med maskinrengörare i butiken och körde den varje månad.)
+14. Som det sto på esken, men ingenting hjalp.
+    (sv: Som det stod på kartongen, men inget hjälpte.)
+15. Lukten forsvant en dag, kanskje to.
+    (sv: Lukten försvann en dag, kanske två.)
+16. Så kom den tilbake.
+    (sv: Sen kom den tillbaka.)
+17. Ingenting hjalp.
+    (sv: Inget hjälpte.)
+18. Den samme sure, fuktige lukten på alt.
+    (sv: Samma unkna, fuktiga lukt på allt.)
+19. Til slutt gruet jeg meg til å vaske, for det ville jo ikke lukte riktig uansett hva jeg gjorde.
+    (sv: Till slut drog jag mig för att tvätta, för jag visste att det ändå inte skulle lukta rätt, vad jag än gjorde.)
+20. Så en lørdag ba jeg mannen min se på den.
+    (sv: Så en lördag bad jag min man att titta på den.)
+21. Han reparerte vaskemaskiner i mange år.
+    (sv: Han lagade tvättmaskiner i flera år.)
+22. Hvis noen visste hva som foregikk og hva man skulle gjøre, var det ham.
+    (sv: Om någon visste vad som pågick och vad man skulle göra, var det han.)
+23. Han gikk inn i vaskerommet, åpnet luken, lente seg inn og snuste.
+    (sv: Han gick in i tvättstugan, öppnade luckan, lutade sig in och sniffade.)
+24. Så så han på meg og sa: du vasker ikke klærne, du koker dem sakte i mugg.
+    (sv: Sen tittade han på mig och sa: du tvättar inte kläderna, du kokar dem sakta i mögel.)
+25. Jeg lo.
+    (sv: Jag skrattade.)
+26. Det gjorde ikke han.
+    (sv: Det gjorde inte han.)
+27. Han trakk unna gummiringen rundt luken og viste hva som gjemte seg under.
+    (sv: Han drog undan gummiringen runt luckan och visade vad som gömde sig under.)
+28. Et tykt lag av slimete, grønnbrunt belegg.
+    (sv: Ett tjockt lager av slemmig, grönbrun beläggning.)
+29. Gamle vaskemiddelrester, flak av tøymyknerhinne og klumper av vått kattehår som satt fast i gummifoldene.
+    (sv: Gamla tvättmedelsrester, flagor av sköljmedelshinna och klumpar av blött katthår som satt fast i gummivecken.)
+30. Det var ekkelt.
+    (sv: Det var äckligt.)
+31. Så fortalte han noe jeg aldri hadde visst.
+    (sv: Sen berättade han något jag aldrig vetat.)
+32. Han sa at det jeg så på gummilisten, bare var førti prosent av problemet.
+    (sv: Han sa att det jag såg på gummilisten bara var fyrtio procent av problemet.)
+33. Det egentlige belegget satt bak trommelen, i yttertrommelen, i avløpsslangene og i sumpen helt nederst.
+    (sv: Den riktiga beläggningen satt bakom trumman, i yttertrumman, i avloppsslangarna och i sumpen längst ner.)
+34. Steder jeg aldri ville nå for hånd, uansett hvor mye jeg skrubbet.
+    (sv: Ställen jag aldrig skulle nå för hand, hur mycket jag än skrubbade.)
+35. Han sa at hver eneste maskin han hadde tatt fra hverandre, så sånn ut etter et par år.
+    (sv: Han sa att varenda maskin han tagit isär såg ut så här efter ett par år.)
+36. Og dyreeiere var alltid verst, for dyrehår binder seg til vaskemiddelrester og danner et lag som bare vokser.
+    (sv: Och husdjursägare var alltid värst, för djurhår binder till tvättmedelsrester och bildar ett lager som bara växer.)
+37. Jeg sa at jeg hadde brukt eddik og maskinrens.
+    (sv: Jag sa att jag använt ättika och maskinrengörare.)
+38. Han bare ristet på hodet.
+    (sv: Han bara skakade på huvudet.)
+39. Han sa at eddik fungerer til mye, men så snart den blandes med alt vannet i et helt program, blir den så utvannet at den ikke biter på noe.
+    (sv: Han sa att ättika funkar till mycket, men så fort den blandas med allt vatten i ett helt program blir den så utspädd att den inte biter på något.)
+40. Den skyller over belegget, og overflaten lukter litt bedre en dag, men laget under rikker seg ikke.
+    (sv: Den sköljer över beläggningen, och ytan luktar lite bättre en dag, men lagret under rör sig inte.)
+41. Så sa han noe jeg aldri har glemt.
+    (sv: Sen sa han något jag inte glömt.)
+42. Han sa at hver eneste maskintablett i butikken bygger på det samme: oksygenbasert blekemiddel.
+    (sv: Han sa att varenda maskintablett i butiken bygger på samma sak: syrebaserat blekmedel.)
+43. Oksygenbasert blekemiddel takler vaskemiddelrester og kalk, men det ble aldri laget for å bryte ned dyrehår eller fettet fra flass og hudfett.
+    (sv: Syrebaserat blekmedel klarar tvättmedelsrester och kalk, men det var aldrig gjort för att bryta ner djurhår eller fettet från mjäll och hudfett.)
+44. Det er et problem med protein og fett, og blekemiddelet rører ikke protein eller fett, det rengjør bare rundt.
+    (sv: Det är ett problem med protein och fett, och blekmedlet rör inte protein eller fett, det rengör bara runt.)
+45. Derfor kom lukten tilbake.
+    (sv: Därför kom lukten tillbaka.)
+46. Hver gang rengjorde jeg overflaten og lot kilden være i fred.
+    (sv: Varje gång rengjorde jag ytan och lämnade källan orörd.)
+47. Så, i stedet for å be meg skrubbe, tok han fram en liten blå tablett fra vesken.
+    (sv: Sen, i stället för att säga åt mig att skrubba, tog han fram en liten blå tablett ur väskan.)
+48. Han slapp den oppi og startet et varmt program.
+    (sv: Han släppte i den och startade ett varmt program.)
+49. Man hørte den frese og sende skum til hver eneste del av maskinen.
+    (sv: Man hörde den fräsa och skicka skum till varenda del av maskinen.)
+50. Bak trommelen, opp i gummifoldene, ned i avløpet.
+    (sv: Bakom trumman, upp i gummivecken, ner i avloppet.)
+51. Det kom overalt.
+    (sv: Det kom överallt.)
+52. Han så kry ut da han fortalte hva som skjedde der inne.
+    (sv: Han såg mallig ut när han berättade vad som hände där inne.)
+53. Som om han hadde ventet på akkurat dette hele tiden.
+    (sv: Som om han hade väntat på just det här hela tiden.)
+54. Han sa at de fleste prøver å drepe bakteriene eller skylle bort rester, men det er å behandle symptomer.
+    (sv: Han sa att de flesta försöker döda bakterierna eller skölja bort rester, men det är att behandla symptom.)
+55. Den eneste måten å virkelig rengjøre kilden inne i vaskemaskinen på, er med enzymer.
+    (sv: Det enda sättet att verkligen rengöra källan inne i tvättmaskinen är med enzymer.)
+56. Og denne tabletten er den eneste han har funnet som har alle som trengs for å ødelegge belegget.
+    (sv: Och den här tabletten är den enda han hittat som har alla som behövs för att förstöra beläggningen.)
+57. Tabletten har tre bestemte enzymer med tre ulike jobber.
+    (sv: Tabletten har tre specifika enzymer med tre olika jobb.)
+58. Det første er alfa-amylase.
+    (sv: Det första är alfa-amylas.)
+59. Det løser opp hinnen av vaskemiddel og tøymykner som holder alt fast mot trommelen og listen.
+    (sv: Det löser upp hinnan av tvättmedel och sköljmedel som håller fast allt mot trumman och listen.)
+60. Når hinnen slipper, blottlegges alt som satt fast i den.
+    (sv: När hinnan släpper blottas allt som satt fast i den.)
+61. Det andre enzymet er protease.
+    (sv: Det andra enzymet är proteas.)
+62. Det bryter ned proteinet i selve håret.
+    (sv: Det bryter ner proteinet i själva håret.)
+63. Han sa at det er derfor dyrehårene ikke bare skylles ut.
+    (sv: Han sa att det är därför djurhåren inte bara sköljs ut.)
+64. De består av keratin, et protein, og ingenting i eddik eller maskinrens kan løse opp protein.
+    (sv: De består av keratin, ett protein, och inget i ättika eller maskinrengörare kan lösa upp protein.)
+65. Det kan protease.
+    (sv: Det kan proteas.)
+66. Det bryter ned håret, så det skylles ut i stedet for å bli sittende for alltid.
+    (sv: Det bryter ner håret så att det spolas ut i stället för att sitta kvar för alltid.)
+67. Det tredje enzymet er lipase, som fjerner fettlaget fra flass og hudfett.
+    (sv: Det tredje enzymet är lipas, som tar bort fettlagret från mjäll och hudfett.)
+68. Han sa at fettet er det bakteriene lever av når de lager den sure lukten.
+    (sv: Han sa att fettet är vad bakterierna lever av när de skapar den unkna lukten.)
+69. Når fettet er borte, mister bakteriene maten, og lukten slutter å komme tilbake.
+    (sv: När fettet är borta förlorar bakterierna sin mat, och lukten slutar komma tillbaka.)
+70. Oksygenblekemiddel tar deg et stykke på vei.
+    (sv: Syrebaserat blekmedel tar dig en bit på vägen.)
+71. Enzymer gjør jobben ferdig.
+    (sv: Enzymer gör klart jobbet.)
+72. Uten alle tre vasker du bare overflaten hver måned og lar kilden være.
+    (sv: Och utan alla tre rengör du bara ytan varje månad och lämnar källan orörd.)
+73. Da programmet var ferdig og vannet rant ut, var det mørkt.
+    (sv: När programmet var klart och vattnet rann ut, var det mörkt.)
+74. Måneder med belegg jeg aldri hadde visst om.
+    (sv: Månader av beläggning jag aldrig vetat om.)
+75. Neste morgen åpnet jeg luken.
+    (sv: Nästa morgon öppnade jag luckan.)
+76. Ingenting, null lukt, ikke lavendel.
+    (sv: Ingenting, ingen lukt alls, inte lavendel.)
+77. Ikke havbris, ingenting, bare rent.
+    (sv: Inte havsbris, ingenting, bara rent.)
+78. Trommelen, gummilisten og deler jeg aldri hadde tenkt på, var friske igjen.
+    (sv: Trumman, gummilisten och delar jag aldrig tänkt på var fräscha igen.)
+79. Ingen tørking, ingen børsting, bare en tablett og et varmt program.
+    (sv: Ingen torkning, ingen borstning, bara en tablett och ett varmt program.)
+80. Jeg vasket teppet til katten i neste vask, presset ansiktet ned i det, og det luktet faktisk rent for første gang på flere måneder.
+    (sv: Jag körde kattens filt i nästa tvätt, tryckte ansiktet mot den, och den luktade faktiskt rent för första gången på månader.)
+81. Nå kjører jeg en tablett i måneden.
+    (sv: Nu kör jag en tablett i månaden.)
+82. Maskinen lukter rent, klærne lukter bedre, og håndklærne holder seg friske i flere dager i stedet for å bli sure med en gang, slik de ble før.
+    (sv: Maskinen luktar rent, kläderna luktar bättre och handdukarna håller sig fräscha i dagar i stället för att bli sura direkt.)
+83. Og det setter seg ikke lenger dyrehår fast på sokker og T-skjorter etter vasken.
+    (sv: Och inget djurhår fastnar på strumpor och t-shirtar efter tvätten.)
+84. Mannen min sa at jeg ikke trengte å være redd for at den var for hard mot maskinen.
+    (sv: Min man sa att jag inte behövde oroa mig för att den skulle vara hård mot maskinen.)
+85. Ingrediensene er skånsomme mot alle overflater inne i vaskemaskinen.
+    (sv: Ingredienserna är skonsamma mot alla ytor inne i tvättmaskinen.)
+86. Ikke noe blekemiddel, ingen sterke kjemikalier gjennom trommelen eller rørene.
+    (sv: Inget blekmedel, inga starka kemikalier genom trumman eller rören.)
+87. Det er en av grunnene til at han stoler på den.
+    (sv: Det är en av anledningarna till att han litar på den.)
+88. Bare enzymer som gjør det ingenting annet klarer, uten å etterlate rester på klærne eller i dyrenes senger og tepper.
+    (sv: Bara enzymer som gör det inget annat klarar, utan att lämna något han inte vill ha på kläderna eller djurens bäddar.)
+89. Tabletten heter Maskinren, og er fra Nordvask.
+    (sv: Tabletten heter Maskinrent, från Norrtvätt.)
+90. Den blir laget av et lite selskap, helt spesielt for hjem med kjæledyr.
+    (sv: Den görs av ett litet svenskt företag, speciellt för hem med husdjur.)
+91. Ikke blekemiddel med parfyme, men flere enzymer laget for akkurat det belegget som kjæledyr skaper.
+    (sv: Inte blekmedel med parfym, utan flera enzymer gjorda för just den beläggning husdjur skapar.)
+92. Nå kjører de kjøp to, få to på kjøpet, pluss gratis frakt.
+    (sv: Just nu kör de köp två, få två, plus fri frakt.)
+93. Det er fire pakker for prisen av to, og det holder maskinen ren i mange måneder.
+    (sv: Fyra paket till priset av två, och det räcker för att hålla maskinen ren i månader.)
+94. Og så får du tretti dagers pengene-tilbake-garanti.
+    (sv: Och du får trettio dagars pengarna-tillbaka-garanti.)
+95. Virker den ikke, sender du den bare tilbake.
+    (sv: Funkar den inte, skickar du bara tillbaka den.)
+96. Har du kjæledyr og klær som fortsatt lukter surt, så er dette løsningen mannen min ville gitt deg.
+    (sv: Har du husdjur och kläder som fortfarande luktar unket, är det här lösningen min man hade gett dig.)
+97. Klikk på lenken nedenfor mens tilbudet gjelder.
+    (sv: Klicka nedanför medan erbjudandet gäller.)
+98. Og best av alt: mannen min har ikke spøkt med vasken min på måneder.
+    (sv: Och bäst av allt: min man har inte skämtat om min tvätt på månader.)

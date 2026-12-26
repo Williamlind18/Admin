@@ -10,6 +10,7 @@ from PIL import Image
 LANG, OUT = sys.argv[1], sys.argv[2]
 W, H = 720, 1280; FPS = 1500 / 53
 F0, F1 = 3170, 4022
+if os.environ.get("MR7_RANGE"): F0, F1 = map(int, os.environ["MR7_RANGE"].split(","))
 def rd(p, a, n, gray=False):
     pr = subprocess.Popen(["ffmpeg","-nostdin","-v","error","-i",p,"-vf",f"select=between(n\\,{a}\\,{a+n-1})","-vsync","0",
                            "-f","rawvideo","-pix_fmt","bgr24","-"],stdout=subprocess.PIPE)
@@ -78,11 +79,23 @@ def hl_frac(fr_t):
         cols = np.where(m.sum(0) >= 4)[0]
         out[k] = 0.0 if len(cols) < 3 else min(1.0, (cols.max() + 1) / (x1 - x0))
     return out
-def comp(fr, patch, w):
+def comp(fr, patch, w, rows=None):
     Mh = w.copy(); Mh[:, :2] /= patch.shape[1] / W
     wp = cv2.warpAffine(patch, Mh, (W, H), flags=cv2.INTER_AREA if abs(Mh[0, 0]) < 0.5 else cv2.INTER_LINEAR)
     a = wp[:, :, 3:4].astype(np.float32) / 255
+    if rows is not None: a = a * rows[:, None, None]
     return (fr * (1 - a) + wp[:, :, 2::-1] * a).astype(np.uint8)
+SVS = cv2.cvtColor(cv2.imread("mr7w/sv_129.8.png"), cv2.COLOR_BGR2GRAY).astype(np.float32)
+def row_vis(cl, w):
+    """zoom into the comments (3708-3721): per frame row, how much of the Swedish screenshot is still shown
+    (the post text is cropped away first, then the whole screenshot cuts to the comments image)"""
+    ws = cv2.warpAffine(SVS, w, (W, H), flags=cv2.INTER_LINEAR, borderValue=0)
+    g = cv2.cvtColor(cl, cv2.COLOR_BGR2GRAY).astype(np.float32)
+    x0, x1 = int(max(0, w[0, 0] * 110 + w[0, 2])), int(min(W, w[0, 0] * 615 + w[0, 2]))
+    ms, mc = np.median(ws[:, x0:x1], 1), np.median(g[:, x0:x1], 1)
+    v = np.where(ms > 80, np.clip((mc - 30) / np.maximum(ms - 30, 1), 0, 1), (np.abs(mc - ms) < 25).astype(np.float32))
+    v = cv2.blur(cv2.erode(v.astype(np.float32)[:, None], np.ones((7, 1))), (1, 7))[:, 0]
+    return v.astype(np.float32)
 enc = subprocess.Popen(["ffmpeg","-nostdin","-v","error","-y","-f","rawvideo","-pix_fmt","bgr24","-s",f"{W}x{H}","-r","1500/53","-i","-",
                         "-c:v","libx264","-crf","14","-preset","medium","-pix_fmt","yuv420p",OUT], stdin=subprocess.PIPE)
 hmax = {k: 0.0 for k in SPANS}; ccache = {}
@@ -105,6 +118,6 @@ for i, (sv, cl) in enumerate(zip(rd("sv/mr7tvatt.mp4", F0, F1 - F0), rd("clean/m
                 if "hi" not in ccache:
                     M.S = 6; ccache["hi"] = np.array(M.comments(LANG, T["c"], {k: 1.0 for k in SPANS})); M.S = 3
                 patch = ccache["hi"]
-        fr = comp(fr, patch, w)
+        fr = comp(fr, patch, w, row_vis(cl, w) if name == "s" and 3708 <= f <= 3721 else None)
     enc.stdin.write(fr.tobytes())
 enc.stdin.close(); enc.wait(); print("written", OUT, "frames", i + 1, "hl", hmax)

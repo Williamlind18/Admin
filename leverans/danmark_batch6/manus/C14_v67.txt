@@ -1,0 +1,20 @@
+Nordvask DK batch 6 - C14: b9.1 C2 – video67, dansk version
+Svensk källa: leverans/norrtvatt_video67_sv.mp4 @ claude/quirky-mayer-tsglxb
+Röst: dansk kvinna 30-40 år (V0yHo4Uc035mmE6kOCLc), ElevenLabs eleven_v4, språkkod da, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.31 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Har du kæledyr, og lugter vasketøjet indelukket, så er det her, hvad jeg bruger.
+    (sv: Har du husdjur och luktar tvätten unket, så är det här jag använder.)
+ 2. Jeg har gæster hver uge, og siden jeg skiftede til de her, kommenterer hver gæst, hvor friskt lagnerne dufter.
+    (sv: Jag har gäster varje vecka, och sen jag bytte till de här kommenterar varje gäst hur fräscht lakanen doftar.)
+ 3. De har tre enzymer, der opløser dyrehår og skæl, som bygger sig op i maskinen, og som ingen tablet fra butikken kan klare.
+    (sv: De har tre enzymer som löser upp djurhår och mjäll som byggs upp i maskinen, och som ingen tablett från butiken rår på.)
+ 4. Én tablet, ét program, og den indelukkede hundelugt er væk.
+    (sv: En tablett, ett program, och den unkna hundlukten är borta.)
+ 5. Lige nu kører de køb to, få fyrre procent rabat, med fri fragt.
+    (sv: Just nu kör de köp två, få fyrtio procent rabatt, med fri frakt.)
+ 6. Jeg har ikke brugt andet siden.
+    (sv: Jag har inte använt något annat sen dess.)
+ 7. Tryk herunder.
+    (sv: Tryck här nedanför.)

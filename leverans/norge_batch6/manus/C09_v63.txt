@@ -1,0 +1,38 @@
+Nordvask NO batch 6 - C9: b9 C2 – video63, tre knep, norsk version
+Svensk källa: leverans/norrtvatt_video63_tre_knep_sv.mp4 @ claude/ecstatic-thompson-it7k4c
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.32 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Vil du få den stinkende vaskemaskinen ren, ikke gå på disse triksene.
+    (sv: Är du desperat efter att få din stinkande tvättmaskin ren, gå inte på de här knepen.)
+ 2. Først ut er eddik og natron.
+    (sv: Först ut är ättika och bikarbonat.)
+ 3. TikTok elsker det, men det bare bobler, og etter et døgn lukter maskinen vondt igjen.
+    (sv: TikTok älskar det, men allt det gör är att bubbla upp, och efter ungefär ett dygn luktar maskinen illa igen.)
+ 4. Nummer to er klor.
+    (sv: Nummer två är klorin.)
+ 5. Visst, det dreper mugg, men biter ikke på vaskemiddelslam eller dyrehår.
+    (sv: Visst, det dödar mögel, men det rår inte på tvättmedelsslam eller djurhår.)
+ 6. Og nevnte jeg at det er farlig å puste inn?
+    (sv: Och nämnde jag att det är riktigt dåligt att andas in?)
+ 7. Og til slutt: å skrubbe for hånd.
+    (sv: Och till sist: att skrubba för hand.)
+ 8. Å dra unna gummilisten og skrubbe med tannbørste til hånden blir nummen, er ingen fornøyelse.
+    (sv: Att dra undan gummilisten och skrubba med tandborste tills handen domnar är ingen höjdare.)
+ 9. Og ærlig talt går du glipp av masse slam.
+    (sv: Och ärligt talat missar du ändå massor av slam.)
+10. Jeg testet alle tre.
+    (sv: Jag testade alla tre.)
+11. Maskinen luktet fortsatt, og klærne kom ut stinkende.
+    (sv: Maskinen luktade fortfarande unket, och kläderna kom ut stinkande.)
+12. Så fortalte morfar, som reparerte vaskemaskiner før, om de blå tablettene Maskinren fra Nordvask.
+    (sv: Sen berättade min morfar, som lagade tvättmaskiner förr, om de här blå tabletterna som heter Maskinrent från Norrtvätt.)
+13. Én vask senere var stanken borte.
+    (sv: En tvätt senare var stanken borta.)
+14. De skummer opp, bryter ned gamle rester, løser opp dyrehår og skrubber der du ikke når.
+    (sv: De skummar upp, bryter ner gamla tvättmedelsrester, löser upp djurhår och skrubbar där du inte når.)
+15. Så glem de såkalte triksene.
+    (sv: Så glöm de så kallade knepen.)
+16. Slipp i én Maskinren og la den gjøre grovarbeidet.
+    (sv: Släpp i en tablett Maskinrent och låt den göra grovjobbet åt dig.)

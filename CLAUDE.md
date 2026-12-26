@@ -228,10 +228,8 @@ Seven more Swedish ads exist in Norwegian:
 `leverans/underlag/sv_annonser_nodk_kontroll.md` lists every Swedish video ad in Meta upload order, the Swedish film
 behind it and its NO/DK version, and holds the queue. When the user writes "dags för nästa batch" (any market), take the
 next 15 from that order without asking which ones, and update the file afterwards.
-- **NO and DK:** batch 1-5 are done. Next, in this order (user, 2026-12-20):
-  - **NO/DK batch 6:** b4.1 C9 (Maskinrent 7, tvättomaten) and b5 C1 (Maskinrent 8, tvättknep), both missed in batch 3;
-    then b8.1 C1-C5 (video50, 52, 51, 58, 57), b9 C1-C5 (video60, 63, 61, 64, 62), b9.1 C1-C3 (video59, 67, 65 Maskinrent).
-  - **NO/DK batch 7:** b9.1 C5 (video65, morfar Cooper), b10 C1 H1 to b10 C5 H2.
+- **NO and DK:** batch 1-6 are done (batch 6 on 2026-12-26). Next, in this order (user, 2026-12-20):
+  - **NO/DK batch 7 (next):** b9.1 C5 (video65, morfar Cooper), b10 C1 H1 to b10 C5 H2.
   - **NO/DK batch 8:** b10 C5 H3, b11 C1 H1 to b11 C5 H2. **New concepts with their own landing pages and primary texts.**
   - **NO/DK batch 9:** b11 C5 H3 (**new concept**), b12 C1-C5 (video68, 74, 56, 72, 71), b12.1 C1-C5 (video77, 75, 73, 76,
     70), b12.2 C1-C4 (video78, 80, 79, 81).
@@ -310,6 +308,18 @@ video48, video53, video54, video49) are in both languages:
     1.08 and still put eight sentences on top of each other (two voices at once from 4:19), up to 25 s off the
     picture. DK C11 is up to 7.5 s off. NO C14 has three small overlaps and is up to 3.3 s off.
   - **Not redone:** the user chose to keep batch 5 as it is (2026-12-20). The rule applies from the next batch on.
+
+## NO/DK batch 6 (2026-12-26)
+
+The next 15 Swedish ads in Meta order (b4.1 C9, b5 C1, b8.1 C1–C5 = video50, 52, 51, 58, 57, b9 C1–C5 = video60, 63, 61,
+64, 62, b9.1 C1–C3 = video59, 67, 65) are in both languages:
+- **Files:** `leverans/norge_batch6/Nordvask NO batch 6 - C1.mp4` to `C15.mp4` and `leverans/danmark_batch6/Nordvask DK batch 6 -
+  C1.mp4` to `C15.mp4` on `claude/funny-rubin-truuco`, each with an .srt; scripts with each ad's `check_vo_flow.py` line in
+  `manus/`. The READMEs map each file to its Swedish source. Every voice passes the flow gate (overlap 0, off picture 0).
+- **Text-free copies:** `leverans/underlag/textfri/textfri_38_mr7tvatt` to `textfri_44_video59`. video58 is built on
+  `textfri_08_mr10video37` (same film and timeline).
+- **Tools and lessons:** `leverans/underlag/nodk_batch6/` (tracked Facebook cards in b4.1 C9, the text ad video62, styled
+  labels with `labelgen.py`, hiding captions where the Swedish shows the text as a box, captions moved off end cards).
 
 ## Batch 11: new concepts for audiences without pets (2026-12-10)
 

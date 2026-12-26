@@ -1,0 +1,20 @@
+Nordvask NO batch 6 - C14: b9.1 C2 – video67, norsk version
+Svensk källa: leverans/norrtvatt_video67_sv.mp4 @ claude/quirky-mayer-tsglxb
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.34 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Har du kjæledyr, og lukter vasken innestengt, er det dette jeg bruker.
+    (sv: Har du husdjur och luktar tvätten unket, så är det här jag använder.)
+ 2. Jeg har gjester hver uke, og siden jeg byttet til disse, kommenterer hver eneste gjest hvor friskt lakenet dufter.
+    (sv: Jag har gäster varje vecka, och sen jag bytte till de här kommenterar varje gäst hur fräscht lakanen doftar.)
+ 3. De har tre enzymer som løser opp dyrehår og flass som bygger seg opp i maskinen, og som ingen butikktablett klarer.
+    (sv: De har tre enzymer som löser upp djurhår och mjäll som byggs upp i maskinen, och som ingen tablett från butiken rår på.)
+ 4. Én tablett, ett program, og den innestengte hundelukten er borte.
+    (sv: En tablett, ett program, och den unkna hundlukten är borta.)
+ 5. Akkurat nå kjører de kjøp to, få førti prosent rabatt, med gratis frakt.
+    (sv: Just nu kör de köp två, få fyrtio procent rabatt, med fri frakt.)
+ 6. Jeg har ikke brukt noe annet siden.
+    (sv: Jag har inte använt något annat sen dess.)
+ 7. Trykk her nedenfor.
+    (sv: Tryck här nedanför.)

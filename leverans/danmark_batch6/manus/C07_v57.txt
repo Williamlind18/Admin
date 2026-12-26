@@ -1,0 +1,220 @@
+Nordvask DK batch 6 - C7: b8.1 C5 – video57, Danny slutade, dansk version
+Svensk källa: leverans/norrtvatt_video57_danny_slutade_sv.mp4 @ claude/ecstatic-thompson-it7k4c
+Röst: "dansk man 40-50 år" (Fc1E2eP0cRA7NC70Jdgt), ElevenLabs eleven_v4, språkkod da, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.38 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. For et år siden holdt jeg helt op med at anbefale maskinrens til dyreejere, uanset hvilket mærke.
+    (sv: För ett år sedan slutade jag tipsa husdjursägare om maskinrengöring, oavsett märke.)
+ 2. Lugter dit rene vasketøj stadig indelukket, uanset hvad du prøver, skal jeg bruge to minutter på at forklare hvorfor.
+    (sv: Luktar din rena tvätt fortfarande unket, vad du än testat, behöver jag två minuter för att förklara varför.)
+ 3. Jeg hedder Danny.
+    (sv: Jag heter Danny.)
+ 4. Jeg kører rundt i min servicevogn og reparerer vaskemaskiner.
+    (sv: Jag kör runt med min servicebil och lagar tvättmaskiner.)
+ 5. Jeg har gjort det her i over nitten år, og næsten hvert eneste opkald, jeg får nu til dags, handler om præcis det samme, især fra hjem med kæledyr.
+    (sv: Jag har hållit på med det här i över 19 år, och nästan varje samtal jag får nu för tiden handlar om samma sak, särskilt från hem med husdjur.)
+ 6. Nogens vasketøj lugter indelukket.
+    (sv: Någons tvätt luktar unket.)
+ 7. De har prøvet alt, hvad de kan komme på, og vil have mig til at komme og sige, hvad der er galt med maskinen.
+    (sv: De har testat allt de kan komma på, och vill att jag ska komma och säga vad som är fel på maskinen.)
+ 8. Og ni ud af ti gange er der overhovedet intet galt.
+    (sv: Och nio gånger av tio är det inget fel på maskinen.)
+ 9. Mekanisk kører den, som den skal.
+    (sv: Mekaniskt går den som den ska.)
+10. Problemet er noget, de aldrig selv har set, og noget, de fleste ikke engang ved findes inde i vaskemaskinen.
+    (sv: Problemet är något de aldrig har sett, och något de flesta inte ens vet finns inne i tvättmaskinen.)
+11. Bag selve tromlen findes der et lukket rum, som du ikke kan se, hvor vandet løber igennem ved hver eneste vask.
+    (sv: Bakom trumman finns ett slutet utrymme som du inte kan se, där vattnet rinner igenom vid varje tvätt.)
+12. Med tiden begynder vaskemiddelrester, skyllemiddel, kalkaflejringer og dyrehår at samle sig på alle fladerne derinde.
+    (sv: Med tiden börjar tvättmedelsrester, sköljmedel, kalkavlagringar och djurhår samlas på ytorna där inne.)
+13. Og dyrehår gør det endnu værre.
+    (sv: Djurhår gör problemet ännu värre.)
+14. De er dækket af en naturlig olie, der hedder talg, som trækker rester til sig som en magnet, fanger endnu mere og skaber de perfekte vilkår for, at belægningen kan vokse.
+    (sv: De är täckta av en naturlig olja som heter talg, som drar till sig som en magnet, fångar ännu mer rester och skapar den perfekta miljön för beläggningen att växa.)
+15. Hver eneste gang du vasker, løber vandet gennem det samme lukkede rum, skyller hen over belægningen og tager mikroskopiske partikler med sig tilbage ind i tøjet.
+    (sv: Varje gång du tvättar rinner vattnet genom samma slutna utrymme, sköljer över beläggningen och för med sig mikroskopiska partiklar tillbaka in i kläderna.)
+16. Det er derfra, den indelukkede lugt kommer.
+    (sv: Det är därifrån den unkna lukten kommer.)
+17. Den kommer ikke fra vasketøjet.
+    (sv: Den kommer inte från tvätten.)
+18. Den kommer inde fra vaskemaskinen.
+    (sv: Den kommer inifrån tvättmaskinen.)
+19. Og her er det, du skal forstå om alt det, du allerede har prøvet.
+    (sv: Och här är det du behöver förstå om allt du redan har testat.)
+20. Intet af det er lavet til at nedbryde det, der bygger sig op inde i maskinen.
+    (sv: Inget av det är gjort för att bryta ner det som faktiskt byggs upp i din maskin.)
+21. Jeg har selv testet stort set alt, jeg har kunnet få fat i.
+    (sv: Jag har testat i stort sett allt jag har kunnat få tag på.)
+22. Maskinrensene, du finder på hylden, er lavet til at fjerne sæbehinde, vaskemiddelrester og kalkaflejringer.
+    (sv: Maskinrengöringarna på hyllan är gjorda för att ta bort tvålhinna, tvättmedelsrester och kalkavlagringar.)
+23. Og det klarer de helt okay.
+    (sv: Och det gör de helt okej.)
+24. Her er forklaringen.
+    (sv: Här är förklaringen.)
+25. Næsten alle sammen har det samme aktive stof, natriumperkarbonat, som kemisk bare er iltblegemiddel.
+    (sv: De har nästan alla samma aktiva ämne, natriumperkarbonat, som kemiskt sett bara är syreblekmedel.)
+26. Nogle har det endda i navnet: oxi.
+    (sv: Vissa har det till och med i namnet: oxi.)
+27. Iltblegemiddel er godt til det, det er lavet til.
+    (sv: Syreblekmedel är bra på det det är gjort för.)
+28. Det nedbryder vaskemiddelhinde, kalk og sæbefilm.
+    (sv: Det bryter ner tvättmedelshinna, kalkavlagringar och tvålfilm.)
+29. Men det kan ikke nedbryde protein.
+    (sv: Men det kan inte bryta ner protein.)
+30. Det er kemi.
+    (sv: Det är kemi.)
+31. Det kan simpelthen ikke lade sig gøre.
+    (sv: Det går helt enkelt inte.)
+32. Og dyrehår er protein.
+    (sv: Och djurhår är protein.)
+33. Hundeskæl og hudfedt, det er den biologiske belægning bag tromlen.
+    (sv: Hundmjäll och hudfetter, det är den biologiska beläggningen bakom trumman.)
+34. Blegemidlet når den, men kan ikke opløse den.
+    (sv: Syreblekmedlet når den, men det kan inte lösa upp den.)
+35. Så du kører rensen, vandet skyller hen over belægningen, og belægningen bliver siddende præcis, hvor den sad.
+    (sv: Så du kör maskinrengöringen, vattnet spolar över beläggningen, och beläggningen sitter kvar precis där den satt.)
+36. Men sæbehinde og kalk er ikke det, der giver lugten i de fleste hjem med dyr.
+    (sv: Men tvålhinna och kalk är inte det som orsakar lukten i de flesta hem med husdjur.)
+37. Det egentlige problem er laget af dyrehår, skæl og biologisk belægning, der samler sig i det skjulte rum bag tromlen.
+    (sv: Det verkliga problemet är lagret av djurhår, mjäll och biologisk beläggning som samlas i det dolda utrymmet bakom trumman.)
+38. Midlerne er ikke lavet til at nedbryde det, der lever der.
+    (sv: Medlen är helt enkelt inte gjorda för att bryta ner det som lever där.)
+39. Eddike er heller ikke løsningen.
+    (sv: Ättika är inte heller lösningen.)
+40. Det er en svag syre.
+    (sv: Det är en svag syra.)
+41. Den var aldrig ment til at opløse et fedtet, biologisk lag fuld af hår og olier.
+    (sv: Den var aldrig tänkt att lösa upp ett fettigt, biologiskt lager fullt av djurhår och oljor.)
+42. Natron har præcis det samme problem.
+    (sv: Bikarbonat har samma problem.)
+43. Det er svagt basisk.
+    (sv: Det är svagt basiskt.)
+44. Det løber igennem maskinen, når belægningen og gør stort set ingenting ved den.
+    (sv: Det rinner genom maskinen, når beläggningen och gör i stort sett ingenting åt den.)
+45. Maskinens rengøringsprogram er nok det mest misforståede af alt.
+    (sv: Maskinens rengöringsprogram är nog det mest missförstådda av allt.)
+46. Det er i praksis bare varmt vand, der løber samme vej.
+    (sv: Det är i princip bara varmt vatten som rinner samma väg.)
+47. Men den her type belægning overlever i et varmt og fugtigt miljø hver eneste dag.
+    (sv: Men den här typen av beläggning överlever i en varm och fuktig miljö varenda dag.)
+48. Varme er ikke nok til at få den væk.
+    (sv: Värme räcker inte för att få bort den.)
+49. Det er det samme mønster med alle de her løsninger.
+    (sv: Det är samma mönster med alla de här lösningarna.)
+50. De når belægningen, men kan ikke nedbryde den.
+    (sv: De når beläggningen, men de kan inte bryta ner den.)
+51. Så lugten forsvinder i en dag eller to, måske en uge, hvis du er heldig.
+    (sv: Så lukten försvinner i en dag eller två, kanske en vecka om du har tur.)
+52. Så kommer den lige tilbage.
+    (sv: Sen kommer den direkt tillbaka.)
+53. Ikke fordi du brugte det forkerte produkt.
+    (sv: Inte för att du använde fel produkt.)
+54. Ikke fordi du kørte det forkerte program.
+    (sv: Inte för att du körde fel program.)
+55. Men fordi ingen af produkterne var lavet til at løse det egentlige problem.
+    (sv: Utan för att ingen av de produkterna var gjord för att lösa det verkliga problemet från början.)
+56. I årevis vidste jeg alt det her, uden at have et rigtigt svar at give folk.
+    (sv: I flera år visste jag allt det här, utan att ha något riktigt svar att ge folk.)
+57. Jeg kunne skrue panelet af, vise præcis, hvor lugten kom fra, forklare, hvorfor intet af det, de havde prøvet, virkede, og så gå derfra tomhændet.
+    (sv: Jag kunde skruva av panelen, visa exakt var lukten kom ifrån, förklara exakt varför inget de testat var gjort för att fixa det, och sen bara lämna dem tomhänta.)
+58. Det har altid generet mig.
+    (sv: Det har alltid stört mig.)
+59. For omkring et år siden sad jeg i en lukket Facebookgruppe, som jeg er med i.
+    (sv: Sen, för ungefär ett år sedan, satt jag i en privat Facebookgrupp som jag är med i.)
+60. Kun reparatører.
+    (sv: Bara reparatörer.)
+61. Folk, der arbejder med maskinerne hver dag, ligesom mig.
+    (sv: Killar som jobbar med de här maskinerna varje dag, precis som jag.)
+62. Nogen lagde et billede op af en frontbetjent maskine, de havde skilt ad for en dyreejer.
+    (sv: Någon lade upp en bild på en frontmatad maskin som de hade plockat isär åt en husdjursägare.)
+63. Belægning i hele den lukkede sprække.
+    (sv: Beläggning i hela den slutna springan.)
+64. Et typisk tilfælde, noget jeg havde set tusind gange.
+    (sv: Ett typiskt fall, inget jag inte hade sett tusen gånger.)
+65. Men kommentarerne handlede ikke om belægningen, men om hvad der fik den væk.
+    (sv: Men kommentarerna handlade inte om beläggningen, utan om vad som fick bort den.)
+66. Tre forskellige reparatører i tråden anbefalede den samme tablet fra et lille firma.
+    (sv: Tre olika reparatörer i tråden rekommenderade en tablett från ett litet svenskt företag.)
+67. De sagde, at den var lavet netop til at nedbryde den biologiske belægning i de lukkede rum, ikke bare skylle hen over den som alt det andet, men faktisk bryde den helt op.
+    (sv: De sa att den var gjord just för att bryta ner den biologiska beläggningen i de slutna utrymmena, inte bara skölja över den som allt annat, utan faktiskt bryta isär den.)
+68. De sagde, at tabletten har tre enzymer, der gør tre forskellige ting.
+    (sv: De sa att tabletten har tre specifika enzymer som gör tre olika jobb.)
+69. Det første, alfa-amylase, opløser hinden af vaskemiddel og skyllemiddel, der holder alt fast mod tromlen og gummilisten.
+    (sv: Det första, alfa-amylas, löser upp hinnan av tvättmedel och sköljmedel som håller fast allt mot trumman och gummilisten.)
+70. Når den hinde brydes op, bliver alt, der sad fast i den, blotlagt.
+    (sv: När den hinnan bryts upp ligger allt som fastnat i den blottat.)
+71. Det andet enzym, protease, nedbryder selve proteinet i dyrehårene.
+    (sv: Det andra enzymet, proteas, bryter ner själva proteinet i djurhåren.)
+72. Han sagde, at det er derfor, dyrehår ikke bare skylles ud.
+    (sv: Han sa att det är därför djurhår inte bara sköljs ut.)
+73. De består af proteinet keratin, og intet i eddike eller almindelig maskinrens kan opløse protein.
+    (sv: De består av proteinet keratin, och ingenting i ättika eller vanlig maskinrengöring kan lösa upp protein.)
+74. Det kan protease.
+    (sv: Det kan proteas.)
+75. Det nedbryder hårene, så de faktisk skylles ud, i stedet for at blive siddende i maskinen for altid.
+    (sv: Det bryter ner håren så att de faktiskt spolas ut, i stället för att sitta kvar i maskinen för alltid.)
+76. Det tredje enzym, lipase, fjerner det fedtede lag fra skæl og hudfedt.
+    (sv: Det tredje enzymet, lipas, tar bort det fettiga lagret från mjäll och hudfetter.)
+77. Han sagde, at det er fedtet, bakterierne lever af, når de skaber lugten.
+    (sv: Han sa att det är fettet som bakterierna lever på när de skapar den unkna lukten.)
+78. Når fedtet er væk, mister bakterierne deres føde, og lugten holder op med at komme igen.
+    (sv: När fettet är borta förlorar bakterierna sin matkälla, och lukten slutar komma tillbaka.)
+79. Jeg var skeptisk, ærligt talt.
+    (sv: Jag var skeptisk, ärligt talat.)
+80. Jeg har testet alle maskinrensene på markedet, men ingen af dem havde de rigtige enzymer til det her.
+    (sv: Jag har testat alla maskinrengöringar på marknaden, men å andra sidan hade ingen av dem rätt enzymer.)
+81. Kun den her havde.
+    (sv: Bara den här hade det.)
+82. Så efter at have set de her folk lægge før og efter-billeder op fra kunders maskiner bestilte jeg en æske samme aften og gav den til det værste tilfælde på min liste.
+    (sv: Så efter att ha sett de här killarna lägga upp före- och efterbilder från kunders maskiner beställde jag en kartong samma kväll och gav den till det värsta fallet på min lista.)
+83. En kvinde med to huskyer og en frontbetjent Whirlpool, som jeg allerede havde besøgt tre gange for den samme lugt.
+    (sv: En kvinna med två huskies och en frontmatad Whirlpool som jag redan hade besökt tre gånger för samma unkna lukt.)
+84. Hun ringede fem dage senere og sagde, at håndklæderne ikke lugtede af noget, ikke engang hundehåndklæderne.
+    (sv: Hon ringde mig fem dagar senare och sa att handdukarna inte luktade någonting, inte ens hundhanddukarna.)
+85. Jeg kørte derud igen og skruede selv panelet af.
+    (sv: Jag åkte tillbaka och skruvade av panelen själv.)
+86. Belægningen i den lukkede sprække var næsten fuldstændig nedbrudt.
+    (sv: Beläggningen i den slutna springan var nästan helt nedbruten.)
+87. Ikke løsnet, ikke tyndere, men nedbrudt.
+    (sv: Inte uppluckrad, inte tunnare, nedbruten.)
+88. Uden at jeg skilte maskinen ad, og uden at skrubbe noget i hånden.
+    (sv: Utan att jag tog isär maskinen, utan att skrubba något för hand.)
+89. Én tablet nedbrød det, som intet andet, jeg har brugt, anbefalet eller testet på nitten år i faget, overhovedet kunne rokke ved.
+    (sv: En tablett bröt ner det som inget annat jag har använt, rekommenderat eller testat på 19 år i yrket ens kunde rubba.)
+90. Derefter begyndte jeg at anbefale den til alle dyreejere, jeg besøgte.
+    (sv: Efter det började jag rekommendera den till varenda husdjursägare jag besökte.)
+91. Huskykvinden fortalte det til sin søster, som havde en golden retriever og en fem år gammel Samsung, der lugtede så grimt, at de var holdt op med at vaske hundekurvene i den.
+    (sv: Huskykvinnan berättade för sin syster, som hade en golden retriever och en fem år gammal Samsung som luktade så illa att de helt hade slutat tvätta hundbäddarna i den.)
+92. En uge senere sendte hun mig et billede af sine børn, der sov på nyvaskede tæpper, med golden retrieveren imellem sig.
+    (sv: En vecka senare sms:ade hon mig en bild på sina barn som sov på nytvättade filtar, med golden retrievern mellan sig.)
+93. Hun skrev: første gang de ikke lugter af våd hund, tak.
+    (sv: Hon skrev: första gången de inte luktar blöt hund, tack.)
+94. Alle de her havde prøvet den samme liste først.
+    (sv: Alla de här hade testat samma lista först.)
+95. Eddike, natron, rengøringsprogrammet, skifte vaskemiddel, skrubbe gummilisten, hele tjeklisten fra nettet.
+    (sv: Ättika, bikarbonat, rengöringsprogrammet, byta tvättmedel, skrubba gummilisten, hela checklistan från internet.)
+96. Intet virkede, for intet af det var nogensinde lavet til at nedbryde det, der faktisk vokser derinde.
+    (sv: Inget av det fungerade, för inget av det var någonsin gjort för att bryta ner det som faktiskt växer där inne.)
+97. Produktet hedder Maskinren, og det kommer fra Nordvask.
+    (sv: Produkten heter Maskinrent från Norrtvätt.)
+98. Et lille firma, der laver den specielt til hjem med kæledyr.
+    (sv: Ett litet svenskt företag som gör den för hem med husdjur.)
+99. Og de fulgte forskningen i, hvad der sker inde i de her maskiner, og udviklede noget, der går efter netop det.
+    (sv: Och de följde forskningen om vad som faktiskt händer inne i de här maskinerna, och tog fram något som riktar in sig just på det.)
+100. Jeg har givet den til dyreejere med huskyer, golden retrievere, schæferhunde, labradorer, you name it.
+    (sv: Jag har gett den till husdjursägare med huskies, golden retrievers, schäfrar, labradorer, you name it.)
+101. Og resultatet er altid det samme.
+    (sv: Och resultatet är alltid detsamma.)
+102. Den indelukkede lugt er væk, og vasketøjet lugter bare af vasketøj igen.
+    (sv: Den unkna lukten är borta, och tvätten luktar bara tvätt igen.)
+103. Lige nu kører de køb to, få to gratis, plus fri fragt.
+    (sv: Just nu kör de köp två, få två på köpet, plus fri frakt.)
+104. Fire pakker til prisen for to, nok til at holde maskinen ren i måneder.
+    (sv: Fyra paket för priset av två, tillräckligt för att hålla maskinen ren i månader.)
+105. Og du får tredive dages pengene-tilbage-garanti.
+    (sv: Och du får 30 dagars pengarna-tillbaka-garanti.)
+106. Så virker det ikke, sender du det bare tilbage.
+    (sv: Så funkar det inte, skickar du bara tillbaka det.)
+107. Klik på linket herunder, og tjek det ud nu.
+    (sv: Klicka på länken nedan och kolla in det nu.)

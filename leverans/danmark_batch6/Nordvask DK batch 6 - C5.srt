@@ -1,0 +1,459 @@
+1
+00:00:00,115 --> 00:00:01,655
+Jeg er hvidevaretekniker.
+
+2
+00:00:02,885 --> 00:00:04,985
+I hjem med kæledyr er vaskemaskinen
+
+3
+00:00:04,965 --> 00:00:06,945
+allerede forurenet, og du ved det ikke
+
+4
+00:00:06,885 --> 00:00:07,705
+engang.
+
+5
+00:00:08,662 --> 00:00:10,602
+Jeg har repareret vaskemaskiner i over
+
+6
+00:00:10,542 --> 00:00:11,482
+femten år.
+
+7
+00:00:12,102 --> 00:00:14,482
+Jeg har skilt frontbetjente, topbetjente,
+
+8
+00:00:14,462 --> 00:00:17,082
+sparemaskiner, gamle maskiner og helt nye
+
+9
+00:00:17,022 --> 00:00:18,078
+maskiner ad.
+
+10
+00:00:18,698 --> 00:00:20,358
+Jeg har set, hvad der bygger sig op inden
+
+11
+00:00:20,298 --> 00:00:22,278
+i dem alle, og maskinerne fra hjem med
+
+12
+00:00:22,218 --> 00:00:24,758
+kæledyr er i en helt særlig klasse.
+
+13
+00:00:25,978 --> 00:00:28,158
+Har du kæledyr og vasker hver anden dag,
+
+14
+00:00:28,138 --> 00:00:30,158
+begynder der at dannes biofilm i maskinen
+
+15
+00:00:30,098 --> 00:00:31,838
+på så lidt som to uger.
+
+16
+00:00:32,130 --> 00:00:33,870
+Du kan ikke lugte noget endnu, du ser
+
+17
+00:00:33,850 --> 00:00:35,950
+ingenting, men den er der allerede.
+
+18
+00:00:37,120 --> 00:00:39,060
+De første to uger dækker rester af
+
+19
+00:00:39,040 --> 00:00:41,220
+vaskemiddel og skyllemiddel hver eneste
+
+20
+00:00:41,200 --> 00:00:42,420
+skjult flade.
+
+21
+00:00:42,940 --> 00:00:45,078
+Dyrehår sætter sig fast i den hinde.
+
+22
+00:00:45,419 --> 00:00:47,279
+Skæl og hudfedt begynder at lægge sig
+
+23
+00:00:47,299 --> 00:00:48,079
+ovenpå.
+
+24
+00:00:49,329 --> 00:00:51,469
+Efter to måneder er laget hærdet til en
+
+25
+00:00:51,449 --> 00:00:52,828
+levende biofilm.
+
+26
+00:00:53,546 --> 00:00:55,113
+Bakterier har overtaget fedtet fra
+
+27
+00:00:55,093 --> 00:00:57,033
+skællet, og de danner de stoffer, der
+
+28
+00:00:56,973 --> 00:00:58,553
+giver den indelukkede lugt.
+
+29
+00:00:59,793 --> 00:01:02,213
+Når du først mærker lugten, er biofilmen
+
+30
+00:01:02,193 --> 00:01:03,413
+fuldt udvokset.
+
+31
+00:01:03,493 --> 00:01:05,513
+Den har bygget sit eget beskyttelseslag,
+
+32
+00:01:05,453 --> 00:01:07,553
+og så trænger intet, du hælder i maskinen,
+
+33
+00:01:07,493 --> 00:01:08,393
+igennem.
+
+34
+00:01:09,364 --> 00:01:11,344
+Eddike fortyndes, så snart programmet
+
+35
+00:01:11,284 --> 00:01:13,424
+fyldes, og skyller lige hen over den.
+
+36
+00:01:13,850 --> 00:01:15,750
+Klor reagerer med overfladen og bliver
+
+37
+00:01:15,690 --> 00:01:17,590
+brugt op, før den trænger ind.
+
+38
+00:01:17,988 --> 00:01:19,928
+Tabletter med iltblegemiddel fra butikken
+
+39
+00:01:19,988 --> 00:01:22,088
+tager vaskemiddelresterne på overfladen,
+
+40
+00:01:22,068 --> 00:01:24,328
+men bider ikke på proteinet i dyrehårene
+
+41
+00:01:24,308 --> 00:01:25,688
+eller fedtet nedenunder.
+
+42
+00:01:26,308 --> 00:01:28,568
+Du er ikke sent ude, fordi du er doven.
+
+43
+00:01:29,099 --> 00:01:31,199
+Du er sent ude, fordi problemet er
+
+44
+00:01:31,179 --> 00:01:33,679
+usynligt, lige indtil det allerede har sat
+
+45
+00:01:33,659 --> 00:01:34,238
+sig.
+
+46
+00:01:34,311 --> 00:01:36,024
+Så hvordan nedbryder du egentlig noget,
+
+47
+00:01:35,964 --> 00:01:38,544
+som eddike, klor og iltblegemiddel ikke
+
+48
+00:01:38,484 --> 00:01:39,184
+når?
+
+49
+00:01:39,596 --> 00:01:41,256
+Du har brug for enzymer.
+
+50
+00:01:41,617 --> 00:01:43,153
+Ikke ét enzym.
+
+51
+00:01:43,323 --> 00:01:43,743
+Tre.
+
+52
+00:01:43,835 --> 00:01:46,142
+Der arbejder sammen i det samme program.
+
+53
+00:01:46,267 --> 00:01:48,535
+Første opgave er hinden af vaskemiddel og
+
+54
+00:01:48,514 --> 00:01:49,481
+skyllemiddel.
+
+55
+00:01:49,888 --> 00:01:51,445
+Den hinde er grundlaget.
+
+56
+00:01:51,815 --> 00:01:54,017
+Det er den, der holder dyrehår, skæl og
+
+57
+00:01:53,969 --> 00:01:56,697
+fugt fast mod hver eneste flade indeni.
+
+58
+00:01:56,749 --> 00:01:58,228
+Du har brug for et enzym, der hedder
+
+59
+00:01:58,207 --> 00:02:00,357
+alfa-amylase, for at opløse den.
+
+60
+00:02:00,545 --> 00:02:02,885
+Når hinden slipper, blotlægges alt, der
+
+61
+00:02:02,825 --> 00:02:05,045
+har været cementeret fast nedenunder.
+
+62
+00:02:05,125 --> 00:02:07,385
+Anden opgave er selve dyrehårene.
+
+63
+00:02:07,435 --> 00:02:09,815
+Dyrehår ligger ikke bare løst i maskinen.
+
+64
+00:02:10,185 --> 00:02:12,125
+De filtrer sig ind i hinden og hærder
+
+65
+00:02:12,065 --> 00:02:13,882
+gennem snesevis af vaske.
+
+66
+00:02:14,252 --> 00:02:16,792
+Håret er proteinet keratin, og intet
+
+67
+00:02:16,732 --> 00:02:18,472
+kemisk rengøringsmiddel kan nedbryde
+
+68
+00:02:18,612 --> 00:02:19,272
+protein.
+
+69
+00:02:19,642 --> 00:02:21,302
+Du har brug for protease.
+
+70
+00:02:21,922 --> 00:02:24,422
+Den opløser keratinen, så håret faktisk
+
+71
+00:02:24,482 --> 00:02:26,822
+skylles ud, i stedet for at følge med vask
+
+72
+00:02:26,802 --> 00:02:28,022
+efter vask.
+
+73
+00:02:28,392 --> 00:02:30,209
+Tredje opgave er fedtet.
+
+74
+00:02:30,887 --> 00:02:33,147
+Skæl og hudfedt dækker hver flade med et
+
+75
+00:02:33,127 --> 00:02:35,227
+fedtlag, som bakterierne lever af.
+
+76
+00:02:35,842 --> 00:02:37,862
+Det fedt er hele fødekilden for den
+
+77
+00:02:37,842 --> 00:02:40,182
+koloni, der skaber den indelukkede lugt.
+
+78
+00:02:40,552 --> 00:02:42,772
+Du har brug for lipase for at fjerne det.
+
+79
+00:02:43,010 --> 00:02:45,097
+Når fedtet er væk, mister bakterierne det,
+
+80
+00:02:45,023 --> 00:02:46,670
+de skal bruge for at overleve.
+
+81
+00:02:47,316 --> 00:02:49,291
+Ingen føde, ingen koloni.
+
+82
+00:02:49,555 --> 00:02:51,455
+Ingen koloni, ingen lugt.
+
+83
+00:02:51,770 --> 00:02:54,590
+Tre lag, tre enzymer, og hver af dem tager
+
+84
+00:02:54,570 --> 00:02:56,590
+sig af noget, som klor, eddike og
+
+85
+00:02:56,570 --> 00:02:59,230
+iltblegemiddel lader fuldstændig urørt.
+
+86
+00:02:59,570 --> 00:03:00,985
+Og her kommer det vigtige.
+
+87
+00:03:01,470 --> 00:03:03,770
+Alle tre arbejder i ét enkelt varmt
+
+88
+00:03:03,750 --> 00:03:04,488
+program.
+
+89
+00:03:04,867 --> 00:03:07,647
+Én tablet opløses, enzymskummet når hver
+
+90
+00:03:07,627 --> 00:03:09,807
+eneste skjult flade, som vandet når, og
+
+91
+00:03:09,734 --> 00:03:12,127
+når programmet tømmes, er måneders biofilm
+
+92
+00:03:12,147 --> 00:03:13,725
+nedbrudt og skyllet væk.
+
+93
+00:03:14,372 --> 00:03:15,152
+Ét program.
+
+94
+00:03:15,832 --> 00:03:17,932
+Den eneste tablet, jeg har fundet med alle
+
+95
+00:03:17,992 --> 00:03:20,492
+tre, er Maskinren fra Nordvask, et lille
+
+96
+00:03:20,472 --> 00:03:22,412
+firma, der laver den netop til hjem med
+
+97
+00:03:22,352 --> 00:03:23,290
+kæledyr.
+
+98
+00:03:23,932 --> 00:03:25,990
+Ikke iltblegemiddel med parfume.
+
+99
+00:03:26,701 --> 00:03:28,801
+Men flere enzymer, der faktisk når frem og
+
+100
+00:03:28,821 --> 00:03:30,961
+nedbryder det, jeg igen og igen finder
+
+101
+00:03:30,941 --> 00:03:32,241
+inde i de her maskiner.
+
+102
+00:03:32,891 --> 00:03:35,031
+Jeg anbefaler den til alle dyreejere, hvis
+
+103
+00:03:35,051 --> 00:03:36,309
+maskine jeg reparerer.
+
+104
+00:03:36,945 --> 00:03:39,485
+Én tablet, ét varmt program, én gang om
+
+105
+00:03:39,425 --> 00:03:40,125
+måneden.
+
+106
+00:03:40,635 --> 00:03:43,295
+Lige nu kører de køb to, få to gratis,
+
+107
+00:03:43,355 --> 00:03:44,575
+plus fri fragt.
+
+108
+00:03:45,059 --> 00:03:47,115
+Tredive dages pengene-tilbage-garanti.
+
+109
+00:03:47,763 --> 00:03:49,703
+Virker den ikke, får du pengene tilbage.
+
+110
+00:03:50,163 --> 00:03:52,263
+Har du kæledyr, og har maskinen aldrig
+
+111
+00:03:52,203 --> 00:03:54,583
+fået en enzymrens, så er biofilmen der
+
+112
+00:03:54,563 --> 00:03:55,303
+lige nu.
+
+113
+00:03:55,840 --> 00:03:57,780
+Den begyndte at dannes inden for to uger
+
+114
+00:03:57,760 --> 00:03:59,140
+efter din første vask.
+
+115
+00:03:59,487 --> 00:04:01,507
+Klik herunder, før tilbuddet slutter.

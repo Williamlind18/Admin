@@ -1,0 +1,74 @@
+Nordvask NO batch 6 - C11: b9 C4 – video64, norsk version
+Svensk källa: leverans/norrtvatt_video64_sv.mp4 @ claude/quirky-mayer-tsglxb
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.36 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Dette skjuler seg bak trommelen, spesielt hvis du har kjæledyr.
+    (sv: Det här gömmer sig bakom trumman, särskilt om du har husdjur.)
+ 2. Hundesenga, håndklærne, pleddet fra sofaen.
+    (sv: Hundbädden, handdukarna, filten från soffan.)
+ 3. Du rister ut alt, vasker det og tørker av trommelen.
+    (sv: Du skakar ur allt, tvättar det och torkar ur trumman.)
+ 4. Så hvor blir det av alt håret?
+    (sv: Så vart tar allt hår vägen?)
+ 5. Ned i avløpet, tror man.
+    (sv: Ner i avloppet, tror man.)
+ 6. Ikke alt.
+    (sv: Inte allt.)
+ 7. Dette sitter bak.
+    (sv: Det här sitter bakom.)
+ 8. Hår.
+    (sv: Hår.)
+ 9. Fast i en hinne som dekker hele karet.
+    (sv: Fast i en hinna som täcker hela karet.)
+10. Proffene kaller det biofilm.
+    (sv: Proffsen kallar det biofilm.)
+11. Den fanger hår, flass og alt som vasken slipper, og hver vask legger på mer.
+    (sv: Den fångar hår, mjäll och allt som tvätten släpper, och varje tvätt lägger på mer.)
+12. Det er derfra lukten kommer.
+    (sv: Det är därifrån lukten kommer.)
+13. Vannet renner gjennom den ved hver vask og drar med seg litt tilbake inn i håndklærne, derfor går lukten aldri ut av hundens ting.
+    (sv: Vattnet rinner igenom den varje tvätt och drar med sig lite tillbaka in i handdukarna, därför går lukten aldrig ur hundens saker.)
+14. Det som faktisk bryter den ned, er enzymer.
+    (sv: Det som faktiskt bryter ner den är enzymer.)
+15. Tre stykker, i rekkefølge.
+    (sv: Tre stycken, i ordning.)
+16. Alfa-amylase først.
+    (sv: Alfa-amylas först.)
+17. Den løser opp hinnen som holder alt sammen.
+    (sv: Det löser upp tvättmedelshinnan som håller ihop allt.)
+18. Så protease.
+    (sv: Proteas sen.)
+19. Den bryter ned håret som sitter fast.
+    (sv: Det bryter ner håret som fastnat i den.)
+20. Lipase til slutt.
+    (sv: Lipas sist.)
+21. Den fjerner det hinnen lever av, så ingenting holder fast.
+    (sv: Det tar bort det hinnan lever på, så att inget finns kvar att hålla fast vid.)
+22. Én tablett Maskinren fra Nordvask.
+    (sv: En tablett Maskinrent från Norrtvätt.)
+23. Tom trommel.
+    (sv: Tom trumma.)
+24. Varmt program.
+    (sv: Varmt program.)
+25. Ferdig.
+    (sv: Klart.)
+26. Og dette kom ut av maskinen til en dyreeier etter ett eneste program.
+    (sv: Och det här kom ut ur en djurägares maskin efter ett enda program.)
+27. Alt det håret.
+    (sv: Allt det håret.)
+28. Neste runde håndklær luktet ingenting.
+    (sv: Nästa omgång handdukar luktade ingenting.)
+29. Ikke lavendel, ikke nyvasket, ingenting.
+    (sv: Inte lavendel, inte nytvättat, ingenting.)
+30. Du trenger ikke vaske på nytt.
+    (sv: Du behöver ingen omtvätt.)
+31. Du trenger å rengjøre den delen av maskinen du ikke ser.
+    (sv: Du behöver rengöra delen av maskinen du inte ser.)
+32. Akkurat nå: kjøp to, få førti prosent rabatt og gratis frakt.
+    (sv: Just nu kör de köp två och få fyrtio procent rabatt, plus fri frakt.)
+33. Så ikke vent.
+    (sv: Så vänta inte.)
+34. Skaff din nå mens de er på lager.
+    (sv: Skaffa din nu medan de finns i lager.)

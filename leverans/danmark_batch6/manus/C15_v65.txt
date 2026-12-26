@@ -1,0 +1,142 @@
+Nordvask DK batch 6 - C15: b9.1 C3 – video65 (Maskinrent video65), dansk version
+Svensk källa: leverans/norrtvatt_maskinrent_video65_sv.mp4 @ claude/inspiring-feynman-uo7z24
+Röst: "dansk man 40-50 år" (Fc1E2eP0cRA7NC70Jdgt), ElevenLabs eleven_v4, språkkod da, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.36 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Hun ville smide en vaskemaskine ud, der virkede.
+    (sv: Hon ville slänga en fungerande tvättmaskin.)
+ 2. Mit trick på tredive sekunder kan have sparet hende syv tusind kroner.
+    (sv: Min fix på 30 sekunder kan ha sparat henne 7 000 kronor.)
+ 3. Jeg har repareret vaskemaskiner i nitten år og skilt over tusind ad.
+    (sv: Jag har lagat tvättmaskiner i 19 år och plockat isär över 1 000.)
+ 4. Sidste måned bad en kunde mig tage hendes og skrotte den.
+    (sv: Förra månaden bad en kund mig ta hennes och skrota den.)
+ 5. Den var kun tre år gammel, men alt, hun vaskede, lugtede indelukket.
+    (sv: Den var bara tre år, men allt hon tvättade luktade unket.)
+ 6. Håndklæder, børnenes tøj, hundens tæpper.
+    (sv: Handdukar, barnens kläder, hundens filtar.)
+ 7. Hun havde prøvet alt på hylden og gav op.
+    (sv: Hon hade testat allt på hyllan och gav upp.)
+ 8. Hun ville købe en ny og glemme den her.
+    (sv: Hon ville köpa en ny och glömma den här.)
+ 9. Så jeg tog den.
+    (sv: Så jag tog den.)
+10. Men i stedet for at skrotte den, vil jeg åbne den og vise, hvorfor vasketøjet aldrig lugtede rent.
+    (sv: Men i stället för att skrota den ska jag öppna den och visa varför tvätten aldrig luktade rent.)
+11. Først tager vi panelet af.
+    (sv: Först tar vi av panelen.)
+12. Det her er ydertromlen, der sidder bag den roterende tromle.
+    (sv: Det här är yttertrumman, bakom den roterande trumman.)
+13. Hver eneste vask sender vand gennem mellemrummet, men ingen svamp eller rengøring når nogensinde fladerne.
+    (sv: Varje tvätt skickar vatten genom glappet, men ingen svamp eller rengöring når ytorna.)
+14. Det er forseglet allerede på fabrikken.
+    (sv: Det är förseglat redan på fabriken.)
+15. Og i et hjem med dyr sker det her.
+    (sv: Och i ett hem med husdjur händer det här.)
+16. Vaskemiddel og skyllemiddel efterlader en klæbrig hinde overalt.
+    (sv: Tvättmedel och sköljmedel lämnar en kladdig hinna överallt.)
+17. Dyrehår sætter sig fast i hinden og slipper aldrig.
+    (sv: Djurhår fastnar i hinnan och släpper aldrig.)
+18. Skæl og hudfedt lægger sig ovenpå.
+    (sv: Mjäll och hudfett lägger sig ovanpå.)
+19. Så flytter bakterierne ind, for alt det der er mad for dem.
+    (sv: Sen flyttar bakterierna in, för allt det där är mat.)
+20. Ser du det brunlige lag, der dækker alt?
+    (sv: Ser du det brunaktiga lagret som täcker allt?)
+21. Det er ikke snavs.
+    (sv: Det är inte smuts.)
+22. Det er et skjold, som kolonien har bygget over sig selv.
+    (sv: Det är en sköld som kolonin byggt över sig själv.)
+23. Fagfolk kalder det for biofilm.
+    (sv: Proffsen kallar det biofilm.)
+24. Den lever, den er pansret, og den har overlevet hver eneste vask.
+    (sv: Den lever, den är pansrad och har överlevt varenda tvätt.)
+25. Hvert eneste program sender vand lige gennem belægningen, og derfor kom lugten igen, uanset hvad hun vaskede, og hvor tit hun gjorde rent.
+    (sv: Varje program skickar vatten rakt genom beläggningen, därför kom lukten tillbaka, vad hon än tvättade och hur ofta hon än rengjorde.)
+26. Men her er det, der ramte mig.
+    (sv: Men här är det som fick mig.)
+27. Hun viste mig skabet over maskinen, og det var helt fyldt.
+    (sv: Hon visade mig skåpet ovanför maskinen, det var fullt.)
+28. Maskinrens, pletfjerner, eddike, natron, alt det, man ifølge rådene skal bruge.
+    (sv: Maskinrengörare, fläckmedel, ättika, bikarbonat, allt man ska använda.)
+29. Og her er sagen.
+    (sv: Och här är grejen.)
+30. Tjek etiketterne i butikken, og de fleste bygger på det samme stof: iltbaseret blegemiddel.
+    (sv: Kolla etiketterna i butiken, och de flesta bygger på samma ämne: syrebaserat blekmedel.)
+31. De hjælper mod overfladerester, kalk og sæberester, men de var aldrig lavet til en hinde af protein og fedt fuld af dyrehår.
+    (sv: De hjälper mot ytrester, kalk och tvålrester, men de var aldrig gjorda för en hinna av protein och fett full av djurhår.)
+32. Så måned efter måned skyllede de bare hen over skjoldet og lod kolonien være i fred.
+    (sv: Så månad efter månad sköljde de över skölden och lämnade kolonin kvar.)
+33. Det var ikke hendes skyld, intet i det skab var lavet til det her.
+    (sv: Det var inte hennes fel, inget i det skåpet var gjort för det här.)
+34. Det, der faktisk bryder den her belægning op, er ikke endnu et blegemiddel.
+    (sv: Det som faktiskt bryter isär den här beläggningen är inte ännu ett blekmedel.)
+35. Det er enzymer.
+    (sv: Det är enzymer.)
+36. For enzymer skyller ikke bare hen over laget som alt andet.
+    (sv: För enzymer sköljer inte bara över lagret som allt annat.)
+37. De nedbryder det stykke for stykke, hvert enzym lavet til sit eget lag.
+    (sv: De bryter ner det bit för bit, varje enzym gjort för sitt eget lager.)
+38. Så jeg lavede en test på netop den her maskine.
+    (sv: Så jag gjorde ett test på just den här maskinen.)
+39. Én enzymtablet.
+    (sv: En enzymtablett.)
+40. Ét varmt program.
+    (sv: Ett varmt program.)
+41. Intet andet.
+    (sv: Inget annat.)
+42. Mens den kørte, skete det her.
+    (sv: Medan den gick hände det här där inne.)
+43. Blandingen angriber stofferne i belægningen.
+    (sv: Blandningen angriper de olika ämnena i beläggningen.)
+44. Amylase tager den klæbrige hinde, der holder alt sammen.
+    (sv: Amylas tar sig an den kladdiga hinnan som håller ihop allt.)
+45. Protease tager sig af proteinresterne.
+    (sv: Proteas tar sig an proteinresterna.)
+46. Dyrehårene.
+    (sv: Det är djurhåren.)
+47. Og lipase tager fedtlaget, bakterierne lever af.
+    (sv: Och lipas tar sig an fettlagret som bakterierna lever av.)
+48. Én bryder hinden op.
+    (sv: Ett bryter isär hinnan.)
+49. Én angriber proteinet.
+    (sv: Ett angriper proteinet.)
+50. Én skærer gennem fedtet.
+    (sv: Ett skär genom fettet.)
+51. Se nu, hvad der kom ud i spildevandet.
+    (sv: Kolla nu vad som kom ut i avloppsvattnet.)
+52. Det er tre års belægning fra bag panelet, der skylles ud.
+    (sv: Det är tre års beläggning från bakom panelen som spolas ut.)
+53. Så jeg åbnede den igen for at se selv.
+    (sv: Så jag öppnade den igen för att se själv.)
+54. Samme panel, samme ydertromle.
+    (sv: Samma panel, samma yttertrumma.)
+55. Se nu.
+    (sv: Titta nu.)
+56. Én tablet og ét varmt program fjernede det, som ingen andre midler eller husråd overhovedet havde ridset.
+    (sv: En tablett och ett varmt program rensade det inga andra medel eller huskurer ens repade.)
+57. Så den maskine, hun ville skrotte, kørte jeg tilbage.
+    (sv: Så maskinen hon ville skrota körde jag tillbaka.)
+58. Hun kørte håndklæder, ringede dagen efter og sagde, at de slet ikke lugtede af noget.
+    (sv: Hon körde handdukar, ringde dagen efter och sa att de inte luktade något alls.)
+59. Første gang i tre år.
+    (sv: Första gången på tre år.)
+60. Hun troede, maskinen var død, men der var aldrig noget galt med den.
+    (sv: Hon trodde maskinen var död, men det var aldrig fel på den.)
+61. Der boede bare noget i den.
+    (sv: Det bodde bara något i den.)
+62. Og den her lille tablet smed det hele ud med det samme.
+    (sv: Och den här lilla tabletten vräkte ut det direkt.)
+63. Nu kører hun én tablet om måneden, så belægningen aldrig kommer igen.
+    (sv: Nu kör hon en tablett i månaden så att beläggningen inte kommer tillbaka.)
+64. Tabletten hedder Maskinren og kommer fra Nordvask, et lille firma.
+    (sv: Tabletten heter Maskinrent, från Norrtvätt, ett litet svenskt företag.)
+65. Lige nu kører de køb to, få to gratis, med tredive dages pengene-tilbage-garanti.
+    (sv: Just nu kör de köp två, få två, med 30 dagars pengarna-tillbaka-garanti.)
+66. Virker den ikke, sender du den bare tilbage.
+    (sv: Funkar den inte, skickar du bara tillbaka den.)
+67. Så før du giver hunden, vaskemidlet eller maskinen skylden: tænk på, hvad der var bag panelet.
+    (sv: Så innan du skyller på hunden, tvättmedlet eller maskinen: tänk på vad som fanns bakom panelen.)
+68. Klik på linket herunder, og få din nu.
+    (sv: Klicka på länken nedanför och ta din nu.)

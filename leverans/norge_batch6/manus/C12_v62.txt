@@ -1,0 +1,8 @@
+Nordvask NO batch 6 - C12: b9 C5 – video62, teknikern skrapar (text i bild), norsk version
+Svensk källa: leverans/norrtvatt_video62_tekniker_sv.mp4 @ claude/zealous-dijkstra-nzvyw0
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.00 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Se en tekniker skrape ut et helt års belegg fra en vaskemaskin med en sparkel.
+    (sv: Se en tekniker skrapa ut ett års beläggning ur en tvättmaskin med en spackelspade.)

@@ -1,0 +1,140 @@
+Nordvask DK batch 6 - C13: b9.1 C1 – video59 (Uproot 1:1), dansk version
+Svensk källa: leverans/uproot_sv/Maskinrent video59 sv.mp4 @ claude/funny-rubin-truuco
+Röst: "dansk man 40-50 år" (Fc1E2eP0cRA7NC70Jdgt), ElevenLabs eleven_v4, språkkod da, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.27 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Jeg arbejder i en hvidevareforretning og må fortælle dig noget om din vaskemaskine, som ingen sælger må sige.
+    (sv: Jag jobbar i en vitvarubutik och måste berätta något om din tvättmaskin som ingen säljare får säga.)
+ 2. Mindst én gang om ugen kommer der nogen ind og siger, at de har brug for en ny vaskemaskine, fordi den, de har, lugter indelukket, og intet hjælper.
+    (sv: Minst en gång i veckan kommer någon in och säger att de behöver en ny tvättmaskin, för att den de har luktar unket och inget hjälper.)
+ 3. De har prøvet eddike, maskinrens og klor og tørret gummilisten af, men lugten kommer hele tiden igen, så de tror, at maskinen er færdig.
+    (sv: De har testat ättika, maskinrengörare och klorin och torkat av gummilisten, men lukten kommer tillbaka, så de tror att maskinen är slut.)
+ 4. Som regel er maskinen fin.
+    (sv: Oftast är maskinen hel.)
+ 5. De har ikke brug for en ny.
+    (sv: De behöver ingen ny.)
+ 6. De skal rengøre den, de har, med noget, der faktisk virker.
+    (sv: De behöver rengöra den de har med något som faktiskt fungerar.)
+ 7. Jeg hedder Jonas.
+    (sv: Jag heter Johan.)
+ 8. Jeg har solgt vaskemaskiner, tørretumblere og opvaskemaskiner i over ti år.
+    (sv: Jag har sålt tvättmaskiner, torktumlare och diskmaskiner i över 10 år.)
+ 9. Jeg har solgt tusindvis af maskiner, håndteret hundredvis af returneringer og garantisager og talt med de reparatører, der servicerer dem.
+    (sv: Jag har sålt tusentals maskiner, hanterat hundratals returer och garantiärenden och pratat med reparatörerna som servar dem.)
+10. Jeg ser hele kredsløbet.
+    (sv: Jag ser hela kretsloppet.)
+11. Jeg sælger maskinen til dig.
+    (sv: Jag säljer maskinen till dig.)
+12. Du bruger den i nogle år.
+    (sv: Du använder den i några år.)
+13. Lugten begynder.
+    (sv: Lukten börjar.)
+14. Du prøver at løse det.
+    (sv: Du försöker fixa det.)
+15. Intet virker.
+    (sv: Inget fungerar.)
+16. Du køber en ny.
+    (sv: Och du kommer tillbaka och köper en ny.)
+17. Eller du ringer til reparatøren, der siger, at pumpen er stoppet af belægning, som burde være fjernet for længe siden.
+    (sv: Eller så ringer du reparatören, som säger att pumpen satt igen av beläggning som borde ha rengjorts för länge sen.)
+18. Maskinerne går ikke i stykker.
+    (sv: Maskinerna går inte sönder.)
+19. Plejen svigter.
+    (sv: Det är skötseln som brister.)
+20. Og ingen i branchen fortæller hvorfor.
+    (sv: Och ingen i branschen säger varför.)
+21. Den mest almindelige klage fra dyreejere er den indelukkede lugt.
+    (sv: Det vanligaste klagomålet från husdjursägare är den unkna lukten.)
+22. Den begynder efter et år eller to.
+    (sv: Den börjar efter ett eller två år.)
+23. Efter tre år er den så slem, at de begynder at lede efter løsninger.
+    (sv: Efter tre år är den så illa att de börjar söka lösningar.)
+24. Efter fire eller fem år står de i butikken og kigger på nye.
+    (sv: Efter fyra eller fem år står de i butiken och kollar på nya.)
+25. Før sagde jeg som alle sælgere.
+    (sv: Förr sa jag som alla säljare.)
+26. Kør et rengøringsprogram én gang om måneden.
+    (sv: Kör ett rengöringsprogram en gång i månaden.)
+27. Brug producentens anbefalede tablet.
+    (sv: Använd tillverkarens rekommenderade tablett.)
+28. Og lad lågen stå åben mellem vaskene.
+    (sv: Lämna luckan öppen mellan tvättarna.)
+29. Jeg holdt op med at sige det for to år siden, for de samme kunder kom tilbage atten måneder senere med den samme klage, for at købe en ny maskine eller indlevere den gamle til reparation.
+    (sv: Jag slutade säga det för två år sen, för samma kunder kom tillbaka 18 månader senare med samma klagomål, för att köpa en ny maskin eller lämna in den gamla på reparation.)
+30. Tabletterne virkede ikke.
+    (sv: Tabletterna fungerade inte.)
+31. Rådene virkede heller ikke, og de samme kunder gik rundt i det samme kredsløb med nogle års mellemrum.
+    (sv: Råden fungerade inte, och samma kunder gick runt i samma kretslopp med några års mellanrum.)
+32. Til sidst lærte jeg det her af reparatørerne.
+    (sv: Till slut lärde jag mig det här av reparatörerna.)
+33. Alle almindelige maskinrensetabletter, også de store mærkers, bygger på iltblegemiddel.
+    (sv: Alla vanliga maskinrengöringstabletter, även de stora märkenas, bygger på syreblekmedel.)
+34. Iltblegemiddel opløser vaskemiddelrester og kalk.
+    (sv: Syreblekmedel löser upp tvättmedelsrester och kalk.)
+35. Det er dét, det kan klare.
+    (sv: Det är vad det klarar.)
+36. Men i et hjem med kæledyr er belægningen mest protein fra dyrehår, fedt fra skæl og de bakterier, der lever af det hele sammen.
+    (sv: Men i ett hem med husdjur är beläggningen mest protein från djurhår, fett från mjäll och bakterierna som lever på alltihop.)
+37. Iltblegemiddel kan ikke opløse protein eller fedt.
+    (sv: Syreblekmedel kan inte lösa upp protein eller fett.)
+38. Det renser rundt om kilden til lugten og lader den blive.
+    (sv: Det rengör runt källan till lukten och lämnar den kvar.)
+39. Derfor kommer lugten igen et par dage efter hver rengøring.
+    (sv: Därför kommer lukten tillbaka några dagar efter varje rengöring.)
+40. Og derfor står kunderne i butikken igen og tror, de skal have en ny maskine.
+    (sv: Och därför står kunderna i min butik igen och tror att de behöver en ny maskin.)
+41. For to år siden begyndte en af vores reparatører at tage en anden tablet med.
+    (sv: För två år sen började en av våra reparatörer ha med sig en annan tablett.)
+42. Den havde enzymer, ikke kun iltblegemiddel, og var lavet til hjem med dyr.
+    (sv: Den hade enzymer, inte bara syreblekmedel, och var gjord för hem med husdjur.)
+43. Han kørte den i en tre år gammel frontlæsser, som en kunde ville returnere på grund af lugten.
+    (sv: Han körde den i en tre år gammal frontmatare som en kund skulle lämna tillbaka för lukten.)
+44. Én tablet, ét varmt program.
+    (sv: En tablett, ett varmt program.)
+45. Vandet, der løb ud, var mørkebrunt.
+    (sv: Vattnet som rann ut var mörkbrunt.)
+46. Tre års belægning, selv med maskinrens hver eneste måned.
+    (sv: Tre års beläggning, trots maskinrengörare varje månad.)
+47. Han åbnede lågen næste morgen.
+    (sv: Han öppnade luckan nästa morgon.)
+48. Ingen lugt.
+    (sv: Ingen lukt.)
+49. Kunden hentede maskinen og er ikke kommet tilbage siden.
+    (sv: Kunden hämtade maskinen och har inte kommit tillbaka sen dess.)
+50. Jeg begyndte at anbefale den til alle, der klagede over lugten, før de brugte otte tusind kroner på en ny.
+    (sv: Jag började rekommendera den till alla som klagade på lukten, innan de lade 8 000 kronor på en ny.)
+51. De fleste behøvede ikke en ny maskine.
+    (sv: De flesta behövde ingen ny maskin.)
+52. De skulle bare bruge en pakke til omkring to hundrede og halvtreds kroner, der faktisk rensede den, de havde.
+    (sv: De behövde ett paket för runt 250 kronor som faktiskt rengjorde den de hade.)
+53. Den har tre enzymer, som almindelige tabletter mangler.
+    (sv: Tabletten har tre enzymer som vanliga tabletter saknar.)
+54. Alfa-amylase opløser vaskemiddelhinden, der holder alt fast inde i maskinen.
+    (sv: Alfa-amylas löser upp tvättmedelshinnan som håller fast allt inuti maskinen.)
+55. Protease nedbryder keratinen i dyrehårene, så de skylles ud i stedet for at cirkulere rundt.
+    (sv: Proteas bryter ner keratinet i djurhåren, så att de spolas ut i stället för att cirkulera runt.)
+56. Lipase fjerner fedtet fra skæl, som bakterierne lever af, og som giver den sure lugt.
+    (sv: Lipas tar bort fettet från mjäll som bakterierna lever på och som ger den unkna lukten.)
+57. Uden alle tre renser du kun overfladen hver måned, mens lagene af protein og fedt vokser.
+    (sv: Utan alla tre rengör du bara ytan varje månad, medan lagren av protein och fett växer.)
+58. Det kredsløb så jeg i butikken i flere år, før jeg forstod, hvad der egentlig skete.
+    (sv: Det kretsloppet såg jag i butiken i flera år innan jag förstod vad som hände.)
+59. Tabletten hedder Maskinren, og den kommer fra Nordvask, som er et lille firma, der udelukkende laver den til hjem, hvor der er kæledyr.
+    (sv: Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag som gör den just för hem med husdjur.)
+60. Ikke iltblegemiddel med parfume, men flere enzymer, der faktisk når den belægning, jeg ser i de maskiner, der kommer tilbage.
+    (sv: Inte syreblekmedel med parfym, utan flera enzymer som når beläggningen jag ser i maskinerna som kommer tillbaka.)
+61. Én tablet, ét varmt program, én gang om måneden.
+    (sv: En tablett, ett varmt program, en gång i månaden.)
+62. Det har reddet flere kunders maskiner end noget andet råd, jeg har givet i alle mine ti år som sælger.
+    (sv: Det har räddat fler kunders maskiner än något annat råd jag har gett på 10 år som säljare.)
+63. Lige nu kører de køb to, få to helt gratis, plus fri fragt og tredive dages fuld pengene-tilbage-garanti.
+    (sv: Just nu är det köp två, få två på köpet, plus fri frakt och 30 dagars pengarna-tillbaka-garanti.)
+64. Før du bruger otte tusind kroner på en ny vaskemaskine, fordi den lugter indelukket, så prøv en pakke til omkring to hundrede og halvtreds kroner, det kan være nok.
+    (sv: Innan du lägger 8 000 kronor på en ny tvättmaskin för att den luktar unket, testa ett paket för runt 250 kronor, det kan räcka.)
+65. Maskinen er sikkert helt fin.
+    (sv: Maskinen är förmodligen hel.)
+66. Det var kemien i tabletten, der var problemet.
+    (sv: Det var kemin i tabletten som var problemet.)
+67. Klik på linket herunder, mens tilbuddet gælder.
+    (sv: Klicka på länken nedan medan erbjudandet gäller.)

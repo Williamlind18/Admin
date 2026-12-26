@@ -1,0 +1,8 @@
+Nordvask DK batch 6 - C12: b9 C5 – video62, teknikern skrapar (text i bild), dansk version
+Svensk källa: leverans/norrtvatt_video62_tekniker_sv.mp4 @ claude/zealous-dijkstra-nzvyw0
+Röst: dansk kvinna 30-40 år (V0yHo4Uc035mmE6kOCLc), ElevenLabs eleven_v4, språkkod da, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.00 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Se en tekniker skrabe et helt års belægning ud af en vaskemaskine med en spartel.
+    (sv: Se en tekniker skrapa ut ett års beläggning ur en tvättmaskin med en spackelspade.)

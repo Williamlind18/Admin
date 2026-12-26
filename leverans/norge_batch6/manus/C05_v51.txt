@@ -1,0 +1,122 @@
+Nordvask NO batch 6 - C5: b8.1 C3 – video51 (biofilmen), norsk version
+Svensk källa: leverans/norrtvatt_video51_sv.mp4 @ claude/quirky-mayer-tsglxb
+Röst: "Norsk äldre man 55-60 år" (iWsqLB1KXhKYZqry79ma), ElevenLabs eleven_v4, språkkod no, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.37 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Jeg er hvitevaretekniker.
+    (sv: Jag är vitvarutekniker.)
+ 2. I hjem med kjæledyr er vaskemaskinen allerede forurenset, og du vet det ikke engang.
+    (sv: I hem med husdjur är tvättmaskinen redan förorenad, och du vet inte ens om det.)
+ 3. Jeg har reparert vaskemaskiner i over femten år.
+    (sv: Jag har lagat tvättmaskiner i över femton år.)
+ 4. Jeg har skrudd fra hverandre frontmatede, toppmatede, sparemaskiner, gamle maskiner og helt nye maskiner.
+    (sv: Jag har plockat isär frontmatare, toppmatare, snålspolande maskiner, gamla maskiner och helt nya maskiner.)
+ 5. Jeg har sett hva som bygger seg opp i alle, og maskiner fra dyrehjem er i en egen klasse.
+    (sv: Jag har sett vad som byggs upp inuti alla, och maskinerna från hem med husdjur är i en helt egen klass.)
+ 6. Har du kjæledyr og vasker annenhver dag, danner biofilm seg i maskinen på bare to uker.
+    (sv: Har du husdjur och tvättar varannan dag börjar biofilm bildas i maskinen på så lite som två veckor.)
+ 7. Du kjenner ingen lukt, du ser ingenting, men den er der.
+    (sv: Du känner ingen lukt än, du ser ingenting, men den finns redan där.)
+ 8. De første to ukene dekker rester av vaskemiddel og tøymykner hver eneste skjulte flate.
+    (sv: De första två veckorna täcker rester av tvättmedel och sköljmedel varenda dold yta.)
+ 9. Dyrehår setter seg fast i den hinnen.
+    (sv: Djurhår fastnar i den hinnan.)
+10. Flass og hudfett begynner å legge seg oppå.
+    (sv: Mjäll och hudfett börjar lägga sig ovanpå.)
+11. Etter to måneder har laget herdet til en levende biofilm.
+    (sv: Efter två månader har lagret hårdnat till en levande biofilm.)
+12. Bakterier har tatt over fettet fra flasset, og de lager stoffene som gir den innestengte lukten.
+    (sv: Bakterier har tagit över fettet från mjället, och de bildar ämnena som ger den unkna lukten.)
+13. Når du først merker lukten, er biofilmen fullvokst.
+    (sv: När du väl märker lukten är biofilmen fullvuxen.)
+14. Den har bygget sitt eget beskyttelseslag, og da kommer ingenting du heller i maskinen gjennom.
+    (sv: Den har byggt ett eget skyddslager, och då kommer inget du häller i maskinen igenom.)
+15. Eddik tynnes ut så fort programmet fylles, og skyller rett over.
+    (sv: Ättika späds ut så fort programmet fylls och sköljer rakt över den.)
+16. Klor reagerer med overflaten og brukes opp før den trenger inn.
+    (sv: Klorin reagerar med ytan och förbrukas innan den tränger in.)
+17. Oksygenblekemiddel fra butikken tar vaskemiddelrester på overflaten, men biter ikke på proteinet i hårene eller fettet under.
+    (sv: Syreblekmedelstabletter från butiken tar tvättmedelsresterna på ytan, men rår inte på proteinet i djurhåren eller fettet därunder.)
+18. Du er ikke sent ute fordi du er lat.
+    (sv: Du är inte sent ute för att du är lat.)
+19. Du er sent ute fordi problemet er usynlig helt til det allerede har satt seg.
+    (sv: Du är sent ute för att problemet är osynligt ända tills det redan har satt sig.)
+20. Så hvordan bryter du ned noe som eddik, klor og oksygenblekemiddel ikke når?
+    (sv: Så hur bryter du egentligen ner något som ättika, klorin och syreblekmedel inte når?)
+21. Du trenger enzymer.
+    (sv: Du behöver enzymer.)
+22. Ikke ett enzym.
+    (sv: Inte ett enzym.)
+23. Tre.
+    (sv: Tre.)
+24. Som jobber sammen i det samme programmet.
+    (sv: Som jobbar tillsammans i samma program.)
+25. Første jobb er hinnen av vaskemiddel og tøymykner.
+    (sv: Första jobbet är hinnan av tvättmedel och sköljmedel.)
+26. Den hinnen er grunnlaget.
+    (sv: Den hinnan är grundlagret.)
+27. Det er den som holder dyrehår, flass og fukt fast mot hver eneste flate inni.
+    (sv: Det är den som håller fast djurhår, mjäll och fukt mot varenda yta inuti.)
+28. Du trenger et enzym som heter alfa-amylase for å løse den opp.
+    (sv: Du behöver ett enzym som heter alfa-amylas för att lösa upp den.)
+29. Når hinnen slipper, blottlegges alt som har vært sementert fast under.
+    (sv: När hinnan släpper blottas allt som har cementerats fast därunder.)
+30. Andre jobb er selve dyrehårene.
+    (sv: Andra jobbet är själva djurhåren.)
+31. Dyrehår ligger ikke bare løst i maskinen.
+    (sv: Djurhår ligger inte bara löst i maskinen.)
+32. De floker seg inn i hinnen og herder på plass over dusinvis av vasker.
+    (sv: De trasslar in sig i hinnan och hårdnar på plats under dussintals tvättar.)
+33. Håret er proteinet keratin, og ingen kjemisk rengjøring bryter ned protein.
+    (sv: Håret är proteinet keratin, och inget kemiskt rengöringsmedel kan bryta ner protein.)
+34. Du trenger protease.
+    (sv: Du behöver proteas.)
+35. Den løser opp keratinet så håret faktisk skylles ut, i stedet for å følge med vask etter vask.
+    (sv: Det löser upp keratinet så att håret faktiskt spolas ut, i stället för att följa med tvätt efter tvätt.)
+36. Tredje jobb er fettet.
+    (sv: Tredje jobbet är fettet.)
+37. Flass og hudfett dekker hver flate med et fettlag som bakteriene lever av.
+    (sv: Mjäll och hudfett täcker varje yta med ett fettlager som bakterierna lever på.)
+38. Det fettet er hele matkilden til kolonien som lager lukten.
+    (sv: Det fettet är hela matkällan för kolonin som skapar den unkna lukten.)
+39. Du trenger lipase for å fjerne det.
+    (sv: Du behöver lipas för att ta bort det.)
+40. Når fettet er borte, mister bakteriene det de trenger.
+    (sv: När fettet är borta förlorar bakterierna det de behöver för att överleva.)
+41. Ingen mat, ingen koloni.
+    (sv: Ingen mat, ingen koloni.)
+42. Ingen koloni, ingen lukt.
+    (sv: Ingen koloni, ingen lukt.)
+43. Tre lag, tre enzymer, og hvert av dem tar seg av noe som klor, eddik og oksygenblekemiddel lar være helt urørt.
+    (sv: Tre lager, tre enzymer, och vart och ett tar sig an något som klorin, ättika och syreblekmedel lämnar helt orört.)
+44. Og her kommer det viktige.
+    (sv: Och här kommer det viktiga.)
+45. Alle tre jobber i ett enkelt varmt program.
+    (sv: Alla tre jobbar i ett enda varmt program.)
+46. Én tablett løses opp, enzymskummet når hver skjulte flate som vannet når, og når programmet tømmes, er måneder med biofilm brutt ned og skylt bort.
+    (sv: En tablett löses upp, enzymskummet når varenda dold yta som vattnet når, och när programmet tömmer ut har månader av biofilm brutits ner och spolats bort.)
+47. Ett program.
+    (sv: Ett program.)
+48. Den eneste tabletten jeg har funnet med alle tre, er Maskinren fra Nordvask, et lite selskap som lager den nettopp for hjem med kjæledyr.
+    (sv: Den enda tabletten jag hittat med alla tre är Maskinrent från Norrtvätt, ett litet svenskt företag som gör den just för hem med husdjur.)
+49. Ikke oksygenblekemiddel med parfyme.
+    (sv: Inte syreblekmedel med parfym.)
+50. Men flere enzymer som faktisk når fram og bryter ned det jeg hele tiden finner inni disse maskinene.
+    (sv: Utan flera enzymer som faktiskt når fram och bryter ner det jag hela tiden hittar inuti de här maskinerna.)
+51. Jeg anbefaler den til alle dyreeiere jeg hjelper.
+    (sv: Jag rekommenderar den till varje djurägare vars maskin jag lagar.)
+52. Én tablett, ett varmt program, én gang i måneden.
+    (sv: En tablett, ett varmt program, en gång i månaden.)
+53. Akkurat nå kjører de kjøp to, få to på kjøpet, pluss gratis frakt.
+    (sv: Just nu kör de köp två, få två på köpet, plus fri frakt.)
+54. Tretti dagers pengene-tilbake-garanti.
+    (sv: Trettio dagars pengarna-tillbaka-garanti.)
+55. Virker den ikke, får du pengene tilbake.
+    (sv: Funkar den inte får du pengarna tillbaka.)
+56. Har du dyr og har maskinen aldri fått enzymrens, er biofilmen der nå.
+    (sv: Har du husdjur och har maskinen aldrig fått en enzymrengöring, så finns biofilmen där just nu.)
+57. Den begynte å danne seg to uker etter første vask.
+    (sv: Den började bildas inom två veckor efter din första tvätt.)
+58. Klikk nedenfor før tilbudet tar slutt.
+    (sv: Klicka nedan innan erbjudandet tar slut.)

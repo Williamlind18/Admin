@@ -1,4 +1,4 @@
-# Svenska videoannonser och deras NO/DK-versioner (kontroll 2026-12-20)
+# Svenska videoannonser och deras NO/DK-versioner (kontroll 2026-12-20, batch 6 klar 2026-12-26)
 
 Alla svenska **videoannonser** i Meta i den ordning de laddades upp (annonsgruppens startdatum, sedan C-nummer), med vilken
 svensk film det är och vilken norsk/dansk version som finns. Uppdatera listan efter varje NO/DK-batch och när nya svenska
@@ -37,8 +37,8 @@ börjar, så att sidor och texter hinner göras för marknaden (användaren, 202
 
 | NO/DK-batch | Svenska annonser |
 |---|---|
-| **6** | b4.1 C9 (Maskinrent 7, tvättomaten), b5 C1 (Maskinrent 8, tvättknep), b8.1 C1 video50, b8.1 C2 video52, b8.1 C3 video51, b8.1 C4 video58, b8.1 C5 video57, b9 C1 video60, b9 C2 video63, b9 C3 video61, b9 C4 video64, b9 C5 video62, b9.1 C1 video59, b9.1 C2 video67, b9.1 C3 video65 (Maskinrent video65) |
-| 7 | b9.1 C5 video65 (morfar Cooper), b10 C1 H1–H3, b10 C2 H1–H3, b10 C3 H1–H3, b10 C4 H1–H3, b10 C5 H1–H2 |
+| 6 ✔ klar 2026-12-26 (`leverans/norge_batch6/`, `leverans/danmark_batch6/`) | b4.1 C9 (Maskinrent 7, tvättomaten), b5 C1 (Maskinrent 8, tvättknep), b8.1 C1 video50, b8.1 C2 video52, b8.1 C3 video51, b8.1 C4 video58, b8.1 C5 video57, b9 C1 video60, b9 C2 video63, b9 C3 video61, b9 C4 video64, b9 C5 video62, b9.1 C1 video59, b9.1 C2 video67, b9.1 C3 video65 (Maskinrent video65) |
+| **7** (nästa) | b9.1 C5 video65 (morfar Cooper), b10 C1 H1–H3, b10 C2 H1–H3, b10 C3 H1–H3, b10 C4 H1–H3, b10 C5 H1–H2 |
 | 8 (**egna landningssidor**: batch 11-koncepten) | b10 C5 H3, b11 C1 H1–H3, b11 C2 H1–H3, b11 C3 H1–H3, b11 C4 H1–H3, b11 C5 H1–H2 |
 | 9 (**egna landningssidor** för b11 C5 H3) | b11 C5 H3, b12 C1–C5 (video68, 74, 56, 72, 71), b12.1 C1–C5 (video77, 75, 73, 76, 70), b12.2 C1–C4 (video78, 80, 79, 81) |
 
@@ -95,10 +95,10 @@ annonser lanseringssetet redan täcker, Black Friday, K1–K4 och dubbletter. Sk
 | 2026-10-29 | b4.1 C6 | 184.74 | Maskinrent 9, tvättstuga | NO/DK batch 3 C5 |
 | 2026-10-29 | b4.1 C7 | 247.5 | video30, NASA-enzymer | lansering A5 C4 |
 | 2026-10-29 | b4.1 C8 | 220.32 | Panelen | NO/DK batch 3 C2 |
-| 2026-10-29 | b4.1 C9 | 309.13 | Maskinrent 7, tvättomaten (video27, 5:09) | **SAKNAS** |
+| 2026-10-29 | b4.1 C9 | 309.13 | Maskinrent 7, tvättomaten (video27, 5:09) | NO/DK batch 6 C1 |
 | 2026-10-29 | b4.1 C10 | 399.27 | video33, servicetekniker | lansering A5 C5 |
 | 2026-10-29 | b4.1 C11 | 119.97 | video32 | lansering A1 C5 |
-| 2026-11-05 | b5 C1 | 103.84 | Maskinrent 8, tvättknep (video35, 1:44) | **SAKNAS** |
+| 2026-11-05 | b5 C1 | 103.84 | Maskinrent 8, tvättknep (video35, 1:44) | NO/DK batch 6 C2 |
 | 2026-11-05 | b5 C2 | 210 | VSL reparatören | NO batch 2 C3, DK batch 2 C3 |
 | 2026-11-05 | b5 C3 | 112 | video34 | NO/DK batch 3 C6 |
 | 2026-11-05 | b5 C4 | 132.03 | video36 | NO/DK batch 3 C7 |
@@ -161,20 +161,20 @@ annonser lanseringssetet redan täcker, Black Friday, K1–K4 och dubbletter. Sk
 | 2026-11-27 | b8 C3 | 99.25 | video53 | NO/DK batch 5 C13 |
 | 2026-11-27 | b8 C4 | 84.13 | video54 | NO/DK batch 5 C14 |
 | 2026-11-27 | b8 C5 | 107.77 | video49 | NO/DK batch 5 C15 |
-| 2026-11-27 | b8.1 C1 | 118.41 | video50 | kö |
-| 2026-11-27 | b8.1 C2 | 283.1 | video52, Danny | kö |
-| 2026-11-27 | b8.1 C3 | 245.7 | video51 | kö |
-| 2026-11-27 | b8.1 C4 | 411.07 | video58 (samma film som Maskinrent 10, nytt manus och ny röst) | kö |
-| 2026-11-27 | b8.1 C5 | 432.61 | video57, Danny slutade | kö |
-| 2026-12-06 | b9 C1 | 296.68 | video60 | kö |
-| 2026-12-06 | b9 C2 | 60.77 | video63, tre knep | kö |
-| 2026-12-06 | b9 C3 | 51.18 | video61, tre medel | kö |
-| 2026-12-06 | b9 C4 | 88.75 | video64 | kö |
-| 2026-12-06 | b9 C5 | 63.48 | video62, teknikern | kö |
-| 2026-12-06 | b9.1 C1 | 266.43 | video59 | kö |
-| 2026-12-06 | b9.1 C2 | 29.56 | video67 | kö |
-| 2026-12-06 | b9.1 C3 | 225.16 | video65 (Maskinrent video65) | kö |
-| 2026-12-06 | b9.1 C4 | 432.61 | video57 (samma som b8.1 C5) | dubblett |
+| 2026-11-27 | b8.1 C1 | 118.41 | video50 | NO/DK batch 6 C3 |
+| 2026-11-27 | b8.1 C2 | 283.1 | video52, Danny | NO/DK batch 6 C4 |
+| 2026-11-27 | b8.1 C3 | 245.7 | video51 | NO/DK batch 6 C5 |
+| 2026-11-27 | b8.1 C4 | 411.07 | video58 (samma film som Maskinrent 10, nytt manus och ny röst) | NO/DK batch 6 C6 |
+| 2026-11-27 | b8.1 C5 | 432.61 | video57, Danny slutade | NO/DK batch 6 C7 |
+| 2026-12-06 | b9 C1 | 296.68 | video60 | NO/DK batch 6 C8 |
+| 2026-12-06 | b9 C2 | 60.77 | video63, tre knep | NO/DK batch 6 C9 |
+| 2026-12-06 | b9 C3 | 51.18 | video61, tre medel | NO/DK batch 6 C10 |
+| 2026-12-06 | b9 C4 | 88.75 | video64 | NO/DK batch 6 C11 |
+| 2026-12-06 | b9 C5 | 63.48 | video62, teknikern | NO/DK batch 6 C12 |
+| 2026-12-06 | b9.1 C1 | 266.43 | video59 | NO/DK batch 6 C13 |
+| 2026-12-06 | b9.1 C2 | 29.56 | video67 | NO/DK batch 6 C14 |
+| 2026-12-06 | b9.1 C3 | 225.16 | video65 (Maskinrent video65) | NO/DK batch 6 C15 |
+| 2026-12-06 | b9.1 C4 | 432.61 | video57 (samma som b8.1 C5) | dubblett (= NO/DK batch 6 C7) |
 | 2026-12-06 | b9.1 C5 | 363.61 | video65, morfar Cooper | kö |
 | 2026-12-10 | b10 C1 H1 | 282.97 | nb10_C1_H1 | kö |
 | 2026-12-10 | b10 C1 H2 | 281.46 | nb10_C1_H2 | kö |

@@ -1,0 +1,10 @@
+Nordvask DK batch 6 - C10: b9 C3 – video61, tre medel, dansk version
+Svensk källa: leverans/norrtvatt_video61_tre_medel_sv.mp4 @ claude/focused-hamilton-930j6d
+Röst: "dansk man 40-50 år" (Fc1E2eP0cRA7NC70Jdgt), ElevenLabs eleven_v4, språkkod da, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.00 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Det her sidder inde i en dyreejers vaskemaskine lige nu.
+    (sv: Det här sitter inuti en djurägares tvättmaskin just nu.)
+ 2. Se tre forskellige midler prøve at få det væk.
+    (sv: Se tre olika medel försöka få bort det.)

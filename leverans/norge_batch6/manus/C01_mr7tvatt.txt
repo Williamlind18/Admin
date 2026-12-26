@@ -1,0 +1,156 @@
+Nordvask NO batch 6 - C1: b4.1 C9 – Maskinrent 7, tvättomaten (video27), norsk version
+Svensk källa: leverans/norrtvatt_maskinrent7_tvattomat_sv.mp4 @ claude/ecstatic-thompson-it7k4c
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.43 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. En tekniker måtte skru fra hverandre en maskin for å få bort dyrehår og belegg fra to måneder.
+    (sv: En tekniker fick plocka isär en maskin för att få bort djurhår och beläggning från bara två månader.)
+ 2. Jeg driver tjueto slike maskiner.
+    (sv: Jag driver 22 sådana här maskiner.)
+ 3. Dette reddet oss fra å stenge.
+    (sv: Det här räddade oss från att slå igen.)
+ 4. Tjueto maskiner fra morgen til kveld har lært meg mer om hva som går galt i vaskemaskiner enn de fleste lærer.
+    (sv: 22 maskiner från morgon till kväll har lärt mig mer om vad som går fel i tvättmaskiner än de flesta någonsin lär sig.)
+ 5. Hver uke drar dyreeiere hit vasken, for maskinen hjemme får alt til å lukte innestengt uansett hva de gjør.
+    (sv: Varje vecka släpar husdjursägare hit tvättkorgar, för maskinen hemma får allt att lukta unket vad de än gör.)
+ 6. De lurer på hvorfor vasken min ikke lukter.
+    (sv: Och de undrar varför min tvätt aldrig luktar så.)
+ 7. Da sier jeg dette.
+    (sv: Då säger jag så här.)
+ 8. I ni av ti tilfeller er maskinen hel.
+    (sv: I 9 fall av 10 är det inget fel på maskinen.)
+ 9. Mekanisk går den fint.
+    (sv: Mekaniskt går den fint.)
+10. Og lukten?
+    (sv: Och lukten?)
+11. Den kommer fra et lukket rom bak trommelen, der vannet strømmer gjennom ved hver vask.
+    (sv: Den kommer från ett slutet utrymme bakom trumman, där vattnet forsar varje tvätt.)
+12. I dyrehjem fylles rommet av vaskemiddelrester, flass og dyrehår, dekket av et naturlig fett som heter talg.
+    (sv: I husdjurshem fylls utrymmet av tvättmedelsrester, mjäll och djurhår, täckta av ett naturligt fett som heter talg.)
+13. Talgen trekker til seg mer rester som en magnet og bygger et fett lag som bare vokser.
+    (sv: Talgen drar till sig mer rester som en magnet och bygger ett fett lager som bara växer.)
+14. Hver vask skyller over det og fører biter av belegget rett tilbake til klærne.
+    (sv: Varje tvätt sköljer över det och för partiklar av beläggningen rakt tillbaka till kläderna.)
+15. Den innestengte lukten satt aldri i vasken.
+    (sv: Den unkna lukten satt aldrig i tvätten.)
+16. Den satt i maskinen.
+    (sv: Den satt i maskinen.)
+17. Ikke deres feil, ingen sier hvor man skal lete.
+    (sv: Det är inte deras fel, ingen säger var man ska leta.)
+18. Og nå det viktige om alt du har prøvd.
+    (sv: Och nu det viktiga om allt du redan har testat.)
+19. Affresh, Tide, OxiClean: under etiketten er alle det samme, oksygenbasert blekemiddel.
+    (sv: Affresh, Tide, OxiClean: under etiketten är alla samma sak, syrebaserat blekmedel.)
+20. Omtrent det billigste man kan fylle en eske med.
+    (sv: I princip det billigaste man kan fylla en kartong med.)
+21. Og blekemiddel har én begrensning.
+    (sv: Och blekmedlet har en enkel begränsning.)
+22. Det løser opp såperester og mineraler, men kan ikke bryte ned protein.
+    (sv: Det löser tvålrester och mineraler, men kan fysiskt inte bryta ner protein.)
+23. Dyrehår er protein.
+    (sv: Djurhår är protein.)
+24. Så det skyller forbi det eneste som forårsaker lukten, og lar det ligge.
+    (sv: Så det sköljer förbi det enda som orsakar lukten och lämnar det kvar.)
+25. Eddik blir for utvannet, natron renner forbi, og rengjøringsprogrammet er bare varmt vann som belegget ler av.
+    (sv: Ättika blir för utspädd, bikarbonat rinner förbi, och rengöringsprogrammet är bara varmt vatten som beläggningen skrattar åt.)
+26. Alle når fram til det.
+    (sv: Alla når fram till den.)
+27. Ingen av dem bryter det ned.
+    (sv: Ingen av dem bryter ner den.)
+28. Så lukten forsvinner en dag og kommer så tilbake.
+    (sv: Så lukten försvinner en dag och kommer sen tillbaka.)
+29. I flere år kjente jeg det altfor godt igjen.
+    (sv: I flera år kände jag igen det alldeles för väl.)
+30. Maskinene mine ble servet av proffer hver tredje måned!
+    (sv: Mina maskiner servades av proffs med några månaders mellanrum!)
+31. Men en kveld scroller jeg i en lukket Facebook-gruppe for vaskerieiere som kjører de samme tunge maskinene dag og natt.
+    (sv: Men en kväll scrollar jag i en privat Facebookgrupp för tvättomatägare som kör samma tunga maskiner dag och natt.)
+32. En eier hadde lagt ut bilder av en maskin de bare brukte til dyreeiere.
+    (sv: En ägare hade lagt upp bilder på en maskin de bara använde till husdjursägare.)
+33. En tekniker måtte skru den helt fra hverandre for å få bort belegget fra seksti dager.
+    (sv: En tekniker fick plocka isär den helt för att få bort beläggningen från bara sextio dagar.)
+34. Det var et mareritt: floker av dyrehår og vaskemiddelhinne i sprekken bak trommelen og helt ned i avløpet.
+    (sv: Det var en mardröm: trassliga djurhår och tvättmedelshinna i springan bakom trumman och ända ner i avloppet.)
+35. Men kommentarene handlet ikke om det.
+    (sv: Men kommentarerna handlade inte om beläggningen.)
+36. Tre ulike eiere i tråden, uten tilknytning til hverandre, snakket om en tablett laget nettopp for dyrehår.
+    (sv: Tre olika ägare i tråden, utan koppling till varandra, pratade alla om en särskild tablett gjord just för djurhår.)
+37. Det som gjorde den annerledes, var enzymer.
+    (sv: Och det som gjorde den annorlunda var enzymer.)
+38. Det fikk meg til å ta det på alvor.
+    (sv: Och det här fick mig att ta det på allvar.)
+39. Enzymene kommer fra NASAs forskning.
+    (sv: Enzymerna kommer från NASA:s forskning.)
+40. Et romfartøy kan bare ta med seg litt vann.
+    (sv: En rymdfarkost kan bara ta med lite vatten.)
+41. Så vannet må brukes om igjen, igjen og igjen.
+    (sv: Så vattnet måste återanvändas, om och om igen.)
+42. Det samme vannet som astronautene vasker seg i, må renses og brukes på nytt.
+    (sv: Samma vatten som astronauterna tvättar sig i måste renas och användas igen.)
+43. Men alt som løsner fra en astronauts hud, må helt bort før vannet er trygt igjen.
+    (sv: Men allt som lossnar från en astronauts hud måste bort helt innan vattnet är säkert igen.)
+44. Og det løste de med enzymer.
+    (sv: Och det löste de med enzymer.)
+45. Tre ulike enzymer, hver av dem laget for én type biologiske rester.
+    (sv: Tre olika, var och en framtagen för en sorts biologiska rester.)
+46. Og et lite selskap pakket NASAs tre enzymer i en tablett som løses opp i maskinen, laget spesielt for dyrehjem.
+    (sv: Och ett litet svenskt företag packade NASA:s tre enzymer i en tablett som löses upp i maskinen, gjord för husdjurshem.)
+47. Alfa-amylase løser opp vaskemiddelhinnen som holder alt fast mot trommelen, og blottlegger håret og flasset under.
+    (sv: Alfa-amylas löser upp tvättmedelshinnan som håller allt mot trumman och blottar håret och mjället under.)
+48. Protease bryter ned keratinet i hårene, så de endelig skylles ut i stedet for å sirkulere rundt i hver vask.
+    (sv: Proteas bryter ner keratinet i håren, så att de äntligen spolas ut i stället för att cirkulera i varje tvätt.)
+49. Og lipase fjerner det fete laget som luktbakteriene lever av, så lukten forsvinner for godt.
+    (sv: Och lipas tar bort det feta lagret som luktbakterierna lever av, så lukten försvinner för gott.)
+50. Jeg bestilte en pakke samme kveld og testet i industrimaskinene våre.
+    (sv: Jag beställde ett paket samma kväll och testade i våra industrimaskiner.)
+51. Instruksjonene var som for hvilken som helst blekemiddeltablett.
+    (sv: Instruktionerna var som för vilken blekmedelstablett som helst.)
+52. Slipp i én og kjør et varmt program.
+    (sv: Släng i en och kör ett varmt program.)
+53. Etter bare ti minutter var vannet i maskinen kaffebrunt.
+    (sv: Efter 10 minuter var vattnet i maskinen kaffebrunt.)
+54. Jeg ble forferdet når jeg tenkte på hvor mange kunder som hadde vasket i den maskinen.
+    (sv: Jag blev förfärad när jag tänkte på hur många kunder som tvättat i den maskinen.)
+55. Da programmet var ferdig, åpnet jeg luken: ingen lukt i det hele tatt.
+    (sv: När programmet var klart öppnade jag luckan: ingen lukt alls.)
+56. For sikkerhets skyld kjørte jeg mine egne laken.
+    (sv: För säkerhets skull körde jag mina egna lakan.)
+57. Da jeg presset ansiktet mot dem etterpå?
+    (sv: När jag tryckte ansiktet mot dem efteråt?)
+58. Ingenting.
+    (sv: Ingenting.)
+59. En liten tablett fikset det ingenting jeg hadde prøvd, engang hadde klart å rikke.
+    (sv: En liten tablett fixade det som inget jag testat ens kunnat rubba.)
+60. Jeg begynte å tipse dyreeierne i vaskeriet mitt.
+    (sv: Jag började tipsa husdjursägarna i min tvättomat.)
+61. En kvinne med to labradorer kom tilbake en uke senere: håndklærne luktet ingenting, ikke engang hundehåndklærne, for første gang på et år.
+    (sv: En kvinna med två labradorer kom tillbaka en vecka senare: handdukarna luktade ingenting, inte ens hundhanddukarna, för första gången på ett år.)
+62. En annen hadde en datter som nektet å sove med pleddet sitt på grunn av lukten.
+    (sv: En annan hade en dotter som vägrade sova med sin filt på grund av lukten.)
+63. Et par uker senere fikk jeg et bilde av jenta, sammenkrøpet med hunden under akkurat det pleddet.
+    (sv: Ett par veckor senare fick jag en bild på flickan, hopkrupen med hunden under just den filten.)
+64. Meldingen lød bare: Hun ville ha det tilbake, takk.
+    (sv: Meddelandet löd bara: Hon ville ha tillbaka den, tack.)
+65. De hadde godtatt at et rent hjem og en hund ikke går sammen, og én tablett visket ut det de hadde levd med i årevis.
+    (sv: De hade accepterat att ett rent hem och en hund inte går ihop, och en tablett suddade ut det de levt med i åratal.)
+66. Den heter Maskinren, fra lille Nordvask, bygget på forskningen om hva som vokser i maskinene.
+    (sv: Den heter Maskinrent, från lilla svenska Norrtvätt, byggd på forskningen om vad som växer i maskinerna.)
+67. Akkurat nå gjelder kjøp to, få to på kjøpet.
+    (sv: Just nu gäller köp 2, få 2 på köpet.)
+68. Fire pakker for prisen av to.
+    (sv: 4 paket för priset av 2.)
+69. Det holder maskinen ren i månedsvis.
+    (sv: Det håller maskinen ren i månader.)
+70. Det blir rundt to hundre og femti kroner pakken.
+    (sv: Det blir runt 250 kronor paketet.)
+71. Og hver bestilling har tretti dagers garanti.
+    (sv: Och varje beställning har 30 dagars garanti.)
+72. Virker den ikke, får du pengene tilbake.
+    (sv: Funkar den inte får du pengarna tillbaka.)
+73. Over femten tusen kunder har allerede byttet, med karakteren fire komma åtte av fem.
+    (sv: Över 15 000 kunder har redan bytt, med betyget 4,8 av 5.)
+74. Klarer den å holde tjueto maskiner luktfrie i vaskeriet mitt, klarer den også maskinen din hjemme.
+    (sv: Klarar den att hålla 22 maskiner luktfria i min tvättomat, klarar den din hemma.)
+75. Så klikk på lenken nedenfor og sikre deg rabatten mens tilbudet fortsatt gjelder.
+    (sv: Så klicka på länken nedan och säkra rabatten medan erbjudandet gäller.)

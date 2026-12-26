@@ -225,7 +225,7 @@ def post_scroll(lang, tm):
     P.fill((104, 276, 622, 392))
     P.paras(108, 293.5, 505, 18.3, 19, T["p2"], SZ_SBODY, {"E": (493, 298, 513, 316)}, 387)
     P.fill((396, 590, 620, 607)); P.text(615, 603, SZ_SBODY * 0.95, T["comments"], REG, GREY, "rs")
-    for (x0, x1, key) in [(164, 276, "like"), (282, 405, "comment"), (433, 525, "send"), (555, 620, "share")]:
+    for (x0, x1, key) in [(164, 250, "like"), (282, 405, "comment"), (433, 525, "send"), (555, 620, "share")]:
         P.fill((x0, 627, x1, 645)); P.text(x0 + 2, 641, SZ_SACT, T[key], BLD, GREY, maxw=x1 - x0 - 6)
     P.fill((108, 666, 240, 684)); P.text(112, 680, SZ_SREL, T["rel"], BLD)
     w = ImageFont.truetype(BLD, 100).getlength(T["rel"]) * SZ_SREL / 100

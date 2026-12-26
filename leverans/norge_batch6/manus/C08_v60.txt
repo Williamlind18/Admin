@@ -1,0 +1,184 @@
+Nordvask NO batch 6 - C8: b9 C1 – video60, norsk version
+Svensk källa: leverans/norrtvatt_maskinrent_video60_sv.mp4 @ claude/inspiring-feynman-uo7z24
+Röst: "Norsk äldre man 55-60 år" (iWsqLB1KXhKYZqry79ma), ElevenLabs eleven_v4, språkkod no, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.44 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Lukter vasken innestengt eller våt hund, er det syttisju prosent fare for mugg eller bakterier.
+    (sv: Luktar tvätten unket eller blöt hund, är det 77 procents risk att mögel eller bakterier följt med.)
+ 2. Få dyreeiere kjenner trikset som fikser det på én vask.
+    (sv: Få husdjursägare känner till knepet som fixar det på en enda tvätt.)
+ 3. Jeg har fikset maskiner i nitten år.
+    (sv: Jag har lagat tvättmaskiner i 19 år.)
+ 4. Jeg har skrudd fra hverandre over tusen.
+    (sv: Jag har plockat isär över 1 000 stycken.)
+ 5. I dyrehjem er samtalen alltid lik.
+    (sv: I husdjurshem är samtalet alltid detsamma.)
+ 6. Håndklær som lukter fukt før de har tørket.
+    (sv: Handdukar som luktar fukt innan de torkat.)
+ 7. Lukten av våt hund i en nyvasket genser.
+    (sv: Doften av blöt hund i en nytvättad tröja.)
+ 8. Du skammer deg i det stille og lurer på om det er deg.
+    (sv: Du skäms i smyg och undrar om det är du som luktar.)
+ 9. Så du bytter vaskemiddel, kjører eddik og en tablett i måneden, men lukten kommer tilbake.
+    (sv: Så du byter tvättmedel, kör ättika och en tablett i månaden, men lukten kommer alltid tillbaka.)
+10. Men her er overraskelsen.
+    (sv: Men här är det som överraskar alla.)
+11. I ni av ti tilfeller er maskinen feilfri.
+    (sv: I nio fall av tio är maskinen helt felfri.)
+12. Den går perfekt.
+    (sv: Den går perfekt.)
+13. Lukten kommer fra noe som lever.
+    (sv: Lukten kommer från något som lever.)
+14. Bak trommelen er et forseglet rom vannet strømmer gjennom, men du når det aldri.
+    (sv: Bakom trumman finns ett förseglat utrymme som vattnet forsar genom, men du når det aldrig.)
+15. Det lukkes på fabrikken, og ingen sier at problemet starter der.
+    (sv: Det försluts på fabriken, och ingen säger att problemen börjar där.)
+16. Vaskemiddel og mykner gir en klissete hinne.
+    (sv: Tvättmedel och sköljmedel lämnar en kladdig hinna.)
+17. Dyrehår setter seg fast for godt.
+    (sv: Djurhår fastnar i den för gott.)
+18. Flass og hudfett legger seg oppå.
+    (sv: Mjäll och hudfett lägger sig ovanpå.)
+19. Så kommer bakteriene, for alt er mat.
+    (sv: Sen kommer bakterierna, för allt det där är mat.)
+20. Når de har flyttet inn, gjør de noe få kjenner til.
+    (sv: När de väl flyttat in gör de något som få känner till.)
+21. De bygger et slimskjold og gjemmer seg under.
+    (sv: De bygger en slemmig sköld och gömmer sig under den.)
+22. Skjoldet heter biofilm og overlever alt.
+    (sv: Skölden kallas biofilm, och den överlever allt.)
+23. Og det tar ikke flere år.
+    (sv: Och det tar inte flera år.)
+24. Med dyr fester biofilm seg i en ny maskin på to uker og vokser hver måned.
+    (sv: Med husdjur fäster biofilm i en ny maskin på två veckor och växer varje månad.)
+25. Så nå lever en koloni bak trommelen.
+    (sv: Så just nu lever en koloni bakom din trumma.)
+26. Under sin egen rustning, og den har overlevd hver vask.
+    (sv: Under en egen rustning, och den har överlevt varje tvätt.)
+27. Det er den som gir lukten i klærne.
+    (sv: Det är den som ger lukten i dina kläder.)
+28. Og lukten er egentlig ingen lukt.
+    (sv: Och lukten är egentligen ingen lukt.)
+29. Den er et signal.
+    (sv: Den är en signal.)
+30. Bakterier og mugg blir med og setter seg i alt du har på.
+    (sv: Bakterier och mögel följer med ut och sätter sig i allt du bär.)
+31. Vasken var aldri skitten.
+    (sv: Tvätten var aldrig smutsig.)
+32. Den er vasket i kolonien hele tiden.
+    (sv: Den har tvättats i kolonin hela tiden.)
+33. Biofilmen er grunnen til at intet virket.
+    (sv: Och biofilmen är skälet till att inget funkat.)
+34. Eddik er en svak syre som blir for utvannet i en full maskin.
+    (sv: Ättika är en svag syra som blir för utspädd i en full maskin.)
+35. Natron løser seg knapt i kaldt vann og skylles bort.
+    (sv: Bikarbonat löser sig knappt i kallt vatten och spolas bort.)
+36. Rengjøringsprogrammet er bare varmt vann, men maskinen er jo alltid varm og fuktig.
+    (sv: Rengöringsprogrammet är bara varmt vatten, men maskinen är ju alltid varm och fuktig.)
+37. Kolonien har levd i varmt vann hele livet.
+    (sv: Kolonin har levt i varmt vatten hela livet.)
+38. Det er akkurat det den tåler.
+    (sv: Det är just det den tål.)
+39. Så bransjens største skandale.
+    (sv: Sen har vi branschens största skandal.)
+40. Snu tre store merkers maskintabletter og les innholdet.
+    (sv: Vänd på tre stora märkens maskintabletter och läs innehållet.)
+41. Samme kjemikalie i alle tre: oksygenblekemiddel.
+    (sv: Samma kemikalie i alla tre: syrebaserat blekmedel.)
+42. Tre esker, tre priser, samme formel fra nitten hundre og fire.
+    (sv: Tre kartonger, tre priser, och samma formel från 1904.)
+43. Den kan irritere huden, men bryter ikke gjennom biofilm.
+    (sv: Den kan irritera huden, men bryter ändå inte igenom biofilm.)
+44. Uten dyr gjør det lite, det er knapt mat for en koloni.
+    (sv: Utan husdjur gör det inte så mycket, då finns knappt mat för en koloni.)
+45. Med dyr er det en annen verden.
+    (sv: Men med husdjur är det en helt annan värld.)
+46. Dyrehår er protein, flass er fett, og skjoldet også.
+    (sv: Djurhår är protein, mjäll är fett, och skölden likaså.)
+47. Og blekemiddel bryter ikke ned protein eller fett.
+    (sv: Och blekmedel kan inte bryta ner protein eller fett.)
+48. Det er ren kjemi, det har aldri gått.
+    (sv: Det är ren kemi, det har aldrig gått.)
+49. Det skummer, skyller over skjoldet og lar kolonien være.
+    (sv: Det skummar, sköljer över rustningen och lämnar kolonin kvar.)
+50. Alle når belegget.
+    (sv: Alla når beläggningen.)
+51. Ingen bryter gjennom.
+    (sv: Men ingen bryter igenom den.)
+52. Lukten kommer tilbake, du skylder på deg selv, men ingen var laget for dette.
+    (sv: Lukten kommer tillbaka och du skyller på dig själv, men ingen av dem var gjord för det här.)
+53. Det som bryter biofilm, er ikke kjemikalier.
+    (sv: Det som bryter isär biofilm är inte kemikalier.)
+54. Det er enzymer.
+    (sv: Det är enzymer.)
+55. Enzymer skyller ikke over rustningen.
+    (sv: Enzymer sköljer inte över rustningen.)
+56. De løser den opp, for hvert enzym bryter ned ett stoff.
+    (sv: De löser upp den, för varje enzym bryter ner ett enda ämne.)
+57. Det er ingen konspirasjon.
+    (sv: Det är ingen konspiration.)
+58. Det kommer fra NASAs forskning.
+    (sv: Det kommer från NASA:s forskning.)
+59. I romskip vokser biofilm i rørene, der sterke midler ødelegger utstyret.
+    (sv: I rymdskepp växer biofilm i ledningarna, där starka medel förstör utrustningen.)
+60. Så de laget enzymer som kun bryter ned biofilm.
+    (sv: Så de tog fram enzymer som bara bryter ner biofilmen.)
+61. Sykehusene fulgte etter, og bruker enzymer i dag.
+    (sv: Sen tog sjukhusen efter, och använder enzymer än i dag.)
+62. Store vaskerier også.
+    (sv: Det gör stortvätterier också.)
+63. Ingen av dem bruker blekemiddel, for de vet at det ikke virker.
+    (sv: Ingen av dem använder blekmedel, för de vet att det inte funkar.)
+64. Proffene har visst det i tiår.
+    (sv: Proffsen har vetat i årtionden.)
+65. Du fikk aldri vite det, for blekemiddel er billig og lønnsomt.
+    (sv: Du fick aldrig veta, för blekmedel är billigt och drar in pengar.)
+66. Derfor har få dyreeiere hatt en virkelig ren maskin eller virkelig rene klær.
+    (sv: Därför har få husdjursägare haft en riktigt ren maskin eller riktigt rena kläder.)
+67. Nå har et lite selskap satt de tre nødvendige enzymene i én tablett for dyrehjem.
+    (sv: Nu har ett litet svenskt företag satt de tre enzymer som behövs i en tablett för husdjurshem.)
+68. Alfa-amylase løser hinnen som holder kolonien fast, så alt under blottlegges.
+    (sv: Alfa-amylas löser hinnan som håller fast kolonin, så allt under blottas.)
+69. Protease bryter ned keratinet i dyrehår, som blekemiddel ikke tar, så håret skylles ut.
+    (sv: Proteas bryter ner keratinet i djurhåren, som blekmedel inte rår på, så håren spolas ut.)
+70. Lipase fjerner fettet bakteriene lever av, så lukten holder seg borte.
+    (sv: Och lipas tar bort fettet som bakterierna lever av, så lukten slutar komma tillbaka.)
+71. Én blotter, én knuser og én sulter resten.
+    (sv: Ett blottar, ett förstör, och ett svälter ut resten.)
+72. Mitt verste tilfelle: en mor med to schæfere og en grand danois.
+    (sv: Jag gav den till mitt värsta fall: en mamma med två schäfrar och en grand danois.)
+73. Hun hadde prøvd alt, jeg hadde vært der tre ganger for lukten.
+    (sv: Hon hade testat allt, och jag hade varit där tre gånger för lukten.)
+74. Hun ringte: håndklærne luktet ingenting, og hun hadde snust som en gal.
+    (sv: Dagarna efter ringde hon: handdukarna luktade ingenting, och hon hade sniffat som en galning.)
+75. Så jeg skrudde løs panelet selv.
+    (sv: Så jag skruvade loss panelen själv.)
+76. Belegget hadde ikke bare løsnet seg eller blitt tynnere.
+    (sv: Lagret hade inte bara lossnat eller tunnats ut.)
+77. Det var brutt ned og skylt bort.
+    (sv: Det var sönderbrutet och bortspolat.)
+78. Én tablett klarte det ingenting annet hadde klart på nitten år.
+    (sv: En tablett klarade det inget annat klarat på 19 år.)
+79. Siden har jeg tipset alle dyreeiere.
+    (sv: Sen dess tipsar jag alla husdjursägare.)
+80. En kundes datter nektet å sove med pleddet for lukten, og snart kom et bilde av henne under det, med hunden ved føttene.
+    (sv: En kunds dotter vägrade sova med sin filt för lukten, och snart kom en bild på henne under den, med hunden vid fötterna.)
+81. Det sto bare: hun ville ha det tilbake. Takk.
+    (sv: Det stod bara: hon ville ha tillbaka den. Tack.)
+82. Den heter Maskinren, fra Nordvask, et lite selskap.
+    (sv: Den heter Maskinrent, från Norrtvätt, ett litet svenskt företag.)
+83. Den er laget for det som vokser i maskinen, og er skånsom mot alle flater.
+    (sv: Den är gjord för det som växer i maskinen, och den är skonsam mot alla ytor.)
+84. Ingen sterke kjemikalier i trommel eller rør.
+    (sv: Inga starka kemikalier genom trumman eller rören.)
+85. Over femten tusen kunder har byttet.
+    (sv: Över 15 000 kunder har redan bytt.)
+86. Nå: kjøp to, få to og gratis frakt, rundt to hundre og femti kroner pakken.
+    (sv: Just nu är det köp två, få två och fri frakt, runt 250 kronor paketet.)
+87. Ellers får du pengene tilbake innen tretti dager.
+    (sv: Och funkar den inte får du pengarna tillbaka inom 30 dagar.)
+88. Har du dyr og innestengt vask, slutt med midler som aldri var laget for biofilm.
+    (sv: Har du husdjur och unken tvätt, sluta med medel som aldrig var gjorda för biofilm.)
+89. Klikk på lenken mens tilbudet gjelder.
+    (sv: Klicka på länken medan erbjudandet gäller.)

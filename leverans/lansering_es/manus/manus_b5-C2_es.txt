@@ -1,0 +1,161 @@
+# ScandiWash MachineClean – b5-C2 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. He desmontado más de seis mil lavadoras, y sé exactamente por qué tu ropa sigue oliendo mal, sobre todo si tienes mascotas.
+   (sv 0.1 s) Jag har plockat isär över sextusen tvättmaskiner, och jag vet exakt varför din tvätt fortfarande luktar, särskilt om du har husdjur.
+
+2. Voy de un lado a otro en mi furgoneta de servicio, y casi todas las llamadas que recibo son por lo mismo.
+   (sv 7.7 s) Jag åker runt i min servicebil, och nästan varje samtal jag får handlar om samma sak.
+
+3. A alguien le huele la ropa a humedad.
+   (sv 13.0 s) Någons tvätt luktar unket.
+
+4. Lo han probado todo, y quieren saber si la lavadora está estropeada.
+   (sv 15.0 s) De har testat allt, och de vill veta om det är fel på maskinen.
+
+5. Nueve de cada diez veces, la lavadora funciona bien.
+   (sv 18.4 s) Nio gånger av tio fungerar maskinen fint.
+
+6. Ningún fallo mecánico.
+   (sv 21.3 s) Inga mekaniska fel alls.
+
+7. El problema es algo que no ven.
+   (sv 23.3 s) Problemet är något de inte ser.
+
+8. ¿Lo ves?
+   (sv 25.3 s) Ser du?
+
+9. Entre el tambor interior y el exterior hay un hueco que la mayoría ni siquiera sabe que existe.
+   (sv 25.9 s) Det finns ett mellanrum mellan inner- och yttertrumman som de flesta inte ens vet om.
+
+10. Es un espacio cerrado.
+   (sv 30.6 s) Det är ett slutet utrymme.
+
+11. Cada vez que lavas, ahí se queda agua.
+   (sv 32.1 s) Varje gång du tvättar blir det vatten kvar där.
+
+12. Nunca llega a secarse del todo.
+   (sv 34.9 s) Det torkar aldrig helt.
+
+13. Con el tiempo se va formando una capa en las superficies, y solo va a peor.
+   (sv 36.2 s) Med tiden byggs en beläggning upp på ytorna, och den blir bara värre.
+
+14. No sería tan grave si se quedara ahí. Pero no se queda.
+   (sv 40.4 s) Det hade inte gjort så mycket om den stannade där. Men det gör den inte.
+
+15. Cada lavado nuevo pasa por ese mismo hueco, arrastra lo que crece ahí y lo lleva a tu ropa, las toallas, las sábanas, la ropa de toda la familia.
+   (sv 44.0 s) Varje ny tvätt rinner genom samma mellanrum, drar med sig det som växer där och för ut det på dina kläder, handdukar, lakan, hela familjens kläder.
+
+16. De ahí es de donde viene el olor.
+   (sv 53.8 s) Det är därifrån lukten kommer.
+
+17. No del detergente, ni de haber dejado la ropa demasiado tiempo, sino de la propia lavadora.
+   (sv 55.6 s) Inte från tvättmedlet, inte från att tvätten legat kvar för länge, utan från själva maskinen.
+
+18. Todo eso. El vinagre, la lejía, el programa de limpieza.
+   (sv 61.1 s) Allt det där. Ättikan, blekmedlet, rengöringsprogrammet.
+
+19. El agua lo lleva hasta allí. Llega al hueco.
+   (sv 65.1 s) Vattnet för med sig det dit. Det når mellanrummet.
+
+20. Pero aquí está el problema.
+   (sv 68.3 s) Men här är problemet.
+
+21. Nada de eso está hecho para deshacer ese tipo de capa.
+   (sv 69.4 s) Inget av det är gjort för att bryta ner den sortens beläggning.
+
+22. Solo pasa por encima, la capa sigue ahí, y el olor vuelve en uno o dos días, porque nada quedó limpio.
+   (sv 72.9 s) Det sköljer bara över, beläggningen sitter kvar, och lukten är tillbaka efter en dag eller två, eftersom inget blev rent.
+
+23. Solo echaste agua por encima.
+   (sv 80.1 s) Du spolade bara vatten över det.
+
+24. Y si tienes mascotas, sinceramente es diez veces peor, porque el pelo de perro se deshace en el lavado.
+   (sv 81.8 s) Och har du husdjur är det ärligt talat tio gånger värre, eftersom hundhår går sönder i tvätten.
+
+25. Los aceites se sueltan, la caspa se desprende, y todo va a parar donde se queda el agua.
+   (sv 87.3 s) Oljorna lossnar, mjället släpper, och allt dras in där vattnet står.
+
+26. Básicamente alimenta la capa.
+   (sv 91.8 s) Det göder i princip beläggningen.
+
+27. Por eso las peores lavadoras que abro siempre son de dueños de mascotas.
+   (sv 93.8 s) Därför finns de värsta maskinerna jag öppnar alltid hos husdjursägare.
+
+28. Una mujer llegó a llorar, porque la ropa del colegio de su hija olía tan mal que otro niño le dijo algo.
+   (sv 98.0 s) En kvinna grät faktiskt, eftersom dotterns skolkläder luktade så illa att ett annat barn sa något.
+
+29. Y lo había hecho todo bien.
+   (sv 104.1 s) Och hon hade gjort allt rätt.
+
+30. Vinagre, lejía, programa de limpieza, todo.
+   (sv 105.9 s) Ättika, blekmedel, rengöringsprogram, allt.
+
+31. Durante mucho tiempo sentí que le fallaba a la gente, porque sabía qué causaba el olor.
+   (sv 109.8 s) Länge kändes det som att jag svek folk, för jag visste vad som orsakade lukten.
+
+32. Podía enseñárselo, pero no tenía nada que lo resolviera.
+   (sv 114.3 s) Jag kunde visa dem, men jag hade inget som löste det.
+
+33. Hace más o menos un año, una clienta me volvió a llamar.
+   (sv 117.2 s) För ungefär ett år sedan ringde en kund tillbaka.
+
+34. Una mujer con dos perros grandes y una lavadora de carga frontal de apenas tres años.
+   (sv 119.8 s) En kvinna med två stora hundar och en frontmatad maskin som knappt var tre år gammal.
+
+35. Le había enseñado la capa, le di los consejos de siempre y pensé que ahí quedaba.
+   (sv 125.1 s) Jag hade visat henne beläggningen, gett de vanliga råden och tänkt att det var det.
+
+36. Pero cuando llamó, no se quejaba.
+   (sv 129.5 s) Men när hon ringde klagade hon inte.
+
+37. Me dijo que el olor se había ido.
+   (sv 131.5 s) Hon sa att lukten var helt borta.
+
+38. Había encontrado en internet una pastilla que, con enzimas, deshace la capa ahí dentro en vez de solo pasar por encima como todo lo demás.
+   (sv 133.4 s) Hon hade hittat en tablett på nätet som med enzymer bryter ner beläggningen där inne, i stället för att bara skölja över den som allt annat.
+
+39. Yo era algo escéptico.
+   (sv 140.8 s) Jag var lite skeptisk.
+
+40. He visto todos los limpiadores de lavadoras de las tiendas, y la mayoría hace lo mismo que el programa de limpieza.
+   (sv 142.4 s) Jag har sett varenda maskinrengöring i butikerna, och de flesta gör samma sak som rengöringsprogrammet.
+
+41. Pero me dijo que hasta las mantas del perro salieron sin oler a nada.
+   (sv 148.1 s) Men hon sa att till och med hundfiltarna kom ut och luktade ingenting.
+
+42. Me informé, y la ciencia que hay detrás me sorprendió de verdad.
+   (sv 152.1 s) Jag läste på, och vetenskapen bakom överraskade mig faktiskt.
+
+43. La pastilla llega a los espacios entre el tambor y la carcasa, justo donde llevo años enseñándole a la gente, y está hecha para deshacer la capa.
+   (sv 156.1 s) Tabletten når utrymmena mellan trumman och höljet, precis där jag har visat folk i åratal, och den är gjord för att bryta ner beläggningen.
+
+44. Cuando entendí cómo funcionaba, empecé a recomendársela a cada cliente.
+   (sv 164.2 s) När jag förstod hur den fungerade började jag rekommendera den till varje kund.
+
+45. Eso fue hace más o menos un año, por cierto.
+   (sv 168.2 s) Det var för ungefär ett år sedan, förresten.
+
+46. Desde entonces se la he recomendado a más de doscientos clientes, quizá más.
+   (sv 170.2 s) Sedan dess har jag rekommenderat den till säkert över tvåhundra kunder, kanske fler.
+
+47. He perdido la cuenta de cuántos me han escrito una semana después diciendo exactamente lo mismo.
+   (sv 174.8 s) Jag har tappat räkningen på hur många som hört av sig en vecka senare och sagt exakt samma sak.
+
+48. El olor ha desaparecido. No un poco mejor. No casi. Desaparecido del todo.
+   (sv 180.3 s) Lukten är borta. Inte lite bättre. Inte nästan borta. Borta.
+
+49. El producto se llama MachineClean, de ScandiWash, una pequeña empresa que también tiene perro y lo creó para hogares con mascotas.
+   (sv 185.3 s) Produkten heter Maskinrent från Norrtvätt, ett litet företag som själva har hund och bara gör just den här produkten.
+
+50. Si tu ropa huele a humedad y ya has probado el vinagre, el bicarbonato y el programa de limpieza, sabes que nada de eso funciona.
+   (sv 192.8 s) Om dina kläder luktar unket och du redan testat ättika, bikarbonat och rengöringsprogrammet, vet du att inget av det hjälper.
+
+51. Esto sí.
+   (sv 201.0 s) Det här gör det.
+
+52. Ahora ahorras hasta un cincuenta y cinco por ciento, con treinta días de garantía de devolución.
+   (sv 202.1 s) Just nu sparar du upp till femtio procent, med trettio dagars pengarna-tillbaka-garanti.
+
+53. Haz clic en el enlace de abajo y compruébalo tú mismo.
+   (sv 207.4 s) Klicka på länken nedan och se själv.

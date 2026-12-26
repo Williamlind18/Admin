@@ -1,0 +1,188 @@
+# ScandiWash MachineClean – b4-C2 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. De eigenares gebruikte elke maand machinereiniger, maar de muffe geur kwam steeds terug.
+   (sv 0.1 s) Ägaren körde maskinrengörare varje månad men den unkna lukten kom ändå tillbaka.
+
+2. Ik loste het op in dertig seconden, en nu koopt ze zoiets nooit meer.
+   (sv 5.6 s) Jag fixade det på trettio sekunder och nu köper hon aldrig sånt igen.
+
+3. Ik repareer al negentien jaar wasmachines en heb er ruim duizend gedemonteerd.
+   (sv 9.7 s) Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.
+
+4. Vorige maand vroeg een klant me de hare weg te gooien.
+   (sv 14.3 s) Förra månaden bad en kund mig att ta hennes och slänga den.
+
+5. Hij was pas drie jaar oud, maar alles wat ze waste rook muf.
+   (sv 18.2 s) Den var bara tre år gammal men allt hon tvättade luktade unket.
+
+6. Handdoeken, de kinderkleren en de dekens van de hond.
+   (sv 22.5 s) Handdukar, barnens kläder och hundens filtar.
+
+7. Ze had alles uit het schap geprobeerd en had er genoeg van.
+   (sv 25.8 s) Hon hade testat allt i hyllan och orkade inte mer.
+
+8. Ze wilde een nieuwe kopen en deze vergeten.
+   (sv 29.6 s) Hon ville köpa en ny och glömma att den här funnits.
+
+9. In plaats van hem te slopen, open ik hem en laat ik zien waarom de was nooit schoon werd.
+   (sv 33.1 s) I stället för att skrota den öppnar jag den och visar varför tvätten aldrig blev ren.
+
+10. Eerst halen we het paneel eraf.
+   (sv 37.9 s) Först tar vi av panelen.
+
+11. Dit is de buitenkuip, de wand achter de trommel.
+   (sv 39.9 s) Det här är yttertrumman, väggen bakom trumman.
+
+12. Bij elke was stroomt water door de spleet ertussen.
+   (sv 43.2 s) Varje tvätt skickar vatten genom glipan mellan dem.
+
+13. Maar hier komt geen spons en geen reinigingsprogramma.
+   (sv 46.8 s) Men ytorna här når varken svamp eller rengöringsprogram.
+
+14. Ze zijn in de fabriek afgesloten, en met huisdieren gebeurt dit.
+   (sv 50.6 s) De är förseglade från fabriken och med husdjur händer det här.
+
+15. Wasmiddel en wasverzachter laten overal een kleverig laagje achter.
+   (sv 54.4 s) Tvätt- och sköljmedel lämnar en kladdig hinna på varje yta.
+
+16. De haren blijven in dat laagje plakken en zitten vast.
+   (sv 58.5 s) Djurhåren fastnar i hinnan och sitter kvar.
+
+17. Huidschilfers en huidvet komen erbovenop, en de bacteriën eten van alles.
+   (sv 61.7 s) Mjäll och hudfett lägger sig ovanpå och bakterierna äter av allt.
+
+18. Zie je die bruinige laag die alles bedekt?
+   (sv 66.3 s) Ser du det brunaktiga lagret som täcker allt?
+
+19. Dat is geen vuil, het is een schild dat de kolonie over zichzelf heeft gebouwd.
+   (sv 69.4 s) Det är inte smuts, det är en sköld som kolonin byggt över sig själv.
+
+20. Vaklui noemen het biofilm.
+   (sv 73.2 s) Proffsen kallar det biofilm.
+
+21. Het leeft, het is gepantserd en heeft elke wasbeurt overleefd.
+   (sv 75.7 s) Den lever, den är pansrad och har överlevt varenda tvätt.
+
+22. Elk programma stuurt water dwars door de aanslag.
+   (sv 79.8 s) Varje program skickar vatten rakt igenom beläggningen.
+
+23. Daarom kwam de geur terug, hoe vaak ze de zichtbare delen ook schoonmaakte.
+   (sv 83.4 s) Därför kom lukten tillbaka, hur ofta hon än rengjorde delarna hon såg.
+
+24. En nu komt wat mij echt raakte.
+   (sv 89.6 s) Och nu kommer det som fick mig.
+
+25. Ze liet me het kastje boven de machine zien, en het zat vol.
+   (sv 91.3 s) Hon visade mig skåpet ovanför maskinen och det var fullt.
+
+26. Machinereiniger, vlekverwijderaar, azijn, soda, alles wat je hoort te gebruiken.
+   (sv 95.1 s) Maskinrengörare, fläckborttagare, ättika, bikarbonat, allt man ska använda.
+
+27. En nu komt het belangrijkste.
+   (sv 100.3 s) Och här är grejen.
+
+28. Lees de etiketten in de winkel maar eens.
+   (sv 101.8 s) Läs etiketterna i butiken.
+
+29. De meeste werken allemaal op dezelfde stof: zuurstofbleek.
+   (sv 105.4 s) De flesta bygger på samma ämne, syreblekmedel.
+
+30. Dat helpt tegen oppervlakkige resten, kalk en zeepresten.
+   (sv 109.2 s) De hjälper mot ytliga rester, kalk och tvålrester.
+
+31. Maar het kan niet op tegen een laag van eiwit en vet vol dierenhaar.
+   (sv 113.2 s) Men de klarar inte en hinna av protein och fett full av djurhår.
+
+32. Maand na maand spoelden ze alleen maar over het schild heen.
+   (sv 117.5 s) Månad efter månad sköljde de bara över skölden.
+
+33. Het was niet haar schuld, niets in dat kastje was hiervoor gemaakt.
+   (sv 121.0 s) Det var inte hennes fel, inget i det där skåpet var gjort för det här.
+
+34. Wat deze aanslag openbreekt, is niet nog een bleekmiddel.
+   (sv 125.2 s) Det som bryter isär den här beläggningen är inte ännu ett blekmedel.
+
+35. Het zijn enzymen.
+   (sv 130.3 s) Det är enzymer.
+
+36. Ze spoelen niet alleen over de laag, zoals al het andere.
+   (sv 131.8 s) De sköljer inte bara över lagret som allt annat du testar.
+
+37. Ze breken hem stukje voor stukje af, en elk enzym pakt een eigen laag aan.
+   (sv 135.8 s) De bryter ner det bit för bit och varje enzym tar ett eget lager.
+
+38. Dus testte ik het op deze machine: één enzymtablet, één heet programma, verder niets.
+   (sv 140.8 s) Så jag testade på den här maskinen, en enzymtablett, ett varmt program, inget annat.
+
+39. Terwijl het programma liep, gebeurde dit daarbinnen.
+   (sv 146.0 s) Medan programmet gick hände det här där inne.
+
+40. Het mengsel valt de stoffen aan die in de aanslag vastzitten.
+   (sv 148.6 s) Blandningen angriper ämnena som sitter fast i beläggningen.
+
+41. Amylase pakt het kleverige laagje aan dat alles bij elkaar houdt.
+   (sv 152.2 s) Amylas tar hand om den kladdiga hinnan som håller ihop allt.
+
+42. Protease pakt het eiwit aan, dus de dierenharen.
+   (sv 155.7 s) Proteas tar hand om proteinet, alltså djurhåren.
+
+43. En lipase pakt het vet aan waar de bacteriën van leven.
+   (sv 159.0 s) Och lipas tar hand om fettet som bakterierna lever av.
+
+44. Eén breekt het laagje, één valt het eiwit aan en één snijdt door het vet.
+   (sv 162.2 s) En bryter hinnan, en angriper proteinet och en skär igenom fettet.
+
+45. Kijk nu wat er in het afvalwater zat.
+   (sv 166.8 s) Titta nu på vad som kom ut i avloppsvattnet.
+
+46. Drie jaar van wat je achter het paneel zag, losgemaakt en weggespoeld.
+   (sv 169.2 s) Tre år av det du såg bakom panelen, som bryts isär och spolas ut.
+
+47. Dus maakte ik hem weer open om het zelf te zien.
+   (sv 173.6 s) Så jag öppnade den igen för att se själv.
+
+48. Hetzelfde paneel, dezelfde buitenkuip.
+   (sv 175.9 s) Samma panel, samma yttertrumma.
+
+49. Kijk er nu eens naar.
+   (sv 178.3 s) Titta på den nu.
+
+50. Eén tablet en één heet programma deden wat geen enkel ander middel kon.
+   (sv 179.4 s) En tablett och ett varmt program fixade det som inga andra medel kunde rubba.
+
+51. Dus de machine die ze wilde slopen, kreeg ze terug.
+   (sv 184.0 s) Så maskinen hon ville skrota fick hon tillbaka.
+
+52. Ze waste handdoeken en belde de dag erna: ze roken naar helemaal niets.
+   (sv 186.9 s) Hon tvättade handdukar och ringde dagen efter, de luktade absolut ingenting.
+
+53. Voor het eerst in drie jaar.
+   (sv 191.7 s) Första gången på tre år.
+
+54. Ze dacht dat de machine kapot was, maar er was nooit iets mis mee.
+   (sv 193.5 s) Hon trodde att maskinen var död men det var aldrig något fel på den.
+
+55. Er leefde alleen iets in, en dit kleine tablet heeft het eruit gegooid.
+   (sv 197.0 s) Det var bara något som levde i den och den här lilla tabletten vräkte ut det.
+
+56. Nu gebruikt ze één tablet per maand, zodat het nooit meer terugkomt.
+   (sv 201.5 s) Nu kör hon en tablett i månaden så att det aldrig kommer tillbaka.
+
+57. Het tablet heet MachineClean, van ScandiWash.
+   (sv 205.8 s) Tabletten heter Maskinrent, från svenska Norrtvätt.
+
+58. Drie enzymen, gemaakt voor huizen met huisdieren.
+   (sv 209.5 s) Tre enzymer, gjorda för hem med husdjur.
+
+59. Meer dan vijftienduizend klanten zijn al overgestapt.
+   (sv 212.9 s) Över femton tusen kunder har redan bytt.
+
+60. Nu krijg je vier pakken voor de prijs van twee, en gratis verzending.
+   (sv 216.2 s) Just nu får du fyra paket för priset av två och fri frakt.
+
+61. Werkt het niet, dan krijg je binnen dertig dagen je geld terug, zonder vragen.
+   (sv 220.1 s) Fungerar den inte får du pengarna tillbaka inom trettio dagar, inga frågor.
+
+62. Klik op de link en pak de aanbieding zolang die geldt.
+   (sv 224.3 s) Klicka på länken och säkra erbjudandet medan det gäller.

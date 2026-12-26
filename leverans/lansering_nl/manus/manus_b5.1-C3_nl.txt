@@ -1,0 +1,170 @@
+# ScandiWash MachineClean – b5.1-C3 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Daarom werken alle machinereinigers uit de winkel na een paar dagen niet meer als je dieren hebt.
+   (sv 0.1 s) Därför slutar alla maskinrengörare i butiken att fungera efter några dagar om du har djur.
+
+2. Ik gebruikte bijna een jaar lang elke maand een machinereiniger uit de winkel.
+   (sv 5.2 s) Jag körde en maskinrengörare från butiken varje månad i nästan ett år.
+
+3. Tablet erin en een heet programma.
+   (sv 9.6 s) Släppte i tabletten och körde ett varmt program.
+
+4. De machine rook een paar dagen fris, en ik dacht dat het werkte.
+   (sv 12.3 s) Maskinen luktade fräscht i några dagar, och jag trodde att det funkade.
+
+5. Daarna kwam de geur van natte hond terug.
+   (sv 15.7 s) Sen kom lukten av blöt hund tillbaka.
+
+6. Elke keer.
+   (sv 18.1 s) Varje gång.
+
+7. Ik wisselde van merk.
+   (sv 19.4 s) Jag bytte märke.
+
+8. Probeerde er nog een.
+   (sv 20.5 s) Testade ett till.
+
+9. Zelfde resultaat.
+   (sv 21.7 s) Samma resultat.
+
+10. Een paar dagen schoon, en daarna weer gewoon terug naar kleren die muf roken.
+   (sv 23.2 s) Rent i några dagar, och sen tillbaka till kläder som luktade unket.
+
+11. Wat ik niet wist, tot ik me er echt in ging verdiepen: alle tabletten in de winkel werken op precies hetzelfde: zuurstofbleek.
+   (sv 27.7 s) Det jag inte visste, förrän jag började gräva i det: Alla tabletter i butiken bygger på samma sak: syrebaserat blekmedel.
+
+12. Dat breekt wasmiddelresten en kalkaanslag af, en precies daarvoor is het gemaakt.
+   (sv 35.7 s) Det bryter ner tvättmedelsrester och kalkavlagringar, och det är precis vad det är gjort för.
+
+13. In de meeste huizen is dat genoeg.
+   (sv 40.8 s) I de flesta hem räcker det.
+
+14. Maar in huizen met dieren ontstaat er iets heel anders binnen in de machine.
+   (sv 42.6 s) Men i hem med djur bildas något helt annat inne i maskinen.
+
+15. Dierenhaar, huidschilfers en huidvet vormen een laag van eiwit waar het bleekmiddel alleen overheen spoelt.
+   (sv 47.0 s) Djurhår, mjäll och hudfett skapar ett lager av protein som blekmedlet bara sköljer över.
+
+16. Het lost die niet op en breekt die niet af, het maakt alleen alles eromheen schoon.
+   (sv 53.6 s) Det löser inte upp det och bryter inte ner det, det rengör bara runt omkring.
+
+17. Daarom komt die geur steeds terug.
+   (sv 58.2 s) Därför kommer lukten tillbaka.
+
+18. Het oppervlak wordt elke keer schoon, maar wat de geur veroorzaakt, blijft zitten.
+   (sv 60.5 s) Ytan blir ren varje gång, men det som orsakar lukten sitter kvar.
+
+19. Om af te breken wat dieren achterlaten, heb je enzymen nodig.
+   (sv 64.9 s) För att bryta ner det som djuren lämnar efter sig behöver du enzymer.
+
+20. De juiste enzymen, die geen gewoon tablet uit de winkel bevat.
+   (sv 69.0 s) Rätt sorts enzymer, som ingen vanlig tablett i butiken innehåller.
+
+21. Stel je voor dat je een vettig fornuis afveegt met een nat stuk keukenpapier.
+   (sv 73.5 s) Tänk dig att torka av en flottig spis med en blöt pappershandduk.
+
+22. Het ziet er schoner uit, maar het vet zit er nog steeds.
+   (sv 77.4 s) Det ser renare ut, men fettet sitter kvar.
+
+23. Enzymen zijn wat echt door het vet heen snijdt en het oplost.
+   (sv 80.7 s) Enzymer är det som faktiskt skär igenom fettet och löser upp det.
+
+24. De aanslag van dieren bestaat uit drie lagen, en elke laag heeft een eigen enzym nodig.
+   (sv 84.9 s) Beläggningen från djur består av tre lager, och varje lager kräver sitt eget enzym.
+
+25. Eerst alfa-amylase.
+   (sv 90.5 s) Först alfa-amylas.
+
+26. Dat lost het laagje wasmiddel en wasverzachter op dat de haren tegen de trommel en de rubberen rand vasthoudt.
+   (sv 92.5 s) Det löser upp hinnan av tvättmedel och sköljmedel som håller fast djurhåren mot trumman och gummilisten.
+
+27. Als dat laagje weg is, ligt alles eronder bloot.
+   (sv 98.6 s) När hinnan är borta ligger allt under den öppet.
+
+28. Daarna neemt protease het over, en dat is voor dierenbezitters het belangrijkst.
+   (sv 101.7 s) Sen tar proteas över, och det är det som betyder mest för djurägare.
+
+29. Het breekt de keratine in de haren zelf af, zodat ze wegspoelen in plaats van rond te blijven draaien.
+   (sv 106.3 s) Det bryter ner keratinet i själva djurhåren, så att de spolas ut i stället för att cirkulera runt.
+
+30. Als laatste haalt lipase de vette laag van huidschilfers en huidvet weg.
+   (sv 113.1 s) Sist tar lipas bort det feta lagret från mjäll och hudfett.
+
+31. Van dat vet leven de bacteriën.
+   (sv 117.6 s) Det är det fettet som bakterierna lever på.
+
+32. Als het weg is, kunnen de bacteriën niet overleven, en verdwijnt de geur bij de bron.
+   (sv 120.4 s) När det är borta kan bakterierna inte överleva, och lukten försvinner vid källan.
+
+33. Amylase legt bloot, protease breekt af, en lipase hongert uit wat daar leeft.
+   (sv 125.5 s) Amylas frilägger, proteas bryter ner, och lipas svälter ut det som lever där.
+
+34. Zonder alle drie maak je elke maand alleen het oppervlak schoon, en blijft de bron zitten.
+   (sv 131.2 s) Utan alla tre rengör du bara ytan varje månad, och källan blir kvar.
+
+35. Toen ik dat begreep, zocht ik een tablet dat deze enzymen echt bevatte.
+   (sv 136.3 s) När jag förstod det letade jag efter en tablett som faktiskt hade de här enzymerna.
+
+36. Zo vond ik MachineClean van ScandiWash.
+   (sv 141.3 s) Så hittade jag Maskinrent från Norrtvätt.
+
+37. Een klein Scandinavisch bedrijf dat tabletten maakt speciaal voor huizen met dieren, geen bleekmiddel met een beetje parfum.
+   (sv 144.3 s) Ett litet nordiskt företag som gör tabletter just för hem med djur, inte blekmedel med lite parfym i.
+
+38. Drie enzymen die precies de aanslag afbreken die dierenbezitters hebben.
+   (sv 150.9 s) Tre enzymer som bryter ner precis den beläggning som djurägare har.
+
+39. Ik heb twee honden die veel verharen, dus dit was precies wat ik nodig had.
+   (sv 155.3 s) Jag har två hundar som fäller mycket, så det var precis det jag behövde.
+
+40. Ik deed er een tablet in en draaide een heet programma.
+   (sv 159.7 s) Jag släppte i en tablett och körde ett varmt program.
+
+41. De volgende ochtend deed ik het deurtje open.
+   (sv 162.8 s) Nästa morgon öppnade jag luckan.
+
+42. Geen lavendel, geen zeebries. Helemaal niets.
+   (sv 165.1 s) Ingen lavendel, ingen havsbris. Ingenting.
+
+43. Na een jaar met reinigers die er nooit voor gemaakt waren, was niets het eerste eerlijke resultaat dat ik kreeg.
+   (sv 168.9 s) Efter ett år med rengörare som aldrig var gjorda för det här var ingenting det första ärliga resultatet jag fått.
+
+44. Toen waste ik de deken van de hond, gewoon met normaal wasmiddel in een schone machine.
+   (sv 176.1 s) Sen tvättade jag hundens filt, bara med vanligt tvättmedel i en ren maskin.
+
+45. Ik haalde hem eruit en drukte mijn gezicht erin.
+   (sv 180.8 s) Tog ut den och borrade ner ansiktet i den.
+
+46. Schoon. Echt helemaal schoon.
+   (sv 183.8 s) Ren. På riktigt ren.
+
+47. Niet schoon voor drie dagen tot de geur terugkomt.
+   (sv 186.0 s) Inte ren i tre dagar tills lukten kommer tillbaka.
+
+48. Nu zijn er twee maanden voorbij, met één tablet per maand, en de geur is niet teruggekomen.
+   (sv 189.4 s) Nu har det gått två månader med en tablett i månaden, och lukten har inte kommit tillbaka.
+
+49. Niet omdat ik een betere versie vond van wat ik gebruikte.
+   (sv 194.9 s) Inte för att jag hittade en bättre variant av det jag använde.
+
+50. Maar omdat ik eindelijk iets vond dat gemaakt is voor huizen met dieren.
+   (sv 198.1 s) Utan för att jag till slut hittade något som är gjort för hem med djur.
+
+51. Stop met reinigers kopen die gemaakt zijn voor huizen zonder dieren.
+   (sv 202.1 s) Sluta köpa rengörare som är gjorda för hem utan djur.
+
+52. MachineClean van ScandiWash is gemaakt voor huizen met dieren, en dat gebruik ik nu.
+   (sv 206.3 s) Maskinrent från Norrtvätt är gjord för hem med djur, och det är den jag använder nu.
+
+53. Nu is het uitverkoop: vier verpakkingen met vijfenvijftig procent korting, en gratis verzending.
+   (sv 211.6 s) Just nu är det rea: fyra paket till halva priset, och fri frakt.
+
+54. Het tablet ontkalkt ook de machine en past in alle wasmachines.
+   (sv 216.7 s) Tabletten avkalkar också maskinen och passar alla tvättmaskiner.
+
+55. Je kunt het dertig dagen proberen, anders krijg je je geld terug.
+   (sv 221.1 s) Du kan prova i trettio dagar, annars får du pengarna tillbaka.
+
+56. Klik op de link voordat de aanbieding afloopt.
+   (sv 224.8 s) Klicka på länken innan erbjudandet tar slut.

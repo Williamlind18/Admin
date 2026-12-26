@@ -1,0 +1,161 @@
+# ScandiWash MachineClean – b5-C2 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Ik heb meer dan zesduizend wasmachines uit elkaar gehaald, en ik weet precies waarom je was nog steeds stinkt, vooral als je huisdieren hebt.
+   (sv 0.1 s) Jag har plockat isär över sextusen tvättmaskiner, och jag vet exakt varför din tvätt fortfarande luktar, särskilt om du har husdjur.
+
+2. Ik rij de hele dag rond in mijn servicebus, en bijna elk telefoontje dat ik krijg gaat over hetzelfde.
+   (sv 7.7 s) Jag åker runt i min servicebil, och nästan varje samtal jag får handlar om samma sak.
+
+3. Iemands was ruikt gewoon muf.
+   (sv 13.0 s) Någons tvätt luktar unket.
+
+4. Ze hebben alles geprobeerd, en ze willen weten of de machine kapot is.
+   (sv 15.0 s) De har testat allt, och de vill veta om det är fel på maskinen.
+
+5. Negen van de tien keer werkt de machine prima.
+   (sv 18.4 s) Nio gånger av tio fungerar maskinen fint.
+
+6. Geen enkel mechanisch defect.
+   (sv 21.3 s) Inga mekaniska fel alls.
+
+7. Het probleem zien ze niet.
+   (sv 23.3 s) Problemet är något de inte ser.
+
+8. Zie je dat?
+   (sv 25.3 s) Ser du?
+
+9. Tussen de binnen- en buitentrommel zit een ruimte waar de meesten niet eens van weten.
+   (sv 25.9 s) Det finns ett mellanrum mellan inner- och yttertrumman som de flesta inte ens vet om.
+
+10. Een afgesloten ruimte.
+   (sv 30.6 s) Det är ett slutet utrymme.
+
+11. Elke keer dat je wast, blijft daar water achter.
+   (sv 32.1 s) Varje gång du tvättar blir det vatten kvar där.
+
+12. Het droogt nooit helemaal op.
+   (sv 34.9 s) Det torkar aldrig helt.
+
+13. Na verloop van tijd bouwt zich een aanslag op de wanden op, en die wordt alleen maar erger.
+   (sv 36.2 s) Med tiden byggs en beläggning upp på ytorna, och den blir bara värre.
+
+14. Dat zou niet zo erg zijn als die daar bleef. Maar dat doet hij niet.
+   (sv 40.4 s) Det hade inte gjort så mycket om den stannade där. Men det gör den inte.
+
+15. Elke nieuwe was stroomt door diezelfde ruimte, neemt mee wat daar groeit en brengt het over op je kleren, je handdoeken, je lakens, de kleren van het hele gezin.
+   (sv 44.0 s) Varje ny tvätt rinner genom samma mellanrum, drar med sig det som växer där och för ut det på dina kläder, handdukar, lakan, hela familjens kläder.
+
+16. Daar komt die geur dus vandaan.
+   (sv 53.8 s) Det är därifrån lukten kommer.
+
+17. Niet van het wasmiddel, niet van was die te lang bleef liggen, maar van de machine zelf.
+   (sv 55.6 s) Inte från tvättmedlet, inte från att tvätten legat kvar för länge, utan från själva maskinen.
+
+18. Al die dingen dus. De azijn, het bleekmiddel, het reinigingsprogramma.
+   (sv 61.1 s) Allt det där. Ättikan, blekmedlet, rengöringsprogrammet.
+
+19. Het water brengt het erheen. Het bereikt die ruimte.
+   (sv 65.1 s) Vattnet för med sig det dit. Det når mellanrummet.
+
+20. Maar hier zit nou het probleem.
+   (sv 68.3 s) Men här är problemet.
+
+21. Niets daarvan is gemaakt om dit soort aanslag af te breken.
+   (sv 69.4 s) Inget av det är gjort för att bryta ner den sortens beläggning.
+
+22. Het spoelt er alleen overheen, de aanslag blijft zitten, en na een dag of twee is de geur terug, omdat niets schoon werd.
+   (sv 72.9 s) Det sköljer bara över, beläggningen sitter kvar, och lukten är tillbaka efter en dag eller två, eftersom inget blev rent.
+
+23. Je spoelde er alleen water over.
+   (sv 80.1 s) Du spolade bara vatten över det.
+
+24. En met huisdieren is het eerlijk gezegd tien keer erger, want hondenhaar valt uiteen in de was.
+   (sv 81.8 s) Och har du husdjur är det ärligt talat tio gånger värre, eftersom hundhår går sönder i tvätten.
+
+25. De oliën komen los, de huidschilfers ook, en alles wordt naar het staande water getrokken.
+   (sv 87.3 s) Oljorna lossnar, mjället släpper, och allt dras in där vattnet står.
+
+26. Dat voedt in feite de aanslag.
+   (sv 91.8 s) Det göder i princip beläggningen.
+
+27. Daarom staan de ergste machines die ik openmaak altijd bij huisdiereigenaren.
+   (sv 93.8 s) Därför finns de värsta maskinerna jag öppnar alltid hos husdjursägare.
+
+28. Een vrouw huilde zelfs, omdat de schoolkleren van haar dochter zo erg stonken dat een ander kind er iets van zei.
+   (sv 98.0 s) En kvinna grät faktiskt, eftersom dotterns skolkläder luktade så illa att ett annat barn sa något.
+
+29. En ze had alles goed gedaan.
+   (sv 104.1 s) Och hon hade gjort allt rätt.
+
+30. Azijn, bleekmiddel, reinigingsprogramma, alles.
+   (sv 105.9 s) Ättika, blekmedel, rengöringsprogram, allt.
+
+31. Lange tijd voelde het alsof ik mensen in de steek liet, want ik wist wat de geur veroorzaakte.
+   (sv 109.8 s) Länge kändes det som att jag svek folk, för jag visste vad som orsakade lukten.
+
+32. Ik kon het ze laten zien, maar ik had niets dat het oploste.
+   (sv 114.3 s) Jag kunde visa dem, men jag hade inget som löste det.
+
+33. Een jaar geleden belde een klant me terug.
+   (sv 117.2 s) För ungefär ett år sedan ringde en kund tillbaka.
+
+34. Een vrouw met twee grote honden en een voorlader die amper drie jaar oud was.
+   (sv 119.8 s) En kvinna med två stora hundar och en frontmatad maskin som knappt var tre år gammal.
+
+35. Ik had haar de aanslag laten zien, de gewone tips gegeven en dacht: dat was het.
+   (sv 125.1 s) Jag hade visat henne beläggningen, gett de vanliga råden och tänkt att det var det.
+
+36. Maar toen ze belde, klaagde ze niet.
+   (sv 129.5 s) Men när hon ringde klagade hon inte.
+
+37. Ze zei dat de geur helemaal weg was.
+   (sv 131.5 s) Hon sa att lukten var helt borta.
+
+38. Ze had online een tablet gevonden dat met enzymen de aanslag daarbinnen afbreekt, in plaats van er alleen overheen te spoelen zoals al het andere.
+   (sv 133.4 s) Hon hade hittat en tablett på nätet som med enzymer bryter ner beläggningen där inne, i stället för att bara skölja över den som allt annat.
+
+39. Ik was een beetje sceptisch.
+   (sv 140.8 s) Jag var lite skeptisk.
+
+40. Ik heb elke machinereiniger in de winkel gezien, en de meeste doen precies hetzelfde als het reinigingsprogramma.
+   (sv 142.4 s) Jag har sett varenda maskinrengöring i butikerna, och de flesta gör samma sak som rengöringsprogrammet.
+
+41. Maar ze zei dat zelfs de hondendekens eruit kwamen en nergens naar roken.
+   (sv 148.1 s) Men hon sa att till och med hundfiltarna kom ut och luktade ingenting.
+
+42. Ik las me in, en de wetenschap erachter verraste me echt.
+   (sv 152.1 s) Jag läste på, och vetenskapen bakom överraskade mig faktiskt.
+
+43. Het tablet bereikt de ruimtes tussen de trommel en de behuizing, precies waar ik mensen al jaren op wijs, en het is gemaakt om de aanslag af te breken.
+   (sv 156.1 s) Tabletten når utrymmena mellan trumman och höljet, precis där jag har visat folk i åratal, och den är gjord för att bryta ner beläggningen.
+
+44. Toen ik begreep hoe het werkte, ging ik het aan elke klant aanraden.
+   (sv 164.2 s) När jag förstod hur den fungerade började jag rekommendera den till varje kund.
+
+45. Dat was trouwens ongeveer een jaar geleden.
+   (sv 168.2 s) Det var för ungefär ett år sedan, förresten.
+
+46. Sindsdien heb ik het zeker aan meer dan tweehonderd klanten aangeraden, misschien meer.
+   (sv 170.2 s) Sedan dess har jag rekommenderat den till säkert över tvåhundra kunder, kanske fler.
+
+47. Ik ben de tel kwijt van hoeveel mensen een week later belden en precies hetzelfde zeiden.
+   (sv 174.8 s) Jag har tappat räkningen på hur många som hört av sig en vecka senare och sagt exakt samma sak.
+
+48. De geur is weg. Niet een beetje beter. Niet bijna weg. Gewoon weg.
+   (sv 180.3 s) Lukten är borta. Inte lite bättre. Inte nästan borta. Borta.
+
+49. Het product heet MachineClean van ScandiWash, een klein bedrijf met een eigen hond dat het maakte voor huizen met huisdieren.
+   (sv 185.3 s) Produkten heter Maskinrent från Norrtvätt, ett litet företag som själva har hund och bara gör just den här produkten.
+
+50. Als je kleren muf ruiken en je azijn, soda en het reinigingsprogramma al hebt geprobeerd, dan weet je dat niets daarvan helpt.
+   (sv 192.8 s) Om dina kläder luktar unket och du redan testat ättika, bikarbonat och rengöringsprogrammet, vet du att inget av det hjälper.
+
+51. Dit helpt wel.
+   (sv 201.0 s) Det här gör det.
+
+52. Nu bespaar je tot vijfenvijftig procent, met dertig dagen geld-terug-garantie.
+   (sv 202.1 s) Just nu sparar du upp till femtio procent, med trettio dagars pengarna-tillbaka-garanti.
+
+53. Klik op de link hieronder en ontdek het zelf.
+   (sv 207.4 s) Klicka på länken nedan och se själv.

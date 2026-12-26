@@ -1,0 +1,170 @@
+# ScandiWash MachineClean – b5.1-C3 – Deutsch
+# Varje mening på deutsch med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Darum wirken alle Maschinenreiniger aus dem Laden nur ein paar Tage, wenn du Tiere hast.
+   (sv 0.1 s) Därför slutar alla maskinrengörare i butiken att fungera efter några dagar om du har djur.
+
+2. Ich habe fast ein Jahr lang jeden Monat einen Maschinenreiniger aus dem Laden benutzt.
+   (sv 5.2 s) Jag körde en maskinrengörare från butiken varje månad i nästan ett år.
+
+3. Tablette rein und ein heißes Programm.
+   (sv 9.6 s) Släppte i tabletten och körde ett varmt program.
+
+4. Die Maschine roch ein paar Tage frisch, ich dachte, es klappt.
+   (sv 12.3 s) Maskinen luktade fräscht i några dagar, och jag trodde att det funkade.
+
+5. Dann kam der Geruch nach nassem Hund zurück.
+   (sv 15.7 s) Sen kom lukten av blöt hund tillbaka.
+
+6. Jedes Mal.
+   (sv 18.1 s) Varje gång.
+
+7. Marke gewechselt.
+   (sv 19.4 s) Jag bytte märke.
+
+8. Noch eine probiert.
+   (sv 20.5 s) Testade ett till.
+
+9. Dasselbe Ergebnis.
+   (sv 21.7 s) Samma resultat.
+
+10. Ein paar Tage sauber, und dann wieder zurück zu Kleidung, die muffig roch.
+   (sv 23.2 s) Rent i några dagar, och sen tillbaka till kläder som luktade unket.
+
+11. Was ich nicht wusste, bis ich richtig nachgeforscht habe: Alle Tabletten im Laden basieren auf genau demselben Stoff: Sauerstoffbleiche.
+   (sv 27.7 s) Det jag inte visste, förrän jag började gräva i det: Alla tabletter i butiken bygger på samma sak: syrebaserat blekmedel.
+
+12. Sie löst Waschmittelreste und Kalkablagerungen, und genau dafür ist sie auch gemacht.
+   (sv 35.7 s) Det bryter ner tvättmedelsrester och kalkavlagringar, och det är precis vad det är gjort för.
+
+13. In den meisten Haushalten reicht das.
+   (sv 40.8 s) I de flesta hem räcker det.
+
+14. Aber in Haushalten mit Tieren bildet sich in der Maschine etwas ganz anderes.
+   (sv 42.6 s) Men i hem med djur bildas något helt annat inne i maskinen.
+
+15. Tierhaare, Schuppen und Hautfett bilden eine Schicht aus Eiweiß, über die die Bleiche einfach nur drüberspült.
+   (sv 47.0 s) Djurhår, mjäll och hudfett skapar ett lager av protein som blekmedlet bara sköljer över.
+
+16. Sie löst sie nicht auf, sie baut sie nicht ab, sie reinigt nur drumherum.
+   (sv 53.6 s) Det löser inte upp det och bryter inte ner det, det rengör bara runt omkring.
+
+17. Und deshalb kommt der Geruch immer wieder zurück.
+   (sv 58.2 s) Därför kommer lukten tillbaka.
+
+18. Die Oberfläche wird jedes Mal sauber, aber das, was den Geruch verursacht, bleibt.
+   (sv 60.5 s) Ytan blir ren varje gång, men det som orsakar lukten sitter kvar.
+
+19. Um abzubauen, was Tiere hinterlassen, brauchst du Enzyme.
+   (sv 64.9 s) För att bryta ner det som djuren lämnar efter sig behöver du enzymer.
+
+20. Die richtigen Enzyme, die keine normale Tablette aus dem Laden enthält.
+   (sv 69.0 s) Rätt sorts enzymer, som ingen vanlig tablett i butiken innehåller.
+
+21. Stell dir vor, du wischst einen fettigen Herd mit einem nassen Papiertuch ab.
+   (sv 73.5 s) Tänk dig att torka av en flottig spis med en blöt pappershandduk.
+
+22. Es sieht zwar sauberer aus, aber das Fett ist immer noch da.
+   (sv 77.4 s) Det ser renare ut, men fettet sitter kvar.
+
+23. Enzyme sind das, was sich wirklich durch das Fett arbeitet und es auflöst.
+   (sv 80.7 s) Enzymer är det som faktiskt skär igenom fettet och löser upp det.
+
+24. Der Belag von Tieren besteht aus drei Schichten, und jede Schicht braucht ihr eigenes Enzym.
+   (sv 84.9 s) Beläggningen från djur består av tre lager, och varje lager kräver sitt eget enzym.
+
+25. Zuerst Alpha-Amylase.
+   (sv 90.5 s) Först alfa-amylas.
+
+26. Sie löst den Film aus Waschmittel und Weichspüler, der die Tierhaare an Trommel und Gummidichtung festhält.
+   (sv 92.5 s) Det löser upp hinnan av tvättmedel och sköljmedel som håller fast djurhåren mot trumman och gummilisten.
+
+27. Sobald der Film weg ist, liegt alles darunter frei.
+   (sv 98.6 s) När hinnan är borta ligger allt under den öppet.
+
+28. Dann übernimmt Protease, und die ist für Tierhalter am allerwichtigsten.
+   (sv 101.7 s) Sen tar proteas över, och det är det som betyder mest för djurägare.
+
+29. Sie baut das Keratin in den Tierhaaren selbst ab, damit sie ausgespült werden, statt immer weiter in der Maschine herumzukreisen.
+   (sv 106.3 s) Det bryter ner keratinet i själva djurhåren, så att de spolas ut i stället för att cirkulera runt.
+
+30. Zuletzt entfernt Lipase die fettige Schicht aus Schuppen und Hautfett.
+   (sv 113.1 s) Sist tar lipas bort det feta lagret från mjäll och hudfett.
+
+31. Von diesem Fett leben die Bakterien.
+   (sv 117.6 s) Det är det fettet som bakterierna lever på.
+
+32. Ist es weg, können die Bakterien nicht überleben, und der Geruch verschwindet an der Quelle.
+   (sv 120.4 s) När det är borta kan bakterierna inte överleva, och lukten försvinner vid källan.
+
+33. Amylase legt frei, Protease baut ab, und Lipase hungert aus, was dort lebt.
+   (sv 125.5 s) Amylas frilägger, proteas bryter ner, och lipas svälter ut det som lever där.
+
+34. Ohne alle drei reinigst du jeden Monat nur die Oberfläche, und die Quelle bleibt.
+   (sv 131.2 s) Utan alla tre rengör du bara ytan varje månad, och källan blir kvar.
+
+35. Als ich das verstanden hatte, suchte ich eine Tablette, die diese Enzyme wirklich enthält.
+   (sv 136.3 s) När jag förstod det letade jag efter en tablett som faktiskt hade de här enzymerna.
+
+36. So fand ich MachineClean von ScandiWash.
+   (sv 141.3 s) Så hittade jag Maskinrent från Norrtvätt.
+
+37. Ein kleines skandinavisches Unternehmen, das Tabletten für Haushalte mit Tieren macht, keine Bleiche mit etwas Parfüm.
+   (sv 144.3 s) Ett litet nordiskt företag som gör tabletter just för hem med djur, inte blekmedel med lite parfym i.
+
+38. Drei Enzyme, die genau den Belag abbauen, den Tierhalter haben.
+   (sv 150.9 s) Tre enzymer som bryter ner precis den beläggning som djurägare har.
+
+39. Ich habe zwei Hunde, die stark haaren, also war das genau das, was ich brauchte.
+   (sv 155.3 s) Jag har två hundar som fäller mycket, så det var precis det jag behövde.
+
+40. Ich legte eine Tablette ein und startete ein heißes Programm.
+   (sv 159.7 s) Jag släppte i en tablett och körde ett varmt program.
+
+41. Am nächsten Morgen öffnete ich die Tür.
+   (sv 162.8 s) Nästa morgon öppnade jag luckan.
+
+42. Kein Lavendel, keine Meeresbrise. Gar nichts.
+   (sv 165.1 s) Ingen lavendel, ingen havsbris. Ingenting.
+
+43. Nach einem Jahr mit Reinigern, die nie dafür gemacht waren, war nichts das erste ehrliche Ergebnis, das ich bekam.
+   (sv 168.9 s) Efter ett år med rengörare som aldrig var gjorda för det här var ingenting det första ärliga resultatet jag fått.
+
+44. Dann wusch ich die Decke vom Hund, nur mit normalem Waschmittel in einer sauberen Maschine.
+   (sv 176.1 s) Sen tvättade jag hundens filt, bara med vanligt tvättmedel i en ren maskin.
+
+45. Ich nahm sie raus und drückte mein ganzes Gesicht hinein.
+   (sv 180.8 s) Tog ut den och borrade ner ansiktet i den.
+
+46. Sauber. Wirklich richtig sauber.
+   (sv 183.8 s) Ren. På riktigt ren.
+
+47. Nicht sauber für drei Tage, bis der Geruch zurückkommt.
+   (sv 186.0 s) Inte ren i tre dagar tills lukten kommer tillbaka.
+
+48. Jetzt sind zwei Monate vergangen, eine Tablette im Monat, und der Geruch ist nicht zurück.
+   (sv 189.4 s) Nu har det gått två månader med en tablett i månaden, och lukten har inte kommit tillbaka.
+
+49. Nicht, weil ich eine bessere Version meines alten Mittels fand.
+   (sv 194.9 s) Inte för att jag hittade en bättre variant av det jag använde.
+
+50. Sondern weil ich endlich etwas fand, das für Haushalte mit Tieren gemacht ist.
+   (sv 198.1 s) Utan för att jag till slut hittade något som är gjort för hem med djur.
+
+51. Hör auf, Reiniger zu kaufen, die für Haushalte ohne Tiere gemacht sind.
+   (sv 202.1 s) Sluta köpa rengörare som är gjorda för hem utan djur.
+
+52. MachineClean von ScandiWash ist für Haushalte mit Tieren gemacht, und das benutze ich jetzt.
+   (sv 206.3 s) Maskinrent från Norrtvätt är gjord för hem med djur, och det är den jag använder nu.
+
+53. Gerade ist Sale: vier Packungen mit fünfundfünfzig Prozent Rabatt und Gratisversand.
+   (sv 211.6 s) Just nu är det rea: fyra paket till halva priset, och fri frakt.
+
+54. Die Tablette entkalkt auch die Maschine und passt in jede Waschmaschine.
+   (sv 216.7 s) Tabletten avkalkar också maskinen och passar alla tvättmaskiner.
+
+55. Du kannst sie dreißig Tage testen, sonst bekommst du dein Geld zurück.
+   (sv 221.1 s) Du kan prova i trettio dagar, annars får du pengarna tillbaka.
+
+56. Klick auf den Link, bevor das Angebot endet.
+   (sv 224.8 s) Klicka på länken innan erbjudandet tar slut.

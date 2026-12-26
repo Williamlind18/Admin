@@ -1,0 +1,188 @@
+# ScandiWash MachineClean – b4-C2 – Español
+# Varje mening på español med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. La dueña usaba limpiador de lavadoras cada mes, pero el olor a humedad volvía igual.
+   (sv 0.1 s) Ägaren körde maskinrengörare varje månad men den unkna lukten kom ändå tillbaka.
+
+2. Lo arreglé en treinta segundos, y ahora nunca vuelve a comprar esas cosas.
+   (sv 5.6 s) Jag fixade det på trettio sekunder och nu köper hon aldrig sånt igen.
+
+3. Llevo diecinueve años reparando lavadoras y he desmontado más de mil.
+   (sv 9.7 s) Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.
+
+4. El mes pasado, una clienta me pidió que me llevara la suya y la tirara.
+   (sv 14.3 s) Förra månaden bad en kund mig att ta hennes och slänga den.
+
+5. Solo tenía tres años, pero todo lo que lavaba olía a humedad.
+   (sv 18.2 s) Den var bara tre år gammal men allt hon tvättade luktade unket.
+
+6. Toallas, la ropa de los niños y las mantas del perro.
+   (sv 22.5 s) Handdukar, barnens kläder och hundens filtar.
+
+7. Había probado todo lo de la estantería y ya no podía más.
+   (sv 25.8 s) Hon hade testat allt i hyllan och orkade inte mer.
+
+8. Quería comprar una nueva y olvidarse de esta.
+   (sv 29.6 s) Hon ville köpa en ny och glömma att den här funnits.
+
+9. En vez de desguazarla, la abro y te enseño por qué la ropa nunca quedaba limpia.
+   (sv 33.1 s) I stället för att skrota den öppnar jag den och visar varför tvätten aldrig blev ren.
+
+10. Primero quitamos el panel.
+   (sv 37.9 s) Först tar vi av panelen.
+
+11. Esta es la cuba exterior, la pared detrás del tambor.
+   (sv 39.9 s) Det här är yttertrumman, väggen bakom trumman.
+
+12. Cada lavado manda agua por el hueco entre los dos.
+   (sv 43.2 s) Varje tvätt skickar vatten genom glipan mellan dem.
+
+13. Pero aquí no llega ni una esponja ni un programa de limpieza.
+   (sv 46.8 s) Men ytorna här når varken svamp eller rengöringsprogram.
+
+14. Vienen selladas de fábrica, y con mascotas pasa esto.
+   (sv 50.6 s) De är förseglade från fabriken och med husdjur händer det här.
+
+15. El detergente y el suavizante dejan una película pegajosa en todo.
+   (sv 54.4 s) Tvätt- och sköljmedel lämnar en kladdig hinna på varje yta.
+
+16. Los pelos se quedan pegados en esa película.
+   (sv 58.5 s) Djurhåren fastnar i hinnan och sitter kvar.
+
+17. La caspa y la grasa se acumulan encima, y las bacterias se alimentan de todo.
+   (sv 61.7 s) Mjäll och hudfett lägger sig ovanpå och bakterierna äter av allt.
+
+18. ¿Ves esa capa marrón que lo cubre absolutamente todo?
+   (sv 66.3 s) Ser du det brunaktiga lagret som täcker allt?
+
+19. No es suciedad, es un escudo que la colonia ha construido sobre sí misma.
+   (sv 69.4 s) Det är inte smuts, det är en sköld som kolonin byggt över sig själv.
+
+20. Los profesionales lo llaman biopelícula.
+   (sv 73.2 s) Proffsen kallar det biofilm.
+
+21. Está viva, está blindada y ha sobrevivido a cada lavado.
+   (sv 75.7 s) Den lever, den är pansrad och har överlevt varenda tvätt.
+
+22. Cada programa manda el agua directamente a través de esa capa.
+   (sv 79.8 s) Varje program skickar vatten rakt igenom beläggningen.
+
+23. Por eso volvía el olor, por mucho que limpiara todas las partes que veía.
+   (sv 83.4 s) Därför kom lukten tillbaka, hur ofta hon än rengjorde delarna hon såg.
+
+24. Y ahora, lo que me dejó de piedra.
+   (sv 89.6 s) Och nu kommer det som fick mig.
+
+25. Me enseñó el armario encima de la lavadora, y estaba lleno.
+   (sv 91.3 s) Hon visade mig skåpet ovanför maskinen och det var fullt.
+
+26. Limpiador de lavadoras, quitamanchas, vinagre, bicarbonato, todo lo que hay que usar.
+   (sv 95.1 s) Maskinrengörare, fläckborttagare, ättika, bikarbonat, allt man ska använda.
+
+27. Y aquí viene la clave.
+   (sv 100.3 s) Och här är grejen.
+
+28. Lee con calma las etiquetas de los productos en la tienda.
+   (sv 101.8 s) Läs etiketterna i butiken.
+
+29. La mayoría se basa en lo mismo: blanqueador de oxígeno.
+   (sv 105.4 s) De flesta bygger på samma ämne, syreblekmedel.
+
+30. Sirve para restos superficiales, cal y restos de jabón.
+   (sv 109.2 s) De hjälper mot ytliga rester, kalk och tvålrester.
+
+31. Pero no puede con una película de proteína y grasa llena de pelo de mascota.
+   (sv 113.2 s) Men de klarar inte en hinna av protein och fett full av djurhår.
+
+32. Mes tras mes, solo pasaban por encima del escudo.
+   (sv 117.5 s) Månad efter månad sköljde de bara över skölden.
+
+33. No era culpa suya, nada en ese armario estaba hecho para esto.
+   (sv 121.0 s) Det var inte hennes fel, inget i det där skåpet var gjort för det här.
+
+34. Lo que de verdad rompe esta capa no es otro blanqueador más.
+   (sv 125.2 s) Det som bryter isär den här beläggningen är inte ännu ett blekmedel.
+
+35. Son las enzimas.
+   (sv 130.3 s) Det är enzymer.
+
+36. No solo pasan por encima de la capa como todo lo demás que pruebas.
+   (sv 131.8 s) De sköljer inte bara över lagret som allt annat du testar.
+
+37. La descomponen poco a poco, y cada enzima se encarga de su propia capa.
+   (sv 135.8 s) De bryter ner det bit för bit och varje enzym tar ett eget lager.
+
+38. Así que lo probé en esta lavadora: una pastilla de enzimas, un programa caliente, nada más.
+   (sv 140.8 s) Så jag testade på den här maskinen, en enzymtablett, ett varmt program, inget annat.
+
+39. Mientras funcionaba, dentro pasaba esto.
+   (sv 146.0 s) Medan programmet gick hände det här där inne.
+
+40. La mezcla ataca las sustancias pegadas a la capa.
+   (sv 148.6 s) Blandningen angriper ämnena som sitter fast i beläggningen.
+
+41. La amilasa deshace la película pegajosa que lo une todo.
+   (sv 152.2 s) Amylas tar hand om den kladdiga hinnan som håller ihop allt.
+
+42. La proteasa se encarga de la proteína, es decir, de los pelos.
+   (sv 155.7 s) Proteas tar hand om proteinet, alltså djurhåren.
+
+43. Y la lipasa se encarga de la grasa de la que viven las bacterias.
+   (sv 159.0 s) Och lipas tar hand om fettet som bakterierna lever av.
+
+44. Una rompe la película, otra ataca la proteína y otra corta la grasa.
+   (sv 162.2 s) En bryter hinnan, en angriper proteinet och en skär igenom fettet.
+
+45. Mira ahora lo que salió en el agua de desagüe.
+   (sv 166.8 s) Titta nu på vad som kom ut i avloppsvattnet.
+
+46. Tres años de lo que viste detrás del panel, deshaciéndose y saliendo con el agua.
+   (sv 169.2 s) Tre år av det du såg bakom panelen, som bryts isär och spolas ut.
+
+47. Así que la abrí otra vez para verlo yo mismo.
+   (sv 173.6 s) Så jag öppnade den igen för att se själv.
+
+48. El mismo panel, la misma cuba exterior.
+   (sv 175.9 s) Samma panel, samma yttertrumma.
+
+49. Mírala ahora.
+   (sv 178.3 s) Titta på den nu.
+
+50. Una pastilla y un programa caliente lograron lo que ningún otro producto pudo.
+   (sv 179.4 s) En tablett och ett varmt program fixade det som inga andra medel kunde rubba.
+
+51. Así que recuperó la lavadora que quería desguazar.
+   (sv 184.0 s) Så maskinen hon ville skrota fick hon tillbaka.
+
+52. Lavó toallas y me llamó al día siguiente: no olían absolutamente a nada.
+   (sv 186.9 s) Hon tvättade handdukar och ringde dagen efter, de luktade absolut ingenting.
+
+53. Por primera vez en tres años.
+   (sv 191.7 s) Första gången på tre år.
+
+54. Creía que la lavadora estaba muerta, pero nunca le pasó nada.
+   (sv 193.5 s) Hon trodde att maskinen var död men det var aldrig något fel på den.
+
+55. Solo había algo viviendo dentro, y esta pequeña pastilla lo echó de ahí.
+   (sv 197.0 s) Det var bara något som levde i den och den här lilla tabletten vräkte ut det.
+
+56. Ahora usa una pastilla al mes para que nunca vuelva a aparecer.
+   (sv 201.5 s) Nu kör hon en tablett i månaden så att det aldrig kommer tillbaka.
+
+57. La pastilla se llama MachineClean, de ScandiWash.
+   (sv 205.8 s) Tabletten heter Maskinrent, från svenska Norrtvätt.
+
+58. Tres enzimas, hechas para hogares con mascotas.
+   (sv 209.5 s) Tre enzymer, gjorda för hem med husdjur.
+
+59. Más de quince mil clientes ya se han cambiado a ella.
+   (sv 212.9 s) Över femton tusen kunder har redan bytt.
+
+60. Ahora mismo tienes cuatro paquetes al precio de dos y envío gratis.
+   (sv 216.2 s) Just nu får du fyra paket för priset av två och fri frakt.
+
+61. Si no funciona, te devolvemos el dinero en treinta días, sin preguntas.
+   (sv 220.1 s) Fungerar den inte får du pengarna tillbaka inom trettio dagar, inga frågor.
+
+62. Haz clic en el enlace de abajo y asegura la oferta mientras dure.
+   (sv 224.3 s) Klicka på länken och säkra erbjudandet medan det gäller.

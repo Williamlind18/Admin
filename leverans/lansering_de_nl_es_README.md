@@ -193,3 +193,56 @@ samma priser som Nederländerna.
 - `de A5C4: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.48 s`
 - `nl A5C4: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.42 s`
 - `es A5C4: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.35 s`
+
+## De fyra vinnarna som saknades (2026-12-26)
+
+Lanseringssetet innehåller bara tre av de sju svenska vinnarna (A1 C1–C3). I Danmarks första lansering låg alla sju i
+A1 - Hero, så de fyra som saknades är nu gjorda på tyska, nederländska och spanska: b4 C2, b5 C2, b5.1 C3 och b5 C5.
+Belgien använder de nederländska filerna.
+
+| Svensk vinnare | Annons | Tyska | Nederländska (NL + BE) | Spanska | Längd | Röst |
+|---|---|---|---|---|---|---|
+| b4 C2 | teknikern plockar isär maskinen (video22) | [mp4](lansering_de/scandiwash_de_b4-C2.mp4) · [srt](lansering_de/scandiwash_de_b4-C2.srt) | [mp4](lansering_nl/scandiwash_nl_b4-C2.mp4) · [srt](lansering_nl/scandiwash_nl_b4-C2.srt) | [mp4](lansering_es/scandiwash_es_b4-C2.mp4) · [srt](lansering_es/scandiwash_es_b4-C2.srt) | 3:48 | man |
+| b5 C2 | reparatören med 6 000 maskiner | [mp4](lansering_de/scandiwash_de_b5-C2.mp4) · [srt](lansering_de/scandiwash_de_b5-C2.srt) | [mp4](lansering_nl/scandiwash_nl_b5-C2.mp4) · [srt](lansering_nl/scandiwash_nl_b5-C2.srt) | [mp4](lansering_es/scandiwash_es_b5-C2.mp4) · [srt](lansering_es/scandiwash_es_b5-C2.srt) | 3:30 | man |
+| b5.1 C3 | tre enzymer, kvinnan berättar | [mp4](lansering_de/scandiwash_de_b5.1-C3.mp4) · [srt](lansering_de/scandiwash_de_b5.1-C3.srt) | [mp4](lansering_nl/scandiwash_nl_b5.1-C3.mp4) · [srt](lansering_nl/scandiwash_nl_b5.1-C3.srt) | [mp4](lansering_es/scandiwash_es_b5.1-C3.mp4) · [srt](lansering_es/scandiwash_es_b5.1-C3.srt) | 3:51 | kvinna |
+| b5 C5 | kort mekanism, Maskinrent 9 | [mp4](lansering_de/scandiwash_de_b5-C5.mp4) · [srt](lansering_de/scandiwash_de_b5-C5.srt) | [mp4](lansering_nl/scandiwash_nl_b5-C5.mp4) · [srt](lansering_nl/scandiwash_nl_b5-C5.srt) | [mp4](lansering_es/scandiwash_es_b5-C5.mp4) · [srt](lansering_es/scandiwash_es_b5-C5.srt) | 0:53 | kvinna |
+
+Manus: `lansering_<språk>/manus/manus_<b4-C2|b5-C2|b5.1-C3|b5-C5>_<språk>.txt` (varje mening med den svenska under).
+
+- **Röster:** samma som resten av lanseringen. Män: tyska `inzbTRMKB7JEaLokwrKF`, nederländska `BZdeEs9ayOMivWcWr625`, spanska
+  `c1HmLEN9ln5qW5nOniQe`. Kvinnor (samma som A2 C5): tyska `kci7CEkhNFs9kjXD4aXB`, nederländska `uKlikBmuMtMwrKBHRTcm`, spanska
+  `SdDPiiwFAKikTY1Qi7IQ`. ElevenLabs `eleven_v4`, ett stycke per tagning, flödet `RFIZE4ER3L9CSzrrUdlP`.
+- **Erbjudandet:** b4 C2 och b5 C5 säger "fyra paket för priset av två" (fyrpacket 89,95 € ≈ två enstaka paket, som i A1 C2),
+  b5 C5 också "89,95 € för fyra års ren tvätt". b5 C2 säger "upp till 55 %". b5.1 C3 säger "fyra paket med 55 % rabatt".
+- **b5 C2:s företagsrad:** den svenska säger att Norrtvätt "bara gör just den här produkten". ScandiWash säljer fler produkter,
+  så raden blev "ett litet företag som själva har hund och gjorde den för hem med husdjur".
+- **Bild:**
+  - b4 C2: den svenska filmen med den textfria (Vmake) bara där de svenska undertexterna låg (hooken högst upp 0–9,6 s,
+    sedan y ≈ 0,714), vald per bildruta. Den nya textfria `textfri_b4-C2` (Vmake, 23 dec) har också suddat ut text på
+    förpackningar (t.ex. Affresh-loggan 93–109 s); här syns förpackningarna som i originalet.
+    Hookens undertexter ligger högst upp som i den svenska.
+  - b5 C2: `textfri_b5-C2` med VORHER/NACHHER, VOOR/NA och ANTES/DESPUÉS i de tomma vita rutorna (161,6–164,5 s) och
+    ScandiWash-bilden med två förpackningar från 204,6 s till slutet (i stället för de två Maskinrent-förpackningarna).
+  - b5.1 C3: `textfri_b5.1-C3` med en slutbild på respektive språk från 227,5 s (samma upplägg som den svenska: betyg,
+    SCANDIWASH, förpackningen, SALE/UITVERKOOP/REBAJAS, 4 paket −55 % och fri frakt, 30 dagar, knapp). Två korta
+    ställen där Vmake suddat bort bild (Oxi-förpackningen 21,2 s och enzymgrafiken 128,3–129,5 s) är tillbakalagda ur den
+    svenska filmen.
+  - b5 C5: `textfri_b5-C5`, Affresh-påsen 15,3–16,6 s tillbakalagd ur den svenska filmen.
+- **Musik:** `musik_vinnare/musik_<annons>.mp3` i samma läge och nivå som den svenska; b5.1 C3-bädden loopas var 136,0 s.
+  Ljudnivån matchad mot den svenska (cirka −15 LUFS).
+- **Undertexter:** samma höjd som de svenska (b4 C2 0,714 och hooken 0,255, b5 C2 0,652, b5.1 C3 0,645, b5 C5 0,75).
+
+### Flödesspärr för de fyra vinnarna (`check_vo_flow`)
+
+- `de b4-C2: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.49 s`
+- `nl b4-C2: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.44 s`
+- `es b4-C2: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.32 s`
+- `de b5-C2: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.29 s`
+- `nl b5-C2: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.45 s`
+- `es b5-C2: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.47 s`
+- `de b5.1-C3: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.42 s`
+- `nl b5.1-C3: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.41 s`
+- `es b5.1-C3: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.38 s`
+- `de b5-C5: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.16 s`
+- `nl b5-C5: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.23 s`
+- `es b5-C5: OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.27 s`

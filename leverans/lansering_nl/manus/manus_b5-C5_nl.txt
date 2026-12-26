@@ -1,0 +1,41 @@
+# ScandiWash MachineClean – b5-C5 – Nederlands
+# Varje mening på nederlands med den svenska meningen under (samma ordning som den svenska .srt-filen).
+
+1. Waarom werkt MachineClean wel, terwijl andere middelen na drie dagen al stoppen met werken?
+   (sv 0.1 s) Varför funkar Maskinrent när andra slutar verka efter tre dagar?
+
+2. Alfa-amylase, protease en lipase.
+   (sv 5.2 s) Alfa-amylas, proteas och lipas.
+
+3. Drie enzymen die de andere middelen missen.
+   (sv 8.2 s) Tre enzymer som de andra saknar.
+
+4. Dierenhaar, huidschilfers en vet vormen een aanslag die gewone middelen gewoon niet aankunnen.
+   (sv 11.0 s) Djurhår, mjäll och fett bildar en beläggning som vanliga medel inte klarar.
+
+5. Alle grote merken gebruiken daarvoor zuurstofbleek.
+   (sv 16.4 s) Alla stora märken använder syreblekmedel.
+
+6. Zonder huisdieren werkt dat prima, maar met huisdieren komt de geur steeds terug.
+   (sv 19.9 s) Utan husdjur funkar det, men med husdjur kommer lukten tillbaka.
+
+7. MachineClean is speciaal gemaakt voor eiwit van huisdieren.
+   (sv 24.7 s) Maskinrent är gjord för protein från husdjur.
+
+8. Drie enzymen: alfa-amylase, protease en lipase.
+   (sv 27.9 s) Tre enzymer: alfa-amylas, proteas och lipas.
+
+9. Ze breken precies de aanslag af die de geur veroorzaakt.
+   (sv 32.5 s) De bryter ner beläggningen som ger lukten.
+
+10. Meerdere huisdieren of een hond die flink verhaart? Dan is het voor jou gemaakt.
+   (sv 35.5 s) Flera husdjur eller en hund som fäller? Då är den gjord för dig.
+
+11. Nu geldt: koop er twee, krijg er twee gratis bij, plus gratis verzending.
+   (sv 40.0 s) Just nu: köp två, få två på köpet, och fri frakt.
+
+12. Negenentachtig euro vijfennegentig voor vier jaar schone was.
+   (sv 44.9 s) 999 kronor för fyra års ren tvätt.
+
+13. Klik op de link en bestel het nu.
+   (sv 49.0 s) Klicka på länken och beställ nu.

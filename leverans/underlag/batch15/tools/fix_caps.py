@@ -28,7 +28,7 @@ def ts(t): return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 def sec(s): h, m, x = s.split(':'); return int(h) * 3600 + int(m) * 60 + float(x)
 clean = lambda w: re.sub(r'[.,;:]$', '', w)
 _rx = int(next(l for l in L if l.startswith('PlayResX')).split(':')[1]); _ry = int(next(l for l in L if l.startswith('PlayResY')).split(':')[1])
-size = round(92 * _ry / 1920); y = round(0.75 * _ry); X = _rx // 2
+size = round(92 * _rx / 1080 * (0.9 if _ry / _rx < 1.5 else 1.0)); y = round(0.75 * _ry); X = _rx // 2
 drop = []; new = []
 for s in sent:
     if s['text'] not in FIX: continue

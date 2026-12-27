@@ -1,0 +1,423 @@
+1
+00:00:00,100 --> 00:00:02,120
+Jag har hämtat tvättmaskiner till skroten
+
+2
+00:00:02,100 --> 00:00:04,010
+som inte hade ett enda fel.
+
+3
+00:00:04,120 --> 00:00:05,320
+De luktade bara.
+
+4
+00:00:05,460 --> 00:00:07,320
+Och det går att få bort på ett enda
+
+5
+00:00:07,460 --> 00:00:07,840
+program.
+
+6
+00:00:07,980 --> 00:00:10,450
+Jag har lagat tvättmaskiner i nitton år
+
+7
+00:00:10,510 --> 00:00:12,500
+och plockat isär över tusen.
+
+8
+00:00:12,720 --> 00:00:14,940
+Förra månaden ringde ett par och bad mig
+
+9
+00:00:14,880 --> 00:00:16,620
+bära ut deras gamla maskin.
+
+10
+00:00:16,840 --> 00:00:19,580
+Den nya var redan beställd, för åtta tusen
+
+11
+00:00:19,560 --> 00:00:21,800
+kronor, med leverans på fredagen.
+
+12
+00:00:22,050 --> 00:00:23,750
+Den gamla var fyra år.
+
+13
+00:00:23,891 --> 00:00:25,980
+Jag frågade vad det var för fel på den.
+
+14
+00:00:26,188 --> 00:00:28,928
+Inget, sa mannen, men allt vi tvättar
+
+15
+00:00:28,868 --> 00:00:30,138
+luktar unket.
+
+16
+00:00:30,268 --> 00:00:33,288
+Handdukarna, lakanen och hundens filtar.
+
+17
+00:00:33,428 --> 00:00:36,218
+Hans fru öppnade skåpet ovanför maskinen.
+
+18
+00:00:36,428 --> 00:00:39,648
+Maskintabletter, syrepulver, ättika och
+
+19
+00:00:39,628 --> 00:00:41,948
+bikarbonat, allt man ska använda.
+
+20
+00:00:42,128 --> 00:00:44,598
+De hade lagt flera hundra kronor om året
+
+21
+00:00:44,538 --> 00:00:45,558
+på det där skåpet.
+
+22
+00:00:45,838 --> 00:00:48,338
+Lukten försvann en dag eller två, och kom
+
+23
+00:00:48,318 --> 00:00:49,198
+sen tillbaka.
+
+24
+00:00:49,400 --> 00:00:51,228
+Så de hade bestämt sig för att det var
+
+25
+00:00:51,264 --> 00:00:52,773
+maskinen som var slut.
+
+26
+00:00:53,003 --> 00:00:55,803
+Ge mig en dag innan ni bär ut den, sa jag.
+
+27
+00:00:55,943 --> 00:00:57,853
+Kostar det något, frågade han.
+
+28
+00:00:58,073 --> 00:00:59,993
+Ungefär en tjuga, sa jag.
+
+29
+00:01:00,153 --> 00:01:01,593
+Sen tog jag av panelen.
+
+30
+00:01:01,833 --> 00:01:04,493
+Det här är yttertrumman, väggen bakom
+
+31
+00:01:04,433 --> 00:01:05,673
+trumman som snurrar.
+
+32
+00:01:05,913 --> 00:01:08,333
+Varje tvätt spolar vatten här, men ingen
+
+33
+00:01:08,313 --> 00:01:11,093
+svamp och inget rengöringsprogram når hit.
+
+34
+00:01:11,213 --> 00:01:12,953
+Den är förseglad från fabriken.
+
+35
+00:01:13,093 --> 00:01:15,493
+Och i ett hem med hund händer det här.
+
+36
+00:01:15,713 --> 00:01:17,973
+Tvättmedel och sköljmedel lämnar en
+
+37
+00:01:17,953 --> 00:01:19,813
+kladdig film överallt.
+
+38
+00:01:19,953 --> 00:01:22,613
+Hundhåren fastnar i filmen, och mjäll och
+
+39
+00:01:22,673 --> 00:01:24,363
+hudfett lägger sig ovanpå.
+
+40
+00:01:24,633 --> 00:01:27,173
+Sen flyttar bakterierna in, och för dem är
+
+41
+00:01:27,153 --> 00:01:28,463
+allt det där mat.
+
+42
+00:01:28,673 --> 00:01:30,853
+Ser du det brungula lagret som täcker
+
+43
+00:01:30,833 --> 00:01:31,253
+allt?
+
+44
+00:01:31,393 --> 00:01:33,353
+Proffsen kallar det biofilm.
+
+45
+00:01:33,593 --> 00:01:35,973
+Maskinen var aldrig trasig, den var bara
+
+46
+00:01:35,953 --> 00:01:36,923
+igenväxt.
+
+47
+00:01:37,063 --> 00:01:39,113
+Och samma sak hade hänt med den nya.
+
+48
+00:01:39,363 --> 00:01:41,783
+Samma hund, samma filtar och samma
+
+49
+00:01:41,763 --> 00:01:42,563
+tvättmedel.
+
+50
+00:01:42,723 --> 00:01:45,303
+Om ett par år hade de stått där igen, åtta
+
+51
+00:01:45,363 --> 00:01:46,813
+tusen kronor fattigare.
+
+52
+00:01:47,043 --> 00:01:49,143
+Så vi hade köpt samma problem en gång
+
+53
+00:01:49,123 --> 00:01:50,373
+till, sa mannen.
+
+54
+00:01:50,613 --> 00:01:51,653
+Ja, sa jag.
+
+55
+00:01:51,813 --> 00:01:54,393
+Lukten sitter inte i maskinens ålder, den
+
+56
+00:01:54,373 --> 00:01:55,643
+sitter i beläggningen.
+
+57
+00:01:55,783 --> 00:01:58,313
+Sen läste jag etiketterna i skåpet högt.
+
+58
+00:01:58,453 --> 00:02:00,603
+De flesta bygger på samma ämne,
+
+59
+00:02:00,583 --> 00:02:02,413
+syrebaserat blekmedel.
+
+60
+00:02:02,593 --> 00:02:04,743
+Det klarar ytrester och kalk.
+
+61
+00:02:04,893 --> 00:02:07,793
+Men inte en film av protein och fett, full
+
+62
+00:02:07,773 --> 00:02:08,803
+av hundhår.
+
+63
+00:02:09,053 --> 00:02:11,473
+Månad efter månad hade de sköljt över
+
+64
+00:02:11,413 --> 00:02:13,473
+skölden och lämnat bakterierna kvar.
+
+65
+00:02:13,653 --> 00:02:16,113
+Det var inte deras fel, inget i skåpet var
+
+66
+00:02:16,093 --> 00:02:16,973
+gjort för det här.
+
+67
+00:02:17,113 --> 00:02:19,633
+Det som bryter ner sånt här är enzymer.
+
+68
+00:02:19,853 --> 00:02:22,073
+Så jag la en enzymtablett i trumman och
+
+69
+00:02:22,026 --> 00:02:24,233
+körde ett varmt program, inget annat.
+
+70
+00:02:24,573 --> 00:02:26,833
+Amylas tar den kladdiga filmen som håller
+
+71
+00:02:26,813 --> 00:02:27,613
+ihop allt.
+
+72
+00:02:27,893 --> 00:02:30,883
+Proteas tar proteinet, alltså hundhåren.
+
+73
+00:02:31,000 --> 00:02:33,073
+Och lipas tar det feta lagret som
+
+74
+00:02:33,106 --> 00:02:34,303
+bakterierna lever av.
+
+75
+00:02:34,503 --> 00:02:36,213
+Titta på vattnet som kom ut.
+
+76
+00:02:36,423 --> 00:02:38,883
+Fyra år av det du såg bakom panelen,
+
+77
+00:02:38,943 --> 00:02:40,713
+nedbrutet och utspolat.
+
+78
+00:02:40,853 --> 00:02:42,383
+Sen öppnade jag den igen.
+
+79
+00:02:42,603 --> 00:02:44,873
+Samma panel, samma yttertrumma.
+
+80
+00:02:45,003 --> 00:02:45,623
+Titta nu.
+
+81
+00:02:45,803 --> 00:02:48,383
+Inga reservdelar, bara en tablett och ett
+
+82
+00:02:48,363 --> 00:02:49,263
+varmt program.
+
+83
+00:02:49,513 --> 00:02:51,773
+Mannen ringde butiken samma eftermiddag
+
+84
+00:02:51,753 --> 00:02:53,223
+och avbeställde den nya.
+
+85
+00:02:53,433 --> 00:02:55,213
+Dagen efter ringde hans fru.
+
+86
+00:02:55,353 --> 00:02:58,173
+Handdukarna luktade ingenting alls, för
+
+87
+00:02:58,153 --> 00:03:00,053
+första gången på flera år.
+
+88
+00:03:00,193 --> 00:03:02,613
+Nu kör de en tablett i månaden, så att
+
+89
+00:03:02,593 --> 00:03:04,543
+beläggningen aldrig kommer tillbaka.
+
+90
+00:03:04,723 --> 00:03:06,823
+Maskinen de skulle slänga står kvar i
+
+91
+00:03:06,763 --> 00:03:07,623
+tvättstugan.
+
+92
+00:03:07,790 --> 00:03:10,023
+Och de åtta tusen kronorna ligger kvar på
+
+93
+00:03:10,003 --> 00:03:10,663
+kontot.
+
+94
+00:03:10,953 --> 00:03:13,453
+Tabletten heter Maskinrent och kommer från
+
+95
+00:03:13,393 --> 00:03:14,713
+svenska Norrtvätt.
+
+96
+00:03:14,993 --> 00:03:17,583
+Tre enzymer, gjorda för hem med husdjur.
+
+97
+00:03:17,713 --> 00:03:20,483
+Över femtontusen kunder har redan bytt.
+
+98
+00:03:20,623 --> 00:03:23,123
+Just nu får du fyra paket för priset av
+
+99
+00:03:23,103 --> 00:03:24,763
+två, med fri frakt.
+
+100
+00:03:24,903 --> 00:03:27,603
+Det räcker i fyra år och kostar en bråkdel
+
+101
+00:03:27,543 --> 00:03:28,483
+av en ny maskin.
+
+102
+00:03:28,666 --> 00:03:30,506
+Märker du ingen skillnad inom trettio
+
+103
+00:03:30,491 --> 00:03:32,406
+dagar får du pengarna tillbaka.
+
+104
+00:03:32,541 --> 00:03:35,081
+Så innan du köper en ny tvättmaskin, testa
+
+105
+00:03:35,021 --> 00:03:35,741
+en tablett.
+
+106
+00:03:35,914 --> 00:03:38,191
+Klicka på länken medan erbjudandet gäller.

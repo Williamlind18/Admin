@@ -1,0 +1,136 @@
+0 -0.10 L 30.49  # ny maskin i plast, uppackning
+0 0.57 L 77.45  # ny maskin i plast, uppackning
+0 1.59 L 23.97  # ny maskin i plast, uppackning
+1 0.00 N 15.97  # teknikern med paret
+1 0.49 M 285.92  # teknikern med paret
+2 0.00 E 190.10  # maskinen
+2 1.06 N 225.85  # maskinen
+3 0.00 E 7.30  # teknikern
+3 1.32 E 8.50  # teknikern
+3 3.39 W 16.93  # teknikern
+4 0.00 E 10.40  # teknikern vid maskinen
+4 1.63 E 12.10  # teknikern vid maskinen
+4 3.02 V 26.62  # teknikern vid maskinen
+5 0.00 L 96.72  # säljaren i butiken, ny maskin
+5 3.48 X 192.18  # säljaren i butiken, ny maskin
+6 0.00 F 19.37  # trumman
+6 1.06 V 23.02  # trumman
+7 0.00 V 13.02  # trumman
+7 1.04 Y 268.98  # trumman
+8 0.00 K 177.00  # mannen och kvinnan
+8 2.56 K 174.50  # mannen och kvinnan
+9 0.00 E 20.36  # tvätt
+9 1.70 B 129.25  # tvätt
+10 0.00 E 88.76  # medlen
+11 0.00 E 93.50  # medlen
+11 1.63 E 95.20  # medlen
+11 3.66 M 28.75  # medlen
+11 4.67 N 233.78  # medlen
+12 0.00 D 45.20  # hyllan
+12 2.60 D 47.76  # hyllan
+13 0.00 E 105.00  # trumma
+13 1.21 N 212.52  # trumma
+13 2.48 N 213.75  # trumma
+14 0.00 E 22.10  # teknikern
+14 2.08 E 24.00  # teknikern
+15 0.00 E 28.76  # teknikern vid maskinen
+16 0.00 K 171.53  # mannen
+16 1.03 K 167.23  # mannen
+17 0.00 E 195.30  # tabletten mellan fingrarna
+17 0.79 T 195.48  # tabletten mellan fingrarna
+18 0.00 E 33.80  # panelen av
+18 1.06 E 35.00  # panelen av
+19 0.00 E 36.00  # yttertrumman
+19 1.13 E 37.20  # yttertrumman
+20 0.00 E 43.76  # trumman
+20 2.57 W 65.05  # trumman
+21 0.00 E 47.10  # förseglad
+22 0.00 E 49.46  # hunden i soffan
+22 0.53 Y 256.12  # hunden i soffan
+23 0.00 E 50.06  # film
+23 1.84 E 51.90  # film
+23 2.82 W 61.75  # film
+24 0.00 E 52.90  # hår, mjäll
+24 1.93 T 69.22  # hår, mjäll
+24 3.37 Y 78.18  # hår, mjäll
+25 0.00 E 62.50  # bakterier
+25 1.47 T 100.98  # bakterier
+25 2.61 N 222.98  # bakterier
+26 0.00 E 65.76  # brungult
+26 1.40 E 117.75  # brungult
+27 0.00 E 70.00  # biofilm
+28 0.00 E 76.10  # beläggning
+28 1.46 E 77.80  # beläggning
+28 2.52 B 15.08  # beläggning
+29 0.00 L 78.45  # ny maskin packas upp
+30 0.00 B 48.20  # hund, tvättmedel
+30 1.09 B 45.86  # hund, tvättmedel
+30 2.37 Q 83.84  # hund, tvättmedel
+31 0.00 L 46.93  # ny maskin
+31 0.95 B 211.62  # ny maskin
+32 0.00 N 17.67  # paret
+32 1.62 N 24.70  # paret
+32 2.51 N 23.16  # paret
+33 0.00 E 79.20  # beläggning
+34 0.00 E 81.60  # beläggning
+34 1.04 E 82.70  # beläggning
+34 2.44 E 84.16  # beläggning
+35 0.00 E 97.33  # etiketter
+35 1.20 E 87.26  # etiketter
+36 0.00 E 100.30  # blekmedel
+36 2.02 E 102.70  # blekmedel
+36 3.08 T 308.28  # blekmedel
+37 0.00 E 106.16  # rester
+37 1.21 E 107.70  # rester
+38 0.00 E 109.50  # hår, fett
+38 1.23 Q 38.88  # hår, fett
+38 2.27 E 120.70  # hår, fett
+39 0.00 E 113.00  # skölden
+39 1.13 E 114.20  # skölden
+39 2.82 B 12.98  # skölden
+40 0.00 E 115.96  # trumman
+40 1.27 E 119.50  # trumman
+40 2.40 F 118.70  # trumman
+41 0.00 E 125.76  # enzymer
+41 1.64 M 291.55  # enzymer
+42 0.00 E 138.10  # tablett, program
+42 1.36 E 139.40  # tablett, program
+42 2.98 E 140.96  # tablett, program
+43 0.00 E 143.60  # film löses
+43 1.82 E 145.30  # film löses
+44 0.00 E 146.70  # hår
+45 0.00 E 152.96  # fett
+46 0.00 E 156.10  # brunt vatten
+46 1.06 E 157.30  # brunt vatten
+47 0.00 E 159.40  # vatten, hinken
+47 1.49 E 160.80  # vatten, hinken
+47 2.98 E 162.20  # vatten, hinken
+48 0.00 E 167.90  # panelen igen
+49 0.00 E 179.20  # ren yttertrumma
+50 0.00 V 181.18  # ren
+51 0.00 E 185.20  # tvätt i maskinen
+51 1.16 E 191.36  # tvätt i maskinen
+52 0.00 M 58.07  # mannen i telefon
+52 1.09 M 149.58  # mannen i telefon
+52 2.10 M 73.32  # mannen i telefon
+53 0.00 E 186.40  # glad kvinna med handduk
+54 0.00 Q 85.71  # rena handdukar
+54 2.17 J4 0.05  # rena handdukar
+55 0.00 E 198.00  # tablett
+55 2.66 T 288.18  # tablett
+56 0.00 Y 37.62  # maskinen
+56 1.98 V 129.32  # maskinen
+57 0.00 L 92.70  # ren trumma
+57 1.94 T 247.62  # ren trumma
+58 0.00 E 213.50  # skum
+58 1.69 E 215.26  # skum
+58 2.79 F 214.16  # skum
+59 0.00 E 216.40  # glad kvinna
+59 1.78 M 297.22  # glad kvinna
+60 0.00 E 218.60  # maskinen
+60 1.56 E 220.20  # maskinen
+61 -0.28 OFFER 0.00  #
+64 0.00 M 351.18  # ny maskin
+64 1.31 M 130.35  # ny maskin
+65 0.00 E 205.56  #
+65 3.10 Y 152.65  #

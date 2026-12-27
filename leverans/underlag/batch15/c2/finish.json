@@ -1,0 +1,36 @@
+{
+ "bed": "<b15>/music/musik_b3-C3.mp3",
+ "bed_db": -23,
+ "overlays": [
+  [
+   "gfx/lab_hook_{H}.png",
+   0,
+   "hookend"
+  ],
+  [
+   "gfx/lab_rep.png",
+   "hookend",
+   "Förra månaden kom jag hem|end|0.25"
+  ],
+  [
+   "gfx/lab_nasa.png",
+   "Näsan vänjer sig|start|-0.1",
+   "Näsan vänjer sig|end|0.3"
+  ],
+  [
+   "gfx/lab_amylas.png",
+   "Alfa-amylas löser upp|start|-0.1",
+   "Proteas bryter ner|start|-0.12"
+  ],
+  [
+   "gfx/lab_proteas.png",
+   "Proteas bryter ner|start|-0.08",
+   "Och lipas tar bort|start|-0.12"
+  ],
+  [
+   "gfx/lab_lipas.png",
+   "Och lipas tar bort|start|-0.08",
+   "Och lipas tar bort|end|0.2"
+  ]
+ ]
+}

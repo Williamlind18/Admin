@@ -1,0 +1,11 @@
+{
+ "bed": "<b15>/music/musik_b1-C3.mp3",
+ "bed_ss": 40,
+ "bed_db": -23,
+ "overlays": [
+  ["gfx/lab_hook_{H}.png", 0, "hookend"],
+  ["gfx/lab_rep.png", "Jag lagar tvättmaskiner, och i hem|start|-0.12", "Jag lagar tvättmaskiner, och i hem|end|0.25"],
+  ["gfx/lab_amylas.png", "Först alfa-amylas|start|-0.1", "Först alfa-amylas|end|0.2"],
+  ["gfx/lab_svart.png", "Vattnet från första tvätten|start|-0.1", "Vattnet från första tvätten|end|0.3"]
+ ]
+}

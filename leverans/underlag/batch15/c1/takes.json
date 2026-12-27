@@ -1,0 +1,222 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "På tjugofem år har jag bara öppnat en tvättmaskin i ett hundhem som var ren.",
+   "Ren bakom trumman, där ingen kommer åt.",
+   "Jag frågade ägaren vad hon hade kört i den.",
+   "Kör du ättika eller butikens tabletter i tvättmaskinen?",
+   "En kund med två hundar gjorde ingetdera.",
+   "Och hennes maskin var den renaste jag sett på tjugofem år.",
+   "Det här kom ut ur en maskin som ägaren rengjorde varannan vecka.",
+   "Och så här såg det ut hos kunden som bara la i en tablett i månaden.",
+   "På tjugofem år hade jag aldrig sett den skillnaden."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H2",
+   "H3",
+   "H3",
+   "H3"
+  ],
+  "voice": "N",
+  "prompt": "På tjugofem år har jag bara öppnat en tvättmaskin i ett hundhem som var ren. Ren bakom trumman, där ingen kommer åt. Jag frågade ägaren vad hon hade kört i den. Kör du ättika eller butikens tabletter i tvättmaskinen? En kund med två hundar gjorde ingetdera. Och hennes maskin var den renaste jag sett på tjugofem år. Det här kom ut ur en maskin som ägaren rengjorde varannan vecka. Och så här såg det ut hos kunden som bara la i en tablett i månaden. På tjugofem år hade jag aldrig sett den skillnaden."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag lagar tvättmaskiner, och i hem med hund drar jag ut samma sörja varje vecka.",
+   "I höstas ringde en kund med två labradorer om en pump som lät illa.",
+   "Jag visste vad jag skulle hitta bakom panelen.",
+   "Jag skruvade bort den, och blev stående.",
+   "Maskinen var ren, renare än något jag sett i ett hundhem på tjugofem år.",
+   "Jag frågade vad hon hade kört i den.",
+   "Bara en sån här, en gång i månaden, sa hon.",
+   "Och så räckte hon mig en ask tabletter."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Jag lagar tvättmaskiner, och i hem med hund drar jag ut samma sörja varje vecka. I höstas ringde en kund med två labradorer om en pump som lät illa. Jag visste vad jag skulle hitta bakom panelen. Jag skruvade bort den, och blev stående. Maskinen var ren, renare än något jag sett i ett hundhem på tjugofem år. Jag frågade vad hon hade kört i den. Bara en sån här, en gång i månaden, sa hon. Och så räckte hon mig en ask tabletter."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "För så här ser det ut i alla andra.",
+   "Bakom trumman finns ett slutet utrymme som du aldrig kommer åt utan verktyg.",
+   "Vattnet rinner igenom där varje tvätt.",
+   "Det kakas igen av tvålrester, sköljmedel, kalk och hundhår.",
+   "Sköljmedlet är värst, för det lämnar en vaxig hinna som håller fast håren som lim.",
+   "Varje tvätt tar vattnet med sig flagor av sörjan, rakt in i handdukarna och hundens filt.",
+   "Den unkna lukten du inte blir av med var aldrig tvätten, det var maskinen."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "För så här ser det ut i alla andra. Bakom trumman finns ett slutet utrymme som du aldrig kommer åt utan verktyg. Vattnet rinner igenom där varje tvätt. Det kakas igen av tvålrester, sköljmedel, kalk och hundhår. Sköljmedlet är värst, för det lämnar en vaxig hinna som håller fast håren som lim. Varje tvätt tar vattnet med sig flagor av sörjan, rakt in i handdukarna och hundens filt. Den unkna lukten du inte blir av med var aldrig tvätten, det var maskinen."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Jag frågar alltid kunderna vad de har testat, och listan är densamma.",
+   "Ättika är den stora.",
+   "Den fräschar upp ytan en dag men biter inte på det feta lagret med hår.",
+   "Butikens rengöringstabletter är syreblekmedel.",
+   "Det tar tvålrester och kalk, men det är bara en femtedel av sörjan.",
+   "Håren och fettet blir kvar, så lukten är tillbaka inom en vecka.",
+   "Bikarbonat sköljer bara förbi, och klorin på gummilisten äter upp tätningarna.",
+   "Det är inte kundernas fel, inget av det är gjort för det som sitter där."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Jag frågar alltid kunderna vad de har testat, och listan är densamma. Ättika är den stora. Den fräschar upp ytan en dag men biter inte på det feta lagret med hår. Butikens rengöringstabletter är syreblekmedel. Det tar tvålrester och kalk, men det är bara en femtedel av sörjan. Håren och fettet blir kvar, så lukten är tillbaka inom en vecka. Bikarbonat sköljer bara förbi, och klorin på gummilisten äter upp tätningarna. Det är inte kundernas fel, inget av det är gjort för det som sitter där."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Så jag vände på asken hon gav mig och läste.",
+   "Inget blekmedel, utan tre enzymer.",
+   "Först alfa-amylas, som löser upp sköljmedelshinnan som håller fast allt.",
+   "Sen proteas, den viktigaste.",
+   "Hår är keratin, som naglar, och varken ättika eller syreblekmedel rår på det.",
+   "Proteas bryter ner det, så att håret sköljs ut i stället för att packas fast.",
+   "Till sist lipas, som tar bort fettet som luktbakterierna lever av.",
+   "Syreblekmedel tar en femtedel, de här tre tar resten."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Så jag vände på asken hon gav mig och läste. Inget blekmedel, utan tre enzymer. Först alfa-amylas, som löser upp sköljmedelshinnan som håller fast allt. Sen proteas, den viktigaste. Hår är keratin, som naglar, och varken ättika eller syreblekmedel rår på det. Proteas bryter ner det, så att håret sköljs ut i stället för att packas fast. Till sist lipas, som tar bort fettet som luktbakterierna lever av. Syreblekmedel tar en femtedel, de här tre tar resten."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Jag trodde inte på det förrän jag hade testat själv.",
+   "Jag tog en tablett till min värsta maskin, en frontmatare jag lagat två gånger.",
+   "Tabletten skummar upp och följer vattnet överallt, bakom trumman, in i tätningarna och ner i avloppet.",
+   "Vattnet från första tvätten var svart.",
+   "Efteråt skruvade jag bort panelen, och sörjan var nästan helt borta.",
+   "En tablett klarade det som inget annat klarat på tjugofem år."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Jag trodde inte på det förrän jag hade testat själv. Jag tog en tablett till min värsta maskin, en frontmatare jag lagat två gånger. Tabletten skummar upp och följer vattnet överallt, bakom trumman, in i tätningarna och ner i avloppet. Vattnet från första tvätten var svart. Efteråt skruvade jag bort panelen, och sörjan var nästan helt borta. En tablett klarade det som inget annat klarat på tjugofem år."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Sedan dess har jag en ask i bilen.",
+   "Veckan efter kom jag till en kund med tre schäfrar.",
+   "Hon hade slutat tvätta hundbäddarna i sin maskin, så illa luktade det.",
+   "Jag gav henne en tablett och sa: tom trumma, varmt program, och gå därifrån.",
+   "Några dagar senare fick jag ett foto: barnen under en ren filt, med en schäfer bredvid.",
+   "Hon skrev: första gången den inte luktar hundgård.",
+   "Husky, golden eller labrador, rasen spelar ingen roll."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Sedan dess har jag en ask i bilen. Veckan efter kom jag till en kund med tre schäfrar. Hon hade slutat tvätta hundbäddarna i sin maskin, så illa luktade det. Jag gav henne en tablett och sa: tom trumma, varmt program, och gå därifrån. Några dagar senare fick jag ett foto: barnen under en ren filt, med en schäfer bredvid. Hon skrev: första gången den inte luktar hundgård. Husky, golden eller labrador, rasen spelar ingen roll."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Tabletterna heter Maskinrent och kommer från svenska Norrtvätt.",
+   "De har det som de andra saknar, alla tre enzymerna tillsammans.",
+   "På en maskin som aldrig rengjorts kan du behöva köra två gånger.",
+   "Den skadar inte maskinen och är säker för enskilda avlopp.",
+   "Den funkar i både topp- och frontmatare.",
+   "Sen räcker en tablett i månaden, precis som hos kunden med den rena maskinen."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Tabletterna heter Maskinrent och kommer från svenska Norrtvätt. De har det som de andra saknar, alla tre enzymerna tillsammans. På en maskin som aldrig rengjorts kan du behöva köra två gånger. Den skadar inte maskinen och är säker för enskilda avlopp. Den funkar i både topp- och frontmatare. Sen räcker en tablett i månaden, precis som hos kunden med den rena maskinen."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Just nu får du fyra paket för priset av två, med fri frakt.",
+   "Det blir ungefär tjugo kronor per tablett.",
+   "Över femtontusen kunder har redan bytt.",
+   "Du har trettio dagars pengarna-tillbaka-garanti.",
+   "Luktar tvätten fortfarande får du pengarna tillbaka.",
+   "Klicka på länken medan erbjudandet gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Just nu får du fyra paket för priset av två, med fri frakt. Det blir ungefär tjugo kronor per tablett. Över femtontusen kunder har redan bytt. Du har trettio dagars pengarna-tillbaka-garanti. Luktar tvätten fortfarande får du pengarna tillbaka. Klicka på länken medan erbjudandet gäller."
+ }
+]

@@ -1,0 +1,506 @@
+[
+ {
+  "voice": "N",
+  "text": "De hade redan beställt en ny tvättmaskin för åtta tusen kronor.",
+  "label": "H1",
+  "take": 1,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Jag bad dem vänta en dag.",
+  "label": "H1",
+  "take": 1,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Det var inget fel på den gamla.",
+  "label": "H1",
+  "take": 1,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Jag har hämtat tvättmaskiner till skroten som inte hade ett enda fel.",
+  "label": "H2",
+  "take": 1,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "De luktade bara.",
+  "label": "H2",
+  "take": 1,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Och det går att få bort på ett enda program.",
+  "label": "H2",
+  "take": 1,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Innan du byter tvättmaskin för att tvätten luktar, titta bakom panelen på den här.",
+  "label": "H3",
+  "take": 1,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Ägarna trodde att den var slut.",
+  "label": "H3",
+  "take": 1,
+  "k": 7
+ },
+ {
+  "voice": "N",
+  "text": "Den var bara igenväxt.",
+  "label": "H3",
+  "take": 1,
+  "k": 8
+ },
+ {
+  "voice": "N",
+  "text": "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.",
+  "label": "body",
+  "take": 2,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Förra månaden ringde ett par och bad mig bära ut deras gamla maskin.",
+  "label": "body",
+  "take": 2,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Den nya var redan beställd, för åtta tusen kronor, med leverans på fredagen.",
+  "label": "body",
+  "take": 2,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Den gamla var fyra år.",
+  "label": "body",
+  "take": 2,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Jag frågade vad det var för fel på den.",
+  "label": "body",
+  "take": 2,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Inget, sa mannen, men allt vi tvättar luktar unket.",
+  "label": "body",
+  "take": 2,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Handdukarna, lakanen och hundens filtar.",
+  "label": "body",
+  "take": 2,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Hans fru öppnade skåpet ovanför maskinen.",
+  "label": "body",
+  "take": 3,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Maskintabletter, syrepulver, ättika och bikarbonat, allt man ska använda.",
+  "label": "body",
+  "take": 3,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "De hade lagt flera hundra kronor om året på det där skåpet.",
+  "label": "body",
+  "take": 3,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Lukten försvann en dag eller två, och kom sen tillbaka.",
+  "label": "body",
+  "take": 3,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Så de hade bestämt sig för att det var maskinen som var slut.",
+  "label": "body",
+  "take": 3,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Ge mig en dag innan ni bär ut den, sa jag.",
+  "label": "body",
+  "take": 3,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Kostar det något, frågade han.",
+  "label": "body",
+  "take": 4,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Ungefär en tjuga, sa jag.",
+  "label": "body",
+  "take": 4,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Sen tog jag av panelen.",
+  "label": "body",
+  "take": 4,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Det här är yttertrumman, väggen bakom trumman som snurrar.",
+  "label": "body",
+  "take": 4,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Varje tvätt spolar vatten här, men ingen svamp och inget rengöringsprogram når hit.",
+  "label": "body",
+  "take": 4,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Den är förseglad från fabriken.",
+  "label": "body",
+  "take": 4,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Och i ett hem med hund händer det här.",
+  "label": "body",
+  "take": 5,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Tvättmedel och sköljmedel lämnar en kladdig film överallt.",
+  "label": "body",
+  "take": 5,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Hundhåren fastnar i filmen, och mjäll och hudfett lägger sig ovanpå.",
+  "label": "body",
+  "take": 5,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Sen flyttar bakterierna in, och för dem är allt det där mat.",
+  "label": "body",
+  "take": 5,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Ser du det brungula lagret som täcker allt?",
+  "label": "body",
+  "take": 5,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Proffsen kallar det biofilm.",
+  "label": "body",
+  "take": 5,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Maskinen var aldrig trasig, den var bara igenväxt.",
+  "label": "body",
+  "take": 5,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Och samma sak hade hänt med den nya.",
+  "label": "body",
+  "take": 6,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Samma hund, samma filtar och samma tvättmedel.",
+  "label": "body",
+  "take": 6,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Om ett par år hade de stått där igen, åtta tusen kronor fattigare.",
+  "label": "body",
+  "take": 6,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Så vi hade köpt samma problem en gång till, sa mannen.",
+  "label": "body",
+  "take": 6,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Ja, sa jag.",
+  "label": "body",
+  "take": 6,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Lukten sitter inte i maskinens ålder, den sitter i beläggningen.",
+  "label": "body",
+  "take": 6,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Sen läste jag etiketterna i skåpet högt.",
+  "label": "body",
+  "take": 7,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "De flesta bygger på samma ämne, syrebaserat blekmedel.",
+  "label": "body",
+  "take": 7,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Det klarar ytrester och kalk.",
+  "label": "body",
+  "take": 7,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Men inte en film av protein och fett, full av hundhår.",
+  "label": "body",
+  "take": 7,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Månad efter månad hade de sköljt över skölden och lämnat bakterierna kvar.",
+  "label": "body",
+  "take": 7,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Det var inte deras fel, inget i skåpet var gjort för det här.",
+  "label": "body",
+  "take": 7,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det som bryter ner sånt här är enzymer.",
+  "label": "body",
+  "take": 8,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Så jag la en enzymtablett i trumman och körde ett varmt program, inget annat.",
+  "label": "body",
+  "take": 8,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Amylas tar den kladdiga filmen som håller ihop allt.",
+  "label": "body",
+  "take": 8,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Proteas tar proteinet, alltså hundhåren.",
+  "label": "body",
+  "take": 8,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Och lipas tar det feta lagret som bakterierna lever av.",
+  "label": "body",
+  "take": 8,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Titta på vattnet som kom ut.",
+  "label": "body",
+  "take": 8,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Fyra år av det du såg bakom panelen, nedbrutet och utspolat.",
+  "label": "body",
+  "take": 8,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Sen öppnade jag den igen.",
+  "label": "body",
+  "take": 9,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Samma panel, samma yttertrumma.",
+  "label": "body",
+  "take": 9,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Titta nu.",
+  "label": "body",
+  "take": 9,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Inga reservdelar, bara en tablett och ett varmt program.",
+  "label": "body",
+  "take": 9,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Mannen ringde butiken samma eftermiddag och avbeställde den nya.",
+  "label": "body",
+  "take": 9,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Dagen efter ringde hans fru.",
+  "label": "body",
+  "take": 9,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Handdukarna luktade ingenting alls, för första gången på flera år.",
+  "label": "body",
+  "take": 9,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Nu kör de en tablett i månaden, så att beläggningen aldrig kommer tillbaka.",
+  "label": "body",
+  "take": 10,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Maskinen de skulle slänga står kvar i tvättstugan.",
+  "label": "body",
+  "take": 10,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Och de åtta tusen kronorna ligger kvar på kontot.",
+  "label": "body",
+  "take": 10,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
+  "label": "body",
+  "take": 10,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Tre enzymer, gjorda för hem med husdjur.",
+  "label": "body",
+  "take": 10,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Över femtontusen kunder har redan bytt.",
+  "label": "body",
+  "take": 10,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Just nu får du fyra paket för priset av två, med fri frakt.",
+  "label": "body",
+  "take": 11,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Det räcker i fyra år och kostar en bråkdel av en ny maskin.",
+  "label": "body",
+  "take": 11,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Märker du ingen skillnad inom trettio dagar får du pengarna tillbaka.",
+  "label": "body",
+  "take": 11,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Så innan du köper en ny tvättmaskin, testa en tablett.",
+  "label": "body",
+  "take": 11,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Klicka på länken medan erbjudandet gäller.",
+  "label": "body",
+  "take": 11,
+  "k": 4
+ }
+]

@@ -1,0 +1,268 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Hon tvättade barnens sängkläder två gånger, och de luktade ändå hund.",
+   "Jag hittade orsaken på fem minuter.",
+   "Den satt inte i sängkläderna.",
+   "Småbarn och hund i samma hus?",
+   "Då vet jag redan vad som sitter bakom trumman i din tvättmaskin.",
+   "Och jag får bort det på en körning.",
+   "Extra sköljning, ättika och en maskinrengörare i månaden.",
+   "Hon hade testat allt innan jag drog undan gummilisten.",
+   "Titta på vattnet som kom ut."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H2",
+   "H3",
+   "H3",
+   "H3"
+  ],
+  "voice": "N",
+  "prompt": "Hon tvättade barnens sängkläder två gånger, och de luktade ändå hund. Jag hittade orsaken på fem minuter. Den satt inte i sängkläderna. Småbarn och hund i samma hus? Då vet jag redan vad som sitter bakom trumman i din tvättmaskin. Och jag får bort det på en körning. Extra sköljning, ättika och en maskinrengörare i månaden. Hon hade testat allt innan jag drog undan gummilisten. Titta på vattnet som kom ut."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Om du inte känner mig: jag är Danny och har lagat tvättmaskiner i nitton år.",
+   "Förra veckan var jag hos en familj med två små barn och en hund.",
+   "Mamman mötte mig i dörren med en tvättkorg i famnen.",
+   "Lukta på den här, sa hon.",
+   "Det var dotterns pyjamas, tvättad samma morgon.",
+   "Den luktade blöt hund."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Om du inte känner mig: jag är Danny och har lagat tvättmaskiner i nitton år. Förra veckan var jag hos en familj med två små barn och en hund. Mamman mötte mig i dörren med en tvättkorg i famnen. Lukta på den här, sa hon. Det var dotterns pyjamas, tvättad samma morgon. Den luktade blöt hund."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Hon berättade allt medan jag bar in verktygen.",
+   "Barnens sängkläder tvättade hon två gånger, och de luktade ändå.",
+   "Hon hade bytt tvättmedel två gånger.",
+   "Hon testade extra sköljning, ättika och klorin på gummilisten.",
+   "Hon körde till och med en maskinrengörare varje månad.",
+   "Till slut fick hunden inte sova i barnens rum längre.",
+   "Det hjälpte inte det heller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Hon berättade allt medan jag bar in verktygen. Barnens sängkläder tvättade hon två gånger, och de luktade ändå. Hon hade bytt tvättmedel två gånger. Hon testade extra sköljning, ättika och klorin på gummilisten. Hon körde till och med en maskinrengörare varje månad. Till slut fick hunden inte sova i barnens rum längre. Det hjälpte inte det heller."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Så jag frågade var hundens filtar tvättas.",
+   "I samma maskin, sa hon, var annars?",
+   "Då är det inte hunden som luktar, sa jag.",
+   "Då långkokar du kläderna i mögel.",
+   "Hon tittade på mig som om jag var galen.",
+   "Så jag drog undan gummilisten och visade vad som gömdes under.",
+   "Ett tjockt, slemmigt, gråbrunt lager av tvättmedel, sköljmedel och hundhår."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Så jag frågade var hundens filtar tvättas. I samma maskin, sa hon, var annars? Då är det inte hunden som luktar, sa jag. Då långkokar du kläderna i mögel. Hon tittade på mig som om jag var galen. Så jag drog undan gummilisten och visade vad som gömdes under. Ett tjockt, slemmigt, gråbrunt lager av tvättmedel, sköljmedel och hundhår."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Och det var bara en tredjedel.",
+   "Resten satt djupare: bakom trumman, i yttertrumman och i avloppet.",
+   "Dit når du aldrig för hand, hur du än skrubbar.",
+   "Varje gång hundens filtar går i maskinen fastnar mer hår, fett och mjäll där inne.",
+   "Och nästa tvätt bär vattnet det vidare, till lakanen, pyjamasen och barnens filtar.",
+   "Därför hjälpte det inte att tvätta två gånger."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Och det var bara en tredjedel. Resten satt djupare: bakom trumman, i yttertrumman och i avloppet. Dit når du aldrig för hand, hur du än skrubbar. Varje gång hundens filtar går i maskinen fastnar mer hår, fett och mjäll där inne. Och nästa tvätt bär vattnet det vidare, till lakanen, pyjamasen och barnens filtar. Därför hjälpte det inte att tvätta två gånger."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Sen bad jag att få se vad hon rengjorde maskinen med.",
+   "Hon ställde fram tre kartonger från tre olika märken.",
+   "Jag vände på dem och läste innehållet högt.",
+   "Huvudingrediensen var samma i alla tre: syrebaserat blekmedel.",
+   "Tre kartonger, tre priser och en formel från nittonhundrafyra.",
+   "Det tar tvålrester och kalk.",
+   "Men hundhår är protein och mjäll är fett, och det rår blekmedlet inte på."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Sen bad jag att få se vad hon rengjorde maskinen med. Hon ställde fram tre kartonger från tre olika märken. Jag vände på dem och läste innehållet högt. Huvudingrediensen var samma i alla tre: syrebaserat blekmedel. Tre kartonger, tre priser och en formel från nittonhundrafyra. Det tar tvålrester och kalk. Men hundhår är protein och mjäll är fett, och det rår blekmedlet inte på."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Hon blev tyst en stund.",
+   "Hon hade trott att hon tvättade fel, eller att hunden måste flytta ut i hallen.",
+   "Det är inte ditt fel, sa jag.",
+   "Du har köpt det som finns på hyllan, månad efter månad.",
+   "Och varje gång lukten kom tillbaka köpte du en kartong till.",
+   "Ättika är inte bättre, för i en hel tvätt blir den för utspädd för att bita."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Hon blev tyst en stund. Hon hade trott att hon tvättade fel, eller att hunden måste flytta ut i hallen. Det är inte ditt fel, sa jag. Du har köpt det som finns på hyllan, månad efter månad. Och varje gång lukten kom tillbaka köpte du en kartong till. Ättika är inte bättre, för i en hel tvätt blir den för utspädd för att bita."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Så i stället för en borste tog jag fram en liten tablett.",
+   "Jag la den i trumman och körde varmt.",
+   "Det enda som tar bort källan är enzymer.",
+   "Samma sort som NASA tog fram för slutna vattensystem, där inget starkt fick användas.",
+   "Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller fast allt.",
+   "Proteas bryter ner keratinet i hundhåren, så att de spolas ut.",
+   "Och lipas tar bort fettet som luktbakterierna lever på.",
+   "Ett blottar, ett förstör och ett svälter ut resten."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Så i stället för en borste tog jag fram en liten tablett. Jag la den i trumman och körde varmt. Det enda som tar bort källan är enzymer. Samma sort som NASA tog fram för slutna vattensystem, där inget starkt fick användas. Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller fast allt. Proteas bryter ner keratinet i hundhåren, så att de spolas ut. Och lipas tar bort fettet som luktbakterierna lever på. Ett blottar, ett förstör och ett svälter ut resten."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "När programmet var klart tappade jag ur vattnet.",
+   "Titta på det.",
+   "Varken smuts eller tvål.",
+   "Det är hundhår, fett och mjäll som suttit bakom trumman i månader.",
+   "Mamman tittade länge utan att säga något.",
+   "Blekmedel hade kunnat gå i ett år utan att få ut det.",
+   "En enzymtvätt gjorde det på en körning."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "När programmet var klart tappade jag ur vattnet. Titta på det. Varken smuts eller tvål. Det är hundhår, fett och mjäll som suttit bakom trumman i månader. Mamman tittade länge utan att säga något. Blekmedel hade kunnat gå i ett år utan att få ut det. En enzymtvätt gjorde det på en körning."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Två dagar senare skrev hon till mig.",
+   "Hon hade tvättat barnens sängkläder, en enda gång.",
+   "De luktade ingenting.",
+   "På bilden hon skickade låg dottern under sin filt, med hunden vid fötterna.",
+   "Han får sova i barnens rum igen.",
+   "Jag sa åt henne att köra en tablett i månaden.",
+   "Det är min rutin för alla djurhem nu."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Två dagar senare skrev hon till mig. Hon hade tvättat barnens sängkläder, en enda gång. De luktade ingenting. På bilden hon skickade låg dottern under sin filt, med hunden vid fötterna. Han får sova i barnens rum igen. Jag sa åt henne att köra en tablett i månaden. Det är min rutin för alla djurhem nu."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag.",
+   "Tre enzymer, för precis den beläggning som djur skapar.",
+   "Den är skonsam mot alla ytor, utan blekmedel och starka kemikalier.",
+   "Över femtontusen kunder har redan bytt.",
+   "Just nu är det köp två, få två, med fri frakt.",
+   "Det blir runt tvåhundrafemtio kronor paketet.",
+   "Funkar det inte får du pengarna tillbaka inom trettio dagar.",
+   "Klicka på länken medan erbjudandet gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag. Tre enzymer, för precis den beläggning som djur skapar. Den är skonsam mot alla ytor, utan blekmedel och starka kemikalier. Över femtontusen kunder har redan bytt. Just nu är det köp två, få två, med fri frakt. Det blir runt tvåhundrafemtio kronor paketet. Funkar det inte får du pengarna tillbaka inom trettio dagar. Klicka på länken medan erbjudandet gäller."
+ }
+]

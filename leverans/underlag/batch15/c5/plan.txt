@@ -1,0 +1,74 @@
+# B15 C5 Kattägaren. F = textfri_b4-C2 (video22), G = textfri_37 (packaging text intact, 91-108 s).
+# The eight real cat shots: K 22.73, K 23.9, K 24.57, N 98.67, M 19.57, N 313.6, N 314.37, Z 45.76.
+!avoid T 213.62, T 215.55, T 74.75, W 67.78, Q 7.06, B 49.25, X 265.88, L 196.2, B 69.92, Y 197.85, R 20.98, B 103.12, Y 256.12, T 344.28, V 65.83
+H1.0 | !K 22.73, !N 314.37, K 379.45, M 13.9                     # katten, kattungen, kvinnan
+H1.1 | F 22.1, F 23.1, ~F 22.1                                      # panelen av
+H1.2 | F 44.8, F 46.0, ~F 46.0                                      # yttertrumman
+H2.0 | !K 22.73, !T 48.6                                            # katt, soffan med filtar
+H2.1 | F 48.9, F 49.3, F 44.8, F 46.0, ~F 44.8                          # bakom trumman
+H2.2 | F 199.3, F 194.1, ~F 199.3                                   # tablett
+H3.0 | !Y 71.73, !B 48.2                                            # hundar vid maskinen
+H3.1 | !N 314.37, !F 23.1, F 24.8                                   # katt, beläggning bakom panelen
+H3.2 | B 81.6, B 88.3, ~B 81.6                                      # beläggning
+=Jag har lagat tvättmaskiner i nitton år | F 9.3, F 10.0, F 11.2   # teknikern
+=Förra månaden ringde en kvinna | F 13.1, F 14.8                    # teknikern vid maskinen
+=Allt hon tvättade luktade unket | F 18.1, F 18.4, F 16.9           # brunt vatten
+=Jag frågade om hon hade husdjur | F 19.3, F 20.7                   # teknikern
+=Bara två innekatter, sa hon | !N 313.6, M 9.6, M 9.0                # kattungen i lådan, kvinnan med handduken
+=Det har hon rätt i | F 24.8, F 31.5                                # trumman, teknikern
+=Men det var inte katterna som luktade | F 27.8, F 28.9             # panelen, yttertrumman
+=Jag bad henne visa var katterna sover | !P 6.55, ~P 6.55            # soffan med filtar
+=På filtarna i soffan, framför | !M 11.3, !K 23.9, !M 19.57         # filt i soffan, katten vid luckan, kattungen i trumman
+=Alltihop går i maskinen | V 164.53, W 181.92                        # filtar i maskinen
+=Katthår är fint och lätt | !U 88.74, R 63.67                        # hår på tassmönstrad filt, mörkt tyg
+=Men allt åker inte ut med vattnet | F 52.8, F 54.6                  # trumman
+=En del stannar kvar i maskinen | F 55.5, F 57.6                     # beläggning
+=Hon hade gjort allt som går | F 216.2, F 212.3                      # tvättstuga
+=Hon skakade filtarna ute | !P 7.97                                  # kvinna skakar filten ute
+=Hon tvättade dem oftare | F 187.9, X 21.1, ~X 21.1                  # tvätt
+=Hon hällde i extra sköljmedel | !F 26.7                             # sköljmedel i facket
+=Och sköljmedlet gjorde det bara värre | F 59.9, B 45.8, F 62.5   # hinna, sköljmedel
+=Det lägger en hinna i maskinen | F 62.9, F 63.9, B 83.3, B 87.6   # hår i hinnan
+=Så jag tog av panelen och visade henne | F 37.7, F 38.7             # panelen av
+=Det här är yttertrumman, väggen bakom | F 39.9, ~F 39.9             # yttertrumman
+=Varje tvätt skickar vatten genom glipan | F 46.4, F 49.8            # trumman lyfts
+=Men hit når varken svamp | F 67.1, F 67.6                           # baksidan
+=Utrymmet är förseglat från fabriken | F 68.3, F 69.9                # förseglat
+=Ser du det brunaktiga lagret | F 72.7, F 77.9                       # brunt lager
+=De fina håren fastnar i hinnan | F 78.8, F 64.4                     # hår
+=Mjäll och hudfett lägger sig ovanpå | F 65.2, F 66.6                 # beläggning
+=Till slut bygger de en sköld | F 80.5, F 81.9                       # sköld
+=Proffsen kallar det biofilm | F 83.3, F 84.3                        # biofilm
+=Den lever, den är pansrad | F 85.4, F 86.8                          # beläggning
+=Den luktar inte katt, den luktar unket | F 88.5, F 89.3, F 90.0     # beläggning
+=Därför hade hon aldrig kopplat ihop | !Z 45.76, !Z 36.2             # katten i hallen, kvinna luktar på tvätten
+=Hon visade mig skåpet ovanför maskinen | G 91.5, G 94.6             # skåpet, medlen
+=Maskinrengörare, fläckborttagare | G 95.3, G 96.2, G 97.9           # medlen
+=Jag läste etiketterna högt | G 101.3, G 101.7                       # etiketterna
+=De flesta bygger på samma ämne | G 102.4, G 103.0, G 105.4          # syreblekmedel
+=Det hjälper mot kalk och tvålrester | G 106.7, G 107.7              # kalk
+=Men det klarar inte en hinna av protein | F 108.8, F 110.4          # hinna, hår
+=Det var inte hennes fel, inget i skåpet | F 112.2, F 113.5, F 114.8 # beläggning
+=Det som bryter isär beläggningen | F 115.7, F 116.9                 # beläggning
+=Så jag la en enzymtablett i trumman | F 123.4, F 128.5, ~F 128.5    # tablett, program
+=Amylas tar den kladdiga hinnan | F 152.4, F 148.0                   # hinna
+=Proteas tar proteinet, alltså håren | F 155.7, ~F 155.7             # hår
+=Och lipas tar fettet som bakterierna | F 158.8, F 160.0             # fett
+=En bryter hinnan, en angriper | F 162.1, F 163.5                    # enzymer
+=Titta på vad som kom ut i avloppsvattnet | !F 166.4, F 167.0        # hinken
+=Tre år av det du såg bakom panelen | F 170.6, F 164.9               # brunt vatten
+=Sen öppnade jag den igen, så att hon | F 172.3, ~F 172.3            # panelen igen
+=Samma panel, samma yttertrumma | !F 181.95                    # ren yttertrumma
+=Titta på den nu | !V 178.35                                       # ren yttertrumma
+=En tablett och ett varmt program fixade | !F 185.88, !F 191.5, !F 192.8, !F 203.5, !F 204.8   # ren trumma
+=Hon tvättade filtarna samma kväll | F 186.8, F 187.5, T 316.73, ~T 316.73   # filtar, kvinna med filten
+=De luktade ingenting, för första gången | F 189.1, F 221.8, ~F 189.1  # glad kvinna
+=Katterna satt redan och väntade | !N 98.67, !R 66.5, !P 71.6, P 72.4            # katten vid luckan, kattpäls, kvinnan nöjd
+=Nu kör hon en tablett i månaden | F 198.0, F 198.9                  # tabletten
+=Katterna får ligga var de vill | !K 24.57, !T 305.1                  # kvinnan viker, filt på liggplatsen
+=Och hon har slutat undra vad gästerna | F 225.6, F 223.3            # hallen
+=Tabletten heter Maskinrent | F 204.8, F 206.6                       # maskinen
+=Tre enzymer, gjorda för hem med husdjur | F 219.6, F 223.3          # päls
+=Över femtontusen kunder har redan bytt | F 209.0, F 214.1           #
+=Just nu får du fyra paket |-0.28| OFFER 0
+=Klicka på länken | F 212.3, F 216.2, ~F 212.3                       # tvättstuga

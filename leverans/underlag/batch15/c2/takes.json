@@ -1,0 +1,242 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "Hon hade börjat sätta sig längst bort på mötena.",
+   "Felet satt under gummilisten i hennes tvättmaskin.",
+   "Jag har lagat tvättmaskiner i nitton år, och hittade det på fem minuter.",
+   "Har du hund och aldrig rengjort tvättmaskinen på riktigt?",
+   "Då känner dina kollegor något som du själv har slutat känna.",
+   "Jag har lagat tvättmaskiner i nitton år, och jag ska visa var det sitter.",
+   "Efter nitton år som reparatör vet jag vad som får folk att ringa mig.",
+   "Det är inte lukten.",
+   "Det är att någon annan har känt den."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H2",
+   "H3",
+   "H3",
+   "H3"
+  ],
+  "voice": "N",
+  "prompt": "Hon hade börjat sätta sig längst bort på mötena. Felet satt under gummilisten i hennes tvättmaskin. Jag har lagat tvättmaskiner i nitton år, och hittade det på fem minuter. Har du hund och aldrig rengjort tvättmaskinen på riktigt? Då känner dina kollegor något som du själv har slutat känna. Jag har lagat tvättmaskiner i nitton år, och jag ska visa var det sitter. Efter nitton år som reparatör vet jag vad som får folk att ringa mig. Det är inte lukten. Det är att någon annan har känt den."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Förra månaden kom jag hem till en kvinna som knappt ville säga varför hon ringt.",
+   "Till slut berättade hon.",
+   "En kollega hade tagit henne åt sidan efter ett möte.",
+   "Dina kläder luktar lite fuktigt, hade kollegan sagt, så vänligt hon kunde.",
+   "Sedan dess satte hon sig längst bort i rummet.",
+   "Hon hade slutat krama sina vänner.",
+   "Och det värsta var att hon själv inte kände någonting."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Förra månaden kom jag hem till en kvinna som knappt ville säga varför hon ringt. Till slut berättade hon. En kollega hade tagit henne åt sidan efter ett möte. Dina kläder luktar lite fuktigt, hade kollegan sagt, så vänligt hon kunde. Sedan dess satte hon sig längst bort i rummet. Hon hade slutat krama sina vänner. Och det värsta var att hon själv inte kände någonting."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Hon tvättade ju hela tiden.",
+   "Hon hade bytt tvättmedel två gånger.",
+   "Hon testade extra sköljning, ättika och klorin.",
+   "Hon körde till och med en maskinrengöring varje månad.",
+   "Tvätten luktade bättre en dag eller två, och sen var det som förut.",
+   "Till slut skyllde hon på hunden, för vad annars?"
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Hon tvättade ju hela tiden. Hon hade bytt tvättmedel två gånger. Hon testade extra sköljning, ättika och klorin. Hon körde till och med en maskinrengöring varje månad. Tvätten luktade bättre en dag eller två, och sen var det som förut. Till slut skyllde hon på hunden, för vad annars?"
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Jag frågade om hon hade husdjur.",
+   "Ja, en hund, sa hon.",
+   "Då långkokar du kläderna i mögel, sa jag.",
+   "Hon trodde att jag var galen.",
+   "Så jag drog undan gummilisten och visade vad som gömde sig under.",
+   "Ett tjockt lager slemmig, gråbrun beläggning, med klumpar av blött hundhår.",
+   "Hon blev förfärad, men jag var inte förvånad, för jag ser det varje dag."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Jag frågade om hon hade husdjur. Ja, en hund, sa hon. Då långkokar du kläderna i mögel, sa jag. Hon trodde att jag var galen. Så jag drog undan gummilisten och visade vad som gömde sig under. Ett tjockt lager slemmig, gråbrun beläggning, med klumpar av blött hundhår. Hon blev förfärad, men jag var inte förvånad, för jag ser det varje dag."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Sen fick jag säga sanningen: det var bara en tredjedel.",
+   "Resten satt djupare, bakom trumman, i slangarna och i pumpen längst ner.",
+   "Varje tvätt sköljde vattnet rakt igenom det och tillbaka in i kläderna.",
+   "Själv känner du det inte.",
+   "Näsan vänjer sig vid det du har omkring dig varje dag.",
+   "Men den som sitter bredvid dig på jobbet har ingen sådan vana.",
+   "Det var därför kollegan kände det före henne."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Sen fick jag säga sanningen: det var bara en tredjedel. Resten satt djupare, bakom trumman, i slangarna och i pumpen längst ner. Varje tvätt sköljde vattnet rakt igenom det och tillbaka in i kläderna. Själv känner du det inte. Näsan vänjer sig vid det du har omkring dig varje dag. Men den som sitter bredvid dig på jobbet har ingen sådan vana. Det var därför kollegan kände det före henne."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Sen förklarade jag varför inget hade fungerat.",
+   "Ättika blir så utspädd i en hel tvätt att den inte tar sig igenom någonting.",
+   "Och varenda maskinrengöring i butiken bygger på samma sak, syreblekmedel.",
+   "Det är en kemikalie från början av nittonhundratalet, och den är billigast.",
+   "Den klarar tvål och kalk, men inte hundhår eller fettet från mjäll.",
+   "Så varje månad hade hon skrubbat ytan och lämnat källan orörd.",
+   "Det var inte hennes fel."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Sen förklarade jag varför inget hade fungerat. Ättika blir så utspädd i en hel tvätt att den inte tar sig igenom någonting. Och varenda maskinrengöring i butiken bygger på samma sak, syreblekmedel. Det är en kemikalie från början av nittonhundratalet, och den är billigast. Den klarar tvål och kalk, men inte hundhår eller fettet från mjäll. Så varje månad hade hon skrubbat ytan och lämnat källan orörd. Det var inte hennes fel."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Sen tog jag fram en liten tablett, släppte den i trumman och körde ett varmt program.",
+   "Den fräste upp skum i hela maskinen, bakom trumman, i gummilisten och ner i avloppet.",
+   "Det enda som rengör källan är enzymer, samma sort som NASA tog fram för slutna vattensystem.",
+   "Alfa-amylas löser upp hinnan av tvätt- och sköljmedel.",
+   "Proteas bryter ner keratinet i hundhåren, så att de spolas ut.",
+   "Och lipas tar bort fettet som luktbakterierna lever av.",
+   "Utan fett får lukten ingen näring."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Sen tog jag fram en liten tablett, släppte den i trumman och körde ett varmt program. Den fräste upp skum i hela maskinen, bakom trumman, i gummilisten och ner i avloppet. Det enda som rengör källan är enzymer, samma sort som NASA tog fram för slutna vattensystem. Alfa-amylas löser upp hinnan av tvätt- och sköljmedel. Proteas bryter ner keratinet i hundhåren, så att de spolas ut. Och lipas tar bort fettet som luktbakterierna lever av. Utan fett får lukten ingen näring."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "När programmet var klart såg vattnet ut så här.",
+   "Syreblekmedel hade kunnat gå i maskinen i ett år utan att få ut det.",
+   "Nästa morgon ringde hon mig, nästan chockad.",
+   "Ingen lukt alls, sa hon.",
+   "Ingen lavendel, ingen havsbris, bara ingenting.",
+   "Hon körde hundens filt i nästa tvätt och borrade ner ansiktet i den."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "När programmet var klart såg vattnet ut så här. Syreblekmedel hade kunnat gå i maskinen i ett år utan att få ut det. Nästa morgon ringde hon mig, nästan chockad. Ingen lukt alls, sa hon. Ingen lavendel, ingen havsbris, bara ingenting. Hon körde hundens filt i nästa tvätt och borrade ner ansiktet i den."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Två veckor senare fick jag ett sms.",
+   "Hon hade satt sig mitt i rummet på måndagsmötet.",
+   "Ingen flyttade på sig.",
+   "Och kollegan som sa till henne har bett om namnet på tabletten.",
+   "Jag sa åt henne att köra en tablett i månaden.",
+   "Det är rutinen jag ger alla hem med husdjur.",
+   "Den är skonsam mot maskinen, utan blekmedel och starka kemikalier."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Två veckor senare fick jag ett sms. Hon hade satt sig mitt i rummet på måndagsmötet. Ingen flyttade på sig. Och kollegan som sa till henne har bett om namnet på tabletten. Jag sa åt henne att köra en tablett i månaden. Det är rutinen jag ger alla hem med husdjur. Den är skonsam mot maskinen, utan blekmedel och starka kemikalier."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Den heter Maskinrent och kommer från svenska Norrtvätt.",
+   "Tre enzymer, gjorda för hem med husdjur.",
+   "Över femtontusen kunder har redan bytt.",
+   "Just nu får du fyra paket för priset av två, med fri frakt.",
+   "Märker du ingen skillnad inom trettio dagar får du pengarna tillbaka.",
+   "Vänta inte tills någon tar dig åt sidan.",
+   "Klicka på länken medan erbjudandet gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Den heter Maskinrent och kommer från svenska Norrtvätt. Tre enzymer, gjorda för hem med husdjur. Över femtontusen kunder har redan bytt. Just nu får du fyra paket för priset av två, med fri frakt. Märker du ingen skillnad inom trettio dagar får du pengarna tillbaka. Vänta inte tills någon tar dig åt sidan. Klicka på länken medan erbjudandet gäller."
+ }
+]

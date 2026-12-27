@@ -1,0 +1,256 @@
+[
+ {
+  "take": 1,
+  "tag": null,
+  "lines": [
+   "De hade redan beställt en ny tvättmaskin för åtta tusen kronor.",
+   "Jag bad dem vänta en dag.",
+   "Det var inget fel på den gamla.",
+   "Jag har hämtat tvättmaskiner till skroten som inte hade ett enda fel.",
+   "De luktade bara.",
+   "Och det går att få bort på ett enda program.",
+   "Innan du byter tvättmaskin för att tvätten luktar, titta bakom panelen på den här.",
+   "Ägarna trodde att den var slut.",
+   "Den var bara igenväxt."
+  ],
+  "labels": [
+   "H1",
+   "H1",
+   "H1",
+   "H2",
+   "H2",
+   "H2",
+   "H3",
+   "H3",
+   "H3"
+  ],
+  "voice": "N",
+  "prompt": "De hade redan beställt en ny tvättmaskin för åtta tusen kronor. Jag bad dem vänta en dag. Det var inget fel på den gamla. Jag har hämtat tvättmaskiner till skroten som inte hade ett enda fel. De luktade bara. Och det går att få bort på ett enda program. Innan du byter tvättmaskin för att tvätten luktar, titta bakom panelen på den här. Ägarna trodde att den var slut. Den var bara igenväxt."
+ },
+ {
+  "take": 2,
+  "tag": null,
+  "lines": [
+   "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.",
+   "Förra månaden ringde ett par och bad mig bära ut deras gamla maskin.",
+   "Den nya var redan beställd, för åtta tusen kronor, med leverans på fredagen.",
+   "Den gamla var fyra år.",
+   "Jag frågade vad det var för fel på den.",
+   "Inget, sa mannen, men allt vi tvättar luktar unket.",
+   "Handdukarna, lakanen och hundens filtar."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen. Förra månaden ringde ett par och bad mig bära ut deras gamla maskin. Den nya var redan beställd, för åtta tusen kronor, med leverans på fredagen. Den gamla var fyra år. Jag frågade vad det var för fel på den. Inget, sa mannen, men allt vi tvättar luktar unket. Handdukarna, lakanen och hundens filtar."
+ },
+ {
+  "take": 3,
+  "tag": null,
+  "lines": [
+   "Hans fru öppnade skåpet ovanför maskinen.",
+   "Maskintabletter, syrepulver, ättika och bikarbonat, allt man ska använda.",
+   "De hade lagt flera hundra kronor om året på det där skåpet.",
+   "Lukten försvann en dag eller två, och kom sen tillbaka.",
+   "Så de hade bestämt sig för att det var maskinen som var slut.",
+   "Ge mig en dag innan ni bär ut den, sa jag."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Hans fru öppnade skåpet ovanför maskinen. Maskintabletter, syrepulver, ättika och bikarbonat, allt man ska använda. De hade lagt flera hundra kronor om året på det där skåpet. Lukten försvann en dag eller två, och kom sen tillbaka. Så de hade bestämt sig för att det var maskinen som var slut. Ge mig en dag innan ni bär ut den, sa jag."
+ },
+ {
+  "take": 4,
+  "tag": null,
+  "lines": [
+   "Kostar det något, frågade han.",
+   "Ungefär en tjuga, sa jag.",
+   "Sen tog jag av panelen.",
+   "Det här är yttertrumman, väggen bakom trumman som snurrar.",
+   "Varje tvätt spolar vatten här, men ingen svamp och inget rengöringsprogram når hit.",
+   "Den är förseglad från fabriken."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Kostar det något, frågade han. Ungefär en tjuga, sa jag. Sen tog jag av panelen. Det här är yttertrumman, väggen bakom trumman som snurrar. Varje tvätt spolar vatten här, men ingen svamp och inget rengöringsprogram når hit. Den är förseglad från fabriken."
+ },
+ {
+  "take": 5,
+  "tag": null,
+  "lines": [
+   "Och i ett hem med hund händer det här.",
+   "Tvättmedel och sköljmedel lämnar en kladdig film överallt.",
+   "Hundhåren fastnar i filmen, och mjäll och hudfett lägger sig ovanpå.",
+   "Sen flyttar bakterierna in, och för dem är allt det där mat.",
+   "Ser du det brungula lagret som täcker allt?",
+   "Proffsen kallar det biofilm.",
+   "Maskinen var aldrig trasig, den var bara igenväxt."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Och i ett hem med hund händer det här. Tvättmedel och sköljmedel lämnar en kladdig film överallt. Hundhåren fastnar i filmen, och mjäll och hudfett lägger sig ovanpå. Sen flyttar bakterierna in, och för dem är allt det där mat. Ser du det brungula lagret som täcker allt? Proffsen kallar det biofilm. Maskinen var aldrig trasig, den var bara igenväxt."
+ },
+ {
+  "take": 6,
+  "tag": null,
+  "lines": [
+   "Och samma sak hade hänt med den nya.",
+   "Samma hund, samma filtar och samma tvättmedel.",
+   "Om ett par år hade de stått där igen, åtta tusen kronor fattigare.",
+   "Så vi hade köpt samma problem en gång till, sa mannen.",
+   "Ja, sa jag.",
+   "Lukten sitter inte i maskinens ålder, den sitter i beläggningen."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Och samma sak hade hänt med den nya. Samma hund, samma filtar och samma tvättmedel. Om ett par år hade de stått där igen, åtta tusen kronor fattigare. Så vi hade köpt samma problem en gång till, sa mannen. Ja, sa jag. Lukten sitter inte i maskinens ålder, den sitter i beläggningen."
+ },
+ {
+  "take": 7,
+  "tag": null,
+  "lines": [
+   "Sen läste jag etiketterna i skåpet högt.",
+   "De flesta bygger på samma ämne, syrebaserat blekmedel.",
+   "Det klarar ytrester och kalk.",
+   "Men inte en film av protein och fett, full av hundhår.",
+   "Månad efter månad hade de sköljt över skölden och lämnat bakterierna kvar.",
+   "Det var inte deras fel, inget i skåpet var gjort för det här."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Sen läste jag etiketterna i skåpet högt. De flesta bygger på samma ämne, syrebaserat blekmedel. Det klarar ytrester och kalk. Men inte en film av protein och fett, full av hundhår. Månad efter månad hade de sköljt över skölden och lämnat bakterierna kvar. Det var inte deras fel, inget i skåpet var gjort för det här."
+ },
+ {
+  "take": 8,
+  "tag": null,
+  "lines": [
+   "Det som bryter ner sånt här är enzymer.",
+   "Så jag la en enzymtablett i trumman och körde ett varmt program, inget annat.",
+   "Amylas tar den kladdiga filmen som håller ihop allt.",
+   "Proteas tar proteinet, alltså hundhåren.",
+   "Och lipas tar det feta lagret som bakterierna lever av.",
+   "Titta på vattnet som kom ut.",
+   "Fyra år av det du såg bakom panelen, nedbrutet och utspolat."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Det som bryter ner sånt här är enzymer. Så jag la en enzymtablett i trumman och körde ett varmt program, inget annat. Amylas tar den kladdiga filmen som håller ihop allt. Proteas tar proteinet, alltså hundhåren. Och lipas tar det feta lagret som bakterierna lever av. Titta på vattnet som kom ut. Fyra år av det du såg bakom panelen, nedbrutet och utspolat."
+ },
+ {
+  "take": 9,
+  "tag": null,
+  "lines": [
+   "Sen öppnade jag den igen.",
+   "Samma panel, samma yttertrumma.",
+   "Titta nu.",
+   "Inga reservdelar, bara en tablett och ett varmt program.",
+   "Mannen ringde butiken samma eftermiddag och avbeställde den nya.",
+   "Dagen efter ringde hans fru.",
+   "Handdukarna luktade ingenting alls, för första gången på flera år."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Sen öppnade jag den igen. Samma panel, samma yttertrumma. Titta nu. Inga reservdelar, bara en tablett och ett varmt program. Mannen ringde butiken samma eftermiddag och avbeställde den nya. Dagen efter ringde hans fru. Handdukarna luktade ingenting alls, för första gången på flera år."
+ },
+ {
+  "take": 10,
+  "tag": null,
+  "lines": [
+   "Nu kör de en tablett i månaden, så att beläggningen aldrig kommer tillbaka.",
+   "Maskinen de skulle slänga står kvar i tvättstugan.",
+   "Och de åtta tusen kronorna ligger kvar på kontot.",
+   "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
+   "Tre enzymer, gjorda för hem med husdjur.",
+   "Över femtontusen kunder har redan bytt."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Nu kör de en tablett i månaden, så att beläggningen aldrig kommer tillbaka. Maskinen de skulle slänga står kvar i tvättstugan. Och de åtta tusen kronorna ligger kvar på kontot. Tabletten heter Maskinrent och kommer från svenska Norrtvätt. Tre enzymer, gjorda för hem med husdjur. Över femtontusen kunder har redan bytt."
+ },
+ {
+  "take": 11,
+  "tag": null,
+  "lines": [
+   "Just nu får du fyra paket för priset av två, med fri frakt.",
+   "Det räcker i fyra år och kostar en bråkdel av en ny maskin.",
+   "Märker du ingen skillnad inom trettio dagar får du pengarna tillbaka.",
+   "Så innan du köper en ny tvättmaskin, testa en tablett.",
+   "Klicka på länken medan erbjudandet gäller."
+  ],
+  "labels": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "voice": "N",
+  "prompt": "Just nu får du fyra paket för priset av två, med fri frakt. Det räcker i fyra år och kostar en bråkdel av en ny maskin. Märker du ingen skillnad inom trettio dagar får du pengarna tillbaka. Så innan du köper en ny tvättmaskin, testa en tablett. Klicka på länken medan erbjudandet gäller."
+ }
+]

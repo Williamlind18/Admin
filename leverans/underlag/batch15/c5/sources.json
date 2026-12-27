@@ -1,0 +1,133 @@
+{
+ "A": {
+  "path": "<b15>/src/textfri_10_video45.mp4",
+  "cuts": "A_fine",
+  "lib": "textfri_10_video45"
+ },
+ "B": {
+  "path": "<b15>/src/textfri_b3-C3.mp4",
+  "cuts": "textfri_b3-C3"
+ },
+ "D": {
+  "path": "<b15>/src/textfri_30_video52.mp4",
+  "cuts": "video52",
+  "lib": "video52"
+ },
+ "E": {
+  "path": "<b15>/src/textfri_b3.1-C8.mp4",
+  "cuts": "textfri_b3.1-C8"
+ },
+ "F": {
+  "path": "<b15>/src/textfri_b4-C2.mp4",
+  "cuts": "textfri_b4-C2"
+ },
+ "G": {
+  "path": "<b15>/src/textfri_37_b4-C2_forpackningar.mp4",
+  "cuts": "textfri_b4-C2",
+  "lib": "textfri_b4-C2"
+ },
+ "K": {
+  "path": "<b15>/src/textfri_27_video33.mp4",
+  "cuts": "textfri_27_video33"
+ },
+ "L": {
+  "path": "<b15>/src/textfri_44_video59.mp4",
+  "cuts": "video59",
+  "lib": "video59"
+ },
+ "M": {
+  "path": "<b15>/src/textfri_08_mr10video37.mp4",
+  "cuts": "textfri_08_mr10video37"
+ },
+ "N": {
+  "path": "<b15>/src/textfri_31_video70.mp4",
+  "cuts": "textfri_31_video70"
+ },
+ "P": {
+  "path": "<b15>/src/textfri_17_video64.mp4",
+  "cuts": "video64",
+  "lib": "video64"
+ },
+ "Q": {
+  "path": "<b15>/src/textfri_23_video53.mp4",
+  "cuts": "video53",
+  "lib": "video53"
+ },
+ "R": {
+  "path": "<b15>/src/textfri_35_video30.mp4",
+  "cuts": "video30",
+  "lib": "video30"
+ },
+ "T": {
+  "path": "<b15>/src/textfri_11_video40.mp4",
+  "cuts": "textfri_11_video40"
+ },
+ "U": {
+  "path": "<b15>/src/textfri_04_video29.mp4",
+  "cuts": "textfri_04_video29"
+ },
+ "V": {
+  "path": "<b15>/src/textfri_14_b6c1h2.mp4",
+  "cuts": "textfri_14_b6c1h2"
+ },
+ "W": {
+  "path": "<b15>/src/textfri_02_panelen.mp4",
+  "cuts": "textfri_02_panelen"
+ },
+ "X": {
+  "path": "<b15>/src/textfri_03_vsltvattomat.mp4",
+  "cuts": "textfri_03_vsltvattomat"
+ },
+ "Y": {
+  "path": "<b15>/src/textfri_b1-C3.mp4",
+  "cuts": "textfri_b1-C3"
+ },
+ "Z": {
+  "path": "<b15>/src/video12.mp4",
+  "cuts": "video12"
+ },
+ "C28": {
+  "path": "<b15>/src/clean_video28.mp4",
+  "cuts": "clean_video28"
+ },
+ "C72": {
+  "path": "<b15>/src/clean_video72.mp4",
+  "cuts": "clean_video72"
+ },
+ "C60": {
+  "path": "<b15>/src/clean_video60.mp4",
+  "cuts": "clean_video60"
+ },
+ "C27": {
+  "path": "<b15>/src/clean_video27.mp4",
+  "cuts": "clean_video27"
+ },
+ "J1": {
+  "path": "<b15>/src/higgsfield_c4_E1.mp4",
+  "cuts": "higgsfield_c4_E1"
+ },
+ "J2": {
+  "path": "<b15>/src/higgsfield_c4_E2.mp4",
+  "cuts": "higgsfield_c4_E2"
+ },
+ "J3": {
+  "path": "<b15>/src/higgsfield_c4_E3.mp4",
+  "cuts": "higgsfield_c4_E3"
+ },
+ "J4": {
+  "path": "<b15>/src/higgsfield_c4_E4.mp4",
+  "cuts": "higgsfield_c4_E4"
+ },
+ "J5": {
+  "path": "<b15>/src/higgsfield_c4_E5.mp4",
+  "cuts": "higgsfield_c4_E5"
+ },
+ "J6": {
+  "path": "<b15>/src/higgsfield_c4_E6.mp4",
+  "cuts": "higgsfield_c4_E6"
+ },
+ "J7": {
+  "path": "<b15>/src/higgsfield_c4_E7.mp4",
+  "cuts": "higgsfield_c4_E7"
+ }
+}

@@ -1,0 +1,72 @@
+# B15 C4 Åtta tusen. E = textfri_b3.1-C8 (video16, 4:5), L = textfri_44_video59 (new machines), K/N couples, M man on phone.
+!avoid E 202.2, E 203.1, E 208.9, E 211.4, T 213.62, T 215.55, T 74.75, X 307.45, Y 260.88
+H1.0 | !L 30.49, !L 77.45, L 31.7, L 32.7, L 23.9                                           # ny maskin i plast, uppackning
+H1.1 | !N 15.97, ~N 15.97                                           # teknikern med paret
+H1.2 | E 189.7, E 190.1, ~E 189.7                                   # maskinen
+H2.0 | !E 32.6, E 28.7                                              # teknikern välter maskinen
+H2.1 | B 27.2, ~B 27.2                                              # kvinna luktar
+H2.2 | E 196.1, E 197.9, ~E 196.1                                   # tabletten
+H3.0 | !E 0.0, E 4.8                                                # maskinen på uppfarten
+H3.1 | N 16.5, ~N 16.5                                              # paret
+H3.2 | E 54.9, E 57.5, ~E 57.5                                      # beläggning
+=Jag har lagat tvättmaskiner i nitton år | E 6.6, E 7.3, E 8.5      # teknikern
+=Förra månaden ringde ett par | E 10.4, E 12.1, ~E 12.1             # teknikern vid maskinen
+=Den nya var redan beställd | !L 96.72, L 32.66                      # säljaren i butiken, ny maskin
+=Den gamla var fyra år | E 14.2, E 14.9                              # trumman
+=Jag frågade vad det var för fel | E 15.7, E 16.6                    # trumman
+=Inget, sa mannen | !K 177.0, ~K 177.0                                # mannen och kvinnan
+=Handdukarna, lakanen och hundens filtar | E 18.0, E 19.3, E 20.3   # tvätt
+=Hans fru öppnade skåpet | E 88.7, E 91.8, ~E 88.7                   # medlen
+=Maskintabletter, syrepulver, ättika | E 92.6, E 93.5, E 95.2        # medlen
+=De hade lagt flera hundra kronor | D 45.2, D 47.7, E 104.0          # hyllan
+=Lukten försvann en dag eller två | E 105.0, ~E 105.0                # trumma
+=Så de hade bestämt sig för | E 22.1, E 24.0, E 25.4                 # teknikern
+=Ge mig en dag innan ni bär ut den | E 28.7, E 31.4                  # teknikern vid maskinen
+=Kostar det något, frågade han | K 169.7, ~K 169.7                   # mannen
+=Ungefär en tjuga, sa jag | !E 195.3                                 # tabletten mellan fingrarna
+=Sen tog jag av panelen | !E 33.8, !E 35.0                           # panelen av
+=Det här är yttertrumman | E 36.0, E 37.2                            # yttertrumman
+=Varje tvätt spolar vatten här | E 42.1, E 43.7                      # trumman
+=Den är förseglad från fabriken | E 46.6, E 47.1                     # förseglad
+=Och i ett hem med hund händer det här | !E 49.4                      # hunden i soffan
+=Tvättmedel och sköljmedel lämnar | E 50.0, E 51.9                   # film
+=Hundhåren fastnar i filmen | E 52.9, E 59.7, E 60.1                 # hår, mjäll
+=Sen flyttar bakterierna in | E 61.1, E 61.7, E 62.5                 # bakterier
+=Ser du det brungula lagret | E 65.3, E 65.7, E 67.2                 # brungult
+=Proffsen kallar det biofilm | E 70.0, E 75.2                        # biofilm
+=Maskinen var aldrig trasig | E 76.1, E 77.8                         # beläggning
+=Och samma sak hade hänt med den nya | !L 78.45                      # ny maskin packas upp
+=Samma hund, samma filtar | B 48.2, B 45.8, ~B 48.2                  # hund, tvättmedel
+=Om ett par år hade de stått där igen | L 46.38, L 32.66, ~L 46.38   # ny maskin
+=Så vi hade köpt samma problem | N 17.67, !N 24.7, N 23.1                    # paret
+=Ja, sa jag | E 79.2, E 80.6                                         # beläggning
+=Lukten sitter inte i maskinens ålder | E 81.6, E 82.7, E 84.1       # beläggning
+=Sen läste jag etiketterna i skåpet | E 99.0, E 99.7                 # etiketter
+=De flesta bygger på samma ämne | E 100.3, E 102.7                   # blekmedel
+=Det klarar ytrester och kalk | E 106.1, E 107.7                     # rester
+=Men inte en film av protein och fett | E 109.5, E 110.8, E 111.4    # hår, fett
+=Månad efter månad hade de sköljt | E 112.1, E 113.0, E 114.2        # skölden
+=Det var inte deras fel | E 115.9, E 117.3, E 119.5                  # trumman
+=Det som bryter ner sånt här är enzymer | E 123.6, E 124.2, E 125.7 # enzymer
+=Så jag la en enzymtablett i trumman | E 138.1, E 139.4, E 140.9     # tablett, program
+=Amylas tar den kladdiga filmen | E 143.6, E 145.3                   # film löses
+=Proteas tar proteinet | E 146.7, E 149.7                            # hår
+=Och lipas tar det feta lagret | E 152.9, ~E 152.9                   # fett
+=Titta på vattnet som kom ut | !E 156.1, E 157.3                     # brunt vatten
+=Fyra år av det du såg bakom panelen | E 159.4, E 160.8, E 162.2, E 163.7   # vatten, hinken
+=Sen öppnade jag den igen | E 167.9, E 169.6                         # panelen igen
+=Samma panel, samma yttertrumma | E 179.2, E 182.7                   # ren yttertrumma
+=Titta nu | E 183.1, ~E 183.1                                        # ren
+=Inga reservdelar, bara en tablett | E 184.1, E 184.8, E 185.2       # tvätt i maskinen
+=Mannen ringde butiken samma eftermiddag | !M 58.07                  # mannen i telefon
+=Dagen efter ringde hans fru | !E 186.4                               # glad kvinna med handduk
+=Handdukarna luktade ingenting alls | Q 85.71, E 188.8, ~Q 85.71      # rena handdukar
+=Nu kör de en tablett i månaden | E 198.0, E 199.3, ~E 198.0          # tablett
+=Maskinen de skulle slänga står kvar | E 142.5, E 143.6              # maskinen
+=Och de åtta tusen kronorna ligger kvar | !L 92.7, E 200.7, E 182.7, ~E 200.7 # ren trumma
+=Tabletten heter Maskinrent | E 213.5, E 215.2                       # skum
+=Tre enzymer, gjorda för hem med husdjur | E 216.4, ~E 216.4         # glad kvinna
+=Över femtontusen kunder har redan bytt | E 218.6, E 220.2           # maskinen
+=Just nu får du fyra paket |-0.28| OFFER 0
+=Så innan du köper en ny tvättmaskin | L 34.99, L 35.49, ~L 34.99    # ny maskin
+=Klicka på länken | E 216.4, E 205.5, ~E 205.5                       #

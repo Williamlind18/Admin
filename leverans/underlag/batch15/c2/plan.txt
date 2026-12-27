@@ -1,0 +1,71 @@
+# B15 C2 Kollegan. B = textfri_b3-C3 (video11), D = textfri_30_video52 (office scenes), K = textfri_27_video33.
+!avoid B 248.7, B 254.9, B 257.9, B 259.0, B 262.1, T 213.62, T 215.55, T 74.75, K 214.92, B 129.23
+H1.0 | !D 48.8                                                       # mötesrummet genom dörren
+H1.1 | !D 124.7, !W 14.43, ~D 124.7                                  # gummilisten
+H1.2 | B 3.9, B 29.7, ~B 29.7                                        # reparatören vid maskinen
+H2.0 | !Y 142.37, !N 297.7, ~Y 142.37                                # hund
+H2.1 | !B 44.67                                                      # kvinnan på kontoret håller för näsan
+H2.2 | D 121.0, B 29.7, ~D 121.0                                     # reparatören, gummilisten
+H3.0 | !K 18.67, !K 19.37                                            # reparatören i telefon
+H3.1 | B 24.9, B 27.2, ~B 24.9                                       # kvinna luktar
+H3.2 | !B 40.7, ~B 40.7                                              # kvinna håller för näsan
+=Förra månaden kom jag hem | B 3.9, B 5.8, B 29.7                    # reparatören kommer
+=Till slut berättade hon | B 34.9, B 36.4                           # kvinnan vid maskinen
+=En kollega hade tagit henne | !D 172.2, ~D 172.2                    # mötet vid tavlan
+=Dina kläder luktar lite fuktigt | B 39.7, B 38.0, ~B 39.7           # kvinna luktar på kläderna
+=Sedan dess satte hon sig längst bort | !D 52.4                      # kaffemuggen längst bort
+=Hon hade slutat krama sina vänner | !D 38.2, B 42.8                 # kramen
+=Och det värsta var att hon själv | B 62.0, B 63.9, ~B 63.9          # kvinna luktar, oberörd
+=Hon tvättade ju hela tiden | B 45.8, B 21.1, B 23.9                 # tvättmedel, tvätt
+=Hon hade bytt tvättmedel två gånger | B 47.0, B 119.5, ~B 47.0     # hyllan
+=Hon testade extra sköljning | B 51.2, B 52.7, B 53.7                # sköljning, klorin
+=Hon körde till och med en maskinrengöring | B 54.9, B 55.5, B 56.2 # maskinrengörare
+=Tvätten luktade bättre en dag | B 57.7, B 59.4, ~B 59.4             # tvätt
+=Till slut skyllde hon på hunden | B 48.2, B 49.2                    # hundarna
+=Jag frågade om hon hade husdjur | B 65.0, B 66.8, ~B 66.8           # kvinna, tvätt
+=Ja, en hund, sa hon | B 68.1, B 69.9                                # kvinna med hundar
+=Då långkokar du kläderna i mögel | B 71.5, B 72.3, B 72.9          # trumman, tvätt i skum
+=Hon trodde att jag var galen | B 73.8, ~B 73.8                      # kvinna vid maskinen
+=Så jag drog undan gummilisten | !B 76.3, !B 79.2                    # gummilisten
+=Ett tjockt lager slemmig | B 81.6, B 83.3, B 85.6                   # beläggning, hår
+=Hon blev förfärad | B 87.0, B 87.6, B 88.3                          # beläggning
+=Sen fick jag säga sanningen | B 89.1, B 91.2                        # gummilisten
+=Resten satt djupare | B 92.7, B 94.5, B 96.3                        # bakom trumman, pumpen
+=Varje tvätt sköljde vattnet | B 98.8, B 100.0, B 101.6              # vatten
+=Själv känner du det inte | B 205.3, T 316.73, ~T 316.73             # kvinna luktar
+=Näsan vänjer sig vid det du har | B 36.4, B 211.6, ~B 211.6         # kvinna med handduk
+=Men den som sitter bredvid dig | !D 40.3                            # kontoret
+=Det var därför kollegan kände det | B 103.1, B 104.5                # hund, maskin
+=Sen förklarade jag varför inget | B 106.3, B 107.8                  # kvinna vid maskinen
+=Ättika blir så utspädd | B 109.8, B 111.1, B 112.5                  # ättika
+=Och varenda maskinrengöring i butiken | !B 120.3, B 117.6           # kartongerna
+=Det är en kemikalie från början | B 122.9, B 124.3                  # kristaller, fabrik
+=Den klarar tvål och kalk | B 129.2, B 132.6, B 135.0                # beläggning kvar
+=Så varje månad hade hon skrubbat | B 138.7, B 115.3, B 116.5        # skrubbar
+=Det var inte hennes fel | B 101.6, B 21.1, ~B 34.9                  # kvinna
+=Sen tog jag fram en liten tablett | B 143.6, B 145.4                # tabletten
+=Den fräste upp skum | B 147.4, B 148.3, B 151.6                     # skum
+=Det enda som rengör källan | B 161.1, B 163.7, B 154.5              # forskare
+=Alfa-amylas löser upp hinnan | B 168.7, B 171.9                     # enzymer
+=Proteas bryter ner keratinet | B 178.0, ~B 178.0                    # enzymer på hår
+=Och lipas tar bort fettet | B 184.5, ~B 184.5                       # enzymer
+=Utan fett får lukten ingen näring | B 191.2, B 192.2                 # reparatören, vattnet
+=När programmet var klart såg vattnet | !B 0.0, B 197.3, B 196.4    # vattnet
+=Syreblekmedel hade kunnat gå | B 199.9, B 200.3, B 201.0            # avlopp
+=Nästa morgon ringde hon mig | !K 29.4, !Z 33.3, B 204.2              # tvätt
+=Ingen lukt alls, sa hon | B 209.2, ~B 209.2                         # glad kvinna
+=Ingen lavendel, ingen havsbris | B 215.8, B 216.6                   # ren trumma
+=Hon körde hundens filt i nästa tvätt | B 219.3, B 220.7, B 221.2   # filten, kvinna luktar
+=Två veckor senare fick jag ett sms | !M 58.07, !M 59.2             # man i telefon
+=Hon hade satt sig mitt i rummet | !D 36.47                          # kollegorna på rad
+=Ingen flyttade på sig | B 202.7, B 203.1, ~B 209.2                  #
+=Och kollegan som sa till henne | B 224.8, B 226.3                   # tabletten i handen
+=Jag sa åt henne att köra en tablett | B 227.3, B 227.8, B 229.0     # tablett i trumman
+=Det är rutinen jag ger alla hem | B 231.7, B 232.4, B 233.4         # trumman
+=Den är skonsam mot maskinen | B 234.3, B 238.3, ~B 238.3            # ren trumma
+=Den heter Maskinrent | B 250.4, B 251.9, B 244.7                    # tabletten
+=Tre enzymer, gjorda för hem med husdjur | T 305.03, B 168.7, ~T 305.03   # hundbädd
+=Över femtontusen kunder | B 233.4, B 21.1, ~B 21.1                  # tvätt
+=Just nu får du fyra paket |-0.28| OFFER 0
+=Vänta inte tills någon tar dig | B 23.9, B 18.0, ~B 23.9             # tvätt
+=Klicka på länken | B 216.6, B 219.3, ~B 216.6                       # ren tvätt

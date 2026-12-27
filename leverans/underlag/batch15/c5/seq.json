@@ -1,0 +1,506 @@
+[
+ {
+  "voice": "N",
+  "text": "Det kan inte vara djuren, sa hon, jag har ju bara två innekatter.",
+  "label": "H1",
+  "take": 1,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Sen tog jag av panelen på hennes tvättmaskin.",
+  "label": "H1",
+  "take": 1,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Titta själv.",
+  "label": "H1",
+  "take": 1,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Har du katt, och tvättar filtarna de ligger på?",
+  "label": "H2",
+  "take": 1,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Då vill jag visa dig vad som satt bakom trumman hos en kund med två innekatter.",
+  "label": "H2",
+  "take": 1,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Och hur hon fick bort det på ett enda program.",
+  "label": "H2",
+  "take": 1,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Alla pratar om hundar och tvättmaskiner.",
+  "label": "H3",
+  "take": 1,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Men katthemmen ser precis likadana ut bakom panelen.",
+  "label": "H3",
+  "take": 1,
+  "k": 7
+ },
+ {
+  "voice": "N",
+  "text": "Kattägarna får bara veta det sist.",
+  "label": "H3",
+  "take": 1,
+  "k": 8
+ },
+ {
+  "voice": "N",
+  "text": "Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.",
+  "label": "body",
+  "take": 2,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Förra månaden ringde en kvinna om en maskin som bara var tre år gammal.",
+  "label": "body",
+  "take": 2,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Allt hon tvättade luktade unket: handdukarna, lakanen och fleecefiltarna i soffan.",
+  "label": "body",
+  "take": 2,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Jag frågade om hon hade husdjur.",
+  "label": "body",
+  "take": 2,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Bara två innekatter, sa hon, och katter luktar ju inte.",
+  "label": "body",
+  "take": 2,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Det har hon rätt i.",
+  "label": "body",
+  "take": 2,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Men det var inte katterna som luktade.",
+  "label": "body",
+  "take": 2,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Jag bad henne visa var katterna sover.",
+  "label": "body",
+  "take": 3,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "På filtarna i soffan, framför tvättmaskinen och till och med i trumman.",
+  "label": "body",
+  "take": 3,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Alltihop går i maskinen, minst en gång i veckan.",
+  "label": "body",
+  "take": 3,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Katthår är fint och lätt, så du ser det knappt när du lyfter ur tvätten.",
+  "label": "body",
+  "take": 3,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Men allt åker inte ut med vattnet.",
+  "label": "body",
+  "take": 3,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "En del stannar kvar i maskinen, tvätt efter tvätt.",
+  "label": "body",
+  "take": 3,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Hon hade gjort allt som går.",
+  "label": "body",
+  "take": 4,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Hon skakade filtarna ute innan de gick i maskinen.",
+  "label": "body",
+  "take": 4,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Hon tvättade dem oftare, och på högre värme.",
+  "label": "body",
+  "take": 4,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Hon hällde i extra sköljmedel för att det skulle lukta gott.",
+  "label": "body",
+  "take": 4,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Och sköljmedlet gjorde det bara värre.",
+  "label": "body",
+  "take": 4,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Det lägger en hinna i maskinen, och i den fastnar håren.",
+  "label": "body",
+  "take": 4,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Så jag tog av panelen och visade henne.",
+  "label": "body",
+  "take": 5,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Det här är yttertrumman, väggen bakom trumman.",
+  "label": "body",
+  "take": 5,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Varje tvätt skickar vatten genom glipan mellan dem.",
+  "label": "body",
+  "take": 5,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Men hit når varken svamp eller rengöringsprogram.",
+  "label": "body",
+  "take": 5,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Utrymmet är förseglat från fabriken.",
+  "label": "body",
+  "take": 5,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Ser du det brunaktiga lagret som täcker allt?",
+  "label": "body",
+  "take": 5,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "De fina håren fastnar i hinnan och sitter kvar.",
+  "label": "body",
+  "take": 6,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Mjäll och hudfett lägger sig ovanpå, och bakterierna äter av alltihop.",
+  "label": "body",
+  "take": 6,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Till slut bygger de en sköld över sig själva.",
+  "label": "body",
+  "take": 6,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Proffsen kallar det biofilm.",
+  "label": "body",
+  "take": 6,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Den lever, den är pansrad och har överlevt varenda tvätt.",
+  "label": "body",
+  "take": 6,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Den luktar inte katt, den luktar unket, som en fuktig källare.",
+  "label": "body",
+  "take": 6,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Därför hade hon aldrig kopplat ihop lukten med katterna.",
+  "label": "body",
+  "take": 6,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Hon visade mig skåpet ovanför maskinen, och det var fullt.",
+  "label": "body",
+  "take": 7,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Maskinrengörare, fläckborttagare, ättika och bikarbonat.",
+  "label": "body",
+  "take": 7,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Jag läste etiketterna högt.",
+  "label": "body",
+  "take": 7,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "De flesta bygger på samma ämne, syreblekmedel.",
+  "label": "body",
+  "take": 7,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Det hjälper mot kalk och tvålrester.",
+  "label": "body",
+  "take": 7,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Men det klarar inte en hinna av protein och fett, full av hår.",
+  "label": "body",
+  "take": 7,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det var inte hennes fel, inget i skåpet var gjort för det här.",
+  "label": "body",
+  "take": 7,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Det som bryter isär beläggningen är enzymer.",
+  "label": "body",
+  "take": 8,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Så jag la en enzymtablett i trumman och körde ett varmt program, inget annat.",
+  "label": "body",
+  "take": 8,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Amylas tar den kladdiga hinnan som håller ihop allt.",
+  "label": "body",
+  "take": 8,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Proteas tar proteinet, alltså håren.",
+  "label": "body",
+  "take": 8,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Och lipas tar fettet som bakterierna lever av.",
+  "label": "body",
+  "take": 8,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "En bryter hinnan, en angriper proteinet och en skär igenom fettet.",
+  "label": "body",
+  "take": 8,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Titta på vad som kom ut i avloppsvattnet.",
+  "label": "body",
+  "take": 9,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Tre år av det du såg bakom panelen, som bryts isär och spolas ut.",
+  "label": "body",
+  "take": 9,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Sen öppnade jag den igen, så att hon fick se själv.",
+  "label": "body",
+  "take": 9,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Samma panel, samma yttertrumma.",
+  "label": "body",
+  "take": 9,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Titta på den nu.",
+  "label": "body",
+  "take": 9,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "En tablett och ett varmt program fixade det som inget i skåpet kunde rubba.",
+  "label": "body",
+  "take": 9,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Hon tvättade filtarna samma kväll och ringde dagen efter.",
+  "label": "body",
+  "take": 10,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "De luktade ingenting, för första gången på tre år.",
+  "label": "body",
+  "take": 10,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Katterna satt redan och väntade vid maskinen, sa hon.",
+  "label": "body",
+  "take": 10,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Nu kör hon en tablett i månaden, så att lagret aldrig hinner byggas upp.",
+  "label": "body",
+  "take": 10,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Katterna får ligga var de vill.",
+  "label": "body",
+  "take": 10,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Och hon har slutat undra vad gästerna känner när de kommer in i hallen.",
+  "label": "body",
+  "take": 10,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Tabletten heter Maskinrent och kommer från svenska Norrtvätt.",
+  "label": "body",
+  "take": 11,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Tre enzymer, gjorda för hem med husdjur, katt som hund.",
+  "label": "body",
+  "take": 11,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Över femtontusen kunder har redan bytt.",
+  "label": "body",
+  "take": 11,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Just nu får du fyra paket för priset av två, med fri frakt.",
+  "label": "body",
+  "take": 11,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Fungerar den inte får du pengarna tillbaka inom trettio dagar, inga frågor.",
+  "label": "body",
+  "take": 11,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Klicka på länken och säkra erbjudandet medan det gäller.",
+  "label": "body",
+  "take": 11,
+  "k": 5
+ }
+]

@@ -1,0 +1,36 @@
+{
+ "bed": "<b15>/music/musik_b4-C2.mp3",
+ "bed_db": -23,
+ "overlays": [
+  [
+   "gfx/lab_hook_{H}.png",
+   0,
+   "hookend"
+  ],
+  [
+   "gfx/lab_tek.png",
+   "hookend",
+   "Jag har lagat tvättmaskiner i nitton år|end|0.25"
+  ],
+  [
+   "gfx/lab_amylas.png",
+   "Amylas tar den kladdiga|start|-0.1",
+   "Proteas tar proteinet|start|-0.12"
+  ],
+  [
+   "gfx/lab_proteas.png",
+   "Proteas tar proteinet|start|-0.08",
+   "Och lipas tar fettet|start|-0.12"
+  ],
+  [
+   "gfx/lab_lipas.png",
+   "Och lipas tar fettet|start|-0.08",
+   "Och lipas tar fettet|end|0.2"
+  ],
+  [
+   "gfx/lab_hink.png",
+   "Titta på vad som kom ut|start|-0.1",
+   "Titta på vad som kom ut|end|0.6"
+  ]
+ ]
+}

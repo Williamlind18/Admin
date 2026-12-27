@@ -1,0 +1,457 @@
+[
+ {
+  "voice": "N",
+  "text": "På tjugofem år har jag bara öppnat en tvättmaskin i ett hundhem som var ren.",
+  "label": "H1",
+  "take": 1,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Ren bakom trumman, där ingen kommer åt.",
+  "label": "H1",
+  "take": 1,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Jag frågade ägaren vad hon hade kört i den.",
+  "label": "H1",
+  "take": 1,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Kör du ättika eller butikens tabletter i tvättmaskinen?",
+  "label": "H2",
+  "take": 1,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "En kund med två hundar gjorde ingetdera.",
+  "label": "H2",
+  "take": 1,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Och hennes maskin var den renaste jag sett på tjugofem år.",
+  "label": "H2",
+  "take": 1,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det här kom ut ur en maskin som ägaren rengjorde varannan vecka.",
+  "label": "H3",
+  "take": 1,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Och så här såg det ut hos kunden som bara la i en tablett i månaden.",
+  "label": "H3",
+  "take": 1,
+  "k": 7
+ },
+ {
+  "voice": "N",
+  "text": "På tjugofem år hade jag aldrig sett den skillnaden.",
+  "label": "H3",
+  "take": 1,
+  "k": 8
+ },
+ {
+  "voice": "N",
+  "text": "Jag lagar tvättmaskiner, och i hem med hund drar jag ut samma sörja varje vecka.",
+  "label": "body",
+  "take": 2,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "I höstas ringde en kund med två labradorer om en pump som lät illa.",
+  "label": "body",
+  "take": 2,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Jag visste vad jag skulle hitta bakom panelen.",
+  "label": "body",
+  "take": 2,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Jag skruvade bort den, och blev stående.",
+  "label": "body",
+  "take": 2,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Maskinen var ren, renare än något jag sett i ett hundhem på tjugofem år.",
+  "label": "body",
+  "take": 2,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Jag frågade vad hon hade kört i den.",
+  "label": "body",
+  "take": 2,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Bara en sån här, en gång i månaden, sa hon.",
+  "label": "body",
+  "take": 2,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Och så räckte hon mig en ask tabletter.",
+  "label": "body",
+  "take": 2,
+  "k": 7
+ },
+ {
+  "voice": "N",
+  "text": "För så här ser det ut i alla andra.",
+  "label": "body",
+  "take": 3,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Bakom trumman finns ett slutet utrymme som du aldrig kommer åt utan verktyg.",
+  "label": "body",
+  "take": 3,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Vattnet rinner igenom där varje tvätt.",
+  "label": "body",
+  "take": 3,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Det kakas igen av tvålrester, sköljmedel, kalk och hundhår.",
+  "label": "body",
+  "take": 3,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Sköljmedlet är värst, för det lämnar en vaxig hinna som håller fast håren som lim.",
+  "label": "body",
+  "take": 3,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Varje tvätt tar vattnet med sig flagor av sörjan, rakt in i handdukarna och hundens filt.",
+  "label": "body",
+  "take": 3,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Den unkna lukten du inte blir av med var aldrig tvätten, det var maskinen.",
+  "label": "body",
+  "take": 3,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Jag frågar alltid kunderna vad de har testat, och listan är densamma.",
+  "label": "body",
+  "take": 4,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Ättika är den stora.",
+  "label": "body",
+  "take": 4,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Den fräschar upp ytan en dag men biter inte på det feta lagret med hår.",
+  "label": "body",
+  "take": 4,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Butikens rengöringstabletter är syreblekmedel.",
+  "label": "body",
+  "take": 4,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Det tar tvålrester och kalk, men det är bara en femtedel av sörjan.",
+  "label": "body",
+  "take": 4,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Håren och fettet blir kvar, så lukten är tillbaka inom en vecka.",
+  "label": "body",
+  "take": 4,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Bikarbonat sköljer bara förbi, och klorin på gummilisten äter upp tätningarna.",
+  "label": "body",
+  "take": 4,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Det är inte kundernas fel, inget av det är gjort för det som sitter där.",
+  "label": "body",
+  "take": 4,
+  "k": 7
+ },
+ {
+  "voice": "N",
+  "text": "Så jag vände på asken hon gav mig och läste.",
+  "label": "body",
+  "take": 5,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Inget blekmedel, utan tre enzymer.",
+  "label": "body",
+  "take": 5,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Först alfa-amylas, som löser upp sköljmedelshinnan som håller fast allt.",
+  "label": "body",
+  "take": 5,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Sen proteas, den viktigaste.",
+  "label": "body",
+  "take": 5,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Hår är keratin, som naglar, och varken ättika eller syreblekmedel rår på det.",
+  "label": "body",
+  "take": 5,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Proteas bryter ner det, så att håret sköljs ut i stället för att packas fast.",
+  "label": "body",
+  "take": 5,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Till sist lipas, som tar bort fettet som luktbakterierna lever av.",
+  "label": "body",
+  "take": 5,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Syreblekmedel tar en femtedel, de här tre tar resten.",
+  "label": "body",
+  "take": 5,
+  "k": 7
+ },
+ {
+  "voice": "N",
+  "text": "Jag trodde inte på det förrän jag hade testat själv.",
+  "label": "body",
+  "take": 6,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Jag tog en tablett till min värsta maskin, en frontmatare jag lagat två gånger.",
+  "label": "body",
+  "take": 6,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Tabletten skummar upp och följer vattnet överallt, bakom trumman, in i tätningarna och ner i avloppet.",
+  "label": "body",
+  "take": 6,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Vattnet från första tvätten var svart.",
+  "label": "body",
+  "take": 6,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Efteråt skruvade jag bort panelen, och sörjan var nästan helt borta.",
+  "label": "body",
+  "take": 6,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "En tablett klarade det som inget annat klarat på tjugofem år.",
+  "label": "body",
+  "take": 6,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Sedan dess har jag en ask i bilen.",
+  "label": "body",
+  "take": 7,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Veckan efter kom jag till en kund med tre schäfrar.",
+  "label": "body",
+  "take": 7,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Hon hade slutat tvätta hundbäddarna i sin maskin, så illa luktade det.",
+  "label": "body",
+  "take": 7,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Jag gav henne en tablett och sa: tom trumma, varmt program, och gå därifrån.",
+  "label": "body",
+  "take": 7,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Några dagar senare fick jag ett foto: barnen under en ren filt, med en schäfer bredvid.",
+  "label": "body",
+  "take": 7,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Hon skrev: första gången den inte luktar hundgård.",
+  "label": "body",
+  "take": 7,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Husky, golden eller labrador, rasen spelar ingen roll.",
+  "label": "body",
+  "take": 7,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Tabletterna heter Maskinrent och kommer från svenska Norrtvätt.",
+  "label": "body",
+  "take": 8,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "De har det som de andra saknar, alla tre enzymerna tillsammans.",
+  "label": "body",
+  "take": 8,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "På en maskin som aldrig rengjorts kan du behöva köra två gånger.",
+  "label": "body",
+  "take": 8,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Den skadar inte maskinen och är säker för enskilda avlopp.",
+  "label": "body",
+  "take": 8,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Den funkar i både topp- och frontmatare.",
+  "label": "body",
+  "take": 8,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Sen räcker en tablett i månaden, precis som hos kunden med den rena maskinen.",
+  "label": "body",
+  "take": 8,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Just nu får du fyra paket för priset av två, med fri frakt.",
+  "label": "body",
+  "take": 9,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Det blir ungefär tjugo kronor per tablett.",
+  "label": "body",
+  "take": 9,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Över femtontusen kunder har redan bytt.",
+  "label": "body",
+  "take": 9,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Du har trettio dagars pengarna-tillbaka-garanti.",
+  "label": "body",
+  "take": 9,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Luktar tvätten fortfarande får du pengarna tillbaka.",
+  "label": "body",
+  "take": 9,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Klicka på länken medan erbjudandet gäller.",
+  "label": "body",
+  "take": 9,
+  "k": 5
+ }
+]

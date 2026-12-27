@@ -1,0 +1,131 @@
+0 -0.10 A 0.00  # sörjan, svart vatten i lådan
+0 2.80 A 3.50  # sörjan, svart vatten i lådan
+1 0.00 F 203.44  # ren trumma
+1 1.29 W 63.53  # ren trumma
+1 2.72 F 24.87  # ren trumma
+2 0.00 A 6.06  # reparatören
+2 2.19 A 29.86  # reparatören
+3 0.00 A 11.90  # reparatören, sörja i trumman
+3 2.93 A 176.88  # reparatören, sörja i trumman
+4 0.00 B 68.10  # kund med två hundar
+4 1.73 B 66.80  # kund med två hundar
+4 2.96 B 69.90  # kund med två hundar
+5 0.00 A 20.80  # gummilisten, sörja
+5 1.43 F 80.53  # gummilisten, sörja
+6 0.00 A 108.80  # panelen av (inset)
+6 1.23 A 238.68  # panelen av (inset)
+7 0.00 A 110.07  # ren maskin
+7 3.70 E 200.70  # ren maskin
+8 0.00 A 105.67  # reparatören
+9 0.00 A 119.40  # asken
+10 0.00 A 122.20  # asken
+11 0.00 A 22.30  # sörja
+11 1.30 W 14.43  # sörja
+12 0.00 F 152.50  # bakom trumman
+12 2.88 A 9.98  # bakom trumman
+12 3.94 V 86.82  # bakom trumman
+13 0.00 A 33.40  # vatten, trumma
+13 1.06 X 119.82  # vatten, trumma
+13 2.10 A 25.08  # vatten, trumma
+14 0.00 A 35.80  # beläggning
+14 3.40 A 41.40  # beläggning
+15 0.00 A 44.80  # hinna
+15 1.19 W 65.05  # hinna
+15 3.83 W 73.89  # hinna
+16 0.00 F 200.65  # tvätt, handdukar, filt
+16 3.05 T 288.18  # tvätt, handdukar, filt
+17 0.00 A 50.80  # tvättkorg
+17 3.46 F 221.87  # tvättkorg
+18 0.00 A 56.10  # beläggning
+18 1.43 A 57.60  # beläggning
+18 2.39 A 67.82  # beläggning
+18 3.40 A 68.92  # beläggning
+19 0.00 A 60.30  # ättika
+19 1.03 M 334.62  # ättika
+20 0.00 A 63.50  # trumma
+20 1.46 A 62.40  # trumma
+20 2.55 A 72.33  # trumma
+20 3.70 A 75.36  # trumma
+21 0.00 A 73.47  # hyllan, SYREBLEKMEDEL
+21 1.83 A 76.40  # hyllan, SYREBLEKMEDEL
+22 0.00 A 78.20  # en femtedel
+22 3.17 A 81.67  # en femtedel
+23 0.00 A 85.73  # hår, fett kvar
+23 1.29 A 87.07  # hår, fett kvar
+23 2.65 B 83.30  # hår, fett kvar
+24 0.00 A 88.47  # bikarbonat, gummilist
+24 1.76 A 90.27  # bikarbonat, gummilist
+24 3.59 A 92.13  # bikarbonat, gummilist
+25 0.00 A 94.13  # reparatören
+25 1.96 A 96.13  # reparatören
+26 0.00 A 104.40  # asken
+26 1.36 X 299.47  # asken
+27 0.00 A 125.60  # enzymer
+27 1.27 A 126.80  # enzymer
+28 0.00 A 128.53  # hinna löses
+28 1.19 A 129.67  # hinna löses
+28 2.96 A 131.33  # hinna löses
+29 0.00 A 134.13  # PROTEAS
+29 1.18 A 132.87  # PROTEAS
+30 0.00 A 137.33  # KERATIN
+30 2.33 A 135.33  # KERATIN
+30 4.32 A 139.67  # KERATIN
+31 0.00 A 140.73  # hår sköljs ut
+31 1.72 A 142.47  # hår sköljs ut
+31 2.69 A 143.47  # hår sköljs ut
+32 0.00 A 148.00  # LIPAS
+32 1.99 A 147.00  # LIPAS
+32 2.95 A 150.07  # LIPAS
+33 0.00 A 155.62  # 20 %, 100 %, reparatören
+33 1.93 A 157.53  # 20 %, 100 %, reparatören
+33 2.99 A 154.07  # 20 %, 100 %, reparatören
+34 0.00 A 152.53  # reparatören, skum
+34 1.46 A 158.60  # reparatören, skum
+35 0.00 A 165.13  # frontmatare
+35 1.63 A 166.80  # frontmatare
+35 3.93 E 142.50  # frontmatare
+36 0.00 D 190.60  # skum bakom trumman, gummilist, avlopp
+36 2.46 B 148.30  # skum bakom trumman, gummilist, avlopp
+36 5.69 P 55.02  # skum bakom trumman, gummilist, avlopp
+37 0.00 A 169.47  # svart vatten
+38 0.00 A 175.00  # panelen av, ren
+38 1.36 F 172.30  # panelen av, ren
+39 0.00 A 236.80  # reparatören, ren trumma
+39 1.79 T 5.72  # reparatören, ren trumma
+39 2.83 T 52.25  # reparatören, ren trumma
+40 0.00 A 31.30  # man i bilen med asken
+40 1.22 D 256.48  # man i bilen med asken
+41 0.00 A 180.60  # tre schäfrar, hund
+41 1.11 B 103.10  # tre schäfrar, hund
+41 2.17 N 221.72  # tre schäfrar, hund
+42 0.00 A 182.07  # kvinna, hundbädd
+42 2.83 A 184.93  # kvinna, hundbädd
+43 0.00 D 187.80  # tablett i trumman
+43 2.82 B 145.40  # tablett i trumman
+44 0.00 A 190.53  # fotot
+44 2.80 A 187.20  # fotot
+45 0.00 A 193.40  # hund, barn med hund
+45 0.96 T 305.03  # hund, barn med hund
+45 2.42 N 298.63  # hund, barn med hund
+46 0.00 A 194.40  # hundar
+46 1.12 A 195.60  # hundar
+46 2.18 B 48.20  # hundar
+46 3.14 B 49.20  # hundar
+47 0.00 A 199.80  # reparatören, tabletten
+47 3.31 A 197.73  # reparatören, tabletten
+48 0.00 A 206.20  # enzymer
+48 2.03 B 168.70  # enzymer
+49 0.00 A 208.27  # trumma
+49 2.72 A 211.87  # trumma
+50 0.00 A 221.80  # SÄKER FÖR AVLOPP
+50 0.89 A 215.53  # SÄKER FÖR AVLOPP
+51 0.00 A 222.73  # maskiner
+51 1.54 A 224.47  # maskiner
+52 0.00 A 225.93  # tablett
+52 1.26 A 228.00  # tablett
+52 2.96 A 233.86  # tablett
+53 -0.28 OFFER 0.00  #
+58 0.00 A 231.60  # ren trumma, glad kvinna
+58 1.06 X 277.78  # ren trumma, glad kvinna
+58 2.07 T 110.65  # ren trumma, glad kvinna
+58 3.08 M 337.25  # ren trumma, glad kvinna

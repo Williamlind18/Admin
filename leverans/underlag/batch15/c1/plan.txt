@@ -1,0 +1,64 @@
+# B15 C1 Den rena maskinen. A = textfri_10_video45 (cuts A_fine: inset changes in the talking-head half split as shots).
+# Candidates per line in order of preference; A ranges follow the parent's own timeline for the same content.
+!avoid T 213.62, T 215.55, T 74.75, L 74.17, L 75.25, L 76.78, A 155.0
+H1.0 | !A 17.7, !A 11.3                                      # reparatören i bild
+H1.1 | !F 68.33, !W 216.92, F 66.63, ~F 68.33                         # ren yttertrumma
+H1.2 | !A 9.9, !F 66.63, ~F 66.63                            # reparatören, ren trumma
+H2.0 | !B 109.8, !B 120.3, ~B 109.8                                   # ättikflaska, butikens kartonger
+H2.1 | !Y 71.73, !K 389.93, ~Y 71.73                                  # kund med hundar
+H2.2 | !T 261.8, !E 65.73, A 17.7, ~T 261.8                            # renaste maskinen
+H3.0 | !A 0.0, !A 3.5, !A 4.6                                         # sörjan, svart vatten i lådan
+H3.1 | !F 203.44, !W 63.53, ~F 203.44                                 # ren trumma
+H3.2 | A 17.7, A 11.3, A 9.9                                          # reparatören
+=Jag lagar tvättmaskiner, och i hem | A 11.9, A 15.4, A 14.9          # reparatören, sörja i trumman
+=I höstas ringde en kund med två | !B 68.1, B 66.8, B 69.9   # kund med två hundar
+=Jag visste vad jag skulle hitta | A 19.2, A 20.0, A 20.8            # gummilisten, sörja
+=Jag skruvade bort den, och blev | !A 108.8, A 107.933               # panelen av (inset)
+=Maskinen var ren, renare än | !A 110.067, E 200.7, F 181.5, ~E 200.7   # ren maskin
+=Jag frågade vad hon hade kört | A 105.667, ~A 105.667               # reparatören
+=Bara en sån här, en gång i månaden | !A 119.4, ~L 76.78             # asken
+=Och så räckte hon mig en ask | A 122.2, X 299.47, ~X 299.47         # asken
+=För så här ser det ut i alla andra | A 22.3, A 25.0, A 26.3          # sörja
+=Bakom trumman finns ett slutet | A 27.2, A 28.9, A 29.8             # bakom trumman
+=Vattnet rinner igenom där varje tvätt | A 32.6, A 33.4, A 34.8      # vatten, trumma
+=Det kakas igen av tvålrester | A 35.8, A 41.4, A 43.7               # beläggning
+=Sköljmedlet är värst | A 44.1, A 44.8, A 46.4                       # hinna
+=Varje tvätt tar vattnet med sig | A 47.1, A 47.8, A 48.5, A 49.2   # tvätt, handdukar, filt
+=Den unkna lukten du inte blir av | A 49.8, A 50.8, A 55.5           # tvättkorg
+=Jag frågar alltid kunderna | A 56.1, A 57.6, A 58.6                 # beläggning
+=Ättika är den stora | !A 60.3, A 61.4                               # ättika
+=Den fräschar upp ytan en dag | A 63.5, A 64.9, A 67.2               # trumma
+=Butikens rengöringstabletter är | !A 73.467, !A 76.4                 # hyllan, SYREBLEKMEDEL
+=Det tar tvålrester och kalk | A 78.2, A 81.667, A 83.6              # en femtedel
+=Håren och fettet blir kvar | A 85.733, A 87.067, B 83.3, B 115.3, ~B 83.3   # hår, fett kvar
+=Bikarbonat sköljer bara förbi | A 88.467, A 90.267, A 92.133        # bikarbonat, gummilist
+=Det är inte kundernas fel | A 94.133, A 96.133, A 100.133, A 103.333   # reparatören
+=Så jag vände på asken | A 104.4, X 299.47, ~X 299.47               # asken
+=Inget blekmedel, utan tre enzymer | A 125.6, A 126.8                # enzymer
+=Först alfa-amylas, som löser | A 128.533, A 129.667, A 131.333      # hinna löses
+=Sen proteas, den viktigaste | !A 134.133, A 132.867                 # PROTEAS
+=Hår är keratin, som naglar | !A 137.333, A 135.333, A 139.667   # KERATIN
+=Proteas bryter ner det, så att | A 140.733, A 142.467, A 143.467, A 145.267   # hår sköljs ut
+=Till sist lipas, som tar bort | !A 148.0, A 147.0, A 150.067   # LIPAS
+=Syreblekmedel tar en femtedel | !A 155.62, !A 157.533, !A 154.067    # 20 %, 100 %, reparatören
+=Jag trodde inte på det förrän | A 152.533, A 158.6, A 160.867    # reparatören, skum
+=Jag tog en tablett till min värsta | A 164.4, A 165.133, A 166.8, E 142.5, ~E 142.5    # frontmatare
+=Tabletten skummar upp och följer | D 190.6, D 193.1, D 193.8, D 194.7, B 148.3   # skum bakom trumman, gummilist, avlopp
+=Vattnet från första tvätten var svart | !A 169.467, A 171.933       # svart vatten
+=Efteråt skruvade jag bort panelen | A 175.0, A 176.4, F 172.3, F 181.9   # panelen av, ren
+=En tablett klarade det som inget | A 236.8, A 238.6, F 181.5    # reparatören, ren trumma
+=Sedan dess har jag en ask i bilen | !D 256.4, A 31.3       # man i bilen med asken
+=Veckan efter kom jag till en kund | !A 180.6, B 103.1, ~B 103.1      # tre schäfrar, hund
+=Hon hade slutat tvätta hundbäddarna | A 182.067, A 184.933, T 305.03, ~B 49.2   # kvinna, hundbädd
+=Jag gav henne en tablett och sa | A 213.333, A 214.133, A 214.933, D 187.8, B 145.4   # tablett i trumman
+=Några dagar senare fick jag ett foto | !A 190.533, A 187.2          # fotot
+=Hon skrev: första gången | A 193.4, N 297.7, T 305.03    # hund, barn med hund
+=Husky, golden eller labrador | A 194.4, A 195.6, B 48.2, B 49.2, Y 252.73   # hundar
+=Tabletterna heter Maskinrent | A 199.8, A 196.867, A 197.733, B 224.8    # reparatören, tabletten
+=De har det som de andra saknar | A 206.2, B 168.7, B 171.9          # enzymer
+=På en maskin som aldrig rengjorts | A 208.267, A 211.067, A 211.867, B 81.6   # trumma
+=Den skadar inte maskinen | !A 221.8, A 215.533                      # SÄKER FÖR AVLOPP
+=Den funkar i både topp- och | !A 222.733, A 224.467                 # maskiner
+=Sen räcker en tablett i månaden | A 225.933, A 227.133, A 228.0     # tablett
+=Just nu får du fyra paket |-0.28| OFFER 0
+=Klicka på länken | A 229.6, A 230.1, A 230.6, A 231.6, A 233.8      # ren trumma, glad kvinna

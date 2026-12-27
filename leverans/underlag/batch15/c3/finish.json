@@ -1,0 +1,37 @@
+{
+ "bed": "<b15>/music/musik_b5-C2.mp3",
+ "bed_db": -23,
+ "loop": true,
+ "overlays": [
+  [
+   "gfx/lab_hook_{H}.png",
+   0,
+   "hookend"
+  ],
+  [
+   "gfx/lab_danny.png",
+   "hookend",
+   "Om du inte känner mig|end|0.25"
+  ],
+  [
+   "gfx/lab_amylas.png",
+   "Alfa-amylas löser upp|start|-0.1",
+   "Proteas bryter ner|start|-0.12"
+  ],
+  [
+   "gfx/lab_proteas.png",
+   "Proteas bryter ner|start|-0.08",
+   "Och lipas tar bort|start|-0.12"
+  ],
+  [
+   "gfx/lab_lipas.png",
+   "Och lipas tar bort|start|-0.08",
+   "Och lipas tar bort|end|0.2"
+  ],
+  [
+   "gfx/lab_hink.png",
+   "När programmet var klart|start|-0.1",
+   "När programmet var klart|end|0.6"
+  ]
+ ]
+}

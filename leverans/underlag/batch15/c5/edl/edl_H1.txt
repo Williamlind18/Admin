@@ -1,0 +1,143 @@
+0 -0.10 K 22.73  # katten, kattungen, kvinnan
+0 0.33 N 314.37  # katten, kattungen, kvinnan
+0 1.39 K 379.45  # katten, kattungen, kvinnan
+0 2.87 M 13.90  # katten, kattungen, kvinnan
+1 0.00 V 27.85  # panelen av
+1 1.60 F 34.13  # panelen av
+2 0.00 B 96.32  # yttertrumman
+3 0.00 F 10.04  # teknikern
+3 1.13 F 11.24  # teknikern
+3 2.60 V 16.65  # teknikern
+3 3.66 V 10.42  # teknikern
+4 0.00 F 13.10  # teknikern vid maskinen
+4 1.73 W 26.58  # teknikern vid maskinen
+5 0.00 M 354.42  # brunt vatten
+5 2.47 Y 268.98  # brunt vatten
+5 4.69 B 51.28  # brunt vatten
+6 0.00 F 19.35  # teknikern
+6 1.06 E 25.42  # teknikern
+7 0.00 N 313.60  # kattungen i lådan, kvinnan med handduken
+7 0.77 M 9.66  # kattungen i lådan, kvinnan med handduken
+7 2.48 N 221.72  # kattungen i lådan, kvinnan med handduken
+8 0.00 F 24.85  # trumman, teknikern
+9 0.00 F 27.86  # panelen, yttertrumman
+9 0.96 E 33.82  # panelen, yttertrumman
+9 2.02 Y 0.05  # panelen, yttertrumman
+10 0.00 P 6.55  # soffan med filtar
+10 1.29 T 299.42  # soffan med filtar
+11 0.00 M 11.36  # filt i soffan, katten vid luckan, kattungen i trumman
+11 0.53 K 23.90  # filt i soffan, katten vid luckan, kattungen i trumman
+11 1.20 M 19.57  # filt i soffan, katten vid luckan, kattungen i trumman
+11 3.80 B 63.98  # filt i soffan, katten vid luckan, kattungen i trumman
+12 0.00 W 183.03  # filtar i maskinen
+12 1.11 V 166.86  # filtar i maskinen
+13 0.00 U 88.74  # hår på tassmönstrad filt, mörkt tyg
+13 0.96 T 293.18  # hår på tassmönstrad filt, mörkt tyg
+13 2.24 M 139.95  # hår på tassmönstrad filt, mörkt tyg
+14 0.00 F 52.80  # trumman
+14 1.52 Y 117.35  # trumman
+15 0.00 F 55.55  # beläggning
+15 2.00 F 57.60  # beläggning
+16 0.00 F 216.20  # tvättstuga
+17 0.00 P 7.97  # kvinna skakar filten ute
+17 1.25 P 67.24  # kvinna skakar filten ute
+18 0.00 X 21.10  # tvätt
+18 0.99 Y 41.32  # tvätt
+18 2.05 T 73.68  # tvätt
+19 0.00 F 26.76  # sköljmedel i facket
+19 1.03 B 219.35  # sköljmedel i facket
+19 2.30 Z 32.04  # sköljmedel i facket
+20 0.00 F 59.90  # hinna, sköljmedel
+21 0.00 B 83.30  # hår i hinnan
+21 2.30 B 85.60  # hår i hinnan
+22 0.00 F 38.70  # panelen av
+22 1.13 E 65.78  # panelen av
+23 0.00 F 39.90  # yttertrumman
+24 0.00 F 46.40  # trumman lyfts
+24 2.00 F 49.85  # trumman lyfts
+25 0.00 E 63.95  # baksidan
+25 1.39 F 146.36  # baksidan
+26 0.00 F 69.97  # förseglat
+27 0.00 F 72.70  # brunt lager
+28 0.00 F 78.80  # hår
+28 1.73 T 99.45  # hår
+29 0.00 F 65.26  # beläggning
+29 1.46 X 153.42  # beläggning
+29 3.59 T 323.45  # beläggning
+30 0.00 F 80.50  # sköld
+30 1.34 F 81.90  # sköld
+31 0.00 F 84.35  # biofilm
+31 1.07 M 215.12  # biofilm
+32 0.00 F 85.40  # beläggning
+32 1.41 F 86.88  # beläggning
+32 3.01 Y 167.62  # beläggning
+33 0.00 F 90.00  # beläggning
+33 1.42 T 341.92  # beläggning
+33 3.66 F 91.49  # beläggning
+34 0.00 Z 45.76  # katten i hallen, kvinna luktar på tvätten
+34 1.00 Z 36.20  # katten i hallen, kvinna luktar på tvätten
+34 2.43 L 84.38  # katten i hallen, kvinna luktar på tvätten
+35 0.00 E 88.78  # skåpet, medlen
+35 2.99 A 94.18  # skåpet, medlen
+36 0.00 G 96.26  # medlen
+36 1.60 G 97.90  # medlen
+36 3.59 L 183.03  # medlen
+37 0.00 T 107.35  # etiketterna
+38 0.00 G 103.00  # syreblekmedel
+38 2.40 G 105.40  # syreblekmedel
+39 0.00 G 106.70  # kalk
+39 0.97 G 107.74  # kalk
+39 2.03 E 208.92  # kalk
+40 0.00 F 108.87  # hinna, hår
+40 1.50 F 110.44  # hinna, hår
+40 3.23 M 295.52  # hinna, hår
+41 0.00 F 112.24  # beläggning
+41 1.26 F 113.50  # beläggning
+41 2.57 Q 38.88  # beläggning
+42 0.00 F 115.75  # beläggning
+42 1.21 F 116.90  # beläggning
+43 0.00 F 123.40  # tablett, program
+43 2.92 F 128.50  # tablett, program
+44 0.00 F 152.48  # hinna
+45 0.00 F 155.70  # hår
+46 0.00 F 158.85  # fett
+46 1.10 F 160.00  # fett
+47 0.00 F 162.10  # enzymer
+47 1.39 F 163.56  # enzymer
+47 2.72 B 112.55  # enzymer
+48 0.00 F 166.46  # hinken
+48 0.50 F 167.00  # hinken
+49 0.00 F 170.60  # brunt vatten
+49 1.84 F 164.96  # brunt vatten
+49 3.46 V 88.92  # brunt vatten
+50 0.00 F 172.30  # panelen igen
+51 0.00 F 181.95  # ren yttertrumma
+52 0.00 V 178.35  # ren yttertrumma
+53 0.00 F 185.88  # ren trumma
+53 0.57 F 191.50  # ren trumma
+53 1.39 F 192.80  # ren trumma
+53 2.61 F 203.50  # ren trumma
+53 3.84 F 204.80  # ren trumma
+54 0.00 T 316.73  # filtar, kvinna med filten
+55 0.00 F 221.85  # glad kvinna
+55 1.37 M 328.78  # glad kvinna
+56 0.00 N 98.67  # katten vid luckan, kattpäls, kvinnan nöjd
+56 0.69 R 66.50  # katten vid luckan, kattpäls, kvinnan nöjd
+56 1.35 P 71.60  # katten vid luckan, kattpäls, kvinnan nöjd
+56 2.12 Z 30.83  # katten vid luckan, kattpäls, kvinnan nöjd
+57 0.00 B 224.85  # tabletten
+57 1.44 T 119.85  # tabletten
+57 3.34 M 221.05  # tabletten
+58 0.00 K 24.63  # kvinnan viker, filt på liggplatsen
+59 0.00 F 225.65  # hallen
+59 2.12 Y 158.35  # hallen
+60 0.00 F 206.60  # maskinen
+60 2.37 T 231.82  # maskinen
+61 0.00 F 219.65  # päls
+61 2.26 M 396.72  # päls
+62 0.00 F 209.04  #
+63 -0.28 OFFER 0.00  #
+65 0.00 F 212.37  # tvättstuga
+65 1.70 E 215.28  # tvättstuga
+65 2.78 W 213.63  # tvättstuga
+65 3.86 B 148.32  # tvättstuga

@@ -1,0 +1,492 @@
+[
+ {
+  "voice": "N",
+  "text": "Hon hade börjat sätta sig längst bort på mötena.",
+  "label": "H1",
+  "take": 1,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Felet satt under gummilisten i hennes tvättmaskin.",
+  "label": "H1",
+  "take": 1,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Jag har lagat tvättmaskiner i nitton år, och hittade det på fem minuter.",
+  "label": "H1",
+  "take": 1,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Har du hund och aldrig rengjort tvättmaskinen på riktigt?",
+  "label": "H2",
+  "take": 1,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Då känner dina kollegor något som du själv har slutat känna.",
+  "label": "H2",
+  "take": 1,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Jag har lagat tvättmaskiner i nitton år, och jag ska visa var det sitter.",
+  "label": "H2",
+  "take": 1,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Efter nitton år som reparatör vet jag vad som får folk att ringa mig.",
+  "label": "H3",
+  "take": 1,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Det är inte lukten.",
+  "label": "H3",
+  "take": 1,
+  "k": 7
+ },
+ {
+  "voice": "N",
+  "text": "Det är att någon annan har känt den.",
+  "label": "H3",
+  "take": 1,
+  "k": 8
+ },
+ {
+  "voice": "N",
+  "text": "Förra månaden kom jag hem till en kvinna som knappt ville säga varför hon ringt.",
+  "label": "body",
+  "take": 2,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Till slut berättade hon.",
+  "label": "body",
+  "take": 2,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "En kollega hade tagit henne åt sidan efter ett möte.",
+  "label": "body",
+  "take": 2,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Dina kläder luktar lite fuktigt, hade kollegan sagt, så vänligt hon kunde.",
+  "label": "body",
+  "take": 2,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Sedan dess satte hon sig längst bort i rummet.",
+  "label": "body",
+  "take": 2,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Hon hade slutat krama sina vänner.",
+  "label": "body",
+  "take": 2,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Och det värsta var att hon själv inte kände någonting.",
+  "label": "body",
+  "take": 2,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Hon tvättade ju hela tiden.",
+  "label": "body",
+  "take": 3,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Hon hade bytt tvättmedel två gånger.",
+  "label": "body",
+  "take": 3,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Hon testade extra sköljning, ättika och klorin.",
+  "label": "body",
+  "take": 3,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Hon körde till och med en maskinrengöring varje månad.",
+  "label": "body",
+  "take": 3,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Tvätten luktade bättre en dag eller två, och sen var det som förut.",
+  "label": "body",
+  "take": 3,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Till slut skyllde hon på hunden, för vad annars?",
+  "label": "body",
+  "take": 3,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Jag frågade om hon hade husdjur.",
+  "label": "body",
+  "take": 4,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Ja, en hund, sa hon.",
+  "label": "body",
+  "take": 4,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Då långkokar du kläderna i mögel, sa jag.",
+  "label": "body",
+  "take": 4,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Hon trodde att jag var galen.",
+  "label": "body",
+  "take": 4,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Så jag drog undan gummilisten och visade vad som gömde sig under.",
+  "label": "body",
+  "take": 4,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Ett tjockt lager slemmig, gråbrun beläggning, med klumpar av blött hundhår.",
+  "label": "body",
+  "take": 4,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Hon blev förfärad, men jag var inte förvånad, för jag ser det varje dag.",
+  "label": "body",
+  "take": 4,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Sen fick jag säga sanningen: det var bara en tredjedel.",
+  "label": "body",
+  "take": 5,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Resten satt djupare, bakom trumman, i slangarna och i pumpen längst ner.",
+  "label": "body",
+  "take": 5,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Varje tvätt sköljde vattnet rakt igenom det och tillbaka in i kläderna.",
+  "label": "body",
+  "take": 5,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Själv känner du det inte.",
+  "label": "body",
+  "take": 5,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Näsan vänjer sig vid det du har omkring dig varje dag.",
+  "label": "body",
+  "take": 5,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Men den som sitter bredvid dig på jobbet har ingen sådan vana.",
+  "label": "body",
+  "take": 5,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det var därför kollegan kände det före henne.",
+  "label": "body",
+  "take": 5,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Sen förklarade jag varför inget hade fungerat.",
+  "label": "body",
+  "take": 6,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Ättika blir så utspädd i en hel tvätt att den inte tar sig igenom någonting.",
+  "label": "body",
+  "take": 6,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Och varenda maskinrengöring i butiken bygger på samma sak, syreblekmedel.",
+  "label": "body",
+  "take": 6,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Det är en kemikalie från början av nittonhundratalet, och den är billigast.",
+  "label": "body",
+  "take": 6,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Den klarar tvål och kalk, men inte hundhår eller fettet från mjäll.",
+  "label": "body",
+  "take": 6,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Så varje månad hade hon skrubbat ytan och lämnat källan orörd.",
+  "label": "body",
+  "take": 6,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Det var inte hennes fel.",
+  "label": "body",
+  "take": 6,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Sen tog jag fram en liten tablett, släppte den i trumman och körde ett varmt program.",
+  "label": "body",
+  "take": 7,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Den fräste upp skum i hela maskinen, bakom trumman, i gummilisten och ner i avloppet.",
+  "label": "body",
+  "take": 7,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Det enda som rengör källan är enzymer, samma sort som NASA tog fram för slutna vattensystem.",
+  "label": "body",
+  "take": 7,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Alfa-amylas löser upp hinnan av tvätt- och sköljmedel.",
+  "label": "body",
+  "take": 7,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Proteas bryter ner keratinet i hundhåren, så att de spolas ut.",
+  "label": "body",
+  "take": 7,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Och lipas tar bort fettet som luktbakterierna lever av.",
+  "label": "body",
+  "take": 7,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Utan fett får lukten ingen näring.",
+  "label": "body",
+  "take": 7,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "När programmet var klart såg vattnet ut så här.",
+  "label": "body",
+  "take": 8,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Syreblekmedel hade kunnat gå i maskinen i ett år utan att få ut det.",
+  "label": "body",
+  "take": 8,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Nästa morgon ringde hon mig, nästan chockad.",
+  "label": "body",
+  "take": 8,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Ingen lukt alls, sa hon.",
+  "label": "body",
+  "take": 8,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Ingen lavendel, ingen havsbris, bara ingenting.",
+  "label": "body",
+  "take": 8,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Hon körde hundens filt i nästa tvätt och borrade ner ansiktet i den.",
+  "label": "body",
+  "take": 8,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Två veckor senare fick jag ett sms.",
+  "label": "body",
+  "take": 9,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Hon hade satt sig mitt i rummet på måndagsmötet.",
+  "label": "body",
+  "take": 9,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Ingen flyttade på sig.",
+  "label": "body",
+  "take": 9,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Och kollegan som sa till henne har bett om namnet på tabletten.",
+  "label": "body",
+  "take": 9,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Jag sa åt henne att köra en tablett i månaden.",
+  "label": "body",
+  "take": 9,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Det är rutinen jag ger alla hem med husdjur.",
+  "label": "body",
+  "take": 9,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Den är skonsam mot maskinen, utan blekmedel och starka kemikalier.",
+  "label": "body",
+  "take": 9,
+  "k": 6
+ },
+ {
+  "voice": "N",
+  "text": "Den heter Maskinrent och kommer från svenska Norrtvätt.",
+  "label": "body",
+  "take": 10,
+  "k": 0
+ },
+ {
+  "voice": "N",
+  "text": "Tre enzymer, gjorda för hem med husdjur.",
+  "label": "body",
+  "take": 10,
+  "k": 1
+ },
+ {
+  "voice": "N",
+  "text": "Över femtontusen kunder har redan bytt.",
+  "label": "body",
+  "take": 10,
+  "k": 2
+ },
+ {
+  "voice": "N",
+  "text": "Just nu får du fyra paket för priset av två, med fri frakt.",
+  "label": "body",
+  "take": 10,
+  "k": 3
+ },
+ {
+  "voice": "N",
+  "text": "Märker du ingen skillnad inom trettio dagar får du pengarna tillbaka.",
+  "label": "body",
+  "take": 10,
+  "k": 4
+ },
+ {
+  "voice": "N",
+  "text": "Vänta inte tills någon tar dig åt sidan.",
+  "label": "body",
+  "take": 10,
+  "k": 5
+ },
+ {
+  "voice": "N",
+  "text": "Klicka på länken medan erbjudandet gäller.",
+  "label": "body",
+  "take": 10,
+  "k": 6
+ }
+]

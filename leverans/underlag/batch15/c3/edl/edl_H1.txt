@@ -1,0 +1,120 @@
+0 -0.10 C60 0.40  # mamma vid barnets säng, kvinna luktar på filten
+0 3.08 C27 5.45  # mamma vid barnets säng, kvinna luktar på filten
+1 0.00 D 77.60  # Danny, fem minuter
+2 0.00 D 58.40  # bakom trumman
+3 0.00 D 13.06  # Danny
+3 3.59 R 54.88  # Danny
+4 0.00 D 31.16  # småbarn med filt, barn och hund
+4 2.40 C28 5.10  # småbarn med filt, barn och hund
+5 0.00 C27 3.50  # kvinna med tvättkorg
+5 1.06 X 21.10  # kvinna med tvättkorg
+5 2.05 X 19.76  # kvinna med tvättkorg
+6 0.00 T 316.73  # kvinna luktar på filt
+7 0.00 J3 0.00  # barnkläder
+8 0.00 D 16.36  # kvinna, blöt hund-lukt
+9 0.00 D 92.86  # Danny och kvinnan
+10 0.00 J7 0.00  # barnkläder, tvätt ur maskinen
+10 3.29 N 36.52  # barnkläder, tvätt ur maskinen
+11 0.00 J6 0.00  # tvättmedel
+12 0.00 D 104.96  # sköljning, gummilisten
+12 1.43 R 51.05  # sköljning, gummilisten
+13 0.00 M 158.12  # maskinrengörare
+13 1.14 R 13.85  # maskinrengörare
+13 2.31 L 103.28  # maskinrengörare
+14 0.00 D 117.30  # hunden ensam
+14 1.03 B 49.20  # hunden ensam
+15 0.00 D 110.70  # kvinna luktar
+16 0.00 D 114.16  # Danny frågar
+17 0.00 T 297.00  # hundbädd i maskinen
+17 0.96 T 298.03  # hundbädd i maskinen
+17 2.02 T 299.40  # hundbädd i maskinen
+18 0.00 D 118.40  # hund
+19 0.00 D 25.40  # mörk trumma, bakterier
+20 0.00 D 112.36  # kvinna
+20 1.37 L 167.13  # kvinna
+21 0.00 D 121.00  # gummilisten
+22 0.00 D 124.75  # beläggning, hår
+22 3.43 D 128.10  # beläggning, hår
+23 0.00 L 189.99  # bakom trumman
+24 0.00 D 138.26  # yttertrumman, avlopp
+24 2.48 D 140.66  # yttertrumman, avlopp
+25 0.00 D 70.66  # bakom trumman
+25 1.87 D 72.60  # bakom trumman
+26 0.00 D 74.16  # hår, fett
+26 3.40 E 50.08  # hår, fett
+27 0.00 J4 0.00  # barnkläder
+27 3.40 C27 0.33  # barnkläder
+28 0.00 D 91.00  # trumma
+28 1.40 P 11.02  # trumma
+29 0.00 W 102.82  # rengörare
+29 1.04 U 1.18  # rengörare
+29 2.10 M 28.75  # rengörare
+30 0.00 D 144.66  # kartongerna
+31 0.00 T 107.35  # etiketten
+31 1.62 X 77.75  # etiketten
+32 0.00 D 148.80  # innehållet
+32 2.45 L 15.36  # innehållet
+33 0.00 D 151.10  # gammalt foto, fabrik
+33 2.81 R 9.65  # gammalt foto, fabrik
+34 0.00 D 153.70  # tvålrester
+35 0.00 D 156.40  # hår, fett kvar
+35 1.77 D 158.10  # hår, fett kvar
+36 0.00 B 34.90  # kvinna vid maskinen
+37 0.00 B 69.90  # hunden
+37 1.53 Y 256.12  # hunden
+38 0.00 D 80.50  # Danny
+39 0.00 D 45.20  # hyllan
+39 2.57 D 47.76  # hyllan
+40 0.00 D 176.10  # kvinna med kartong
+41 0.00 D 179.90  # ättika
+41 3.40 R 157.18  # ättika
+42 0.00 D 185.50  # tabletten
+42 2.22 L 213.31  # tabletten
+43 0.00 D 187.80  # i trumman
+44 0.00 D 195.90  # enzymer
+44 1.61 R 105.65  # enzymer
+45 0.00 D 197.90  # labb, slutna system
+45 2.69 D 200.66  # labb, slutna system
+46 0.00 D 209.16  # enzymer (B 175.38 = D 212.6, same animation continued)
+46 3.40 B 175.38  # enzymer (B 175.38 = D 212.6, same animation continued)
+47 0.00 D 214.96  # enzymer på hår (B 181.36 = D 218.08, continued)
+47 3.08 B 181.36  # enzymer på hår (B 181.36 = D 218.08, continued)
+48 0.00 D 219.76  # fett
+49 0.00 D 225.80  # enzymer
+49 2.84 X 206.78  # enzymer
+50 0.00 D 228.76  # Danny med hinken
+50 1.80 F 4.66  # Danny med hinken
+51 0.00 D 231.46  # vattnet
+52 0.00 D 86.60  # hinken
+53 0.00 D 232.96  # vattnet
+53 1.27 R 69.78  # vattnet
+53 2.75 F 55.57  # vattnet
+54 0.00 T 62.67  # kvinna i tvättstugan
+54 1.49 U 93.46  # kvinna i tvättstugan
+55 0.00 N 218.92  # trumman
+55 1.47 V 134.82  # trumman
+56 0.00 V 142.68  # ren
+56 1.33 M 312.38  # ren
+57 0.00 M 58.07  # kvinna med tvätten
+57 1.09 M 328.78  # kvinna med tvätten
+58 0.00 J2 0.00  # barnkläder
+59 0.00 D 242.30  # kvinna borrar ner ansiktet
+60 0.00 C72 0.40  # barn sover med hunden, flickan i filten
+60 3.51 C27 7.25  # barn sover med hunden, flickan i filten
+61 0.00 N 297.70  # barn med hund
+61 0.86 Y 252.78  # barn med hund
+62 0.00 D 247.10  # tabletten
+63 0.00 D 205.90  # trumma, tablett
+64 0.00 D 262.90  # tabletter i fabrik
+64 1.76 Y 194.95  # tabletter i fabrik
+64 3.14 Y 196.42  # tabletter i fabrik
+64 4.30 Y 133.45  # tabletter i fabrik
+65 0.00 D 204.76  # tvätterier
+65 1.17 P 32.33  # tvätterier
+66 0.00 D 190.60  # skum
+66 2.73 M 202.52  # skum
+67 0.00 T 305.03  # ren
+67 1.49 T 48.58  # ren
+68 -0.28 OFFER 0.00  #
+71 0.00 D 194.76  # trumma
+71 1.15 D 3.13  # trumma

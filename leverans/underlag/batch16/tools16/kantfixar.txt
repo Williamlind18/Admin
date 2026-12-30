@@ -47,3 +47,6 @@ c2 textfri_45_video60 77.59 77.75
 c2 textfri_b1-C3 6.34 6.61
 c1 textfri_11_video40 154.24 154.48 övertoning från klippet före
 c1 video4 50.44 51.12 svartvit början med utsmetad remsa (hittad av outscan.py på den färdiga filmen)
+# Två klipp i C3 är utbytta helt (2026-12-30, efter startscan.py):
+#   rad 15: video4@34.54 (ättiksdunken, började svartvit i 0,6 s) -> video19@43.60 (ättika hälls i tvättmedelsfacket)
+#   rad 39: textfri_45_video60@157.83 (två bilder i ett klipp med en blixt emellan) -> textfri_53_video80@64.50 (kramar en ren handduk)

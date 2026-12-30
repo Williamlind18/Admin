@@ -34,7 +34,7 @@ Det här lämnar ättika kvar i en tvättmaskin i ett hem med hund. | B textfri_
 Har en reparatör sagt åt dig att köra ättika? Det kan ha varit jag. | B textfri_b4-C2@96.23 1.9 reparatören håller upp ättiksdunken + S 236.8 1.9 reparatören ser in i kameran !
 Jag slutade med det den dag jag öppnade en maskin som var ren. | B textfri_b4-C2@172.30 3.0 en ren, vit yttertrumma
 #H3 (redan testat med siffra, pekar på beviset, snabb lösning)
-Fem år med ättika och rengöringstabletter, och det här kom ut ändå. | B textfri_41_video51@192.87 2.6 öppningsbild: slangen spyr svart vatten över golvbrunnen + B textfri_41_video51@189.45 3.4 hinken med rödbrunt vatten
+Fem år med ättika och rengöringstabletter, och det här kom ut ändå. | B textfri_41_video51@192.87 2.6 öppningsbild: slangen spyr svart vatten över golvbrunnen + B textfri_19_video74@194.67 2.1 sörjan väller ut ur maskinens avloppsöppning
 Sen fick jag ut det på en enda körning. | S 6.1 2.5 slangen spyr svart sörja över golvet
 Jag är reparatör, och jag hade rekommenderat fel sak hela tiden. | S 236.8 1.9 reparatören ser in i kameran + B textfri_b4-C2@96.23 1.9 reparatören håller upp ättiksdunken !
 == råden jag gav

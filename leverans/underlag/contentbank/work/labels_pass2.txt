@@ -201,3 +201,10 @@ r10594 barnklader
 # Hittade vid bildkontrollen av manusen för batch 16 (2026-12-30): text eller textrester i bilden
 r14001 huskurer+t
 r14121 smutsvatten_karl+t
+# Hittade vid granskningen av klipplistorna för batch 16 (2026-12-30): text, vit ruta eller vattenstämpel i bilden
+r13544 maskinrengorare+t  # textfri_35_video30@238.17: vit ruta mitt i bilden
+r10459 gummilist_torkas+t  # textfri_14_b6c1h2@191.63: textbanderoll överst
+r13982 tvattar+t  # textfri_39_mr8knep_tvattknep@8.67: inbränd text #1
+r15300 maskinrengorare+t  # textfri_49_video57_danny@108.5: vattenstämpel nertill
+r14202 smutsvatten_karl+t  # textfri_41_video51@189.45: tecknade kattklistermärken i bilden
+r14203 slang_smutsvatten+t  # textfri_41_video51@192.87: grön suddig remsa nertill (beskär 17 % om klippet används)

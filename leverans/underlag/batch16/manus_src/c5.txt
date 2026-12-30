@@ -26,7 +26,7 @@
 @h Bild: förälderns film slutar med ett svenskt slutkort från 3:47,5. Det klipps bort; annonsen slutar på filmen.
 == HOOKS Jag hade kört en maskinrengörare från butiken varje månad i nästan ett år.
 #H1 (pekar på beviset, redan testat, reparatörens fråga)
-Det här kom ur min tvättmaskin, efter ett år med maskinrengörare varje månad. | B textfri_10_video45@6.03 2.5 öppningsbild: slangen spyr svart sörja över golvet + B textfri_41_video51@189.45 2.5 hinken med rödbrunt vatten
+Det här kom ur min tvättmaskin, efter ett år med maskinrengörare varje månad. | B textfri_10_video45@6.03 2.5 öppningsbild: slangen spyr svart sörja över golvet + B textfri_30_video52@86.60 2.8 en handske lyfter en näve hårig sörja ur hinken
 Jag ringde en reparatör för att boka tid, och han ställde en enda fråga. | B textfri_b5-C2@119.93 2.4 en hand håller mobilen, reparatören syns i bild + B textfri_27_video33@27.50 2.0 kvinnan i telefon, bekymrad
 Har du hund? | B textfri_b1-C3@197.80 2.5 hunden tittar ut ur tvättmaskinens trumma
 #H2 (auktoritetens replik, pekar på beviset, redan testat)

@@ -12,7 +12,8 @@ for c in sys.argv[1:] or list(C):
     num, slug, it = C[c]; d = f'{R}/batch16/{num}_{slug}'; os.makedirs(d, exist_ok=True)
     for H in ('H1', 'H2', 'H3'):
         gh = f'{B}/{c}/build/gh_{H}.mp4'; name = f'nb16_{num}_{H}_{it}_sv'
-        if not os.path.exists(gh) and os.path.exists(f'{d}/{name}.mp4'): print(name, 'redan levererad'); continue
+        if not os.path.exists(f'{B}/{c}/build/done16_{H}'): print(name, 'inte klar (ingen done16), hoppar över'); continue
+        if not os.path.exists(gh): print(name, 'redan levererad (ingen ny fil i build/)'); continue
         assert os.path.getsize(gh) < 99.5e6, (gh, os.path.getsize(gh))
         shutil.move(gh, f'{d}/{name}.mp4')
         ev = []

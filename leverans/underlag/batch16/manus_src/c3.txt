@@ -51,7 +51,7 @@ Varje tvätt tar vattnet med sig flagor av det, rakt in i handdukarna, barnens k
 Den unkna lukten var aldrig tvätten, det var maskinen. | B textfri_b3-C3@25.00 2.1 luktar på tvätten och grimaserar + P13
 == varför råden inte hjälpte
 Och inget av det jag rekommenderade var gjort för att bryta ner sörjan. | B textfri_34_video31@69.44 1.9 trumman inifrån med brunt, slem eller fläckar + B textfri_b5-C5@21.30 2.1 städning: svamp, sprej, skrubba
-Ättika var mitt stående råd. | B video4@34.47 1.6 ättiksdunken hålls upp
+Ättika var mitt stående råd. | B video19@43.60 1.7 ättika hälls i tvättmedelsfacket
 Vi har självkörande bilar, och jag sa åt folk att hälla salladsdressing i tvättmaskinen. | B textfri_47_video69@172.90 2.4 en glasskål hälls ut i trumman + B textfri_03_vsltvattomat@86.13 2.3 hyllan med huskurer
 Den fräschar upp ytan en dag, men biter inte på det feta lagret med hår. | P17
 Rengöringstabletterna i butiken är syreblekmedel. | B textfri_50_video72@109.12 1.7 maskinrengörare: påsar, tabletter, kartonger + B textfri_29_video39@81.60 1.7 maskinrengörare: påsar, tabletter, kartonger
@@ -77,7 +77,7 @@ Sen proteas, den viktigaste. | P33
 Hår är keratin, som naglar, och varken ättika eller syreblekmedel rår på det. | P34
 Proteas bryter ner det, så att håret sköljs ut i stället för att packas fast. | P35
 Till sist lipas, som tar bort fettet som luktbakterierna lever av. | P36
-Svälter du bakterierna kommer lukten inte tillbaka. | B textfri_45_video60@157.59 1.5 luktar på ren tvätt, nöjd + B textfri_31_video70@265.14 1.5 luktar på ren tvätt, nöjd
+Svälter du bakterierna kommer lukten inte tillbaka. | B textfri_53_video80@64.50 1.5 kramar en ren handduk, nöjd + B textfri_31_video70@265.14 1.5 luktar på ren tvätt, nöjd
 Syreblekmedel tar en femtedel, de här tre tar resten. | P38
 == min egen maskin
 Tabletten skummar upp och följer vattnet överallt, bakom trumman, in i tätningarna och ner i avloppet. | P39 + B textfri_39_mr8knep_tvattknep@44.86 2.1 skum väller eller fräser

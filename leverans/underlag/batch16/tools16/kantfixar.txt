@@ -1,0 +1,49 @@
+# Klippstarter som flyttats i de låsta listorna (final/segs16_H*.json) 2026-12-30, efter edgescan4.py.
+# Orsak: bankens klippstart kan ligga upp till 0,3 s före det verkliga klippet i källan, så klippet börjar med
+# 1–8 bildrutor ur klippet före, eller på en svart/vit ton. Format: koncept källa gammal_start ny_start [anm]
+c4 textfri_b3-C3 234.40 234.67 svart
+c5 textfri_b5.1-C3 41.87 42.70 intoning ur svart
+c1 video9 77.30 77.40
+c1 textfri_03_vsltvattomat 307.47 307.70 klippet före förlängt
+c1 textfri_b3-C3 18.07 18.23
+c5 textfri_b5.1-C3 25.27 25.40 klippet före förlängt
+c4 textfri_b3-C3 117.70 117.76
+c4 textfri_b3-C3 156.70 156.83
+c4 textfri_b3-C3 18.07 18.23
+c4 textfri_b3-C3 205.40 205.50
+c3 textfri_35_video30 194.04 194.10
+c3 textfri_45_video60 153.75 153.95 klippet före förlängt
+c3 textfri_b3-C3 18.07 18.23
+c3 textfri_45_video60 157.59 157.83
+c3 textfri_03_vsltvattomat 307.47 307.70 klippet före förlängt
+c2 textfri_35_video30 194.04 194.10
+c2 textfri_37_b4-C2_forpackningar 137.17 137.30 klippet före förlängt
+c2 textfri_03_vsltvattomat 307.47 307.70 klippet före förlängt
+c3 textfri_34_video31 72.44 72.54
+c3 textfri_10_video45 184.90 184.95
+c4 textfri_06_video34 96.07 96.57 vit intoning
+c4 textfri_b3-C3 244.77 244.97
+c2 textfri_17_video64 29.64 29.89
+c2 textfri_11_video40 113.47 113.80 vit intoning
+c1 textfri_30_video52 13.10 13.34
+c1 textfri_30_video52 92.90 93.17
+c1 textfri_11_video40 113.47 113.80 vit intoning, erbjudandebilden ligger kvar 0,33 s längre
+c1 textfri_30_video52 269.97 270.24
+c3 textfri_b1-C3 6.34 6.61
+c3 textfri_45_video60 77.59 77.75
+c3 textfri_b3-C3 25.00 25.27
+c5 textfri_b5.1-C3 31.00 31.07
+c5 textfri_b5.1-C3 54.07 54.14
+c5 textfri_06_video34 3.37 3.57 vit intoning
+c4 textfri_b1-C3 6.34 6.61 klippet före förlängt
+c4 textfri_b5.1-C3 210.14 210.41 vit intoning, klippet före förlängt
+c4 textfri_b3-C3 40.80 41.10
+c4 textfri_b5.1-C3 31.00 31.07
+c4 textfri_b3-C3 120.40 120.70
+c2 textfri_11_video40 346.44 346.74 vit intoning
+c2 textfri_b3-C3 25.00 25.27
+c2 textfri_b5.1-C3 31.00 31.07
+c2 textfri_45_video60 77.59 77.75
+c2 textfri_b1-C3 6.34 6.61
+c1 textfri_11_video40 154.24 154.48 övertoning från klippet före
+c1 video4 50.44 51.12 svartvit början med utsmetad remsa (hittad av outscan.py på den färdiga filmen)

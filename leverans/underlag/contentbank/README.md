@@ -10,10 +10,10 @@ klipp). Här har varje klipp dessutom fått ett motiv, en längd, besked om text
 
 | | |
 |---|---|
-| Källfilmer | 150 (releaserna video1–video81 och `maskinrent2`, 65 textfria filer, 7 Higgsfield-klipp, WhatsApp-videon i repots rot) |
-| Klipp | 15 035 |
-| Unika klipp | 8 620 (samma film finns ofta i flera filer) |
-| Går att klippa utan text i bilden | 8 030 direkt, 3 034 till via en textfri kopia |
+| Källfilmer | 155 (releaserna video1–video81 och `maskinrent2`, 70 textfria filer, 7 Higgsfield-klipp, WhatsApp-videon i repots rot) |
+| Klipp | 15 863 |
+| Unika klipp | 8 707 (samma film finns ofta i flera filer) |
+| Går att klippa utan text i bilden | 8 759 direkt, 3 158 till via en textfri kopia |
 | Motiv | 91, i tio grupper |
 
 ## Filer
@@ -127,3 +127,15 @@ resten går att använda först när filmen har rensats.
 - `video47` (keynoten) är inte med.
 - Kontrollen av text och dubbletter vid rendering (`scan15.py`, `xdup.py` i `leverans/underlag/batch15/tools/`) behövs
   fortfarande. Banken ersätter den inte.
+- **Klippens starttid kan ligga upp till 0,3 s före det verkliga klippet i källan** (hittat i ny batch 16, 2026-12-30).
+  Ett klipp som börjar på bankens starttid kan därför börja med 1–8 bildrutor ur klippet före, eller på en svart eller
+  vit ton. Kör `leverans/underlag/batch16/tools16/edgescan4.py` på klipplistan före rendering och flytta startpunkten
+  där det behövs (`fixedge.py`). Sluttiderna har inte visat samma fel.
+
+## Tillagt 2026-12-30 (ny batch 16)
+
+Fem filmer som bara fanns med inbränd text har fått textfria kopior: `textfri_60_video38`, `textfri_61_video65_cooper`,
+`textfri_62_video26`, `textfri_63_video24` och `textfri_64_video42` (828 klipp, 735 av dem rena). Metoden står i
+`../textfri/README.md`. Åtta klipp som visade sig ha text, vattenstämpel eller klistermärken i bilden vid granskningen av
+batch 16 är märkta som text i `work/labels_pass2.txt` och väljs inte längre som rena.
+

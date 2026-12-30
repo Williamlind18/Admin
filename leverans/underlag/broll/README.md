@@ -7,6 +7,9 @@ Innehåll (klart 2026-12-11): 94 källor, 9 495 scener, 10 595 sökbara bilder, 
 Påfyllt 2026-12-26 med de tolv releaser som saknades (video68 och video71–video81; video69 är samma film som video56):
 107 källor och 11 931 sökbara bilder.
 
+Påfyllt 2026-12-30 med de 27 textfria filerna som saknades (`textfri_17`–`textfri_44`): 134 källor och 14 460 sökbara bilder.
+**Motiv, klipplängd, textfria kopior och en sorterad katalog finns i `../contentbank/`** (content-banken). Sök där i första hand.
+
 | Fil | Vad |
 |---|---|
 | `sources.tsv` | Alla källor: GitHub-releaserna (video1–video67, maskinrent2; dubbletterna video44, video58, video66 hoppas över), de textfria vinnarna, de textfria svenska annonserna och Higgsfield-klippen |

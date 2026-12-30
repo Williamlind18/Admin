@@ -1,0 +1,830 @@
+{
+"filter_spolas": {
+"klipp": 122,
+"unika": 65,
+"rena": 40,
+"rena15": 21,
+"rena25": 5,
+"sek": 69,
+"sidor": 1
+},
+"slang_smutsvatten": {
+"klipp": 117,
+"unika": 79,
+"rena": 47,
+"rena15": 28,
+"rena25": 12,
+"sek": 93,
+"sidor": 1
+},
+"pumpfilter": {
+"klipp": 45,
+"unika": 32,
+"rena": 18,
+"rena15": 5,
+"rena25": 2,
+"sek": 21,
+"sidor": 1
+},
+"smutsvatten_karl": {
+"klipp": 394,
+"unika": 246,
+"rena": 162,
+"rena15": 66,
+"rena25": 21,
+"sek": 244,
+"sidor": 2
+},
+"flagor": {
+"klipp": 87,
+"unika": 53,
+"rena": 29,
+"rena15": 10,
+"rena25": 1,
+"sek": 33,
+"sidor": 1
+},
+"har_klump": {
+"klipp": 180,
+"unika": 105,
+"rena": 66,
+"rena15": 28,
+"rena25": 8,
+"sek": 95,
+"sidor": 1
+},
+"panel_av": {
+"klipp": 39,
+"unika": 24,
+"rena": 11,
+"rena15": 6,
+"rena25": 3,
+"sek": 19,
+"sidor": 1
+},
+"yttertrumma_smuts": {
+"klipp": 169,
+"unika": 95,
+"rena": 48,
+"rena15": 19,
+"rena25": 3,
+"sek": 63,
+"sidor": 1
+},
+"trumkors_smuts": {
+"klipp": 232,
+"unika": 135,
+"rena": 89,
+"rena15": 31,
+"rena25": 13,
+"sek": 125,
+"sidor": 2
+},
+"rent_inuti": {
+"klipp": 17,
+"unika": 6,
+"rena": 3,
+"rena15": 1,
+"rena25": 1,
+"sek": 11,
+"sidor": 1
+},
+"gummilist_smuts": {
+"klipp": 511,
+"unika": 325,
+"rena": 186,
+"rena15": 83,
+"rena25": 24,
+"sek": 271,
+"sidor": 3
+},
+"gummilist_torkas": {
+"klipp": 333,
+"unika": 180,
+"rena": 110,
+"rena15": 37,
+"rena25": 15,
+"sek": 156,
+"sidor": 2
+},
+"fack": {
+"klipp": 81,
+"unika": 44,
+"rena": 26,
+"rena15": 5,
+"rena25": 2,
+"sek": 30,
+"sidor": 1
+},
+"trumma_smuts": {
+"klipp": 923,
+"unika": 587,
+"rena": 329,
+"rena15": 132,
+"rena25": 54,
+"sek": 511,
+"sidor": 5
+},
+"springa": {
+"klipp": 0,
+"unika": 0,
+"rena": 0,
+"rena15": 0,
+"rena25": 0,
+"sek": 0,
+"sidor": 0
+},
+"delar": {
+"klipp": 204,
+"unika": 136,
+"rena": 93,
+"rena15": 36,
+"rena25": 14,
+"sek": 134,
+"sidor": 2
+},
+"maskin_helbild": {
+"klipp": 217,
+"unika": 136,
+"rena": 64,
+"rena15": 18,
+"rena25": 10,
+"sek": 89,
+"sidor": 2
+},
+"toppmatad": {
+"klipp": 405,
+"unika": 261,
+"rena": 133,
+"rena15": 53,
+"rena25": 21,
+"sek": 206,
+"sidor": 3
+},
+"tvattar": {
+"klipp": 308,
+"unika": 211,
+"rena": 128,
+"rena15": 46,
+"rena25": 18,
+"sek": 177,
+"sidor": 2
+},
+"skum": {
+"klipp": 246,
+"unika": 161,
+"rena": 91,
+"rena15": 41,
+"rena25": 19,
+"sek": 157,
+"sidor": 2
+},
+"tablett_i_trumma": {
+"klipp": 196,
+"unika": 105,
+"rena": 63,
+"rena15": 20,
+"rena25": 7,
+"sek": 87,
+"sidor": 1
+},
+"tablett_hand": {
+"klipp": 307,
+"unika": 169,
+"rena": 111,
+"rena15": 44,
+"rena25": 20,
+"sek": 172,
+"sidor": 2
+},
+"vred_knappar": {
+"klipp": 76,
+"unika": 50,
+"rena": 29,
+"rena15": 7,
+"rena25": 2,
+"sek": 39,
+"sidor": 1
+},
+"lucka": {
+"klipp": 155,
+"unika": 103,
+"rena": 65,
+"rena15": 23,
+"rena25": 9,
+"sek": 92,
+"sidor": 1
+},
+"trumma_tom": {
+"klipp": 946,
+"unika": 617,
+"rena": 388,
+"rena15": 126,
+"rena25": 50,
+"sek": 518,
+"sidor": 5
+},
+"maskin_ute": {
+"klipp": 25,
+"unika": 9,
+"rena": 3,
+"rena15": 1,
+"rena25": 1,
+"sek": 5,
+"sidor": 1
+},
+"tvattomat": {
+"klipp": 269,
+"unika": 166,
+"rena": 106,
+"rena15": 41,
+"rena25": 7,
+"sek": 141,
+"sidor": 2
+},
+"luktar_illa": {
+"klipp": 131,
+"unika": 84,
+"rena": 44,
+"rena15": 17,
+"rena25": 4,
+"sek": 64,
+"sidor": 1
+},
+"luktar_gott": {
+"klipp": 109,
+"unika": 69,
+"rena": 53,
+"rena15": 26,
+"rena25": 5,
+"sek": 86,
+"sidor": 1
+},
+"luktar": {
+"klipp": 324,
+"unika": 190,
+"rena": 122,
+"rena15": 71,
+"rena25": 30,
+"sek": 236,
+"sidor": 2
+},
+"tvatt_ur": {
+"klipp": 88,
+"unika": 58,
+"rena": 43,
+"rena15": 28,
+"rena25": 17,
+"sek": 97,
+"sidor": 1
+},
+"tvatt_i": {
+"klipp": 250,
+"unika": 165,
+"rena": 114,
+"rena15": 35,
+"rena25": 16,
+"sek": 143,
+"sidor": 2
+},
+"handdukar": {
+"klipp": 10,
+"unika": 7,
+"rena": 6,
+"rena15": 6,
+"rena25": 1,
+"sek": 14,
+"sidor": 1
+},
+"vika_korg": {
+"klipp": 62,
+"unika": 38,
+"rena": 22,
+"rena15": 9,
+"rena25": 3,
+"sek": 32,
+"sidor": 1
+},
+"tork": {
+"klipp": 2,
+"unika": 2,
+"rena": 0,
+"rena15": 0,
+"rena25": 0,
+"sek": 0,
+"sidor": 1
+},
+"sang_lakan": {
+"klipp": 11,
+"unika": 7,
+"rena": 5,
+"rena15": 2,
+"rena25": 1,
+"sek": 8,
+"sidor": 1
+},
+"klader": {
+"klipp": 86,
+"unika": 56,
+"rena": 43,
+"rena15": 18,
+"rena25": 9,
+"sek": 66,
+"sidor": 1
+},
+"har_pa_tyg": {
+"klipp": 20,
+"unika": 16,
+"rena": 8,
+"rena15": 3,
+"rena25": 1,
+"sek": 12,
+"sidor": 1
+},
+"barnklader": {
+"klipp": 7,
+"unika": 7,
+"rena": 7,
+"rena15": 7,
+"rena25": 7,
+"sek": 35,
+"sidor": 1
+},
+"hud": {
+"klipp": 34,
+"unika": 30,
+"rena": 26,
+"rena15": 8,
+"rena25": 1,
+"sek": 33,
+"sidor": 1
+},
+"filt": {
+"klipp": 49,
+"unika": 34,
+"rena": 19,
+"rena15": 7,
+"rena25": 3,
+"sek": 29,
+"sidor": 1
+},
+"hund_inne": {
+"klipp": 140,
+"unika": 86,
+"rena": 45,
+"rena15": 17,
+"rena25": 8,
+"sek": 80,
+"sidor": 1
+},
+"hund_maskin": {
+"klipp": 70,
+"unika": 39,
+"rena": 19,
+"rena15": 8,
+"rena25": 4,
+"sek": 32,
+"sidor": 1
+},
+"hund_ute": {
+"klipp": 16,
+"unika": 10,
+"rena": 7,
+"rena15": 3,
+"rena25": 0,
+"sek": 8,
+"sidor": 1
+},
+"hund_palsvard": {
+"klipp": 31,
+"unika": 17,
+"rena": 10,
+"rena15": 4,
+"rena25": 0,
+"sek": 14,
+"sidor": 1
+},
+"katt": {
+"klipp": 24,
+"unika": 18,
+"rena": 7,
+"rena15": 0,
+"rena25": 0,
+"sek": 6,
+"sidor": 1
+},
+"djur_manniska": {
+"klipp": 65,
+"unika": 41,
+"rena": 25,
+"rena15": 8,
+"rena25": 1,
+"sek": 32,
+"sidor": 1
+},
+"tekniker_talar": {
+"klipp": 206,
+"unika": 115,
+"rena": 29,
+"rena15": 15,
+"rena25": 5,
+"sek": 47,
+"sidor": 1
+},
+"tekniker_arbetar": {
+"klipp": 435,
+"unika": 205,
+"rena": 126,
+"rena15": 46,
+"rena25": 15,
+"sek": 175,
+"sidor": 2
+},
+"servicebil": {
+"klipp": 10,
+"unika": 9,
+"rena": 5,
+"rena15": 1,
+"rena25": 0,
+"sek": 6,
+"sidor": 1
+},
+"kvinna_talar": {
+"klipp": 369,
+"unika": 243,
+"rena": 166,
+"rena15": 63,
+"rena25": 13,
+"sek": 216,
+"sidor": 2
+},
+"man_talar": {
+"klipp": 87,
+"unika": 42,
+"rena": 29,
+"rena15": 18,
+"rena25": 10,
+"sek": 62,
+"sidor": 1
+},
+"aldre": {
+"klipp": 21,
+"unika": 18,
+"rena": 15,
+"rena15": 9,
+"rena25": 8,
+"sek": 49,
+"sidor": 1
+},
+"kund_tekniker": {
+"klipp": 24,
+"unika": 19,
+"rena": 15,
+"rena15": 8,
+"rena25": 2,
+"sek": 23,
+"sidor": 1
+},
+"telefon": {
+"klipp": 44,
+"unika": 33,
+"rena": 12,
+"rena15": 10,
+"rena25": 6,
+"sek": 34,
+"sidor": 1
+},
+"socialt": {
+"klipp": 39,
+"unika": 31,
+"rena": 16,
+"rena15": 14,
+"rena25": 6,
+"sek": 36,
+"sidor": 1
+},
+"barn_familj": {
+"klipp": 43,
+"unika": 26,
+"rena": 21,
+"rena15": 10,
+"rena25": 4,
+"sek": 32,
+"sidor": 1
+},
+"frustrerad": {
+"klipp": 65,
+"unika": 42,
+"rena": 34,
+"rena15": 17,
+"rena25": 3,
+"sek": 53,
+"sidor": 1
+},
+"butikshylla": {
+"klipp": 129,
+"unika": 71,
+"rena": 43,
+"rena15": 13,
+"rena25": 8,
+"sek": 57,
+"sidor": 1
+},
+"skap_medel": {
+"klipp": 12,
+"unika": 8,
+"rena": 3,
+"rena15": 1,
+"rena25": 1,
+"sek": 5,
+"sidor": 1
+},
+"maskinrengorare": {
+"klipp": 385,
+"unika": 206,
+"rena": 112,
+"rena15": 25,
+"rena25": 3,
+"sek": 123,
+"sidor": 2
+},
+"huskurer": {
+"klipp": 75,
+"unika": 53,
+"rena": 33,
+"rena15": 9,
+"rena25": 3,
+"sek": 42,
+"sidor": 1
+},
+"tvattmedel": {
+"klipp": 88,
+"unika": 60,
+"rena": 41,
+"rena15": 14,
+"rena25": 3,
+"sek": 55,
+"sidor": 1
+},
+"etikett": {
+"klipp": 68,
+"unika": 41,
+"rena": 12,
+"rena15": 4,
+"rena25": 1,
+"sek": 16,
+"sidor": 1
+},
+"pengar": {
+"klipp": 0,
+"unika": 0,
+"rena": 0,
+"rena15": 0,
+"rena25": 0,
+"sek": 0,
+"sidor": 0
+},
+"anim_enzym": {
+"klipp": 382,
+"unika": 292,
+"rena": 105,
+"rena15": 64,
+"rena25": 32,
+"sek": 225,
+"sidor": 3
+},
+"anim_belaggning": {
+"klipp": 162,
+"unika": 130,
+"rena": 79,
+"rena15": 40,
+"rena25": 23,
+"sek": 169,
+"sidor": 2
+},
+"anim_maskin": {
+"klipp": 102,
+"unika": 67,
+"rena": 36,
+"rena15": 20,
+"rena25": 12,
+"sek": 79,
+"sidor": 1
+},
+"anim_bakterier": {
+"klipp": 158,
+"unika": 111,
+"rena": 63,
+"rena15": 34,
+"rena25": 22,
+"sek": 132,
+"sidor": 1
+},
+"makro_tyg_har": {
+"klipp": 57,
+"unika": 45,
+"rena": 25,
+"rena15": 9,
+"rena25": 3,
+"sek": 34,
+"sidor": 1
+},
+"labb": {
+"klipp": 102,
+"unika": 63,
+"rena": 45,
+"rena15": 24,
+"rena25": 13,
+"sek": 89,
+"sidor": 1
+},
+"fabrik": {
+"klipp": 77,
+"unika": 52,
+"rena": 27,
+"rena15": 10,
+"rena25": 5,
+"sek": 38,
+"sidor": 1
+},
+"maskot": {
+"klipp": 55,
+"unika": 42,
+"rena": 16,
+"rena15": 14,
+"rena25": 10,
+"sek": 56,
+"sidor": 1
+},
+"tecknat": {
+"klipp": 19,
+"unika": 13,
+"rena": 7,
+"rena15": 4,
+"rena25": 3,
+"sek": 13,
+"sidor": 1
+},
+"nasa": {
+"klipp": 145,
+"unika": 96,
+"rena": 57,
+"rena15": 28,
+"rena25": 9,
+"sek": 88,
+"sidor": 1
+},
+"sjukhus_tvatteri": {
+"klipp": 16,
+"unika": 9,
+"rena": 5,
+"rena15": 2,
+"rena25": 2,
+"sek": 8,
+"sidor": 1
+},
+"uv": {
+"klipp": 29,
+"unika": 26,
+"rena": 16,
+"rena15": 7,
+"rena25": 1,
+"sek": 23,
+"sidor": 1
+},
+"grafik": {
+"klipp": 140,
+"unika": 111,
+"rena": 6,
+"rena15": 3,
+"rena25": 1,
+"sek": 12,
+"sidor": 1
+},
+"produkt": {
+"klipp": 488,
+"unika": 309,
+"rena": 166,
+"rena15": 74,
+"rena25": 24,
+"sek": 261,
+"sidor": 3
+},
+"lager": {
+"klipp": 18,
+"unika": 15,
+"rena": 8,
+"rena15": 3,
+"rena25": 2,
+"sek": 11,
+"sidor": 1
+},
+"massa": {
+"klipp": 41,
+"unika": 26,
+"rena": 7,
+"rena15": 4,
+"rena25": 1,
+"sek": 13,
+"sidor": 1
+},
+"paket": {
+"klipp": 0,
+"unika": 0,
+"rena": 0,
+"rena15": 0,
+"rena25": 0,
+"sek": 0,
+"sidor": 0
+},
+"recension": {
+"klipp": 46,
+"unika": 28,
+"rena": 0,
+"rena15": 0,
+"rena25": 0,
+"sek": 0,
+"sidor": 1
+},
+"slutkort": {
+"klipp": 179,
+"unika": 125,
+"rena": 0,
+"rena15": 0,
+"rena25": 0,
+"sek": 0,
+"sidor": 1
+},
+"hus_ute": {
+"klipp": 1,
+"unika": 1,
+"rena": 1,
+"rena15": 1,
+"rena25": 1,
+"sek": 2,
+"sidor": 1
+},
+"rum": {
+"klipp": 27,
+"unika": 20,
+"rena": 9,
+"rena15": 4,
+"rena25": 1,
+"sek": 15,
+"sidor": 1
+},
+"badrum": {
+"klipp": 5,
+"unika": 5,
+"rena": 2,
+"rena15": 1,
+"rena25": 0,
+"sek": 2,
+"sidor": 1
+},
+"stadning": {
+"klipp": 209,
+"unika": 141,
+"rena": 92,
+"rena15": 36,
+"rena25": 10,
+"sek": 122,
+"sidor": 2
+},
+"mogel": {
+"klipp": 3,
+"unika": 2,
+"rena": 1,
+"rena15": 1,
+"rena25": 1,
+"sek": 3,
+"sidor": 1
+},
+"analogi": {
+"klipp": 91,
+"unika": 49,
+"rena": 46,
+"rena15": 19,
+"rena25": 3,
+"sek": 63,
+"sidor": 1
+},
+"avlopp": {
+"klipp": 63,
+"unika": 40,
+"rena": 24,
+"rena15": 11,
+"rena25": 5,
+"sek": 36,
+"sidor": 1
+},
+"ovrigt": {
+"klipp": 434,
+"unika": 282,
+"rena": 177,
+"rena15": 75,
+"rena25": 39,
+"sek": 287,
+"sidor": 3
+}
+}

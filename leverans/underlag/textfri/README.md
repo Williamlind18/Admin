@@ -61,3 +61,26 @@ Rensade före regeln 2026-12-09 men aldrig sparade (kontrollerat 2026-12-20):
 
 NO/DK batch 6 (2026-12-26) lade till `textfri_38`–`textfri_44`; video52, 57, 60, 61, 62, 64 och 65 byggdes på textfria källor
 som redan fanns (filer här eller GitHub-releaser), video58 på `textfri_08`. Nästa NO/DK-batch (7) börjar med b9.1 C5 (video65, morfar Cooper).
+
+## Textfria filer som gjordes i andra grenar (kopierade hit 2026-12-30)
+
+Vid genomgången inför ny batch 16 låg fjorton textfria filer bara i andra grenar. De är samma filer, inlagda här under
+löpande nummer så att alla textfria filer finns på ett ställe och i contentbanken. Metod och rester har inte granskats om
+här; contentbankens textmätning (`../contentbank/kallor.tsv`, kolumnen `text_i_bilden`) säger om en fil har text kvar.
+
+| Fil | Film | Längd | Ursprung (sökväg @ gren) |
+|---|---|---|---|
+| `textfri_45_video60.mp4` | video60 | 4:57 | `leverans/textfria/norrtvatt_video60_textfri.mp4` @ `claude/inspiring-feynman-uo7z24` |
+| `textfri_46_video65_tekniker.mp4` | video65 (filen kor.denna.mp4, teknikern på uppfarten) | 3:45 | `leverans/textfria/norrtvatt_video65_textfri.mp4` @ `claude/inspiring-feynman-uo7z24` |
+| `textfri_47_video69.mp4` | video69 (samma film som video56) | 4:45 | `leverans/textfria/norrtvatt_video69_textfri.mp4` @ `claude/inspiring-feynman-uo7z24` |
+| `textfri_48_video76.mp4` | video76 | 1:21 | `leverans/textfria/norrtvatt_video76_textfri.mp4` @ `claude/inspiring-feynman-uo7z24` |
+| `textfri_49_video57_danny.mp4` | video57 (Danny) | 7:13 | `leverans/underlag/textfri/textfri_video57_danny.mp4` @ `claude/ecstatic-thompson-it7k4c` |
+| `textfri_50_video72.mp4` | video72 | 4:04 | `leverans/underlag/textfri/textfri_video72.mp4` @ `claude/ecstatic-thompson-it7k4c` |
+| `textfri_51_video73.mp4` | video73 (samma film som video27) | 4:59 | `leverans/underlag/textfri/textfri_video73.mp4` @ `claude/quirky-mayer-tsglxb` |
+| `textfri_52_video77.mp4` | video77 | 0:30 | `leverans/underlag/textfri/textfri_video77.mp4` @ `claude/ecstatic-thompson-it7k4c` |
+| `textfri_53_video80.mp4` | video80 | 1:10 | `leverans/underlag/textfri/textfri_video80.mp4` @ `claude/focused-hamilton-930j6d` |
+| `textfri_54_video62.mp4` | video62 | 1:03 | `leverans/underlag/textfri_uproot/textfri_video62.mp4` @ `claude/zealous-dijkstra-nzvyw0` |
+| `textfri_55_video71.mp4` | video71 | 4:33 | `leverans/underlag/textfri_uproot/textfri_video71.mp4` @ `claude/zealous-dijkstra-nzvyw0` |
+| `textfri_56_video78.mp4` | video78 | 2:55 | `leverans/underlag/textfri_uproot/textfri_video78.mp4` @ `claude/zealous-dijkstra-nzvyw0` |
+| `textfri_57_video79.mp4` | video79 | 2:24 | `leverans/underlag/textfri_uproot/textfri_video79.mp4` @ `claude/zealous-dijkstra-nzvyw0` |
+| `textfri_58_video81.mp4` | video81 | 2:47 | `leverans/underlag/textfri_uproot/textfri_video81.mp4` @ `claude/zealous-dijkstra-nzvyw0` |

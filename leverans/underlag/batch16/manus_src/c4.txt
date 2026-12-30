@@ -1,0 +1,104 @@
+@num 4
+@slug varje-sondag
+@title Varje söndag
+@iter I3 av b3 C3
+@parentkey b3C3_video11
+@src textfri_b3-C3
+@srcname video11
+@wpm 158
+@h Förälder: b3 C3 (video11, reparatören och gummilisten, 4:23). Genombrott i oktober. Min förra iteration på samma film
+@h (b6 C4 H1) höll tittarna 32 s mot förälderns 22 s och fick mer spend än föräldern.
+@h Ärvs: reparatören (nitton år), kunden med hund, "då långkokar du kläderna i mögel", gummilisten som viks ut, "bara en
+@h tredjedel", syreblekmedlet, de tre enzymerna, vattnet, samtalet morgonen efter, en tablett i månaden.
+@h Nytt: kunden. Hon är den som gör allt rätt: gula gummihandskar, klorin och en trasa runt gummilisten varje söndag,
+@h luckan på glänt, maskinrengörare varje månad. Listen är kritvit, och tvätten luktar hund ändå. Filmen vänder sig till
+@h den som tror att lukten sitter i gummilisten, för att det är där man ser möglet. Förälderns starkaste rad ("så varje
+@h månad skrubbade hon ytan och lämnade källan orörd") blir hela filmens tanke.
+@h Auktoritet: reparatören, nitton år. Beviset: beläggningen inne i gummilistens veck, vattnet efter programmet.
+@h Riktad mot: den noggranna, som redan lägger tid på maskinen varje vecka (kvinnor 45–65 med hund).
+@h Röst (förslag, bekräftas före inläsning): "Man mörk röst - SE" UkRAtFubBAJ0Ggc3W2XX, eleven_v4, language_code sv,
+@h inga regi-taggar. Varje stycke är en tagning.
+@h Erbjudande (kontrollerat mot butiken 2026-12-30: fyra paket 999 kr, 20 kr per tablett): fyra paket för priset av två
+@h (999 kr), fri frakt, 30 dagar.
+@h Annonsnamn: nb16_C4_H1_I3-b3C3_sv, _H2_, _H3_. Annonsgrupp: ny batch 16 – C4 (I3 av b3 C3).
+== HOOKS Jag har lagat tvättmaskiner i nitton år.
+#H1 (pekar på beviset, kundfall, redan testat, snabb lösning med siffra)
+Det här kom ut ur en tvättmaskin där ägaren skrubbade gummilisten varje söndag. | B video9@8.63 2.7 öppningsbild: brunt vatten med hår rinner nerför trumman + B textfri_17_video64@61.64 2.5 en hand kramar ur slangen, hårig sörja rinner ut
+Listen var kritvit, och tvätten luktade hund ändå. | B textfri_b1-C3@160.40 3.9 kvinnan i gula gummihandskar skrubbar runt luckan
+Jag fick ut resten på en enda körning. | B textfri_19_video74@194.67 3.5 sörjan väller ut ur avloppsöppningen
+#H2 (pekar på beviset, redan testat, löftet)
+Det här sitter kvar i tvättmaskinen fast du torkar gummilisten efter varje tvätt. | B textfri_11_video40@136.23 3.6 öppningsbild: pumpfiltret, igensatt av hår och skum
+Listen är bara en tredjedel, och resten når du aldrig för hand. | B textfri_b1-C3@160.40 3.9 kvinnan i gula gummihandskar skrubbar runt luckan
+Jag visar var det sitter, och hur du får ut det på en körning. | B textfri_b4-C2@39.90 4.0 den isärplockade trumman, täckt av beläggning
+#H3 (auktoriteten mot sitt eget intresse, priset, redan testat)
+Jag tar tolvhundra kronor för att komma hem till dig och dra ut det här. | B textfri_27_video33@99.00 3.6 öppningsbild: blå handskar drar ut hårig sörja ur maskinen
+Eller så gör du det själv i kväll, för tjugo kronor. | B textfri_11_video40@39.67 3.0 en tablett läggs i den tomma trumman
+Och nej, det hjälper inte att skrubba gummilisten. | B textfri_b1-C3@160.40 3.9 kvinnan i gula gummihandskar skrubbar runt luckan
+== kunden som gjorde allt rätt
+Jag har lagat tvättmaskiner i nitton år. | S 3.9 1.9 reparatören och kunden vid maskinen
+Förra månaden var jag hos en kund som gjorde allt rätt. | P8
+Hon torkade gummilisten med klorin varje söndag. | B textfri_b1-C3@6.27 2.9 en gul gummihandske torkar gummilisten med en trasa
+Hon lät luckan stå öppen och körde en maskinrengörare varje månad. | P14-15
+Gummilisten var kritvit. | B textfri_b5.1-C3@210.07 2.0 en ren, vit gummilist i närbild
+Och ändå luktade allt unket, handdukar, t-shirts, till och med underkläder. | P9
+Det värsta var att inte veta om andra kände det. | P10
+Hon hade bytt tvättmedel två gånger och skyllt på hunden. | P11-12
+Hon förstod inte vad mer hon kunde göra. | P16
+== vecket
+Jag frågade om hon hade husdjur. | P17
+Ja, en hund. | P18
+Då långkokar du kläderna i mögel, sa jag. | P19
+Hon pekade på gummilisten och sa: den är ju ren. | P20
+Så jag vek ut den, hela vägen in i vecket. | P21
+Där satt ett tjockt lager slemmig, gråbrun beläggning. | P22
+Tvättmedel, sköljmedel och klumpar av blött hundhår. | P23
+Hon hade torkat kanten varje söndag, men dit in når ingen trasa. | P24
+Och sen fick jag säga sanningen: det där var bara en tredjedel. | P25
+Resten satt djupare, bakom trumman, i slangarna och i pumpen längst ner. | P26
+Dit når du aldrig, hur hårt du än skrubbar. | P27
+Och i hem med husdjur är det värst, för håren binder till resterna och lagret bara växer. | P28
+== varför inget hade hjälpt
+Sen förklarade jag varför inget hade hjälpt. | P29
+Ättika och klorin späds ut i en hel tvätt och tar sig inte igenom någonting. | P30
+Ytan luktar bättre en dag, men lagret sitter kvar. | P31
+Och varenda maskinrengörare i butiken bygger på samma sak. | P32
+Syreblekmedel. | P33
+En kemikalie från början av nittonhundratalet, som de stora märkena använder för att den är billigast. | P34
+Den klarar tvål och kalk, men inte djurhår eller fettet från mjäll. | P35
+Den rengör bara runt omkring. | P36
+Så varje söndag skrubbade hon ytan och lämnade källan orörd. | P37
+Det var inte slarv, hon hade bara fått fel verktyg. | P37
+== tabletten
+Jag tog fram en liten tablett, släppte den i trumman och körde ett varmt program. | P38
+Den fräste upp skum i hela maskinen, bakom trumman, in i vecket och ner i avloppet. | P39
+De flesta medel försöker döda bakterier eller skölja bort rester. | P40
+Det enda som tar bort källan är enzymer, samma sort som NASA tog fram för slutna vattensystem. | P41
+Och det här är den enda tabletten jag har hittat med alla tre. | P42
+Alfa-amylas löser upp hinnan av tvätt- och sköljmedel. | P43
+Proteas bryter ner keratinet i djurhåren, så att de spolas ut. | P44
+Och lipas tar bort fettet som luktbakterierna lever av. | P45
+Utan fett får lukten ingen näring. | P46
+== vattnet
+När programmet var klart tömde jag ut vattnet. | P47
+Titta på det här. | S 0.0 2.3 filtret spolas ur: brun sörja och hår rinner ut
+Det är inte smuts, och det är inte tvål. | P4
+Det är hundhår, fett och mjäll som har suttit bakom trumman i månader. | P5
+Klorin hade kunnat gå i den maskinen i ett år utan att få ut det. | P48
+En enda enzymtvätt gjorde det. | S 197.3 2.6 vattnet rinner ut i avloppet
+== morgonen efter
+Nästa morgon ringde hon, nästan chockad. | P50
+Ingen lukt alls. | P51
+Ingen lavendel, ingen havsbris, bara ingenting. | P52
+Hon körde hundens filt i nästa tvätt och borrade ner ansiktet i den. | P54
+Den var äntligen ren. | P54
+Jag sa åt henne att köra en tablett i månaden. | P55
+Gummihandskarna kunde hon lägga undan. | P56
+Tabletten är skonsam mot maskinen, utan blekmedel och starka kemikalier. | P57-58
+== tabletten och erbjudandet
+Den heter Maskinrent och kommer från svenska Norrtvätt. | P59
+Tre enzymer, gjorda för hem med husdjur. | P60
+Över femtontusen kunder har redan bytt. | P61
+Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
+Det blir ungefär tjugo kronor per tablett. | OFFER
+Du har trettio dagars pengarna-tillbaka-garanti. | OFFER
+Klicka på länken, och låt tabletten ta det du inte kommer åt. | P62

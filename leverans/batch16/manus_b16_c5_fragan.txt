@@ -1,0 +1,110 @@
+Norrtvätt Maskinrent – ny batch 16, C5 "Frågan" (I1 av b5.1 C3), svenskt manus, VERSION 1 (utkast för godkännande, 2026-12-30)
+Förälder: b5.1 C3 (video43, "Därför slutar alla maskinrengörare att fungera", kvinna i första person, 3:51).
+KPI-vinnare på gamla kontot: ROAS 4,3, hook rate 64 %, snittid 31 s. Den enda vinnaren med kvinnlig berättare.
+Ärvs: hon som körde butikens rengörare varje månad i ett år, lukten som kom tillbaka, syreblekmedlet, liknelsen med den
+flottiga spisen, de tre enzymerna i tur och ordning, morgonen efter ("ingen lavendel, ingen havsbris, ingenting"),
+hundens filt, två månader utan lukt.
+Nytt: en auktoritet. I föräldern läser hon sig till allt själv. Här ringer hon en reparatör för att boka tid, och han
+ställer en enda fråga: har du hund? Sedan vill han inte ha jobbet. Förklaringen är hans, återgiven som repliker i
+hennes berättelse (det format som vunnit i batch 12). Slutet är nytt: reparatören fick aldrig något jobb, men han
+sparade henne en ny tvättmaskin.
+Auktoritet: reparatören i telefonen, som avstår ett betalt besök. Beviset: det som kom ur hennes maskin, vattnet,
+filten.
+Riktad mot: kvinnor med hund som redan köper maskinrengörare och börjar tro att maskinen är slut.
+Röst (förslag, bekräftas före inläsning): "Kvinna 30-40 år SE ny röst 2" VmYmVM6k8weiAb4x4Ub7, eleven_v4,
+language_code sv, inga regi-taggar. Hon läser även reparatörens repliker. Varje stycke är en tagning.
+Erbjudande (kontrollerat mot butiken 2026-12-30: fyra paket 999 kr, 20 kr per tablett): fyra paket för priset av två
+(999 kr), fri frakt, 30 dagar.
+Annonsnamn: nb16_C5_H1_I1-b5.1C3_sv, _H2_, _H3_. Annonsgrupp: ny batch 16 – C5 (I1 av b5.1 C3).
+Bild: förälderns film slutar med ett svenskt slutkort från 3:47,5. Det klipps bort; annonsen slutar på filmen.
+Längd: kroppen 553 ord, med hook 579–583 ord. Ungefär 3:44–3:46 i 155 ord per minut. Snitt 9,2 ord per mening.
+Bild per rad: bildmanus_b16_c5_fragan.md (samma repliker, med klippet som ligger under varje rad).
+
+TAGNING 1 – tre hooks (alla leder in i "Jag hade kört en maskinrengörare från butiken varje månad i nästan ett år.")
+
+H1 (pekar på beviset, redan testat, reparatörens fråga):
+Det här kom ur min tvättmaskin, efter ett år med maskinrengörare varje månad.
+Jag ringde en reparatör för att boka tid, och han ställde en enda fråga.
+Har du hund?
+
+H2 (auktoritetens replik, pekar på beviset, redan testat):
+Du behöver ingen reparatör, sa reparatören när jag ringde.
+Har du hund behöver du få ut det här ur tvättmaskinen.
+Och det tar butikens tabletter aldrig.
+
+H3 (redan testat med siffra, pekar på beviset, läs på kartongen):
+Det här satt kvar i min tvättmaskin efter tolv maskinrengörare på ett år.
+Sen ringde jag en reparatör, och han behövde två minuter.
+Läs på baksidan av kartongen, sa han.
+
+TAGNING 2 – ett år med rengörare
+Jag hade kört en maskinrengörare från butiken varje månad i nästan ett år.
+Släppt i tabletten och kört ett varmt program.
+Maskinen luktade fräscht i några dagar, och jag trodde att det funkade.
+Sen kom lukten av blöt hund tillbaka.
+Varje gång.
+Jag bytte märke.
+Testade ett till.
+Samma resultat.
+Till slut trodde jag att maskinen var slut.
+Så jag ringde en reparatör för att boka ett besök.
+
+TAGNING 3 – samtalet
+Han lät mig prata klart, och sen frågade han en enda sak.
+Har du hund? Två, sa jag.
+Då är det inget fel på maskinen, sa han, och jag tänker inte ta betalt för att komma ut.
+Alla tabletter i butiken bygger på samma sak, syrebaserat blekmedel.
+Det tar tvättmedelsrester och kalk, och det är vad det är gjort för.
+I de flesta hem räcker det.
+Men i ett hem med hund blir hår, mjäll och hudfett ett lager av protein som blekmedlet bara sköljer över.
+Det rengör runt omkring, sa han.
+Därför kommer lukten tillbaka.
+Ytan blir ren varje gång, men det som luktar sitter kvar.
+
+TAGNING 4 – det han sa åt mig att leta efter
+För att bryta ner det hundarna lämnar efter sig behöver du enzymer, sa han.
+Rätt sorts enzymer, som ingen vanlig tablett i butiken innehåller.
+Tänk dig att du torkar av en flottig spis med en blöt pappershandduk.
+Det ser renare ut, men fettet sitter kvar.
+Enzymer skär igenom fettet och löser upp det.
+Beläggningen består av tre lager, och varje lager kräver sitt eget enzym.
+Först alfa-amylas.
+Det löser upp hinnan av tvätt- och sköljmedel som håller fast håren mot trumman.
+När hinnan är borta ligger allt under den öppet.
+Sen proteas, och det är det som betyder mest för oss med djur.
+Det bryter ner keratinet i själva håren, så att de spolas ut.
+Sist lipas, som tar bort fettet från mjäll och hud.
+Det är det fettet bakterierna lever på.
+Utan det överlever de inte, och lukten försvinner vid källan.
+Läs på baksidan, sa han.
+Står det inte tre enzymer rengör du bara ytan.
+
+TAGNING 5 – tabletten
+Jag la på och började leta efter en tablett med alla tre.
+Så hittade jag Maskinrent från Norrtvätt.
+Ett litet nordiskt företag som gör tabletter just för hem med djur, inte blekmedel med parfym.
+Jag har två hundar som fäller mycket, så det var precis det jag behövde.
+Jag släppte i en tablett och körde ett varmt program.
+Vattnet som kom ut i avloppet var brunt.
+Nästa morgon öppnade jag luckan.
+Ingen lavendel, ingen havsbris. Ingenting.
+Efter ett år med rengörare var ingenting det första ärliga resultatet jag fått.
+
+TAGNING 6 – filten
+Sen tvättade jag hundarnas filt, bara med vanligt tvättmedel.
+Tog ut den och borrade ner ansiktet i den.
+Ren. På riktigt ren.
+Inte ren i tre dagar tills lukten kommer tillbaka.
+Nu har det gått två månader, med en tablett i månaden.
+Reparatören fick aldrig något jobb av mig.
+Men han sparade mig en ny tvättmaskin.
+
+TAGNING 7 – erbjudandet
+Sluta köpa rengörare som är gjorda för hem utan djur.
+Maskinrent från Norrtvätt är gjord för hem med djur, och det är den jag använder nu.
+Just nu får du fyra paket för priset av två, med fri frakt.
+Det blir ungefär tjugo kronor per tablett.
+Över femtontusen kunder har redan bytt.
+Tabletten avkalkar också maskinen och passar alla tvättmaskiner.
+Du kan prova i trettio dagar, annars får du pengarna tillbaka.
+Klicka på länken medan erbjudandet gäller.

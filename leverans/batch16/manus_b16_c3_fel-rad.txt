@@ -1,0 +1,118 @@
+Norrtvätt Maskinrent – ny batch 16, C3 "Fel råd" (I2 av video45), svenskt manus, VERSION 1 (utkast för godkännande, 2026-12-30)
+Förälder: video45 (reparatören med tjugofem år, 4:03). Störst i både Norge och Danmark (57–60 % av kampanjernas spend).
+Ärvs: reparatören, sörjan bakom trumman, sköljmedlet som lim, huskurerna en efter en ("salladsdressing"),
+"syreblekmedel tar en femtedel", den rena maskinen, de tre enzymerna, hans värsta maskin, kunden med tre schäfrar,
+invändningarna. Ordningen är förälderns, så bilden under varje rad är den som redan ligger där.
+Nytt: reparatörens hållning. I föräldern skrattar han åt huskurerna. Här erkänner han att det var han som gav råden:
+i tjugofem år sa han åt kunderna att köra ättika, låta luckan stå öppen och ta en rengöringstablett i månaden.
+Skulden flyttas hela vägen från tittaren till experten ("det var inte deras fel, det var mina råd"), och den rena
+maskinen blir dagen då han bytte råd.
+Auktoritet: reparatören, tjugofem år, som ändrar sig inför tittaren. Beviset: sörjan, den rena maskinen bakom panelen,
+det svarta vattnet ur hans egen maskin.
+Riktad mot: 55+ med hund som redan har en rutin (ättika, öppen lucka, tabletter) och litar på den.
+Röst (förslag, bekräftas före inläsning): "Äldre man 1" rvkyA7fVC0tIPFdQWCLS, eleven_v4, language_code sv, inga
+regi-taggar. Varje stycke är en tagning. Rösten ska låta 55–65 år.
+Erbjudande (kontrollerat mot butiken 2026-12-30: fyra paket 999 kr, 20 kr per tablett): fyra paket för priset av två
+(999 kr), fri frakt, 30 dagar.
+Annonsnamn: nb16_C3_H1_I2-video45_sv, _H2_, _H3_. Annonsgrupp: ny batch 16 – C3 (I2 av video45).
+Bild: från 0:36 är föräldern reparatören som talar i källaren, med infällda bilder som följer det han säger. Därför
+ligger replikerna i samma ordning som i föräldern.
+Längd: kroppen 660 ord, med hook 692–700 ord. Ungefär 4:20–4:22 i 160 ord per minut. Snitt 10,3 ord per mening.
+Bild per rad: bildmanus_b16_c3_fel-rad.md (samma repliker, med klippet som ligger under varje rad).
+
+TAGNING 1 – tre hooks (alla leder in i "Jag har lagat tvättmaskiner i tjugofem år.")
+
+H1 (pekar på beviset, redan testat, bekännelsen):
+Det här kom ut ur en tvättmaskin där ägaren hade följt mina råd i fem år.
+Ättika, öppen lucka och en rengöringstablett i månaden.
+Det var jag som hade gett fel råd.
+
+H2 (pekar på beviset, redan testat, auktoriteten ändrar sig):
+Det här lämnar ättika kvar i en tvättmaskin i ett hem med hund.
+Har en reparatör sagt åt dig att köra ättika? Det kan ha varit jag.
+Jag slutade med det den dag jag öppnade en maskin som var ren.
+
+H3 (redan testat med siffra, pekar på beviset, snabb lösning):
+Fem år med ättika och rengöringstabletter, och det här kom ut ändå.
+Sen fick jag ut det på en enda körning.
+Jag är reparatör, och jag hade rekommenderat fel sak hela tiden.
+
+TAGNING 2 – råden jag gav
+Jag har lagat tvättmaskiner i tjugofem år.
+Och jag drar ut samma sörja ur maskiner varje vecka.
+I alla de åren sa jag samma sak till kunderna.
+Kör ättika, torka gummilisten och låt luckan stå öppen.
+Det jag aldrig tänkte på var var sörjan sitter.
+Bakom trumman finns ett slutet utrymme som du inte kommer åt utan verktyg.
+Vattnet rinner igenom där varje tvätt, och det kakas igen av tvålrester, sköljmedel, kalk och hundhår.
+Sköljmedlet är värst, för det lämnar en vaxig hinna som håller fast håren som lim.
+Håren är täckta av hudfett, som klistrar fast alltihop mot trumman.
+Varje tvätt tar vattnet med sig flagor av det, rakt in i handdukarna, barnens kläder och hundens filt.
+Den unkna lukten var aldrig tvätten, det var maskinen.
+
+TAGNING 3 – varför råden inte hjälpte
+Och inget av det jag rekommenderade var gjort för att bryta ner sörjan.
+Ättika var mitt stående råd.
+Vi har självkörande bilar, och jag sa åt folk att hälla salladsdressing i tvättmaskinen.
+Den fräschar upp ytan en dag, men biter inte på det feta lagret med hår.
+Rengöringstabletterna i butiken är syreblekmedel.
+Det tar det enkla, tvålrester och kalk.
+Men det är bara en femtedel av sörjan, håren och fettet blir kvar.
+Lukten försvinner en dag, kanske en vecka, sen är den tillbaka.
+Bikarbonat sköljer bara förbi, och klorin på gummilisten äter upp tätningarna.
+Öppen lucka torkar ytan men gör ingenting bakom trumman.
+Kunderna gjorde precis som jag sa, och lukten kom tillbaka ändå.
+Det var inte deras fel, det var mina råd.
+
+TAGNING 4 – den rena maskinen
+Jag trodde att det enda som hjälpte var att plocka isär maskinen och skrapa ut allt för hand.
+Sen fick jag ett luktärende hos en kvinna med två hundar.
+Jag skruvade bort panelen, och maskinen var ren.
+Renare än något jag sett på tjugofem år.
+Jag frågade vad hon hade kört i den.
+Hon räckte mig en ask tabletter, och det var inget av det jag brukade rekommendera.
+
+TAGNING 5 – asken
+Jag läste på asken, och allt handlar om tre enzymer.
+Först alfa-amylas, som löser upp sköljmedelshinnan som håller fast allt.
+När den släpper lossnar hår och kalk.
+Sen proteas, den viktigaste.
+Hår är keratin, som naglar, och varken ättika eller syreblekmedel rår på det.
+Proteas bryter ner det, så att håret sköljs ut i stället för att packas fast.
+Till sist lipas, som tar bort fettet som luktbakterierna lever av.
+Svälter du bakterierna kommer lukten inte tillbaka.
+Syreblekmedel tar en femtedel, de här tre tar resten.
+
+TAGNING 6 – min egen maskin
+Tabletten skummar upp och följer vattnet överallt, bakom trumman, in i tätningarna och ner i avloppet.
+Jag trodde inte på det förrän jag hade testat själv.
+Så jag tog min värsta maskin, en frontmatare jag lagat två gånger.
+Vattnet från första tvätten var svart.
+Efteråt skruvade jag bort panelen, och sörjan var nästan helt borta.
+En tablett klarade det som mina råd inte hade klarat på tjugofem år.
+
+TAGNING 7 – det nya rådet
+Sedan dess säger jag något annat till kunderna.
+En av dem hade tre schäfrar och hade slutat tvätta hundbäddarna i sin maskin.
+Så illa luktade det.
+Några dagar senare fick jag ett foto på barnen under en ren filt, med en schäfer bredvid.
+Hon skrev: första gången den inte luktar hundgård.
+Husky, golden eller labrador, rasen spelar ingen roll.
+Tvätten luktar tvätt igen.
+
+TAGNING 8 – tabletten
+Tabletterna heter Maskinrent och kommer från svenska Norrtvätt.
+De har det som de andra saknar, alla tre enzymerna tillsammans.
+På en maskin som aldrig rengjorts kan du behöva köra två gånger.
+Det är ingen magi, bara det första jag sett som är gjort för det som sitter bakom trumman.
+Den skadar inte maskinen och är säker för enskilda avlopp.
+Den funkar i både topp- och frontmatare.
+Lägg den i tom trumma, kör ett varmt program och gå därifrån.
+
+TAGNING 9 – erbjudandet
+Just nu får du fyra paket för priset av två, med fri frakt.
+Det blir ungefär tjugo kronor per tablett.
+Över femtontusen kunder har redan bytt.
+Du har trettio dagars pengarna-tillbaka-garanti.
+Luktar tvätten fortfarande får du pengarna tillbaka.
+Ättikan kan du spara till salladen. Klicka på länken.

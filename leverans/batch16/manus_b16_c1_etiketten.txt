@@ -1,0 +1,117 @@
+Norrtvätt Maskinrent – ny batch 16, C1 "Etiketten" (I4 av b8.1 C2, Danny), svenskt manus, VERSION 1 (utkast för godkännande, 2026-12-30)
+Förälder: b8.1 C2 (video52, Danny teknikern, 4:43). Störst i Sverige just nu (35 % av kampanjens spend, bäst ROAS), men
+svagast öppning av de stora: hook rate 54 % och snittid 21 s, mot 63 % och 32 s för b4 C2.
+Ärvs: Danny (nitton år), kunden med hund, "då långkokar du kläderna i mögel", gummilisten och "bara en tredjedel", det
+slutna utrymmet, skandalen (samma blekmedel i de tre stora märkena, formeln från nittonhundrafyra), de tre enzymerna,
+vattnet, samtalet morgonen efter, en tablett i månaden.
+Nytt: Dannys innehåll i b4 C2:s ordning. Filmen öppnar med beviset och ett kundfall i stället för fyrtio sekunder om
+mögel och skam. Hooken öppnar en fråga (vad stod det på kartongen?) som får sitt svar först mitt i filmen, och hela
+berättelsen hänger på den kartongen: tjugofyra tabletter på två år, och ingen av dem var gjord för hundhår.
+Auktoritet: Danny, reparatör i nitton år. Beviset: vattnet ur hennes maskin, beläggningen under gummilisten, etiketten.
+Riktad mot: den som redan köper maskinrengörare varje månad (kvinnor 45–65 med hund, förälderns publik).
+Röst (förslag, bekräftas före inläsning): "Man 40-50 år SE ny röst 2 (favorit)" PhAdmkknsdMDdo2lTaGt, eleven_v4,
+language_code sv, inga regi-taggar. Varje stycke är en tagning.
+Erbjudande (kontrollerat mot butiken 2026-12-30: fyra paket 999 kr, 20 kr per tablett): fyra paket för priset av två
+(999 kr), fri frakt, 30 dagar.
+Annonsnamn: nb16_C1_H1_I4-b8.1C2_sv, _H2_, _H3_. Annonsgrupp: ny batch 16 – C1 (I4 av b8.1 C2).
+Längd: kroppen 609 ord, med hook 637–641 ord. Ungefär 3:52–3:53 i 165 ord per minut. Snitt 9,1 ord per mening.
+Bild per rad: bildmanus_b16_c1_etiketten.md (samma repliker, med klippet som ligger under varje rad).
+
+TAGNING 1 – tre hooks (alla leder in i "Jag heter Danny och har lagat tvättmaskiner i nitton år.")
+
+H1 (beviset, redan testat, en öppen fråga):
+Det här kom ur en tvättmaskin som fått en maskinrengörare varje månad i två år.
+Sen läste jag på kartongen hon hade använt, och då förstod jag varför.
+
+H2 (redan testat som fråga, pekar på beviset, snabb lösning med siffra):
+Det här sitter kvar i tvättmaskinen fast du kör maskinrengörare varje månad.
+Därför luktar tvätten fortfarande hund.
+Jag fick ut det på en enda körning, med en annan sorts tablett.
+
+H3 (pekar på beviset, redan testat, skandalen):
+Det här lämnar butikens maskinrengörare kvar i en tvättmaskin i ett hem med hund.
+Tre kartonger, tre priser och samma huvudingrediens i alla tre.
+Jag ska visa vad som står på baksidan.
+
+TAGNING 2 – kunden
+Jag heter Danny och har lagat tvättmaskiner i nitton år.
+Förra veckan stod jag i tvättstugan hos en kvinna med två hundar.
+Allt hon tvättade luktade unket.
+Handdukar, tröjor, till och med underkläder.
+Hon hade bytt tvättmedel två gånger.
+Sen skyllde hon på hundarna, för huset luktade ju blöt päls.
+Hon hade testat extra sköljning, ättika och klorin på gummilisten.
+Och hon hade kört en maskinrengörare varje månad i två år.
+Lukten försvann en dag eller två, sen var den tillbaka.
+Det värsta var att andra kände den före henne.
+En väninna backade lite när de kramades.
+På jobbet undrade hon om kollegan bredvid kände det.
+Till slut fasade hon för tvättdagen.
+
+TAGNING 3 – frågan
+Jag frågade bara en sak: har du djur?
+Ja, två hundar, sa hon.
+Då långkokar du kläderna i mögel, sa jag.
+Hon tittade på mig som om jag var galen.
+Så jag drog undan gummilisten och visade vad som gömde sig under.
+Ett tjockt, slemmigt, gråbrunt lager av tvättmedel, sköljmedel och hundhår.
+Och det var bara en tredjedel.
+Resten sitter djupare, bakom trumman, där du aldrig når för hand.
+
+TAGNING 4 – det slutna utrymmet
+Mellan trumman och höljet finns ett slutet utrymme.
+Det försluts på fabriken, och de flesta vet inte att det finns.
+Vattnet forsar igenom där vid varje tvätt.
+I ett hem med hund packas hår, fett och mjäll in där, tvätt efter tvätt.
+Och vattnet bär det tillbaka till kläderna.
+
+TAGNING 5 – kartongen
+Sen bad jag att få se kartongen hon hade använt.
+Jag vände på den och läste innehållet.
+Huvudingrediensen var syrebaserat blekmedel.
+Och det är samma i alla de tre största märkena.
+Tre kartonger, tre priser och en formel från nittonhundrafyra.
+Blekmedlet tar tvålrester och kalk.
+Men hundhår är protein och mjäll är fett, och det rår det inte på.
+Det skummar, doftar parfym en dag och lämnar källan kvar.
+Företagen vet om det, men den gamla formeln är billig.
+Så varje gång lukten kommer tillbaka köper du en ny kartong.
+Tjugofyra tabletter på två år, och ingen av dem var gjord för det här.
+Det var inte hennes fel.
+
+TAGNING 6 – enzymerna
+Så jag tog fram en annan sorts tablett, la den i trumman och körde varmt.
+Den fräste och skickade skum bakom trumman, in i gummilisten och ner i avloppet.
+Det enda som tar bort källan är enzymer.
+Samma sort som NASA tog fram mot beläggning i slutna vattensystem.
+Sjukhus och tvätterier har använt dem i åratal.
+Och det här är den enda tabletten jag har hittat med alla tre.
+Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller fast allt.
+Proteas bryter ner keratinet i hundhåren, så att de spolas ut.
+Och lipas tar bort fettet som luktbakterierna lever på.
+Ett blottar, ett förstör och ett svälter ut resten.
+
+TAGNING 7 – vattnet
+När programmet var klart tömde jag slangen i en hink.
+Titta på det här vattnet.
+Varken smuts eller tvål.
+Det är hundhår, fett och mjäll som har suttit bakom trumman i två år.
+Blekmedlet hade tjugofyra försök på sig.
+Enzymerna gjorde det på en körning.
+
+TAGNING 8 – morgonen efter
+Hon ringde nästa morgon och kunde knappt tro det.
+Tvätten luktade inte unket alls.
+Hon tvättade hundarnas filt, borrade ner ansiktet i den och sa att den var ren på riktigt.
+Jag sa åt henne att köra en tablett i månaden.
+Den är skonsam mot maskinen, utan blekmedel och starka kemikalier.
+
+TAGNING 9 – tabletten och erbjudandet
+Den heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag.
+Tre enzymer, gjorda för precis den beläggning som djur skapar.
+Över femtontusen kunder har redan bytt.
+Just nu får du fyra paket för priset av två, med fri frakt.
+Det blir ungefär tjugo kronor per tablett.
+Du har trettio dagars pengarna-tillbaka-garanti.
+Vänd på kartongen du har hemma.
+Står det blekmedel, klicka på länken.

@@ -1,0 +1,110 @@
+@num 1
+@slug etiketten
+@title Etiketten
+@iter I4 av b8.1 C2, Danny
+@parentkey b8.1C2_video52
+@src textfri_30_video52
+@srcname video52
+@wpm 165
+@h Förälder: b8.1 C2 (video52, Danny teknikern, 4:43). Störst i Sverige just nu (35 % av kampanjens spend, bäst ROAS), men
+@h svagast öppning av de stora: hook rate 54 % och snittid 21 s, mot 63 % och 32 s för b4 C2.
+@h Ärvs: Danny (nitton år), kunden med hund, "då långkokar du kläderna i mögel", gummilisten och "bara en tredjedel", det
+@h slutna utrymmet, skandalen (samma blekmedel i de tre stora märkena, formeln från nittonhundrafyra), de tre enzymerna,
+@h vattnet, samtalet morgonen efter, en tablett i månaden.
+@h Nytt: Dannys innehåll i b4 C2:s ordning. Filmen öppnar med beviset och ett kundfall i stället för fyrtio sekunder om
+@h mögel och skam. Hooken öppnar en fråga (vad stod det på kartongen?) som får sitt svar först mitt i filmen, och hela
+@h berättelsen hänger på den kartongen: tjugofyra tabletter på två år, och ingen av dem var gjord för hundhår.
+@h Auktoritet: Danny, reparatör i nitton år. Beviset: vattnet ur hennes maskin, beläggningen under gummilisten, etiketten.
+@h Riktad mot: den som redan köper maskinrengörare varje månad (kvinnor 45–65 med hund, förälderns publik).
+@h Röst (förslag, bekräftas före inläsning): "Man 40-50 år SE ny röst 2 (favorit)" PhAdmkknsdMDdo2lTaGt, eleven_v4,
+@h language_code sv, inga regi-taggar. Varje stycke är en tagning.
+@h Erbjudande (kontrollerat mot butiken 2026-12-30: fyra paket 999 kr, 20 kr per tablett): fyra paket för priset av två
+@h (999 kr), fri frakt, 30 dagar.
+@h Annonsnamn: nb16_C1_H1_I4-b8.1C2_sv, _H2_, _H3_. Annonsgrupp: ny batch 16 – C1 (I4 av b8.1 C2).
+== HOOKS Jag heter Danny och har lagat tvättmaskiner i nitton år.
+#H1 (beviset, redan testat, en öppen fråga)
+Det här kom ur en tvättmaskin som fått en maskinrengörare varje månad i två år. | B textfri_17_video64@61.64 4.2 öppningsbild: en hand kramar ur avloppsslangen och hårig, grå sörja rinner ut
+Sen läste jag på kartongen hon hade använt, och då förstod jag varför. | B textfri_19_video74@108.87 2.0 en hand håller upp rengörarens påse framför maskinen + B textfri_11_video40@115.20 1.9 ett finger följer texten på kartongens baksida
+#H2 (redan testat som fråga, pekar på beviset, snabb lösning med siffra)
+Det här sitter kvar i tvättmaskinen fast du kör maskinrengörare varje månad. | B textfri_19_video74@194.67 3.5 öppningsbild: sörjan väller ut ur maskinens avloppsöppning
+Därför luktar tvätten fortfarande hund. | B textfri_29_video39@58.53 3.5 slangen spyr svart vatten med hår
+Jag fick ut det på en enda körning, med en annan sorts tablett. | S 77.6 2.9 Danny håller upp tabletten vid maskinen
+#H3 (pekar på beviset, redan testat, skandalen)
+Det här lämnar butikens maskinrengörare kvar i en tvättmaskin i ett hem med hund. | B textfri_41_video51@113.68 3.0 öppningsbild: en handske håller upp en hårtuss ur det bruna vattnet
+Tre kartonger, tre priser och samma huvudingrediens i alla tre. | B video4@50.37 3.5 traven med de tre märkenas kartonger
+Jag ska visa vad som står på baksidan. | B textfri_11_video40@115.20 1.9 ett finger följer texten på kartongens baksida
+== kunden
+Jag heter Danny och har lagat tvättmaskiner i nitton år. | P3
+Förra veckan stod jag i tvättstugan hos en kvinna med två hundar. | P27
+Allt hon tvättade luktade unket. | P28
+Handdukar, tröjor, till och med underkläder. | P29
+Hon hade bytt tvättmedel två gånger. | P30
+Sen skyllde hon på hundarna, för huset luktade ju blöt päls. | P31
+Hon hade testat extra sköljning, ättika och klorin på gummilisten. | P32
+Och hon hade kört en maskinrengörare varje månad i två år. | P33
+Lukten försvann en dag eller två, sen var den tillbaka. | P34
+Det värsta var att andra kände den före henne. | P9
+En väninna backade lite när de kramades. | P10
+På jobbet undrade hon om kollegan bredvid kände det. | P11
+Till slut fasade hon för tvättdagen. | S 114.2 3.2 Danny och kunden vid maskinen
+== frågan
+Jag frågade bara en sak: har du djur? | P36
+Ja, två hundar, sa hon. | P37
+Då långkokar du kläderna i mögel, sa jag. | P38
+Hon tittade på mig som om jag var galen. | P39
+Så jag drog undan gummilisten och visade vad som gömde sig under. | P40
+Ett tjockt, slemmigt, gråbrunt lager av tvättmedel, sköljmedel och hundhår. | P41
+Och det var bara en tredjedel. | S 132.9 4.3 Danny håller upp trumkorset, täckt av beläggning
+Resten sitter djupare, bakom trumman, där du aldrig når för hand. | P42-43
+== det slutna utrymmet
+Mellan trumman och höljet finns ett slutet utrymme. | P16
+Det försluts på fabriken, och de flesta vet inte att det finns. | P17-18
+Vattnet forsar igenom där vid varje tvätt. | S 70.6 1.9 springan mellan trumma och hölje, vatten och beläggning
+I ett hem med hund packas hår, fett och mjäll in där, tvätt efter tvätt. | P20
+Och vattnet bär det tillbaka till kläderna. | S 25.4 3.4 tvätten läggs in i trumman
+== kartongen
+Sen bad jag att få se kartongen hon hade använt. | B textfri_38_mr7tvatt@64.98 2.2 en hand tar rengörarens kartong från bänken
+Jag vände på den och läste innehållet. | P46
+Huvudingrediensen var syrebaserat blekmedel. | P47
+Och det är samma i alla de tre största märkena. | P45
+Tre kartonger, tre priser och en formel från nittonhundrafyra. | P48
+Blekmedlet tar tvålrester och kalk. | S 153.7 2.7 Danny vid maskinen
+Men hundhår är protein och mjäll är fett, och det rår det inte på. | P49-50
+Det skummar, doftar parfym en dag och lämnar källan kvar. | P51
+Företagen vet om det, men den gamla formeln är billig. | P52
+Så varje gång lukten kommer tillbaka köper du en ny kartong. | P53
+Tjugofyra tabletter på två år, och ingen av dem var gjord för det här. | S 45.2 2.5 hyllan med maskinrengörare i butiken
+Det var inte hennes fel. | S 55.8 2.2 kvinnan vid maskinen
+== enzymerna
+Så jag tog fram en annan sorts tablett, la den i trumman och körde varmt. | P55
+Den fräste och skickade skum bakom trumman, in i gummilisten och ner i avloppet. | P56
+Det enda som tar bort källan är enzymer. | P57
+Samma sort som NASA tog fram mot beläggning i slutna vattensystem. | P58
+Sjukhus och tvätterier har använt dem i åratal. | S 200.7 2.9 fabriken
+Och det här är den enda tabletten jag har hittat med alla tre. | S 205.9 3.3 tabletten läggs i trumman
+Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller fast allt. | P60
+Proteas bryter ner keratinet i hundhåren, så att de spolas ut. | P61
+Och lipas tar bort fettet som luktbakterierna lever på. | P62
+Ett blottar, ett förstör och ett svälter ut resten. | P63
+== vattnet
+När programmet var klart tömde jag slangen i en hink. | S 80.5 2.6 Danny böjer sig ner vid maskinen
+Titta på det här vattnet. | P23
+Varken smuts eller tvål. | P24
+Det är hundhår, fett och mjäll som har suttit bakom trumman i två år. | P25
+Blekmedlet hade tjugofyra försök på sig. | P64
+Enzymerna gjorde det på en körning. | P65
+== morgonen efter
+Hon ringde nästa morgon och kunde knappt tro det. | P67-68
+Tvätten luktade inte unket alls. | P69
+Hon tvättade hundarnas filt, borrade ner ansiktet i den och sa att den var ren på riktigt. | P70
+Jag sa åt henne att köra en tablett i månaden. | P71
+Den är skonsam mot maskinen, utan blekmedel och starka kemikalier. | P72
+== tabletten och erbjudandet
+Den heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag. | P73
+Tre enzymer, gjorda för precis den beläggning som djur skapar. | P74
+Över femtontusen kunder har redan bytt. | P75
+Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
+Det blir ungefär tjugo kronor per tablett. | OFFER
+Du har trettio dagars pengarna-tillbaka-garanti. | OFFER
+Vänd på kartongen du har hemma. | B textfri_11_video40@113.40 1.8 kartongen hålls upp framför kameran
+Står det blekmedel, klicka på länken. | P76-77

@@ -1,0 +1,110 @@
+Norrtvätt Maskinrent – ny batch 16, C4 "Varje söndag" (I3 av b3 C3), svenskt manus, VERSION 1 (utkast för godkännande, 2026-12-30)
+Förälder: b3 C3 (video11, reparatören och gummilisten, 4:23). Genombrott i oktober. Min förra iteration på samma film
+(b6 C4 H1) höll tittarna 32 s mot förälderns 22 s och fick mer spend än föräldern.
+Ärvs: reparatören (nitton år), kunden med hund, "då långkokar du kläderna i mögel", gummilisten som viks ut, "bara en
+tredjedel", syreblekmedlet, de tre enzymerna, vattnet, samtalet morgonen efter, en tablett i månaden.
+Nytt: kunden. Hon är den som gör allt rätt: gula gummihandskar, klorin och en trasa runt gummilisten varje söndag,
+luckan på glänt, maskinrengörare varje månad. Listen är kritvit, och tvätten luktar hund ändå. Filmen vänder sig till
+den som tror att lukten sitter i gummilisten, för att det är där man ser möglet. Förälderns starkaste rad ("så varje
+månad skrubbade hon ytan och lämnade källan orörd") blir hela filmens tanke.
+Auktoritet: reparatören, nitton år. Beviset: beläggningen inne i gummilistens veck, vattnet efter programmet.
+Riktad mot: den noggranna, som redan lägger tid på maskinen varje vecka (kvinnor 45–65 med hund).
+Röst (förslag, bekräftas före inläsning): "Man mörk röst - SE" UkRAtFubBAJ0Ggc3W2XX, eleven_v4, language_code sv,
+inga regi-taggar. Varje stycke är en tagning.
+Erbjudande (kontrollerat mot butiken 2026-12-30: fyra paket 999 kr, 20 kr per tablett): fyra paket för priset av två
+(999 kr), fri frakt, 30 dagar.
+Annonsnamn: nb16_C4_H1_I3-b3C3_sv, _H2_, _H3_. Annonsgrupp: ny batch 16 – C4 (I3 av b3 C3).
+Längd: kroppen 560 ord, med hook 589–599 ord. Ungefär 3:44–3:47 i 158 ord per minut. Snitt 9,2 ord per mening.
+Bild per rad: bildmanus_b16_c4_varje-sondag.md (samma repliker, med klippet som ligger under varje rad).
+
+TAGNING 1 – tre hooks (alla leder in i "Jag har lagat tvättmaskiner i nitton år.")
+
+H1 (pekar på beviset, kundfall, redan testat, snabb lösning med siffra):
+Det här kom ut ur en tvättmaskin där ägaren skrubbade gummilisten varje söndag.
+Listen var kritvit, och tvätten luktade hund ändå.
+Jag fick ut resten på en enda körning.
+
+H2 (pekar på beviset, redan testat, löftet):
+Det här sitter kvar i tvättmaskinen fast du torkar gummilisten efter varje tvätt.
+Listen är bara en tredjedel, och resten når du aldrig för hand.
+Jag visar var det sitter, och hur du får ut det på en körning.
+
+H3 (auktoriteten mot sitt eget intresse, priset, redan testat):
+Jag tar tolvhundra kronor för att komma hem till dig och dra ut det här.
+Eller så gör du det själv i kväll, för tjugo kronor.
+Och nej, det hjälper inte att skrubba gummilisten.
+
+TAGNING 2 – kunden som gjorde allt rätt
+Jag har lagat tvättmaskiner i nitton år.
+Förra månaden var jag hos en kund som gjorde allt rätt.
+Hon torkade gummilisten med klorin varje söndag.
+Hon lät luckan stå öppen och körde en maskinrengörare varje månad.
+Gummilisten var kritvit.
+Och ändå luktade allt unket, handdukar, t-shirts, till och med underkläder.
+Det värsta var att inte veta om andra kände det.
+Hon hade bytt tvättmedel två gånger och skyllt på hunden.
+Hon förstod inte vad mer hon kunde göra.
+
+TAGNING 3 – vecket
+Jag frågade om hon hade husdjur.
+Ja, en hund.
+Då långkokar du kläderna i mögel, sa jag.
+Hon pekade på gummilisten och sa: den är ju ren.
+Så jag vek ut den, hela vägen in i vecket.
+Där satt ett tjockt lager slemmig, gråbrun beläggning.
+Tvättmedel, sköljmedel och klumpar av blött hundhår.
+Hon hade torkat kanten varje söndag, men dit in når ingen trasa.
+Och sen fick jag säga sanningen: det där var bara en tredjedel.
+Resten satt djupare, bakom trumman, i slangarna och i pumpen längst ner.
+Dit når du aldrig, hur hårt du än skrubbar.
+Och i hem med husdjur är det värst, för håren binder till resterna och lagret bara växer.
+
+TAGNING 4 – varför inget hade hjälpt
+Sen förklarade jag varför inget hade hjälpt.
+Ättika och klorin späds ut i en hel tvätt och tar sig inte igenom någonting.
+Ytan luktar bättre en dag, men lagret sitter kvar.
+Och varenda maskinrengörare i butiken bygger på samma sak.
+Syreblekmedel.
+En kemikalie från början av nittonhundratalet, som de stora märkena använder för att den är billigast.
+Den klarar tvål och kalk, men inte djurhår eller fettet från mjäll.
+Den rengör bara runt omkring.
+Så varje söndag skrubbade hon ytan och lämnade källan orörd.
+Det var inte slarv, hon hade bara fått fel verktyg.
+
+TAGNING 5 – tabletten
+Jag tog fram en liten tablett, släppte den i trumman och körde ett varmt program.
+Den fräste upp skum i hela maskinen, bakom trumman, in i vecket och ner i avloppet.
+De flesta medel försöker döda bakterier eller skölja bort rester.
+Det enda som tar bort källan är enzymer, samma sort som NASA tog fram för slutna vattensystem.
+Och det här är den enda tabletten jag har hittat med alla tre.
+Alfa-amylas löser upp hinnan av tvätt- och sköljmedel.
+Proteas bryter ner keratinet i djurhåren, så att de spolas ut.
+Och lipas tar bort fettet som luktbakterierna lever av.
+Utan fett får lukten ingen näring.
+
+TAGNING 6 – vattnet
+När programmet var klart tömde jag ut vattnet.
+Titta på det här.
+Det är inte smuts, och det är inte tvål.
+Det är hundhår, fett och mjäll som har suttit bakom trumman i månader.
+Klorin hade kunnat gå i den maskinen i ett år utan att få ut det.
+En enda enzymtvätt gjorde det.
+
+TAGNING 7 – morgonen efter
+Nästa morgon ringde hon, nästan chockad.
+Ingen lukt alls.
+Ingen lavendel, ingen havsbris, bara ingenting.
+Hon körde hundens filt i nästa tvätt och borrade ner ansiktet i den.
+Den var äntligen ren.
+Jag sa åt henne att köra en tablett i månaden.
+Gummihandskarna kunde hon lägga undan.
+Tabletten är skonsam mot maskinen, utan blekmedel och starka kemikalier.
+
+TAGNING 8 – tabletten och erbjudandet
+Den heter Maskinrent och kommer från svenska Norrtvätt.
+Tre enzymer, gjorda för hem med husdjur.
+Över femtontusen kunder har redan bytt.
+Just nu får du fyra paket för priset av två, med fri frakt.
+Det blir ungefär tjugo kronor per tablett.
+Du har trettio dagars pengarna-tillbaka-garanti.
+Klicka på länken, och låt tabletten ta det du inte kommer åt.

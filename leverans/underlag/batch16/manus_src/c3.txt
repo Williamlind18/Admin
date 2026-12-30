@@ -1,0 +1,111 @@
+@num 3
+@slug fel-rad
+@title Fel råd
+@iter I2 av video45
+@parentkey nb1.1C5_video45
+@src textfri_10_video45
+@srcname video45
+@wpm 160
+@h Förälder: video45 (reparatören med tjugofem år, 4:03). Störst i både Norge och Danmark (57–60 % av kampanjernas spend).
+@h Ärvs: reparatören, sörjan bakom trumman, sköljmedlet som lim, huskurerna en efter en ("salladsdressing"),
+@h "syreblekmedel tar en femtedel", den rena maskinen, de tre enzymerna, hans värsta maskin, kunden med tre schäfrar,
+@h invändningarna. Ordningen är förälderns, så bilden under varje rad är den som redan ligger där.
+@h Nytt: reparatörens hållning. I föräldern skrattar han åt huskurerna. Här erkänner han att det var han som gav råden:
+@h i tjugofem år sa han åt kunderna att köra ättika, låta luckan stå öppen och ta en rengöringstablett i månaden.
+@h Skulden flyttas hela vägen från tittaren till experten ("det var inte deras fel, det var mina råd"), och den rena
+@h maskinen blir dagen då han bytte råd.
+@h Auktoritet: reparatören, tjugofem år, som ändrar sig inför tittaren. Beviset: sörjan, den rena maskinen bakom panelen,
+@h det svarta vattnet ur hans egen maskin.
+@h Riktad mot: 55+ med hund som redan har en rutin (ättika, öppen lucka, tabletter) och litar på den.
+@h Röst (förslag, bekräftas före inläsning): "Äldre man 1" rvkyA7fVC0tIPFdQWCLS, eleven_v4, language_code sv, inga
+@h regi-taggar. Varje stycke är en tagning. Rösten ska låta 55–65 år.
+@h Erbjudande (kontrollerat mot butiken 2026-12-30: fyra paket 999 kr, 20 kr per tablett): fyra paket för priset av två
+@h (999 kr), fri frakt, 30 dagar.
+@h Annonsnamn: nb16_C3_H1_I2-video45_sv, _H2_, _H3_. Annonsgrupp: ny batch 16 – C3 (I2 av video45).
+@h Bild: från 0:36 är föräldern reparatören som talar i källaren, med infällda bilder som följer det han säger. Därför
+@h ligger replikerna i samma ordning som i föräldern.
+== HOOKS Jag har lagat tvättmaskiner i tjugofem år.
+#H1 (pekar på beviset, redan testat, bekännelsen)
+Det här kom ut ur en tvättmaskin där ägaren hade följt mina råd i fem år. | B textfri_35_video30@193.97 4.0 öppningsbild: slangen spyr svart vatten utmed väggen
+Ättika, öppen lucka och en rengöringstablett i månaden. | B textfri_b4-C2@96.23 1.7 ättikan hålls upp + B textfri_44_video59@15.30 2.3 händer öppnar en påse med butikens rengörare
+Det var jag som hade gett fel råd. | S 236.8 1.9 reparatören ser in i kameran
+#H2 (pekar på beviset, redan testat, auktoriteten ändrar sig)
+Det här lämnar ättika kvar i en tvättmaskin i ett hem med hund. | B textfri_44_video59@161.93 2.7 öppningsbild: brunt vatten forsar ur röret ner i karet + S 6.1 2.5 slangen spyr svart sörja över golvet
+Har en reparatör sagt åt dig att köra ättika? Det kan ha varit jag. | S 236.8 1.9 reparatören ser in i kameran + B textfri_b4-C2@96.23 1.7 ättikan hålls upp
+Jag slutade med det den dag jag öppnade en maskin som var ren. | B textfri_b4-C2@172.30 3.0 en ren, vit yttertrumma
+#H3 (redan testat med siffra, pekar på beviset, snabb lösning)
+Fem år med ättika och rengöringstabletter, och det här kom ut ändå. | B textfri_41_video51@192.87 2.6 öppningsbild: slangen spyr svart vatten över golvbrunnen + B textfri_41_video51@189.45 3.4 hinken med rödbrunt vatten
+Sen fick jag ut det på en enda körning. | S 6.1 2.5 slangen spyr svart sörja över golvet
+Jag är reparatör, och jag hade rekommenderat fel sak hela tiden. | S 236.8 1.9 reparatören ser in i kameran
+== råden jag gav
+Jag har lagat tvättmaskiner i tjugofem år. | P4
+Och jag drar ut samma sörja ur maskiner varje vecka. | P5
+I alla de åren sa jag samma sak till kunderna. | P6
+Kör ättika, torka gummilisten och låt luckan stå öppen. | P7
+Det jag aldrig tänkte på var var sörjan sitter. | P8
+Bakom trumman finns ett slutet utrymme som du inte kommer åt utan verktyg. | P8
+Vattnet rinner igenom där varje tvätt, och det kakas igen av tvålrester, sköljmedel, kalk och hundhår. | P9
+Sköljmedlet är värst, för det lämnar en vaxig hinna som håller fast håren som lim. | P10
+Håren är täckta av hudfett, som klistrar fast alltihop mot trumman. | P11
+Varje tvätt tar vattnet med sig flagor av det, rakt in i handdukarna, barnens kläder och hundens filt. | P12
+Den unkna lukten var aldrig tvätten, det var maskinen. | P13
+== varför råden inte hjälpte
+Och inget av det jag rekommenderade var gjort för att bryta ner sörjan. | P14
+Ättika var mitt stående råd. | P15
+Vi har självkörande bilar, och jag sa åt folk att hälla salladsdressing i tvättmaskinen. | P16
+Den fräschar upp ytan en dag, men biter inte på det feta lagret med hår. | P17
+Rengöringstabletterna i butiken är syreblekmedel. | P18
+Det tar det enkla, tvålrester och kalk. | P19
+Men det är bara en femtedel av sörjan, håren och fettet blir kvar. | P20
+Lukten försvinner en dag, kanske en vecka, sen är den tillbaka. | P21
+Bikarbonat sköljer bara förbi, och klorin på gummilisten äter upp tätningarna. | P22
+Öppen lucka torkar ytan men gör ingenting bakom trumman. | P23
+Kunderna gjorde precis som jag sa, och lukten kom tillbaka ändå. | P24
+Det var inte deras fel, det var mina råd. | P24
+== den rena maskinen
+Jag trodde att det enda som hjälpte var att plocka isär maskinen och skrapa ut allt för hand. | P25
+Sen fick jag ett luktärende hos en kvinna med två hundar. | P26
+Jag skruvade bort panelen, och maskinen var ren. | P26
+Renare än något jag sett på tjugofem år. | P27
+Jag frågade vad hon hade kört i den. | P28
+Hon räckte mig en ask tabletter, och det var inget av det jag brukade rekommendera. | P29
+== asken
+Jag läste på asken, och allt handlar om tre enzymer. | P30
+Först alfa-amylas, som löser upp sköljmedelshinnan som håller fast allt. | P31
+När den släpper lossnar hår och kalk. | P32
+Sen proteas, den viktigaste. | P33
+Hår är keratin, som naglar, och varken ättika eller syreblekmedel rår på det. | P34
+Proteas bryter ner det, så att håret sköljs ut i stället för att packas fast. | P35
+Till sist lipas, som tar bort fettet som luktbakterierna lever av. | P36
+Svälter du bakterierna kommer lukten inte tillbaka. | P37
+Syreblekmedel tar en femtedel, de här tre tar resten. | P38
+== min egen maskin
+Tabletten skummar upp och följer vattnet överallt, bakom trumman, in i tätningarna och ner i avloppet. | P39
+Jag trodde inte på det förrän jag hade testat själv. | P40
+Så jag tog min värsta maskin, en frontmatare jag lagat två gånger. | P40
+Vattnet från första tvätten var svart. | P41
+Efteråt skruvade jag bort panelen, och sörjan var nästan helt borta. | P42
+En tablett klarade det som mina råd inte hade klarat på tjugofem år. | P43
+== det nya rådet
+Sedan dess säger jag något annat till kunderna. | P44
+En av dem hade tre schäfrar och hade slutat tvätta hundbäddarna i sin maskin. | P44
+Så illa luktade det. | P45
+Några dagar senare fick jag ett foto på barnen under en ren filt, med en schäfer bredvid. | P46
+Hon skrev: första gången den inte luktar hundgård. | P46
+Husky, golden eller labrador, rasen spelar ingen roll. | P47
+Tvätten luktar tvätt igen. | P48
+== tabletten
+Tabletterna heter Maskinrent och kommer från svenska Norrtvätt. | P49-50
+De har det som de andra saknar, alla tre enzymerna tillsammans. | P50-51
+På en maskin som aldrig rengjorts kan du behöva köra två gånger. | P52
+Det är ingen magi, bara det första jag sett som är gjort för det som sitter bakom trumman. | P53
+Den skadar inte maskinen och är säker för enskilda avlopp. | P54
+Den funkar i både topp- och frontmatare. | P55
+Lägg den i tom trumma, kör ett varmt program och gå därifrån. | P56
+== erbjudandet
+Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
+Det blir ungefär tjugo kronor per tablett. | OFFER
+Över femtontusen kunder har redan bytt. | OFFER
+Du har trettio dagars pengarna-tillbaka-garanti. | OFFER
+Luktar tvätten fortfarande får du pengarna tillbaka. | P59
+Ättikan kan du spara till salladen. Klicka på länken. | P60

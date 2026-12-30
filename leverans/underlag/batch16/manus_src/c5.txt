@@ -1,0 +1,105 @@
+@num 5
+@slug fragan
+@title Frågan
+@iter I1 av b5.1 C3
+@parentkey b5.1C3_video43
+@src textfri_b5.1-C3
+@srcname video43
+@wpm 155
+@h Förälder: b5.1 C3 (video43, "Därför slutar alla maskinrengörare att fungera", kvinna i första person, 3:51).
+@h KPI-vinnare på gamla kontot: ROAS 4,3, hook rate 64 %, snittid 31 s. Den enda vinnaren med kvinnlig berättare.
+@h Ärvs: hon som körde butikens rengörare varje månad i ett år, lukten som kom tillbaka, syreblekmedlet, liknelsen med den
+@h flottiga spisen, de tre enzymerna i tur och ordning, morgonen efter ("ingen lavendel, ingen havsbris, ingenting"),
+@h hundens filt, två månader utan lukt.
+@h Nytt: en auktoritet. I föräldern läser hon sig till allt själv. Här ringer hon en reparatör för att boka tid, och han
+@h ställer en enda fråga: har du hund? Sedan vill han inte ha jobbet. Förklaringen är hans, återgiven som repliker i
+@h hennes berättelse (det format som vunnit i batch 12). Slutet är nytt: reparatören fick aldrig något jobb, men han
+@h sparade henne en ny tvättmaskin.
+@h Auktoritet: reparatören i telefonen, som avstår ett betalt besök. Beviset: det som kom ur hennes maskin, vattnet,
+@h filten.
+@h Riktad mot: kvinnor med hund som redan köper maskinrengörare och börjar tro att maskinen är slut.
+@h Röst (förslag, bekräftas före inläsning): "Kvinna 30-40 år SE ny röst 2" VmYmVM6k8weiAb4x4Ub7, eleven_v4,
+@h language_code sv, inga regi-taggar. Hon läser även reparatörens repliker. Varje stycke är en tagning.
+@h Erbjudande (kontrollerat mot butiken 2026-12-30: fyra paket 999 kr, 20 kr per tablett): fyra paket för priset av två
+@h (999 kr), fri frakt, 30 dagar.
+@h Annonsnamn: nb16_C5_H1_I1-b5.1C3_sv, _H2_, _H3_. Annonsgrupp: ny batch 16 – C5 (I1 av b5.1 C3).
+@h Bild: förälderns film slutar med ett svenskt slutkort från 3:47,5. Det klipps bort; annonsen slutar på filmen.
+== HOOKS Jag hade kört en maskinrengörare från butiken varje månad i nästan ett år.
+#H1 (pekar på beviset, redan testat, reparatörens fråga)
+Det här kom ur min tvättmaskin, efter ett år med maskinrengörare varje månad. | B textfri_10_video45@6.03 2.5 öppningsbild: slangen spyr svart sörja över golvet + B textfri_41_video51@189.45 2.5 hinken med rödbrunt vatten
+Jag ringde en reparatör för att boka tid, och han ställde en enda fråga. | B textfri_b5-C2@119.93 3.3 en hand håller mobilen, reparatören syns i bild
+Har du hund? | B textfri_b1-C3@197.80 2.5 hunden tittar ut ur tvättmaskinens trumma
+#H2 (auktoritetens replik, pekar på beviset, redan testat)
+Du behöver ingen reparatör, sa reparatören när jag ringde. | B textfri_32_video32_A1C5@0.00 4.0 öppningsbild: två avloppsslangar sida vid sida, den ena spyr svart vatten
+Har du hund behöver du få ut det här ur tvättmaskinen. | B textfri_28_video61@31.90 3.5 slangarna spyr svart sörja över golvet
+Och det tar butikens tabletter aldrig. | B textfri_44_video59@15.30 2.3 händer öppnar en påse med butikens rengörare
+#H3 (redan testat med siffra, pekar på beviset, läs på kartongen)
+Det här satt kvar i min tvättmaskin efter tolv maskinrengörare på ett år. | B textfri_09_vslenzymer@127.19 2.9 öppningsbild: fackets öppning, fylld av avlagringar + B textfri_41_video51@113.68 2.5 en handske håller upp en hårtuss ur det bruna vattnet
+Sen ringde jag en reparatör, och han behövde två minuter. | B textfri_27_video33@27.50 2.2 kvinnan i telefon, bekymrad
+Läs på baksidan av kartongen, sa han. | B textfri_11_video40@115.20 1.9 ett finger följer texten på kartongens baksida
+== ett år med rengörare
+Jag hade kört en maskinrengörare från butiken varje månad i nästan ett år. | P2
+Släppt i tabletten och kört ett varmt program. | P3
+Maskinen luktade fräscht i några dagar, och jag trodde att det funkade. | P4
+Sen kom lukten av blöt hund tillbaka. | P5
+Varje gång. | P6
+Jag bytte märke. | P7
+Testade ett till. | P8
+Samma resultat. | P9
+Till slut trodde jag att maskinen var slut. | P10
+Så jag ringde en reparatör för att boka ett besök. | B textfri_b5-C2@132.97 3.7 kvinnan i telefon vid köksbordet
+== samtalet
+Han lät mig prata klart, och sen frågade han en enda sak. | P11
+Har du hund? Två, sa jag. | B textfri_b1-C3@71.73 3.7 hunden nosar på tvättmaskinens lucka
+Då är det inget fel på maskinen, sa han, och jag tänker inte ta betalt för att komma ut. | S 41.8 3.3 den tomma trumman
+Alla tabletter i butiken bygger på samma sak, syrebaserat blekmedel. | P12
+Det tar tvättmedelsrester och kalk, och det är vad det är gjort för. | P13
+I de flesta hem räcker det. | P14
+Men i ett hem med hund blir hår, mjäll och hudfett ett lager av protein som blekmedlet bara sköljer över. | P16
+Det rengör runt omkring, sa han. | P17
+Därför kommer lukten tillbaka. | P18
+Ytan blir ren varje gång, men det som luktar sitter kvar. | P19
+== det han sa åt mig att leta efter
+För att bryta ner det hundarna lämnar efter sig behöver du enzymer, sa han. | P20
+Rätt sorts enzymer, som ingen vanlig tablett i butiken innehåller. | P21
+Tänk dig att du torkar av en flottig spis med en blöt pappershandduk. | P22
+Det ser renare ut, men fettet sitter kvar. | P23
+Enzymer skär igenom fettet och löser upp det. | P24
+Beläggningen består av tre lager, och varje lager kräver sitt eget enzym. | P25
+Först alfa-amylas. | P26
+Det löser upp hinnan av tvätt- och sköljmedel som håller fast håren mot trumman. | P27
+När hinnan är borta ligger allt under den öppet. | P28
+Sen proteas, och det är det som betyder mest för oss med djur. | P29
+Det bryter ner keratinet i själva håren, så att de spolas ut. | P30
+Sist lipas, som tar bort fettet från mjäll och hud. | P31
+Det är det fettet bakterierna lever på. | P32
+Utan det överlever de inte, och lukten försvinner vid källan. | P33
+Läs på baksidan, sa han. | P34
+Står det inte tre enzymer rengör du bara ytan. | P35
+== tabletten
+Jag la på och började leta efter en tablett med alla tre. | P36
+Så hittade jag Maskinrent från Norrtvätt. | P37
+Ett litet nordiskt företag som gör tabletter just för hem med djur, inte blekmedel med parfym. | P38
+Jag har två hundar som fäller mycket, så det var precis det jag behövde. | P39-40
+Jag släppte i en tablett och körde ett varmt program. | P41
+Vattnet som kom ut i avloppet var brunt. | B textfri_44_video59@161.93 2.7 brunt vatten forsar ur röret ner i karet
+Nästa morgon öppnade jag luckan. | P42
+Ingen lavendel, ingen havsbris. Ingenting. | P43
+Efter ett år med rengörare var ingenting det första ärliga resultatet jag fått. | P44
+== filten
+Sen tvättade jag hundarnas filt, bara med vanligt tvättmedel. | P45
+Tog ut den och borrade ner ansiktet i den. | P46
+Ren. På riktigt ren. | P47
+Inte ren i tre dagar tills lukten kommer tillbaka. | P48
+Nu har det gått två månader, med en tablett i månaden. | P49
+Reparatören fick aldrig något jobb av mig. | P50
+Men han sparade mig en ny tvättmaskin. | B textfri_20_video75@84.50 3.3 tvättmaskinen framifrån
+== erbjudandet
+Sluta köpa rengörare som är gjorda för hem utan djur. | P52
+Maskinrent från Norrtvätt är gjord för hem med djur, och det är den jag använder nu. | P53
+Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
+Det blir ungefär tjugo kronor per tablett. | OFFER
+Över femtontusen kunder har redan bytt. | OFFER
+Tabletten avkalkar också maskinen och passar alla tvättmaskiner. | P54
+Du kan prova i trettio dagar, annars får du pengarna tillbaka. | P56
+Klicka på länken medan erbjudandet gäller. | P57

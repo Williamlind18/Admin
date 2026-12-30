@@ -1,0 +1,108 @@
+@num 2
+@slug bortskankes
+@title Bortskänkes
+@iter I8 av b4 C2
+@parentkey b4C2_video22
+@src textfri_37_b4-C2_forpackningar
+@srcname video22
+@wpm 160
+@h Förälder: b4 C2 (video22, teknikern plockar isär maskinen på uppfarten, 3:48). Genombrottet: störst på gamla kontot,
+@h näst störst i Sverige i dag och den annons som tar spenden i alla fyra nya marknader.
+@h Ärvs: hela demonstrationen i sin egen ordning (panelen av, yttertrumman, biofilmen, allt ägaren hade testat,
+@h etiketterna, de tre enzymerna, avloppsvattnet, panelen av igen, "Titta på den nu"), nitton år och över tusen maskiner.
+@h Nytt: auktoriteten och historien. Berättaren är inte kundens reparatör, han renoverar maskiner som folk gör sig av med.
+@h Maskinen stod gratis på en uppfart med en lapp: fungerar, men luktar. Ägaren hade redan köpt en ny för sjutusen kronor.
+@h Slutet är nytt: maskinen går vidare till en barnfamilj, och hon som skänkte bort den får en ask till sin nya, för en
+@h ny maskin får samma lager. Drivkraften är pengar och ånger: släng inte en maskin som det inte är något fel på.
+@h Auktoritet: mannen som renoverar bortskänkta tvättmaskiner, nitton år och över tusen isärplockade. Beviset:
+@h yttertrumman före och efter, avloppsvattnet.
+@h Riktad mot: den som funderar på att byta maskin för att tvätten luktar (jämnt mellan män och kvinnor, som föräldern).
+@h Röst (förslag, bekräftas före inläsning): "Man 40-50 år SE ny röst 1" 6raw1ZuIDN4qDieImZBT, eleven_v4,
+@h language_code sv, inga regi-taggar. Varje stycke är en tagning.
+@h Erbjudande (kontrollerat mot butiken 2026-12-30: fyra paket 999 kr, 20 kr per tablett): fyra paket för priset av två
+@h (999 kr), fri frakt, 30 dagar.
+@h Annonsnamn: nb16_C2_H1_I8-b4C2_sv, _H2_, _H3_. Annonsgrupp: ny batch 16 – C2 (I8 av b4 C2).
+@h Bild: textfri_37_b4-C2_forpackningar har samma tider som textfri_b4-C2 men med förpackningarna i filmen orörda.
+== HOOKS Jag har renoverat tvättmaskiner i nitton år och plockat isär över tusen.
+#H1 (pekar på beviset, kundfall, snabb lösning med siffra)
+Det här kom ur en tvättmaskin som stod gratis på en uppfart. | B textfri_28_video61@31.90 3.5 öppningsbild: slangarna spyr svart sörja över golvet
+På lappen stod det: fungerar, men luktar. | B textfri_b3.1-C8@0.00 2.5 maskinen står ute på uppfarten (de första sekunderna, innan panelen lyfts av)
+Jag tog hem den och fick ut alltihop på en enda körning. | B textfri_35_video30@193.97 3.5 slangen spyr svart vatten utmed väggen
+#H2 (pekar på beviset, redan testat, snabb lösning med siffra)
+Det här är det enda som är fel på tvättmaskinerna folk slänger för att de luktar. | B textfri_29_video39@58.53 3.5 öppningsbild: slangen spyr svart vatten med hår + B textfri_41_video51@113.68 2.5 en handske håller upp en hårtuss ur det bruna vattnet
+Ägarna har redan testat varenda tablett i butiken. | B textfri_29_video39@77.67 3.2 hyllan med maskinrengörare i butiken
+Jag får ut det på en enda körning. | B textfri_44_video59@161.93 2.7 brunt vatten forsar ur röret ner i karet
+#H3 (pekar på beviset, kundfall, priset)
+Det här satt i en tre år gammal tvättmaskin som ägaren skänkte bort för att den luktade. | B textfri_30_video52@86.60 3.6 öppningsbild: en handske lyfter en näve hårig sörja ur hinken
+Hon hade redan köpt en ny för sjutusen kronor. | B textfri_b3.1-C8@0.00 2.5 maskinen står ute på uppfarten
+En tablett för tjugo kronor hade räckt. | B textfri_11_video40@39.67 3.0 en tablett läggs i den tomma trumman
+== maskinen på uppfarten
+Jag har renoverat tvättmaskiner i nitton år och plockat isär över tusen. | P3
+De flesta får jag gratis, av folk som bara vill bli av med dem. | P4
+Den här var tre år gammal, och det var inget fel på den. | P5
+Men allt som tvättades i den luktade unket. | P6
+Handdukar, barnens kläder och hundens filtar. | P6
+Ägaren hade testat allt på hyllan och gett upp. | P7
+Hon hade redan köpt en ny för sjutusen kronor. | P8
+Så jag ställde den på uppfarten och öppnade den, för jag visste vad jag skulle hitta. | P9
+== bakom panelen
+Först tar jag av panelen. | P10
+Det här är yttertrumman, väggen bakom trumman. | P11
+Varje tvätt skickar vatten genom glipan mellan dem. | P12
+Men hit når varken svamp eller rengöringsprogram. | P13
+Den är förseglad från fabriken, och i ett hem med husdjur händer det här. | P14
+Tvätt- och sköljmedel lämnar en kladdig hinna på varje yta. | P15
+Djurhåren fastnar i hinnan och blir sittande. | P16
+Mjäll och hudfett lägger sig ovanpå, och bakterierna äter av allt. | P17
+Ser du det brunaktiga lagret som täcker allt? | P18
+Det är inte smuts, det är en sköld som kolonin har byggt över sig själv. | P19
+Proffsen kallar det biofilm. | P20
+Den lever, och den har överlevt varenda tvätt i tre år. | P21
+Varje program skickar vattnet rakt igenom den och ut i kläderna. | P22
+Därför luktade tvätten, hur mycket ägaren än rengjorde det hon kunde se. | P23
+== det hon hade testat
+Och nu kommer det som fick mig. | P24
+Jag ringde upp henne och frågade vad hon hade kört i maskinen. | P25
+Maskinrengörare varje månad, fläckborttagare, ättika och bikarbonat. | P26
+Allt man ska använda. | P27
+Men läs etiketterna i butiken. | P28
+De flesta maskinrengörare bygger på samma ämne, syreblekmedel. | P29
+Det hjälper mot kalk och tvålrester. | P30
+Men det klarar inte en hinna av protein och fett, full av djurhår. | P31
+Månad efter månad sköljde hon bara över skölden. | P32
+Det var inte hennes fel, och det var inte maskinens. | P33
+== enzymerna
+Det som bryter isär en sån här beläggning är inte ännu ett blekmedel. | P34
+Det är enzymer. | P35
+De sköljer inte över lagret, de bryter ner det bit för bit. | P36-37
+Så jag gjorde det jag gör med varje maskin jag tar hem. | P38
+En enzymtablett i tom trumma, ett varmt program och inget annat. | P38
+Medan programmet går händer det här där inne. | P39-40
+Amylas löser upp den kladdiga hinnan som håller ihop allt. | P41
+Proteas tar hand om proteinet, alltså djurhåren. | P42
+Och lipas tar fettet som bakterierna lever av. | P43
+Ett bryter hinnan, ett tar håren och ett svälter ut resten. | P44
+== efteråt
+Titta nu på vad som kom ut i avloppsvattnet. | P45
+Tre år av det du såg bakom panelen, upplöst och utspolat. | P46
+Sen tog jag av panelen igen. | P47
+Samma maskin, samma yttertrumma. | P48
+Titta på den nu. | P49
+En tablett och ett varmt program gjorde det som inget i hennes skåp hade klarat. | P50
+== två maskiner
+Den här maskinen står hos en barnfamilj med två hundar nu. | P51
+De tvättade handdukar första kvällen och hörde av sig dagen efter. | P52
+Handdukarna luktade ingenting. | P53
+Det var aldrig något fel på maskinen. | P54
+Det bodde bara något i den, och en liten tablett vräkte ut det. | P55
+Hon som skänkte bort den fick en ask av mig till sin nya. | B textfri_34_video31@259.97 3.0 en ask tabletter på bänken
+För en ny maskin får samma lager, det tar bara ett par år. | P56
+== tabletten och erbjudandet
+Tabletten heter Maskinrent och kommer från svenska Norrtvätt. | P57
+Tre enzymer, gjorda för hem med husdjur. | P58
+En i månaden, så kommer lagret aldrig tillbaka. | P59
+Över femtontusen kunder har redan bytt. | P59
+Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
+Det blir ungefär tjugo kronor per tablett. | OFFER
+Fungerar den inte får du pengarna tillbaka inom trettio dagar. | OFFER
+Klicka på länken innan du skänker bort en maskin som det inte är något fel på. | P61-62

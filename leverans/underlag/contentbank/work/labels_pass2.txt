@@ -198,3 +198,6 @@ r10591 barnklader
 r10592 barnklader
 r10593 barnklader
 r10594 barnklader
+# Hittade vid bildkontrollen av manusen för batch 16 (2026-12-30): text eller textrester i bilden
+r14001 huskurer+t
+r14121 smutsvatten_karl+t

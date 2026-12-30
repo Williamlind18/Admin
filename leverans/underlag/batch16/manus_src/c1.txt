@@ -23,86 +23,86 @@
 @h Annonsnamn: nb16_C1_H1_I4-b8.1C2_sv, _H2_, _H3_. Annonsgrupp: ny batch 16 – C1 (I4 av b8.1 C2).
 == HOOKS Jag heter Danny och har lagat tvättmaskiner i nitton år.
 #H1 (beviset, redan testat, en öppen fråga)
-Det här kom ur en tvättmaskin som fått en maskinrengörare varje månad i två år. | B textfri_17_video64@61.64 4.2 öppningsbild: en hand kramar ur avloppsslangen och hårig, grå sörja rinner ut
+Det här kom ur en tvättmaskin som fått en maskinrengörare varje månad i två år. | B textfri_17_video64@61.71 3.3 öppningsbild: en hand kramar ur avloppsslangen och hårig, grå sörja rinner ut + B textfri_11_video40@154.24 2.2 hårtussar och ludd i närbild
 Sen läste jag på kartongen hon hade använt, och då förstod jag varför. | B textfri_19_video74@108.87 2.0 en hand håller upp rengörarens påse framför maskinen + B textfri_11_video40@115.20 1.9 ett finger följer texten på kartongens baksida
 #H2 (redan testat som fråga, pekar på beviset, snabb lösning med siffra)
-Det här sitter kvar i tvättmaskinen fast du kör maskinrengörare varje månad. | B textfri_19_video74@194.67 3.5 öppningsbild: sörjan väller ut ur maskinens avloppsöppning
+Det här sitter kvar i tvättmaskinen fast du kör maskinrengörare varje månad. | B textfri_19_video74@194.74 2.5 öppningsbild: sörjan väller ut ur maskinens avloppsöppning + B textfri_34_video31@62.94 2.3 gummilisten dras undan: mögel och slem
 Därför luktar tvätten fortfarande hund. | B textfri_29_video39@58.53 3.5 slangen spyr svart vatten med hår
-Jag fick ut det på en enda körning, med en annan sorts tablett. | S 77.6 2.9 Danny håller upp tabletten vid maskinen
+Jag fick ut det på en enda körning, med en annan sorts tablett. | B textfri_30_video52@77.64 1.9 Danny håller upp tabletten vid maskinen + B textfri_11_video40@201.00 1.9 tabletten mellan fingrarna
 #H3 (pekar på beviset, redan testat, skandalen)
-Det här lämnar butikens maskinrengörare kvar i en tvättmaskin i ett hem med hund. | B textfri_41_video51@113.68 3.0 öppningsbild: en handske håller upp en hårtuss ur det bruna vattnet
-Tre kartonger, tre priser och samma huvudingrediens i alla tre. | B video4@50.37 3.5 traven med de tre märkenas kartonger
+Det här lämnar butikens maskinrengörare kvar i en tvättmaskin i ett hem med hund. | B textfri_41_video51@113.75 2.7 öppningsbild: en handske håller upp en hårtuss ur det bruna vattnet + B textfri_11_video40@179.37 2.6 slangar, rör, pump och lösa delar
+Tre kartonger, tre priser och samma huvudingrediens i alla tre. | B video4@50.44 2.6 traven med de tre märkenas kartonger + B textfri_45_video60@128.23 2.0 butikshylla med rengöringsmedel
 Jag ska visa vad som står på baksidan. | B textfri_11_video40@115.20 1.9 ett finger följer texten på kartongens baksida
 == kunden
-Jag heter Danny och har lagat tvättmaskiner i nitton år. | P3
-Förra veckan stod jag i tvättstugan hos en kvinna med två hundar. | P27
-Allt hon tvättade luktade unket. | P28
-Handdukar, tröjor, till och med underkläder. | P29
-Hon hade bytt tvättmedel två gånger. | P30
-Sen skyllde hon på hundarna, för huset luktade ju blöt päls. | P31
-Hon hade testat extra sköljning, ättika och klorin på gummilisten. | P32
-Och hon hade kört en maskinrengörare varje månad i två år. | P33
+Jag heter Danny och har lagat tvättmaskiner i nitton år. | P3 + B textfri_30_video52@228.80 1.8 reparatör arbetar på maskinen
+Förra veckan stod jag i tvättstugan hos en kvinna med två hundar. | P27 + B textfri_03_vsltvattomat@307.47 2.0 hund inomhus
+Allt hon tvättade luktade unket. | B textfri_b3-C3@18.07 2.5 luktar på tvätten och grimaserar
+Handdukar, tröjor, till och med underkläder. | B textfri_17_video64@32.35 1.7 tvätt tas ur maskinen + B textfri_23_video53@85.77 1.7 handdukar
+Hon hade bytt tvättmedel två gånger. | B textfri_27_video33@56.07 2.5 tvättmedel och sköljmedel
+Sen skyllde hon på hundarna, för huset luktade ju blöt päls. | P30 + B textfri_b3-C3@49.27 1.9 hund inomhus
+Hon hade testat extra sköljning, ättika och klorin på gummilisten. | P32 + B textfri_b3.1-C8@25.44 2.8 gummilisten torkas eller skrubbas
+Och hon hade kört en maskinrengörare varje månad i två år. | B textfri_19_video74@139.77 2.1 maskinrengörare: påsar, tabletter, kartonger + B textfri_11_video40@39.74 2.1 tablett läggs i trumman
 Lukten försvann en dag eller två, sen var den tillbaka. | P34
-Det värsta var att andra kände den före henne. | P9
-En väninna backade lite när de kramades. | P10
-På jobbet undrade hon om kollegan bredvid kände det. | P11
-Till slut fasade hon för tvättdagen. | S 114.2 3.2 Danny och kunden vid maskinen
+Det värsta var att andra kände den före henne. | B textfri_20_video75@93.87 1.6 folk på gatan tittar efter henne + S 36.47 1.6 folk sitter tätt intill varandra i soffan
+En väninna backade lite när de kramades. | S 38.20 2.0 två kvinnor kramas
+På jobbet undrade hon om kollegan bredvid kände det. | P11 + B textfri_30_video52@52.50 1.5 kram, gäster, kontor, kollegor
+Till slut fasade hon för tvättdagen. | B textfri_47_video69@239.63 2.6 hon ligger på tvätthögen och suckar
 == frågan
-Jag frågade bara en sak: har du djur? | P36
-Ja, två hundar, sa hon. | P37
+Jag frågade bara en sak: har du djur? | P36 + S 114.2 3.0 Danny och kunden vid maskinen
+Ja, två hundar, sa hon. | B textfri_56_video78@138.00 2.1 hund inomhus
 Då långkokar du kläderna i mögel, sa jag. | P38
-Hon tittade på mig som om jag var galen. | P39
-Så jag drog undan gummilisten och visade vad som gömde sig under. | P40
+Hon tittade på mig som om jag var galen. | B video9@26.10 2.4 uppgiven eller frustrerad person
+Så jag drog undan gummilisten och visade vad som gömde sig under. | P40 + B textfri_09_vslenzymer@121.25 1.9 gummilisten dras undan: mögel och slem
 Ett tjockt, slemmigt, gråbrunt lager av tvättmedel, sköljmedel och hundhår. | P41
 Och det var bara en tredjedel. | S 132.9 4.3 Danny håller upp trumkorset, täckt av beläggning
-Resten sitter djupare, bakom trumman, där du aldrig når för hand. | P42-43
+Resten sitter djupare, bakom trumman, där du aldrig når för hand. | B textfri_35_video30@101.54 2.1 filter spolas ur: sörja och hår + P42-43
 == det slutna utrymmet
 Mellan trumman och höljet finns ett slutet utrymme. | P16
 Det försluts på fabriken, och de flesta vet inte att det finns. | P17-18
-Vattnet forsar igenom där vid varje tvätt. | S 70.6 1.9 springan mellan trumma och hölje, vatten och beläggning
-I ett hem med hund packas hår, fett och mjäll in där, tvätt efter tvätt. | P20
+Vattnet forsar igenom där vid varje tvätt. | B textfri_30_video52@70.70 1.5 springan mellan trumma och hölje, vatten och beläggning + B textfri_02_panelen@47.88 1.5 bakom trumman: yttertrumma med beläggning
+I ett hem med hund packas hår, fett och mjäll in där, tvätt efter tvätt. | B textfri_31_video70@77.54 2.3 smutsigt vatten i hink, balja, glas eller handfat + P20
 Och vattnet bär det tillbaka till kläderna. | S 25.4 3.4 tvätten läggs in i trumman
 == kartongen
-Sen bad jag att få se kartongen hon hade använt. | B textfri_38_mr7tvatt@64.98 2.2 en hand tar rengörarens kartong från bänken
+Sen bad jag att få se kartongen hon hade använt. | B textfri_38_mr7tvatt@65.05 2.4 maskinrengörare: påsar, tabletter, kartonger
 Jag vände på den och läste innehållet. | P46
-Huvudingrediensen var syrebaserat blekmedel. | P47
+Huvudingrediensen var syrebaserat blekmedel. | B textfri_47_video69@134.47 3.0 de tre märkenas innehållsförteckningar med blekmedlet inringat
 Och det är samma i alla de tre största märkena. | P45
 Tre kartonger, tre priser och en formel från nittonhundrafyra. | P48
-Blekmedlet tar tvålrester och kalk. | S 153.7 2.7 Danny vid maskinen
+Blekmedlet tar tvålrester och kalk. | B textfri_b3.1-C8@70.04 2.9 tom ren trumma inifrån
 Men hundhår är protein och mjäll är fett, och det rår det inte på. | P49-50
-Det skummar, doftar parfym en dag och lämnar källan kvar. | P51
+Det skummar, doftar parfym en dag och lämnar källan kvar. | P51 + B textfri_09_vslenzymer@112.04 1.5 gummilisten dras undan: mögel och slem
 Företagen vet om det, men den gamla formeln är billig. | P52
 Så varje gång lukten kommer tillbaka köper du en ny kartong. | P53
-Tjugofyra tabletter på två år, och ingen av dem var gjord för det här. | S 45.2 2.5 hyllan med maskinrengörare i butiken
+Tjugofyra tabletter på två år, och ingen av dem var gjord för det här. | B textfri_30_video52@45.27 2.2 hyllan med maskinrengörare i butiken + B textfri_29_video39@77.74 2.2 butikshylla med rengöringsmedel
 Det var inte hennes fel. | S 55.8 2.2 kvinnan vid maskinen
 == enzymerna
-Så jag tog fram en annan sorts tablett, la den i trumman och körde varmt. | P55
-Den fräste och skickade skum bakom trumman, in i gummilisten och ner i avloppet. | P56
-Det enda som tar bort källan är enzymer. | P57
+Så jag tog fram en annan sorts tablett, la den i trumman och körde varmt. | P55 + B video9@95.07 2.2 tablett läggs i trumman
+Den fräste och skickade skum bakom trumman, in i gummilisten och ner i avloppet. | P56 + B textfri_30_video52@5.94 1.9 tom ren trumma inifrån + B textfri_17_video64@45.98 1.9 animation: genomskärning av maskinen
+Det enda som tar bort källan är enzymer. | B textfri_45_video60@166.31 2.7 animation: enzymer och molekyler
 Samma sort som NASA tog fram mot beläggning i slutna vattensystem. | P58
-Sjukhus och tvätterier har använt dem i åratal. | S 200.7 2.9 fabriken
-Och det här är den enda tabletten jag har hittat med alla tre. | S 205.9 3.3 tabletten läggs i trumman
+Sjukhus och tvätterier har använt dem i åratal. | B textfri_05_mr9tvattstuga@176.60 3.1 tvättomat, rad av maskiner
+Och det här är den enda tabletten jag har hittat med alla tre. | B textfri_30_video52@205.94 2.0 tabletten läggs i trumman + B textfri_b5.1-C3@156.40 2.0 luckan öppnas eller stängs
 Alfa-amylas löser upp hinnan av tvätt- och sköljmedel som håller fast allt. | P60
 Proteas bryter ner keratinet i hundhåren, så att de spolas ut. | P61
 Och lipas tar bort fettet som luktbakterierna lever på. | P62
-Ett blottar, ett förstör och ett svälter ut resten. | P63
+Ett blottar, ett förstör och ett svälter ut resten. | P63 + B textfri_41_video51@156.78 2.0 animation eller mikroskop: bakterier, biofilm
 == vattnet
-När programmet var klart tömde jag slangen i en hink. | S 80.5 2.6 Danny böjer sig ner vid maskinen
+När programmet var klart tömde jag slangen i en hink. | B textfri_30_video52@80.54 1.6 Danny böjer sig ner vid maskinen + B textfri_09_vslenzymer@38.39 1.6 smutsvatten ur slang eller avlopp
 Titta på det här vattnet. | P23
 Varken smuts eller tvål. | P24
-Det är hundhår, fett och mjäll som har suttit bakom trumman i två år. | P25
-Blekmedlet hade tjugofyra försök på sig. | P64
-Enzymerna gjorde det på en körning. | P65
+Det är hundhår, fett och mjäll som har suttit bakom trumman i två år. | P25 + B textfri_02_panelen@162.13 2.2 hårtussar och ludd i närbild
+Blekmedlet hade tjugofyra försök på sig. | B textfri_11_video40@119.87 2.6 maskinrengörare: påsar, tabletter, kartonger
+Enzymerna gjorde det på en körning. | B textfri_45_video60@67.95 2.4 tom ren trumma inifrån
 == morgonen efter
 Hon ringde nästa morgon och kunde knappt tro det. | P67-68
-Tvätten luktade inte unket alls. | P69
-Hon tvättade hundarnas filt, borrade ner ansiktet i den och sa att den var ren på riktigt. | P70
+Tvätten luktade inte unket alls. | B textfri_19_video74@101.47 2.4 luktar på tvätten (neutralt eller otydligt)
+Hon tvättade hundarnas filt, borrade ner ansiktet i den och sa att den var ren på riktigt. | B textfri_30_video52@242.34 4.0 hon borrar ner ansiktet i den rena tvätten + B textfri_b1-C3@142.44 1.8 hund inomhus
 Jag sa åt henne att köra en tablett i månaden. | P71
 Den är skonsam mot maskinen, utan blekmedel och starka kemikalier. | P72
 == tabletten och erbjudandet
-Den heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag. | P73
-Tre enzymer, gjorda för precis den beläggning som djur skapar. | P74
-Över femtontusen kunder har redan bytt. | P75
+Den heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag. | B video9@267.57 2.5 tablett i handen, närbild + B textfri_11_video40@333.34 2.5 tablett i handen, närbild
+Tre enzymer, gjorda för precis den beläggning som djur skapar. | P74 + B video9@77.30 2.1 hund vid tvättmaskinen eller tvätten
+Över femtontusen kunder har redan bytt. | B textfri_26_video23@40.27 2.8 luktar på ren tvätt, nöjd
 Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
 Det blir ungefär tjugo kronor per tablett. | OFFER
 Du har trettio dagars pengarna-tillbaka-garanti. | OFFER

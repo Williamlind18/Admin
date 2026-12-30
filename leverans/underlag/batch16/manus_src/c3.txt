@@ -26,41 +26,41 @@
 @h ligger replikerna i samma ordning som i föräldern.
 == HOOKS Jag har lagat tvättmaskiner i tjugofem år.
 #H1 (pekar på beviset, redan testat, bekännelsen)
-Det här kom ut ur en tvättmaskin där ägaren hade följt mina råd i fem år. | B textfri_35_video30@193.97 4.0 öppningsbild: slangen spyr svart vatten utmed väggen
+Det här kom ut ur en tvättmaskin där ägaren hade följt mina råd i fem år. | B textfri_35_video30@193.97 3.0 öppningsbild: slangen spyr svart vatten utmed väggen + S 6.1 1.8 slangen spyr svart sörja över golvet
 Ättika, öppen lucka och en rengöringstablett i månaden. | B textfri_b4-C2@96.23 1.7 ättikan hålls upp + B textfri_44_video59@15.30 2.3 händer öppnar en påse med butikens rengörare
 Det var jag som hade gett fel råd. | S 236.8 1.9 reparatören ser in i kameran
 #H2 (pekar på beviset, redan testat, auktoriteten ändrar sig)
 Det här lämnar ättika kvar i en tvättmaskin i ett hem med hund. | B textfri_44_video59@161.93 2.7 öppningsbild: brunt vatten forsar ur röret ner i karet + S 6.1 2.5 slangen spyr svart sörja över golvet
-Har en reparatör sagt åt dig att köra ättika? Det kan ha varit jag. | S 236.8 1.9 reparatören ser in i kameran + B textfri_b4-C2@96.23 1.7 ättikan hålls upp
+Har en reparatör sagt åt dig att köra ättika? Det kan ha varit jag. | B textfri_b4-C2@96.23 1.9 reparatören håller upp ättiksdunken + S 236.8 1.9 reparatören ser in i kameran !
 Jag slutade med det den dag jag öppnade en maskin som var ren. | B textfri_b4-C2@172.30 3.0 en ren, vit yttertrumma
 #H3 (redan testat med siffra, pekar på beviset, snabb lösning)
 Fem år med ättika och rengöringstabletter, och det här kom ut ändå. | B textfri_41_video51@192.87 2.6 öppningsbild: slangen spyr svart vatten över golvbrunnen + B textfri_41_video51@189.45 3.4 hinken med rödbrunt vatten
 Sen fick jag ut det på en enda körning. | S 6.1 2.5 slangen spyr svart sörja över golvet
-Jag är reparatör, och jag hade rekommenderat fel sak hela tiden. | S 236.8 1.9 reparatören ser in i kameran
+Jag är reparatör, och jag hade rekommenderat fel sak hela tiden. | S 236.8 1.9 reparatören ser in i kameran + B textfri_b4-C2@96.23 1.9 reparatören håller upp ättiksdunken !
 == råden jag gav
 Jag har lagat tvättmaskiner i tjugofem år. | P4
-Och jag drar ut samma sörja ur maskiner varje vecka. | P5
-I alla de åren sa jag samma sak till kunderna. | P6
-Kör ättika, torka gummilisten och låt luckan stå öppen. | P7
-Det jag aldrig tänkte på var var sörjan sitter. | P8
-Bakom trumman finns ett slutet utrymme som du inte kommer åt utan verktyg. | P8
-Vattnet rinner igenom där varje tvätt, och det kakas igen av tvålrester, sköljmedel, kalk och hundhår. | P9
+Och jag drar ut samma sörja ur maskiner varje vecka. | B textfri_44_video59@27.01 3.3 trumman inifrån med brunt, slem eller fläckar
+I alla de åren sa jag samma sak till kunderna. | B textfri_30_video52@114.20 2.9 kund och reparatör tillsammans
+Kör ättika, torka gummilisten och låt luckan stå öppen. | B textfri_b1-C3@6.34 2.0 gul handske torkar gummilisten + B textfri_47_video69@72.60 2.0 maskinens lucka framifrån
+Det jag aldrig tänkte på var var sörjan sitter. | P8 + B textfri_37_b4-C2_forpackningar@57.66 2.1 isärplockad trumma eller trumkors med beläggning + B textfri_34_video31@72.44 2.1 isärplockad trumma eller trumkors med beläggning + B textfri_45_video60@77.59 2.1 bakom trumman: yttertrumma med beläggning
+Bakom trumman finns ett slutet utrymme som du inte kommer åt utan verktyg. | P8 + B textfri_37_b4-C2_forpackningar@57.66 2.1 isärplockad trumma eller trumkors med beläggning + B textfri_34_video31@72.44 2.1 isärplockad trumma eller trumkors med beläggning + B textfri_45_video60@77.59 2.1 bakom trumman: yttertrumma med beläggning
+Vattnet rinner igenom där varje tvätt, och det kakas igen av tvålrester, sköljmedel, kalk och hundhår. | B textfri_29_video39@38.04 2.4 animation: beläggning, hinna och hår på trumman + B textfri_08_mr10video37@134.60 2.4 skum väller eller fräser + B textfri_49_video57_danny@200.54 2.4 hårtussar och ludd i närbild
 Sköljmedlet är värst, för det lämnar en vaxig hinna som håller fast håren som lim. | P10
-Håren är täckta av hudfett, som klistrar fast alltihop mot trumman. | P11
-Varje tvätt tar vattnet med sig flagor av det, rakt in i handdukarna, barnens kläder och hundens filt. | P12
-Den unkna lukten var aldrig tvätten, det var maskinen. | P13
+Håren är täckta av hudfett, som klistrar fast alltihop mot trumman. | P11 + B textfri_45_video60@153.75 2.0 trumman inifrån med brunt, slem eller fläckar
+Varje tvätt tar vattnet med sig flagor av det, rakt in i handdukarna, barnens kläder och hundens filt. | B textfri_49_video57_danny@0.74 1.9 trumman inifrån med brunt, slem eller fläckar + B textfri_26_video23@68.30 1.9 makro: tyg, fibrer, hårstrån + P12
+Den unkna lukten var aldrig tvätten, det var maskinen. | B textfri_b3-C3@25.00 2.1 luktar på tvätten och grimaserar + P13
 == varför råden inte hjälpte
-Och inget av det jag rekommenderade var gjort för att bryta ner sörjan. | P14
-Ättika var mitt stående råd. | P15
-Vi har självkörande bilar, och jag sa åt folk att hälla salladsdressing i tvättmaskinen. | P16
+Och inget av det jag rekommenderade var gjort för att bryta ner sörjan. | B textfri_34_video31@69.44 1.9 trumman inifrån med brunt, slem eller fläckar + B textfri_b5-C5@21.30 2.1 städning: svamp, sprej, skrubba
+Ättika var mitt stående råd. | B video4@34.47 1.6 ättiksdunken hålls upp
+Vi har självkörande bilar, och jag sa åt folk att hälla salladsdressing i tvättmaskinen. | B textfri_47_video69@172.90 2.4 en glasskål hälls ut i trumman + B textfri_03_vsltvattomat@86.13 2.3 hyllan med huskurer
 Den fräschar upp ytan en dag, men biter inte på det feta lagret med hår. | P17
-Rengöringstabletterna i butiken är syreblekmedel. | P18
+Rengöringstabletterna i butiken är syreblekmedel. | B textfri_50_video72@109.12 1.7 maskinrengörare: påsar, tabletter, kartonger + B textfri_29_video39@81.60 1.7 maskinrengörare: påsar, tabletter, kartonger
 Det tar det enkla, tvålrester och kalk. | P19
-Men det är bara en femtedel av sörjan, håren och fettet blir kvar. | P20
+Men det är bara en femtedel av sörjan, håren och fettet blir kvar. | P20 + B textfri_27_video33@358.64 1.5 trumman inifrån med brunt, slem eller fläckar
 Lukten försvinner en dag, kanske en vecka, sen är den tillbaka. | P21
 Bikarbonat sköljer bara förbi, och klorin på gummilisten äter upp tätningarna. | P22
 Öppen lucka torkar ytan men gör ingenting bakom trumman. | P23
-Kunderna gjorde precis som jag sa, och lukten kom tillbaka ändå. | P24
+Kunderna gjorde precis som jag sa, och lukten kom tillbaka ändå. | B textfri_b3-C3@18.07 2.0 luktar på tvätten och grimaserar + B textfri_47_video69@212.57 2.0 uppgiven eller frustrerad person
 Det var inte deras fel, det var mina råd. | P24
 == den rena maskinen
 Jag trodde att det enda som hjälpte var att plocka isär maskinen och skrapa ut allt för hand. | P25
@@ -72,40 +72,40 @@ Hon räckte mig en ask tabletter, och det var inget av det jag brukade rekommend
 == asken
 Jag läste på asken, och allt handlar om tre enzymer. | P30
 Först alfa-amylas, som löser upp sköljmedelshinnan som håller fast allt. | P31
-När den släpper lossnar hår och kalk. | P32
+När den släpper lossnar hår och kalk. | B textfri_10_video45@0.07 2.5 filter spolas ur: sörja och hår
 Sen proteas, den viktigaste. | P33
 Hår är keratin, som naglar, och varken ättika eller syreblekmedel rår på det. | P34
 Proteas bryter ner det, så att håret sköljs ut i stället för att packas fast. | P35
 Till sist lipas, som tar bort fettet som luktbakterierna lever av. | P36
-Svälter du bakterierna kommer lukten inte tillbaka. | P37
+Svälter du bakterierna kommer lukten inte tillbaka. | B textfri_45_video60@157.59 1.5 luktar på ren tvätt, nöjd + B textfri_31_video70@265.14 1.5 luktar på ren tvätt, nöjd
 Syreblekmedel tar en femtedel, de här tre tar resten. | P38
 == min egen maskin
-Tabletten skummar upp och följer vattnet överallt, bakom trumman, in i tätningarna och ner i avloppet. | P39
+Tabletten skummar upp och följer vattnet överallt, bakom trumman, in i tätningarna och ner i avloppet. | P39 + B textfri_39_mr8knep_tvattknep@44.86 2.1 skum väller eller fräser
 Jag trodde inte på det förrän jag hade testat själv. | P40
 Så jag tog min värsta maskin, en frontmatare jag lagat två gånger. | P40
-Vattnet från första tvätten var svart. | P41
+Vattnet från första tvätten var svart. | B textfri_29_video39@58.60 2.5 smutsvatten ur slang eller avlopp
 Efteråt skruvade jag bort panelen, och sörjan var nästan helt borta. | P42
-En tablett klarade det som mina råd inte hade klarat på tjugofem år. | P43
+En tablett klarade det som mina råd inte hade klarat på tjugofem år. | P43 + B video9@267.57 2.2 tablett i handen, närbild
 == det nya rådet
 Sedan dess säger jag något annat till kunderna. | P44
-En av dem hade tre schäfrar och hade slutat tvätta hundbäddarna i sin maskin. | P44
+En av dem hade tre schäfrar och hade slutat tvätta hundbäddarna i sin maskin. | B textfri_21_video55@224.67 2.3 hund inomhus + B textfri_56_video78@138.00 2.3 hund inomhus
 Så illa luktade det. | P45
 Några dagar senare fick jag ett foto på barnen under en ren filt, med en schäfer bredvid. | P46
 Hon skrev: första gången den inte luktar hundgård. | P46
-Husky, golden eller labrador, rasen spelar ingen roll. | P47
+Husky, golden eller labrador, rasen spelar ingen roll. | B textfri_03_vsltvattomat@307.47 2.0 hund inomhus + B textfri_05_mr9tvattstuga@134.24 2.0 hund inomhus
 Tvätten luktar tvätt igen. | P48
 == tabletten
 Tabletterna heter Maskinrent och kommer från svenska Norrtvätt. | P49-50
-De har det som de andra saknar, alla tre enzymerna tillsammans. | P50-51
+De har det som de andra saknar, alla tre enzymerna tillsammans. | B textfri_45_video60@166.31 2.2 animation: enzymer och molekyler + B textfri_b5.1-C3@101.00 2.2 animation: enzymer och molekyler
 På en maskin som aldrig rengjorts kan du behöva köra två gånger. | P52
 Det är ingen magi, bara det första jag sett som är gjort för det som sitter bakom trumman. | P53
 Den skadar inte maskinen och är säker för enskilda avlopp. | P54
 Den funkar i både topp- och frontmatare. | P55
-Lägg den i tom trumma, kör ett varmt program och gå därifrån. | P56
+Lägg den i tom trumma, kör ett varmt program och gå därifrån. | B textfri_21_video55@254.60 2.8 tom ren trumma inifrån
 == erbjudandet
 Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
 Det blir ungefär tjugo kronor per tablett. | OFFER
 Över femtontusen kunder har redan bytt. | OFFER
 Du har trettio dagars pengarna-tillbaka-garanti. | OFFER
-Luktar tvätten fortfarande får du pengarna tillbaka. | P59
-Ättikan kan du spara till salladen. Klicka på länken. | P60
+Luktar tvätten fortfarande får du pengarna tillbaka. | B textfri_47_video69@239.70 3.0 vika tvätt, tvättkorg
+Ättikan kan du spara till salladen. Klicka på länken. | B textfri_11_video40@39.74 2.5 tablett läggs i trumman + B textfri_05_mr9tvattstuga@68.30 2.5 maskinen går: vatten och tvätt bakom glaset

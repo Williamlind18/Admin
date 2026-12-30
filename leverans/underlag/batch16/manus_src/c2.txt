@@ -33,55 +33,55 @@ Det här är det enda som är fel på tvättmaskinerna folk slänger för att de
 Ägarna har redan testat varenda tablett i butiken. | B textfri_29_video39@77.67 3.2 hyllan med maskinrengörare i butiken
 Jag får ut det på en enda körning. | B textfri_44_video59@161.93 2.7 brunt vatten forsar ur röret ner i karet
 #H3 (pekar på beviset, kundfall, priset)
-Det här satt i en tre år gammal tvättmaskin som ägaren skänkte bort för att den luktade. | B textfri_30_video52@86.60 3.6 öppningsbild: en handske lyfter en näve hårig sörja ur hinken
-Hon hade redan köpt en ny för sjutusen kronor. | B textfri_b3.1-C8@0.00 2.5 maskinen står ute på uppfarten
+Det här satt i en tre år gammal tvättmaskin som ägaren skänkte bort för att den luktade. | B textfri_30_video52@86.67 2.6 öppningsbild: en handske lyfter en näve hårig sörja ur hinken + B textfri_30_video52@83.10 2.6 smutsigt vatten i hink, balja, glas eller handfat
+Hon hade redan köpt en ny för sjutusen kronor. | B textfri_56_video78@33.20 3.0 en ny vit maskin i ett ljust rum
 En tablett för tjugo kronor hade räckt. | B textfri_11_video40@39.67 3.0 en tablett läggs i den tomma trumman
 == maskinen på uppfarten
-Jag har renoverat tvättmaskiner i nitton år och plockat isär över tusen. | P3
-De flesta får jag gratis, av folk som bara vill bli av med dem. | P4
-Den här var tre år gammal, och det var inget fel på den. | P5
-Men allt som tvättades i den luktade unket. | P6
-Handdukar, barnens kläder och hundens filtar. | P6
-Ägaren hade testat allt på hyllan och gett upp. | P7
-Hon hade redan köpt en ny för sjutusen kronor. | P8
-Så jag ställde den på uppfarten och öppnade den, för jag visste vad jag skulle hitta. | P9
+Jag har renoverat tvättmaskiner i nitton år och plockat isär över tusen. | P3 + B textfri_17_video64@1.20 1.7 reparatör arbetar på maskinen
+De flesta får jag gratis, av folk som bara vill bli av med dem. | P4 + B textfri_49_video57_danny@29.54 1.8 maskin utomhus, bärs, skrotas
+Den här var tre år gammal, och det var inget fel på den. | B textfri_b4-C2@216.25 1.8 frontmatad maskin utifrån, tvättstuga + B textfri_11_video40@346.44 1.8 frontmatad maskin utifrån, tvättstuga
+Men allt som tvättades i den luktade unket. | B textfri_b3-C3@25.00 1.6 luktar på tvätten och grimaserar + B textfri_34_video31@58.90 1.6 luktar på tvätten och grimaserar
+Handdukar, barnens kläder och hundens filtar. | B textfri_23_video53@85.77 1.8 handdukar + B textfri_b3-C3@49.27 1.8 hund inomhus
+Ägaren hade testat allt på hyllan och gett upp. | B textfri_b5.1-C3@31.00 1.5 butikshylla med rengöringsmedel + B textfri_30_video52@45.27 1.5 butikshylla med rengöringsmedel
+Hon hade redan köpt en ny för sjutusen kronor. | B textfri_20_video75@84.50 2.8 en ny maskin
+Så jag ställde den på uppfarten och öppnade den, för jag visste vad jag skulle hitta. | P9 + B textfri_b3.1-C8@88.80 2.5 reparatör arbetar på maskinen
 == bakom panelen
-Först tar jag av panelen. | P10
+Först tar jag av panelen. | B textfri_19_video74@20.84 1.8 reparatör arbetar på maskinen
 Det här är yttertrumman, väggen bakom trumman. | P11
-Varje tvätt skickar vatten genom glipan mellan dem. | P12
-Men hit når varken svamp eller rengöringsprogram. | P13
-Den är förseglad från fabriken, och i ett hem med husdjur händer det här. | P14
-Tvätt- och sköljmedel lämnar en kladdig hinna på varje yta. | P15
-Djurhåren fastnar i hinnan och blir sittande. | P16
-Mjäll och hudfett lägger sig ovanpå, och bakterierna äter av allt. | P17
-Ser du det brunaktiga lagret som täcker allt? | P18
-Det är inte smuts, det är en sköld som kolonin har byggt över sig själv. | P19
+Varje tvätt skickar vatten genom glipan mellan dem. | P12 + B textfri_11_video40@231.84 1.6 isärplockad trumma eller trumkors med beläggning
+Men hit når varken svamp eller rengöringsprogram. | P13 + B textfri_02_panelen@67.80 1.6 slangar, rör, pump och lösa delar
+Den är förseglad från fabriken, och i ett hem med husdjur händer det här. | P14 + B video9@274.84 2.4 hund inomhus
+Tvätt- och sköljmedel lämnar en kladdig hinna på varje yta. | B textfri_11_video40@67.30 2.0 gummilisten dras undan: mögel och slem + P15
+Djurhåren fastnar i hinnan och blir sittande. | S 60.26 2.4 handen gnuggar loss hår ur hinnan
+Mjäll och hudfett lägger sig ovanpå, och bakterierna äter av allt. | B textfri_38_mr7tvatt@190.74 1.8 trumman inifrån med brunt, slem eller fläckar + B textfri_08_mr10video37@173.80 1.8 gummilisten dras undan: mögel och slem + B textfri_b5.1-C3@119.80 1.8 animation eller mikroskop: bakterier, biofilm
+Ser du det brunaktiga lagret som täcker allt? | B textfri_45_video60@77.59 2.8 bakom trumman: yttertrumma med beläggning
+Det är inte smuts, det är en sköld som kolonin har byggt över sig själv. | P19 + B textfri_31_video70@142.47 2.0 trumman inifrån med brunt, slem eller fläckar
 Proffsen kallar det biofilm. | P20
-Den lever, och den har överlevt varenda tvätt i tre år. | P21
-Varje program skickar vattnet rakt igenom den och ut i kläderna. | P22
-Därför luktade tvätten, hur mycket ägaren än rengjorde det hon kunde se. | P23
+Den lever, och den har överlevt varenda tvätt i tre år. | P21 + B textfri_08_mr10video37@337.27 2.2 tom ren trumma inifrån
+Varje program skickar vattnet rakt igenom den och ut i kläderna. | B textfri_45_video60@100.71 2.0 maskinen går: vatten och tvätt bakom glaset + B textfri_b3-C3@151.70 2.0 tom ren trumma inifrån
+Därför luktade tvätten, hur mycket ägaren än rengjorde det hon kunde se. | B textfri_30_video52@242.34 2.4 luktar på tvätten (neutralt eller otydligt) + B textfri_b1-C3@6.34 2.4 gul handske torkar gummilisten
 == det hon hade testat
-Och nu kommer det som fick mig. | P24
-Jag ringde upp henne och frågade vad hon hade kört i maskinen. | P25
-Maskinrengörare varje månad, fläckborttagare, ättika och bikarbonat. | P26
-Allt man ska använda. | P27
-Men läs etiketterna i butiken. | P28
-De flesta maskinrengörare bygger på samma ämne, syreblekmedel. | P29
-Det hjälper mot kalk och tvålrester. | P30
-Men det klarar inte en hinna av protein och fett, full av djurhår. | P31
-Månad efter månad sköljde hon bara över skölden. | P32
-Det var inte hennes fel, och det var inte maskinens. | P33
+Och nu kommer det som fick mig. | B textfri_27_video33@338.57 1.8 reparatör arbetar på maskinen
+Jag ringde upp henne och frågade vad hon hade kört i maskinen. | B textfri_b5-C2@133.04 1.9 telefonsamtal, sms, mobil i hand + P25
+Maskinrengörare varje månad, fläckborttagare, ättika och bikarbonat. | B textfri_29_video39@81.60 1.8 maskinrengörare: påsar, tabletter, kartonger + P26
+Allt man ska använda. | B textfri_34_video31@221.53 1.5 hyllan med flaskor i tvättstugan
+Men läs etiketterna i butiken. | B textfri_19_video74@139.84 2.5 maskinrengörare: påsar, tabletter, kartonger
+De flesta maskinrengörare bygger på samma ämne, syreblekmedel. | B textfri_11_video40@113.47 1.5 maskinrengörare: påsar, tabletter, kartonger + B textfri_50_video72@109.12 1.5 maskinrengörare: påsar, tabletter, kartonger + B textfri_19_video74@108.94 1.5 maskinrengörare: påsar, tabletter, kartonger
+Det hjälper mot kalk och tvålrester. | B textfri_38_mr7tvatt@265.02 2.3 tom ren trumma inifrån
+Men det klarar inte en hinna av protein och fett, full av djurhår. | B textfri_b5-C2@48.27 2.2 tom ren trumma inifrån + B textfri_19_video74@145.34 2.2 smutsigt vatten i hink, balja, glas eller handfat
+Månad efter månad sköljde hon bara över skölden. | B textfri_05_mr9tvattstuga@68.30 1.7 maskinen går: vatten och tvätt bakom glaset + B textfri_27_video33@119.97 1.7 maskinen går: vatten och tvätt bakom glaset
+Det var inte hennes fel, och det var inte maskinens. | B textfri_47_video69@212.57 3.2 uppgiven eller frustrerad person
 == enzymerna
-Det som bryter isär en sån här beläggning är inte ännu ett blekmedel. | P34
-Det är enzymer. | P35
+Det som bryter isär en sån här beläggning är inte ännu ett blekmedel. | P34 + B textfri_45_video60@249.99 2.8 trumman inifrån med brunt, slem eller fläckar
+Det är enzymer. | B video4@104.10 1.5 tablett i handen, närbild
 De sköljer inte över lagret, de bryter ner det bit för bit. | P36-37
 Så jag gjorde det jag gör med varje maskin jag tar hem. | P38
-En enzymtablett i tom trumma, ett varmt program och inget annat. | P38
+En enzymtablett i tom trumma, ett varmt program och inget annat. | B textfri_b3-C3@145.37 2.0 tablett i tom trumma + B textfri_44_video59@23.94 2.4 programvredet ställs in
 Medan programmet går händer det här där inne. | P39-40
-Amylas löser upp den kladdiga hinnan som håller ihop allt. | P41
-Proteas tar hand om proteinet, alltså djurhåren. | P42
-Och lipas tar fettet som bakterierna lever av. | P43
-Ett bryter hinnan, ett tar håren och ett svälter ut resten. | P44
+Amylas löser upp den kladdiga hinnan som håller ihop allt. | P41 + B textfri_02_panelen@147.58 1.9 gummilisten dras undan: mögel och slem
+Proteas tar hand om proteinet, alltså djurhåren. | P42 + B textfri_35_video30@127.44 1.8 hårtussar och ludd i närbild
+Och lipas tar fettet som bakterierna lever av. | P43 + B textfri_29_video39@12.27 1.6 animation: enzymer och molekyler
+Ett bryter hinnan, ett tar håren och ett svälter ut resten. | B textfri_45_video60@166.31 2.3 animation: enzymer och molekyler + B textfri_b5.1-C3@101.00 2.3 animation: enzymer och molekyler
 == efteråt
 Titta nu på vad som kom ut i avloppsvattnet. | P45
 Tre år av det du såg bakom panelen, upplöst och utspolat. | P46
@@ -90,19 +90,19 @@ Samma maskin, samma yttertrumma. | P48
 Titta på den nu. | P49
 En tablett och ett varmt program gjorde det som inget i hennes skåp hade klarat. | P50
 == två maskiner
-Den här maskinen står hos en barnfamilj med två hundar nu. | P51
-De tvättade handdukar första kvällen och hörde av sig dagen efter. | P52
-Handdukarna luktade ingenting. | P53
-Det var aldrig något fel på maskinen. | P54
-Det bodde bara något i den, och en liten tablett vräkte ut det. | P55
+Den här maskinen står hos en barnfamilj med två hundar nu. | B textfri_29_video39@45.24 1.8 barn och familj + B textfri_03_vsltvattomat@307.47 1.8 hund inomhus
+De tvättade handdukar första kvällen och hörde av sig dagen efter. | B textfri_17_video64@29.64 1.9 tvätt läggs i maskinen + P52
+Handdukarna luktade ingenting. | B textfri_27_video33@299.44 2.0 luktar på ren tvätt, nöjd
+Det var aldrig något fel på maskinen. | B textfri_47_video69@72.60 2.1 maskinen framifrån
+Det bodde bara något i den, och en liten tablett vräkte ut det. | B textfri_11_video40@333.34 2.0 tablett i handen, närbild + B video9@233.94 1.9 animation: enzymer och molekyler
 Hon som skänkte bort den fick en ask av mig till sin nya. | B textfri_34_video31@259.97 3.0 en ask tabletter på bänken
-För en ny maskin får samma lager, det tar bara ett par år. | P56
+För en ny maskin får samma lager, det tar bara ett par år. | P56 + B textfri_b4-C2@24.89 2.0 tom ren trumma inifrån
 == tabletten och erbjudandet
-Tabletten heter Maskinrent och kommer från svenska Norrtvätt. | P57
-Tre enzymer, gjorda för hem med husdjur. | P58
-En i månaden, så kommer lagret aldrig tillbaka. | P59
-Över femtontusen kunder har redan bytt. | P59
+Tabletten heter Maskinrent och kommer från svenska Norrtvätt. | B video9@267.57 2.1 tablett i handen, närbild + B textfri_03_vsltvattomat@237.90 2.1 tablett i handen, närbild
+Tre enzymer, gjorda för hem med husdjur. | B textfri_41_video51@100.32 3.1 animation: enzymer och molekyler
+En i månaden, så kommer lagret aldrig tillbaka. | B textfri_28_video61@21.92 3.0 tablett läggs i trumman
+Över femtontusen kunder har redan bytt. | B textfri_b5-C2@100.97 3.1 vika tvätt, tvättkorg
 Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
 Det blir ungefär tjugo kronor per tablett. | OFFER
 Fungerar den inte får du pengarna tillbaka inom trettio dagar. | OFFER
-Klicka på länken innan du skänker bort en maskin som det inte är något fel på. | P61-62
+Klicka på länken innan du skänker bort en maskin som det inte är något fel på. | B textfri_08_mr10video37@111.44 2.1 frontmatad maskin utifrån, tvättstuga + P61-62

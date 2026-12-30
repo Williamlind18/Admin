@@ -27,7 +27,7 @@ Det här kom ut ur en tvättmaskin där ägaren skrubbade gummilisten varje sön
 Listen var kritvit, och tvätten luktade hund ändå. | B textfri_b1-C3@160.40 3.9 kvinnan i gula gummihandskar skrubbar runt luckan
 Jag fick ut resten på en enda körning. | B textfri_19_video74@194.67 3.5 sörjan väller ut ur avloppsöppningen
 #H2 (pekar på beviset, redan testat, löftet)
-Det här sitter kvar i tvättmaskinen fast du torkar gummilisten efter varje tvätt. | B textfri_11_video40@136.23 3.6 öppningsbild: pumpfiltret, igensatt av hår och skum
+Det här sitter kvar i tvättmaskinen fast du torkar gummilisten efter varje tvätt. | B textfri_11_video40@136.30 2.7 öppningsbild: pumpfiltret, igensatt av hår och skum + B textfri_19_video74@145.34 2.3 smutsigt vatten i hink, balja, glas eller handfat
 Listen är bara en tredjedel, och resten når du aldrig för hand. | B textfri_b1-C3@160.40 3.9 kvinnan i gula gummihandskar skrubbar runt luckan
 Jag visar var det sitter, och hur du får ut det på en körning. | B textfri_b4-C2@39.90 4.0 den isärplockade trumman, täckt av beläggning
 #H3 (auktoriteten mot sitt eget intresse, priset, redan testat)
@@ -35,41 +35,41 @@ Jag tar tolvhundra kronor för att komma hem till dig och dra ut det här. | B t
 Eller så gör du det själv i kväll, för tjugo kronor. | B textfri_11_video40@39.67 3.0 en tablett läggs i den tomma trumman
 Och nej, det hjälper inte att skrubba gummilisten. | B textfri_b1-C3@160.40 3.9 kvinnan i gula gummihandskar skrubbar runt luckan
 == kunden som gjorde allt rätt
-Jag har lagat tvättmaskiner i nitton år. | S 3.9 1.9 reparatören och kunden vid maskinen
-Förra månaden var jag hos en kund som gjorde allt rätt. | P8
+Jag har lagat tvättmaskiner i nitton år. | B textfri_19_video74@20.84 2.9 reparatör arbetar på maskinen
+Förra månaden var jag hos en kund som gjorde allt rätt. | P8 + B textfri_44_video59@54.74 1.7 reparatör arbetar på maskinen
 Hon torkade gummilisten med klorin varje söndag. | B textfri_b1-C3@6.27 2.9 en gul gummihandske torkar gummilisten med en trasa
-Hon lät luckan stå öppen och körde en maskinrengörare varje månad. | P14-15
+Hon lät luckan stå öppen och körde en maskinrengörare varje månad. | B textfri_b3-C3@59.50 2.3 hon tittar in i maskinen med luckan öppen + B textfri_19_video74@139.77 2.2 maskinrengörare: påsar, tabletter, kartonger
 Gummilisten var kritvit. | B textfri_b5.1-C3@210.07 2.0 en ren, vit gummilist i närbild
-Och ändå luktade allt unket, handdukar, t-shirts, till och med underkläder. | P9
+Och ändå luktade allt unket, handdukar, t-shirts, till och med underkläder. | B textfri_19_video74@101.47 2.8 luktar på tvätten (neutralt eller otydligt) + P9
 Det värsta var att inte veta om andra kände det. | P10
-Hon hade bytt tvättmedel två gånger och skyllt på hunden. | P11-12
-Hon förstod inte vad mer hon kunde göra. | P16
+Hon hade bytt tvättmedel två gånger och skyllt på hunden. | B textfri_30_video52@45.27 1.8 butikshylla med rengöringsmedel + P11-12
+Hon förstod inte vad mer hon kunde göra. | B textfri_19_video74@81.97 2.5 luktar på tvätten (neutralt eller otydligt)
 == vecket
 Jag frågade om hon hade husdjur. | P17
-Ja, en hund. | P18
-Då långkokar du kläderna i mögel, sa jag. | P19
-Hon pekade på gummilisten och sa: den är ju ren. | P20
-Så jag vek ut den, hela vägen in i vecket. | P21
-Där satt ett tjockt lager slemmig, gråbrun beläggning. | P22
+Ja, en hund. | B textfri_b1-C3@142.44 1.7 hund inomhus
+Då långkokar du kläderna i mögel, sa jag. | B textfri_08_mr10video37@173.80 1.6 gummilisten dras undan: mögel och slem + B textfri_09_vslenzymer@121.25 1.6 gummilisten dras undan: mögel och slem
+Hon pekade på gummilisten och sa: den är ju ren. | P20 + B textfri_44_video59@183.01 1.6 gummilisten torkas eller skrubbas
+Så jag vek ut den, hela vägen in i vecket. | P21 + B textfri_b5.1-C3@64.97 1.7 gummilisten dras undan: mögel och slem
+Där satt ett tjockt lager slemmig, gråbrun beläggning. | P22 + B textfri_b5-C2@70.24 2.1 trumman inifrån med brunt, slem eller fläckar
 Tvättmedel, sköljmedel och klumpar av blött hundhår. | P23
-Hon hade torkat kanten varje söndag, men dit in når ingen trasa. | P24
-Och sen fick jag säga sanningen: det där var bara en tredjedel. | P25
-Resten satt djupare, bakom trumman, i slangarna och i pumpen längst ner. | P26
-Dit når du aldrig, hur hårt du än skrubbar. | P27
-Och i hem med husdjur är det värst, för håren binder till resterna och lagret bara växer. | P28
+Hon hade torkat kanten varje söndag, men dit in når ingen trasa. | P24 + B textfri_b3.1-C8@25.44 2.6 gummilisten torkas eller skrubbas
+Och sen fick jag säga sanningen: det där var bara en tredjedel. | B textfri_35_video30@101.54 2.1 filter spolas ur: sörja och hår + B textfri_11_video40@84.97 2.2 tom ren trumma inifrån
+Resten satt djupare, bakom trumman, i slangarna och i pumpen längst ner. | B textfri_45_video60@81.07 1.8 maskinen går: vatten och tvätt bakom glaset + P26
+Dit når du aldrig, hur hårt du än skrubbar. | B textfri_50_video72@37.10 1.7 tom ren trumma inifrån + P27
+Och i hem med husdjur är det värst, för håren binder till resterna och lagret bara växer. | B textfri_b1-C3@71.80 2.8 hund vid tvättmaskinen eller tvätten + P28
 == varför inget hade hjälpt
-Sen förklarade jag varför inget hade hjälpt. | P29
-Ättika och klorin späds ut i en hel tvätt och tar sig inte igenom någonting. | P30
-Ytan luktar bättre en dag, men lagret sitter kvar. | P31
-Och varenda maskinrengörare i butiken bygger på samma sak. | P32
+Sen förklarade jag varför inget hade hjälpt. | B textfri_30_video52@114.20 2.9 kund och reparatör tillsammans
+Ättika och klorin späds ut i en hel tvätt och tar sig inte igenom någonting. | B textfri_27_video33@124.24 2.0 smutsigt vatten i hink, balja, glas eller handfat + P30
+Ytan luktar bättre en dag, men lagret sitter kvar. | B textfri_47_video69@144.84 2.0 smutsigt vatten i hink, balja, glas eller handfat + P31
+Och varenda maskinrengörare i butiken bygger på samma sak. | B textfri_b5.1-C3@31.00 2.0 butikshylla med rengöringsmedel + P32
 Syreblekmedel. | P33
-En kemikalie från början av nittonhundratalet, som de stora märkena använder för att den är billigast. | P34
+En kemikalie från början av nittonhundratalet, som de stora märkena använder för att den är billigast. | B textfri_19_video74@123.57 2.0 fabrik och produktionslinje + B textfri_30_video52@169.74 2.0 fabrik och produktionslinje + B textfri_29_video39@77.74 2.0 butikshylla med rengöringsmedel
 Den klarar tvål och kalk, men inte djurhår eller fettet från mjäll. | P35
 Den rengör bara runt omkring. | P36
-Så varje söndag skrubbade hon ytan och lämnade källan orörd. | P37
-Det var inte slarv, hon hade bara fått fel verktyg. | P37
+Så varje söndag skrubbade hon ytan och lämnade källan orörd. | P37 + B textfri_b3-C3@107.84 2.1 tvätt läggs i maskinen
+Det var inte slarv, hon hade bara fått fel verktyg. | P37 + B textfri_b3-C3@107.84 2.1 tvätt läggs i maskinen
 == tabletten
-Jag tog fram en liten tablett, släppte den i trumman och körde ett varmt program. | P38
+Jag tog fram en liten tablett, släppte den i trumman och körde ett varmt program. | P38 + B textfri_44_video59@24.01 1.6 programvred, knappar, display
 Den fräste upp skum i hela maskinen, bakom trumman, in i vecket och ner i avloppet. | P39
 De flesta medel försöker döda bakterier eller skölja bort rester. | P40
 Det enda som tar bort källan är enzymer, samma sort som NASA tog fram för slutna vattensystem. | P41
@@ -83,22 +83,22 @@ När programmet var klart tömde jag ut vattnet. | P47
 Titta på det här. | S 0.0 2.3 filtret spolas ur: brun sörja och hår rinner ut
 Det är inte smuts, och det är inte tvål. | P4
 Det är hundhår, fett och mjäll som har suttit bakom trumman i månader. | P5
-Klorin hade kunnat gå i den maskinen i ett år utan att få ut det. | P48
-En enda enzymtvätt gjorde det. | S 197.3 2.6 vattnet rinner ut i avloppet
+Klorin hade kunnat gå i den maskinen i ett år utan att få ut det. | B textfri_b1-C3@227.24 2.2 trumman inifrån med brunt, slem eller fläckar + P48
+En enda enzymtvätt gjorde det. | B textfri_32_video32_A1C5@0.07 2.4 smutsvatten ur slang eller avlopp
 == morgonen efter
 Nästa morgon ringde hon, nästan chockad. | P50
-Ingen lukt alls. | P51
+Ingen lukt alls. | B textfri_06_video34@96.07 1.5 tvätt läggs i maskinen
 Ingen lavendel, ingen havsbris, bara ingenting. | P52
 Hon körde hundens filt i nästa tvätt och borrade ner ansiktet i den. | P54
-Den var äntligen ren. | P54
+Den var äntligen ren. | B textfri_39_mr8knep_tvattknep@69.17 1.9 tom ren trumma inifrån
 Jag sa åt henne att köra en tablett i månaden. | P55
 Gummihandskarna kunde hon lägga undan. | P56
 Tabletten är skonsam mot maskinen, utan blekmedel och starka kemikalier. | P57-58
 == tabletten och erbjudandet
-Den heter Maskinrent och kommer från svenska Norrtvätt. | P59
+Den heter Maskinrent och kommer från svenska Norrtvätt. | P59 + B textfri_45_video60@88.87 2.0 maskinen går: vatten och tvätt bakom glaset
 Tre enzymer, gjorda för hem med husdjur. | P60
 Över femtontusen kunder har redan bytt. | P61
 Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
 Det blir ungefär tjugo kronor per tablett. | OFFER
 Du har trettio dagars pengarna-tillbaka-garanti. | OFFER
-Klicka på länken, och låt tabletten ta det du inte kommer åt. | P62
+Klicka på länken, och låt tabletten ta det du inte kommer åt. | B video9@95.07 2.0 tablett läggs i trumman + B textfri_21_video55@219.77 1.8 tablett läggs i trumman + B textfri_39_mr8knep_tvattknep@44.86 2.2 skum väller eller fräser

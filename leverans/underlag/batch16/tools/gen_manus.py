@@ -32,7 +32,7 @@ def pref(meta,a,b):
     return d,(t0,t1)
 def parse_ref(meta,ref):
     out=[]
-    for part in [p.strip() for p in ref.split(' + ')]:
+    for part in [p.strip() for p in (ref[:-2] if ref.endswith(' !') else ref).split(' + ')]:
         if part=='OFFER': out.append('erbjudandebilden (en bild, ligger kvar medan rösten talar om erbjudandet)')
         elif part[0]=='P':
             m=re.match(r'P(\d+)(?:-(\d+))?$',part); a=int(m.group(1)); b=int(m.group(2) or a)
@@ -104,7 +104,7 @@ def build(fn):
     idx=0; seen=collections.defaultdict(list)
     def shots_of(r):
         out=[]
-        for part in [x.strip() for x in r.split(' + ')]:
+        for part in [x.strip() for x in (r[:-2] if r.endswith(' !') else r).split(' + ')]:
             if part[0]=='P':
                 m=re.match(r'P(\d+)(?:-(\d+))?$',part); a=int(m.group(1)); b2=int(m.group(2) or a)
                 s=ST[meta['parentkey']]; t0=s[a-1][0]; t1=s[b2-1][1]

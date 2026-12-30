@@ -66,6 +66,7 @@ Tänk dig att du torkar av en flottig spis med en blöt pappershandduk. | P22
 Det ser renare ut, men fettet sitter kvar. | P23
 Enzymer skär igenom fettet och löser upp det. | P24
 Beläggningen består av tre lager, och varje lager kräver sitt eget enzym. | P25
+== de tre enzymerna
 Först alfa-amylas. | P26
 Det löser upp hinnan av tvätt- och sköljmedel som håller fast håren mot trumman. | P27
 När hinnan är borta ligger allt under den öppet. | P28

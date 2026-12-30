@@ -74,6 +74,11 @@ Alla tre leder in i: ”Jag hade kört en maskinrengörare från butiken varje m
 | Det ser renare ut, men fettet sitter kvar. | video43 1:17,4–1:20,5 (förälderns bild vid ”Det ser renare ut, men fettet …”): övrigt; gummilisten dras undan |
 | Enzymer skär igenom fettet och löser upp det. | video43 1:20,7–1:24,7 (förälderns bild vid ”Enzymer är det som faktiskt skär …”): smutsigt vatten i hink, balja, glas eller handfat · 1 klipp under 1,5 s här hoppas över |
 | Beläggningen består av tre lager, och varje lager kräver sitt eget enzym. | video43 1:24,9–1:30,2 (förälderns bild vid ”Beläggningen från djur består av tre …”): gummilisten torkas eller skrubbas; trumman inifrån med brunt, slem eller fläckar · 1 klipp under 1,5 s här hoppas över |
+
+## Tagning 5: de tre enzymerna
+
+| Replik | Bild |
+|---|---|
 | Först alfa-amylas. | video43 1:30,5–1:32,3 (förälderns bild vid ”Först alfa-amylas …”): trumman inifrån med brunt, slem eller fläckar |
 | Det löser upp hinnan av tvätt- och sköljmedel som håller fast håren mot trumman. | video43 1:32,5–1:38,3 (förälderns bild vid ”Det löser upp hinnan av tvättmedel …”): trumman inifrån med brunt, slem eller fläckar · 2 klipp under 1,5 s här hoppas över |
 | När hinnan är borta ligger allt under den öppet. | video43 1:38,6–1:41,5 (förälderns bild vid ”När hinnan är borta ligger allt …”): animation · 1 klipp under 1,5 s här hoppas över |
@@ -85,7 +90,7 @@ Alla tre leder in i: ”Jag hade kört en maskinrengörare från butiken varje m
 | Läs på baksidan, sa han. | video43 2:05,5–2:10,9 (förälderns bild vid ”Amylas frilägger, proteas bryter ner, och …”): gummilisten dras undan |
 | Står det inte tre enzymer rengör du bara ytan. | video43 2:11,2–2:16,0 (förälderns bild vid ”Utan alla tre rengör du bara …”): gummilisten dras undan; smutsigt vatten i hink, balja, glas eller handfat · 3 klipp under 1,5 s här hoppas över |
 
-## Tagning 5: tabletten
+## Tagning 6: tabletten
 
 | Replik | Bild |
 |---|---|
@@ -99,7 +104,7 @@ Alla tre leder in i: ”Jag hade kört en maskinrengörare från butiken varje m
 | Ingen lavendel, ingen havsbris. Ingenting. | video43 2:45,1–2:48,6 (förälderns bild vid ”Ingen lavendel, ingen havsbris. Ingenting …”): tom ren trumma inifrån; luktar på tvätten (neutralt eller otydligt) |
 | Efter ett år med rengörare var ingenting det första ärliga resultatet jag fått. | video43 2:48,9–2:55,9 (förälderns bild vid ”Efter ett år med rengörare som …”): luktar på tvätten (neutralt eller otydligt); tablett i handen, närbild; luktar på ren tvätt, nöjd · 1 klipp under 1,5 s här hoppas över |
 
-## Tagning 6: filten
+## Tagning 7: filten
 
 | Replik | Bild |
 |---|---|
@@ -111,7 +116,7 @@ Alla tre leder in i: ”Jag hade kört en maskinrengörare från butiken varje m
 | Reparatören fick aldrig något jobb av mig. | video43 3:14,9–3:17,9 (förälderns bild vid ”Inte för att jag hittade en …”): produktförpackning i hand eller på maskin; tom ren trumma inifrån |
 | Men han sparade mig en ny tvättmaskin. | banken `textfri_20_video75` 1:24,5 (3,3 s): tvättmaskinen framifrån |
 
-## Tagning 7: erbjudandet
+## Tagning 8: erbjudandet
 
 | Replik | Bild |
 |---|---|

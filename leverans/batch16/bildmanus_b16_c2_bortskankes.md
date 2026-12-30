@@ -73,7 +73,7 @@ Alla tre leder in i: ”Jag har renoverat tvättmaskiner i nitton år och plocka
 | Och nu kommer det som fick mig. | banken `textfri_27_video33` 5:38,6 (1,8 s): reparatör arbetar på maskinen |
 | Jag ringde upp henne och frågade vad hon hade kört i maskinen. | banken `textfri_b5-C2` 2:13,0 (1,9 s): telefonsamtal, sms, mobil i hand → video22 1:31,3–1:34,9 (förälderns bild vid ”Hon visade mig skåpet ovanför maskinen …”): hårtussar och ludd i närbild; reparatör arbetar på maskinen · 1 klipp under 1,5 s här hoppas över |
 | Maskinrengörare varje månad, fläckborttagare, ättika och bikarbonat. | banken `textfri_29_video39` 1:21,6 (1,8 s): maskinrengörare: påsar, tabletter, kartonger → video22 1:35,1–1:39,8 (förälderns bild vid ”Maskinrengörare, fläckborttagare, ättika, bikarbonat, allt man …”): reparatör i bild, talar eller står vid maskinen; smutsigt vatten i hink, balja, glas eller handfat · 2 klipp under 1,5 s här hoppas över |
-| Allt man ska använda. | banken `textfri_49_video57_danny` 1:48,6 (1,5 s): maskinrengörare: påsar, tabletter, kartonger |
+| Allt man ska använda. | banken `textfri_34_video31` 3:41,5 (1,5 s): hyllan med flaskor i tvättstugan |
 | Men läs etiketterna i butiken. | banken `textfri_19_video74` 2:19,8 (2,5 s): maskinrengörare: påsar, tabletter, kartonger |
 | De flesta maskinrengörare bygger på samma ämne, syreblekmedel. | banken `textfri_11_video40` 1:53,5 (1,5 s): maskinrengörare: påsar, tabletter, kartonger → banken `textfri_50_video72` 1:49,1 (1,5 s): maskinrengörare: påsar, tabletter, kartonger → banken `textfri_19_video74` 1:48,9 (1,5 s): maskinrengörare: påsar, tabletter, kartonger |
 | Det hjälper mot kalk och tvålrester. | banken `textfri_38_mr7tvatt` 4:25,0 (2,3 s): tom ren trumma inifrån |

@@ -14,7 +14,7 @@ Alla tre leder in i: ”Jag hade kört en maskinrengörare från butiken varje m
 
 | Replik | Bild |
 |---|---|
-| Det här kom ur min tvättmaskin, efter ett år med maskinrengörare varje månad. | banken `textfri_10_video45` 0:06,0 (2,5 s): öppningsbild: slangen spyr svart sörja över golvet → banken `textfri_41_video51` 3:09,4 (2,5 s): hinken med rödbrunt vatten |
+| Det här kom ur min tvättmaskin, efter ett år med maskinrengörare varje månad. | banken `textfri_10_video45` 0:06,0 (2,5 s): öppningsbild: slangen spyr svart sörja över golvet → banken `textfri_30_video52` 1:26,6 (2,8 s): en handske lyfter en näve hårig sörja ur hinken |
 | Jag ringde en reparatör för att boka tid, och han ställde en enda fråga. | banken `textfri_b5-C2` 1:59,9 (2,4 s): en hand håller mobilen, reparatören syns i bild → banken `textfri_27_video33` 0:27,5 (2,0 s): kvinnan i telefon, bekymrad |
 | Har du hund? | banken `textfri_b1-C3` 3:17,8 (2,5 s): hunden tittar ut ur tvättmaskinens trumma |
 

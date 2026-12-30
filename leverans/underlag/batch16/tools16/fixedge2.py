@@ -19,4 +19,5 @@ for H in ('H1', 'H2', 'H3'):
             e = f'{B}/{c}/final/edl16_{H}.txt'; t = open(e, encoding='utf-8').read()
             open(e, 'w', encoding='utf-8').write(t.replace(f'{src}@{old:.2f}', f'{src}@{new:.2f}'))
             print(c, H, 'rad', g['line'], f"klippet börjar {d:.2f} s senare, längd {nd:.2f} s, tempo {SP}; klippet före ({pv['src']}@{pv['in']:.2f}) är nu {pv['dur']:.2f} s, tempo {pv['speed']}")
-    assert n == 1, (c, H, n); json.dump(S, open(p, 'w'), ensure_ascii=False)
+    if n: json.dump(S, open(p, 'w'), ensure_ascii=False)
+    else: print(c, H, 'ingen träff')

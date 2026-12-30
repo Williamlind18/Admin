@@ -30,7 +30,7 @@ Alla tre leder in i: ”Jag har lagat tvättmaskiner i tjugofem år.” Ingen te
 
 | Replik | Bild |
 |---|---|
-| Fem år med ättika och rengöringstabletter, och det här kom ut ändå. | banken `textfri_41_video51` 3:12,9 (2,6 s): öppningsbild: slangen spyr svart vatten över golvbrunnen → banken `textfri_41_video51` 3:09,4 (3,4 s): hinken med rödbrunt vatten |
+| Fem år med ättika och rengöringstabletter, och det här kom ut ändå. | banken `textfri_41_video51` 3:12,9 (2,6 s): öppningsbild: slangen spyr svart vatten över golvbrunnen → banken `textfri_19_video74` 3:14,7 (2,1 s): sörjan väller ut ur maskinens avloppsöppning |
 | Sen fick jag ut det på en enda körning. | video45 0:06,1 (2,5 s): slangen spyr svart sörja över golvet |
 | Jag är reparatör, och jag hade rekommenderat fel sak hela tiden. | video45 3:56,8 (1,9 s): reparatören ser in i kameran → banken `textfri_b4-C2` 1:36,2 (1,9 s): reparatören håller upp ättiksdunken |
 
@@ -55,7 +55,7 @@ Alla tre leder in i: ”Jag har lagat tvättmaskiner i tjugofem år.” Ingen te
 | Replik | Bild |
 |---|---|
 | Och inget av det jag rekommenderade var gjort för att bryta ner sörjan. | banken `textfri_34_video31` 1:09,4 (1,9 s): trumman inifrån med brunt, slem eller fläckar → banken `textfri_b5-C5` 0:21,3 (2,1 s): städning: svamp, sprej, skrubba |
-| Ättika var mitt stående råd. | banken `video4` 0:34,5 (1,6 s): ättiksdunken hålls upp |
+| Ättika var mitt stående råd. | banken `video19` 0:43,6 (1,7 s): ättika hälls i tvättmedelsfacket |
 | Vi har självkörande bilar, och jag sa åt folk att hälla salladsdressing i tvättmaskinen. | banken `textfri_47_video69` 2:52,9 (2,4 s): en glasskål hälls ut i trumman → banken `textfri_03_vsltvattomat` 1:26,1 (2,3 s): hyllan med huskurer |
 | Den fräschar upp ytan en dag, men biter inte på det feta lagret med hår. | video45 1:07,9–1:13,0 (förälderns bild vid ”Ättika fräschar upp ytan en dag …”): reparatör i bild, talar eller står vid maskinen · 1 klipp under 1,5 s här hoppas över |
 | Rengöringstabletterna i butiken är syreblekmedel. | banken `textfri_50_video72` 1:49,1 (1,7 s): maskinrengörare: påsar, tabletter, kartonger → banken `textfri_29_video39` 1:21,6 (1,7 s): maskinrengörare: påsar, tabletter, kartonger |
@@ -89,7 +89,7 @@ Alla tre leder in i: ”Jag har lagat tvättmaskiner i tjugofem år.” Ingen te
 | Hår är keratin, som naglar, och varken ättika eller syreblekmedel rår på det. | video45 2:13,9–2:22,8 (förälderns bild vid ”Den bryter ner proteinet i håret …”): reparatör i bild, talar eller står vid maskinen |
 | Proteas bryter ner det, så att håret sköljs ut i stället för att packas fast. | video45 2:22,8–2:26,8 (förälderns bild vid ”Proteas gör det. Håret sköljs ut …”): reparatör i bild, talar eller står vid maskinen |
 | Till sist lipas, som tar bort fettet som luktbakterierna lever av. | video45 2:27,0–2:31,6 (förälderns bild vid ”Till sist lipas. Den tar bort …”): reparatör i bild, talar eller står vid maskinen |
-| Svälter du bakterierna kommer lukten inte tillbaka. | banken `textfri_45_video60` 2:37,6 (1,5 s): luktar på ren tvätt, nöjd → banken `textfri_31_video70` 4:25,1 (1,5 s): luktar på ren tvätt, nöjd |
+| Svälter du bakterierna kommer lukten inte tillbaka. | banken `textfri_53_video80` 1:04,5 (1,5 s): kramar en ren handduk, nöjd → banken `textfri_31_video70` 4:25,1 (1,5 s): luktar på ren tvätt, nöjd |
 | Syreblekmedel tar en femtedel, de här tre tar resten. | video45 2:34,6–2:38,7 (förälderns bild vid ”Syreblekmedel tar en femtedel. De här …”): reparatör i bild, talar eller står vid maskinen |
 
 ## Tagning 6: min egen maskin

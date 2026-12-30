@@ -4,7 +4,7 @@ video source in sources.tsv, with a CLIP image embedding, so search.py can find 
 
 Writes (next to this file): index.jsonl (one JSON row per indexed frame), emb.npy (float16, N x 512, same order),
 sheets/<name>.jpg (one tile per row, used for result sheets). Resumable: sources already in index.jsonl are skipped.
-sources.tsv columns: name, kind (release | file | git), ref (release tag | repo path | branch:path), note.
+sources.tsv columns: name, kind (release | file | git), ref (release tag or asset:<id> | repo path | branch:path), note.
 Releases are downloaded with `gh api` (REST) into a scratch dir and deleted after indexing."""
 import json, os, subprocess, sys, tempfile, numpy as np
 from io import BytesIO
@@ -24,7 +24,8 @@ def fetch(kind, ref, dst):
         br, path = ref.split(':', 1)
         with open(dst, 'wb') as f: subprocess.run(['git', '-C', REPO, 'show', f'origin/{br}:{path}'], stdout=f, stdin=subprocess.DEVNULL, check=True)
         return dst
-    aid = sh(['gh', 'api', f'repos/williamlind18/Admin/releases/tags/{ref}', '-q', '.assets[0].id'], text=True).stdout.strip()
+    if ref.startswith('asset:'): aid = ref[6:]            # one named asset (draft releases, or a tag with several files)
+    else: aid = sh(['gh', 'api', f'repos/williamlind18/Admin/releases/tags/{ref}', '-q', '.assets[0].id'], text=True).stdout.strip()
     with open(dst, 'wb') as f:
         subprocess.run(['gh', 'api', '-H', 'Accept: application/octet-stream', f'repos/williamlind18/Admin/releases/assets/{aid}'], stdout=f, stdin=subprocess.DEVNULL, check=True)
     return dst

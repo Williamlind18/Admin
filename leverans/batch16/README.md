@@ -10,7 +10,7 @@ rendering väntar på ditt klartecken (du ville byta modell först).
 | `analys_vinnare_b16.md` | Vinnarna sedan 25 september på båda kontona, vad de har gemensamt i manus och hook (sagt och visat), och de åtta regler batchen bygger på |
 | `manus_b16_c#_<namn>.txt` | Manus för inläsning: brief överst, tre hooks i tagning 1, sedan ett stycke per tagning |
 | `bildmanus_b16_c#_<namn>.md` | Samma repliker i en tabell, med klippet som ligger i bild under varje rad |
-| `../underlag/contentbank/` | Contentbanken: alla 13 282 klipp på GitHub sorterade efter motiv, med sökverktyg |
+| `../underlag/contentbank/` | Contentbanken: alla 15 035 klipp på GitHub sorterade efter motiv, med sökverktyg (kontrollerad mot alla releaser och grenar 2026-12-30) |
 | `../underlag/batch16/` | Källfilerna till manusen och verktygen som bygger och kontrollerar dem |
 
 ## De fem koncepten

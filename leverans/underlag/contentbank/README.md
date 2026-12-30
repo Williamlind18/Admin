@@ -10,10 +10,10 @@ klipp). Här har varje klipp dessutom fått ett motiv, en längd, besked om text
 
 | | |
 |---|---|
-| Källfilmer | 133 (releaserna video1–video81, `maskinrent2`, 50 textfria filer, 7 Higgsfield-klipp) |
-| Klipp | 13 282 |
-| Unika klipp | 8 396 (samma film finns ofta i flera filer) |
-| Går att klippa utan text i bilden | 6 628 direkt, 2 295 till via en textfri kopia |
+| Källfilmer | 150 (releaserna video1–video81 och `maskinrent2`, 65 textfria filer, 7 Higgsfield-klipp, WhatsApp-videon i repots rot) |
+| Klipp | 15 035 |
+| Unika klipp | 8 620 (samma film finns ofta i flera filer) |
+| Går att klippa utan text i bilden | 8 030 direkt, 3 034 till via en textfri kopia |
 | Motiv | 91, i tio grupper |
 
 ## Filer
@@ -68,8 +68,8 @@ python3 find.py --src textfri_30_video52          # en hel film i klippordning
 
 ## Så gjordes märkningen
 
-1. Bilder som liknar varandra slogs ihop till 5 080 grupper med en ledarbild var (`tools/review_sheets.py`).
-2. Alla 5 080 ledarbilder granskades med egna ögon på 21 kontrollblad och fick ett motiv
+1. Bilder som liknar varandra slogs ihop till 5 158 grupper med en ledarbild var (`tools/review_sheets.py`).
+2. Alla 5 158 ledarbilder granskades med egna ögon på 22 kontrollblad och fick ett motiv
    (`work/labels_pass1.txt`). `+t` efter motivet betyder text eller grafik inbränd i bilden.
 3. Tre motiv som manusen ofta nämner granskades en gång till i större format (`work/labels_pass2.txt`): rent bakom
    trumman, skåp fulla av medel, och om den som luktar på tvätten är nöjd eller grimaserar.
@@ -88,6 +88,36 @@ smutsen, isärplockningen, gummilisten, medlen och reaktionerna.
 4. Kör `python3 tools/build_bank.py`.
 
 Kräver `transformers`, `torch`, `scikit-learn`, `scipy` och `Pillow`. Kör med `/usr/bin/python3` i molnsessionerna.
+
+## Kontroll mot allt som finns på GitHub (2026-12-30)
+
+Användaren bad om en kontroll av att allt material som någonsin laddats upp för Maskinrent finns i banken. Jämfört:
+alla 85 releaser (även utkast) och alla videofiler i repots 17 grenar (562 unika filer).
+
+**Saknades och är nu inlagt (17 källor, 1 753 klipp):**
+
+- Fjorton textfria filer som gjorts i andra grenar (`textfri_45`–`textfri_58`: video57, 60, 62, 65-teknikern, 69, 71, 72,
+  73, 76, 77, 78, 79, 80, 81). Filmerna fanns i banken, men bara med inbränd text. Filerna ligger nu också i
+  `../textfri/`.
+- `video65_kor_denna`: under taggen video65 ligger två olika filmer. Den publicerade (6:04) fanns i banken. Den andra,
+  `kor.denna.mp4` i ett utkast (3:45, teknikern på uppfarten), fanns inte.
+- `whatsapp_2026-09-28`: en video i repots rot (1:57, underlag till Maskinrent 1).
+- `textfri_59_video28_142s`: en rensad bit ur video28 från batch 15 som bara låg i arbetsytan.
+
+**Finns i banken under ett annat namn:** video44 = video24, video58 = video37, video66 = video57, video69 = video56 (samma
+fil i två releaser), och video70, som är samma film som `textfri_31_video70`.
+
+**Med flit inte i banken:**
+
+- De färdiga annonserna (svenska, norska, danska, tyska, nederländska, spanska; cirka 500 filer). De är klippta ur
+  samma film som redan finns här och har undertexter i bild.
+- Releasen `slingshot` och `leverans/slingshot/` (en annan produkt), `video47` (keynoten) och `lipsync_test/` (två
+  testklipp ur video46).
+- Bilder (produktbilder, erbjudandebilder, loggan). Banken är till för rörlig bild.
+
+**Finns i banken men bara med inbränd engelsk text** (ingen textfri version finns ännu): video65 (den publicerade,
+6:04), video26 (5:29), video24 (3:43), video38 (3:28) och video42 (3:03). En del av deras klipp finns rena i andra filmer;
+resten går att använda först när filmen har rensats.
 
 ## Kända begränsningar
 

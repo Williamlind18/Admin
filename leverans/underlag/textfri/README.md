@@ -84,3 +84,4 @@ här; contentbankens textmätning (`../contentbank/kallor.tsv`, kolumnen `text_i
 | `textfri_56_video78.mp4` | video78 | 2:55 | `leverans/underlag/textfri_uproot/textfri_video78.mp4` @ `claude/zealous-dijkstra-nzvyw0` |
 | `textfri_57_video79.mp4` | video79 | 2:24 | `leverans/underlag/textfri_uproot/textfri_video79.mp4` @ `claude/zealous-dijkstra-nzvyw0` |
 | `textfri_58_video81.mp4` | video81 | 2:47 | `leverans/underlag/textfri_uproot/textfri_video81.mp4` @ `claude/zealous-dijkstra-nzvyw0` |
+| `textfri_59_video28_142s.mp4` | video28, bara biten 2:22,0–2:28,6 | 0:07 | LaMa-rensad för batch 15 (2026-12-26), låg kvar i arbetsytan. Motsvarande bitar ur video27, video60 och video72 behövs inte längre, de filmerna finns hela som `textfri_51`, `textfri_45` och `textfri_50` |

@@ -1,0 +1,33 @@
+Nordvask DK batch 7 - C14: b10 C5 H1 – nb10 C5 H1, tre enzymer (iteration av b5 C5, Maskinrent 9), dansk version
+Svensk källa: leverans/batch10/C5_I2-b5C5_enzymer/nb10_C5_H1_I2-b5C5_sv.mp4 @ claude/funny-rubin-truuco
+Bild: den svenska öppningen med rubriken på dansk (3 ORD AT KIGGE EFTER), sedan den danska moderannonsen (leverans/danmark_batch2/Nordvask DK batch 2 - C6.mp4 @ claude/funny-rubin-truuco) från samma ställe som i den svenska.
+Röst: "dansk kvinna 40-50 år" (B1bvPObPV34zuzdnfbgb), ElevenLabs eleven_v4, språkkod da, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.41 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Spørg en kemiker, hvad der nedbryder dyrehår og hundefedt, så får du tre ord:
+    (sv: Fråga en kemist vad som bryter ner djurhår och hundfett, så får du tre ord:)
+ 2. Alfa-amylase, protease og lipase.
+    (sv: Alfa-amylas, proteas och lipas.)
+ 3. Tre enzymer, som de andre mangler.
+    (sv: Tre enzymer som de andra saknar.)
+ 4. Dyrehår, skæl og fedt danner en belægning, som almindelige midler ikke kan klare.
+    (sv: Djurhår, mjäll och fett bildar en beläggning som vanliga medel inte klarar.)
+ 5. Alle de store mærker bruger iltblegemiddel.
+    (sv: Alla stora märken använder syreblekmedel.)
+ 6. Uden kæledyr virker det, men med kæledyr kommer lugten tilbage.
+    (sv: Utan husdjur funkar det, men med husdjur kommer lukten tillbaka.)
+ 7. Maskinren er lavet til protein fra kæledyr.
+    (sv: Maskinrent är gjord för protein från husdjur.)
+ 8. Tre enzymer: alfa-amylase, protease og lipase.
+    (sv: Tre enzymer: alfa-amylas, proteas och lipas.)
+ 9. De nedbryder belægningen, der giver lugten.
+    (sv: De bryter ner beläggningen som ger lukten.)
+10. Flere kæledyr eller en hund, der fælder meget? Så er den lavet til dig.
+    (sv: Flera husdjur eller en hund som fäller? Då är den gjord för dig.)
+11. Lige nu: køb to, få to helt gratis, og fri fragt oveni.
+    (sv: Just nu: köp två, få två på köpet, och fri frakt.)
+12. Ni hundrede og nioghalvfems kroner for fire års rent vasketøj.
+    (sv: 999 kronor för fyra års ren tvätt.)
+13. Klik på linket, og bestil din nu.
+    (sv: Klicka på länken och beställ nu.)

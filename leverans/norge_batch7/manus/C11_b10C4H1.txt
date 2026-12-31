@@ -1,0 +1,71 @@
+Nordvask NO batch 7 - C11: b10 C4 H1 – nb10 C4 H1, det här kom ut (iteration av b5 C6, video39), norsk version
+Svensk källa: leverans/batch10/C4_I1-b5C6_det-har-kom-ut/nb10_C4_H1_I1-b5C6_sv.mp4 @ claude/funny-rubin-truuco
+Bild: den svenska öppningen med rubriken på norsk («DEN SER BARE REN UT»), sedan den norska moderannonsen (leverans/norge_batch2/Norrtvätt NO batch 2 - C7.mp4 @ claude/funny-rubin-truuco) från samma ställe som i den svenska.
+Röst: "medelålders kvinna - NO" (wmWNq8zv8Au6slnVf0MZ), ElevenLabs eleven_v4, språkkod no, en tagning per stycke.
+Flödesspärr (check_vo_flow.py): OK | overlap 0 | off picture 0 | long pauses 0 | tempo jumps 0 | max dev 0.19 s
+Varje mening: översättningen, och under den den svenska meningen den ersätter.
+
+ 1. Reparatøren sa at maskinen vår bare så ren ut.
+    (sv: Reparatören sa att vår tvättmaskin bara såg ren ut.)
+ 2. Så kjørte vi én enzymtablett.
+    (sv: Sen körde vi en enzymtablett.)
+ 3. Dette kom ut.
+    (sv: Det här kom ut.)
+ 4. Slik ser trommelen ut med riktige enzymer.
+    (sv: Så här ser det ut i trumman med rätt enzymer.)
+ 5. I starten av et varmt program løser alfa-amylase opp hinnen av vaskemiddel.
+    (sv: Under de första minuterna av ett varmt program löser alfa-amylas upp tvättmedelshinnan.)
+ 6. Hinnen holder dyrehår, flass og bakterier fast i trommelen.
+    (sv: Hinnan håller kvar djurhår, mjäll och bakterier i trumman.)
+ 7. Uten å få den bort først blir ingenting annet rent.
+    (sv: Utan att få bort den först blir inget annat rent.)
+ 8. Når vannet varmes opp, går protease løs på dyrehårene.
+    (sv: När vattnet värms upp går proteas loss på djurhåren.)
+ 9. Den bryter ned proteinet i håret, så det løses opp og skylles ut.
+    (sv: Det bryter ner proteinet i håret så att det löses upp och spolas ut.)
+10. Dette er håret du ikke ser, små hår i gummipakningen og slangene.
+    (sv: Det här är håret du inte ser, små strån i gummilisten och slangarna.)
+11. Så tar lipase seg av det fete laget fra tøymykner, hudfett og flass.
+    (sv: Sen tar lipas hand om det feta lagret från sköljmedel, hudfett och mjäll.)
+12. Bakteriene lever av det laget.
+    (sv: Bakterierna lever på det lagret.)
+13. Når det er borte, forsvinner lukten ved kilden.
+    (sv: När det är borta försvinner lukten vid källan.)
+14. Uten lipase skjuler du bare lukten med vaskemiddel.
+    (sv: Utan lipas döljer du bara lukten med tvättmedel.)
+15. Bakteriene blir igjen, og lukten kommer tilbake.
+    (sv: Bakterierna blir kvar och lukten kommer tillbaka.)
+16. Etter programmet er måneder med belegg borte.
+    (sv: Efter programmet är månader av beläggning borta.)
+17. Vannet som renner ut, er svart, helt svart.
+    (sv: Vattnet som rinner ut är svart, helt svart.)
+18. Alt det lot den gamle rensen din bli igjen.
+    (sv: Allt det lämnade din gamla rengörare kvar.)
+19. Klærne slutter å lukte innestengt.
+    (sv: Kläderna slutar lukta unket.)
+20. Håndklærne holder seg friske.
+    (sv: Handdukarna håller sig fräscha.)
+21. Og hundens teppe lukter rent.
+    (sv: Och hundens filt luktar rent.)
+22. Men det virker bare hvis enzymene tåler varme, vanntrykk og lange programmer.
+    (sv: Men det fungerar bara om enzymerna klarar värme, vattentryck och långa program.)
+23. De fleste gjør ikke det.
+    (sv: De flesta gör inte det.)
+24. Vanlige enzymer gir opp for tidlig.
+    (sv: Vanliga enzymtabletter ger upp för tidigt.)
+25. Og mange maskinrens er bare blekemiddel.
+    (sv: Och många maskinrengörare är bara syreblekmedel.)
+26. De tar såperester, ikke dyreprotein.
+    (sv: De tar tvålrester, inte djurprotein.)
+27. Men Maskinren fra Nordvask klarer det.
+    (sv: Men Maskinrent från Norrtvätt klarar det.)
+28. Den eneste med alle tre enzymene, laget for hjem med kjæledyr.
+    (sv: Den enda formulan med alla tre enzymerna, framtagen för hem med husdjur.)
+29. Nå får du fire pakker for prisen av to og gratis frakt.
+    (sv: Just nu får du fyra paket för priset av två och fri frakt.)
+30. Og tretti dagers pengene-tilbake-garanti.
+    (sv: Och trettio dagars pengarna-tillbaka-garanti.)
+31. Har du aldri prøvd enzymer, må du se hva som kommer ut.
+    (sv: Har du aldrig testat enzymer måste du se vad som kommer ut.)
+32. Klikk på lenken mens tilbudet gjelder.
+    (sv: Klicka på länken medan erbjudandet gäller.)

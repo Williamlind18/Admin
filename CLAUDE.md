@@ -228,9 +228,8 @@ Seven more Swedish ads exist in Norwegian:
 `leverans/underlag/sv_annonser_nodk_kontroll.md` lists every Swedish video ad in Meta upload order, the Swedish film
 behind it and its NO/DK version, and holds the queue. When the user writes "dags för nästa batch" (any market), take the
 next 15 from that order without asking which ones, and update the file afterwards.
-- **NO and DK:** batch 1-6 are done (batch 6 on 2026-12-26). Next, in this order (user, 2026-12-20):
-  - **NO/DK batch 7 (next):** b9.1 C5 (video65, morfar Cooper), b10 C1 H1 to b10 C5 H2.
-  - **NO/DK batch 8:** b10 C5 H3, b11 C1 H1 to b11 C5 H2. **New concepts with their own landing pages and primary texts.**
+- **NO and DK:** batch 1-7 are done (batch 7 on 2026-12-31). Next, in this order (user, 2026-12-20):
+  - **NO/DK batch 8 (next):** b10 C5 H3, b11 C1 H1 to b11 C5 H2. **New concepts with their own landing pages and primary texts.**
   - **NO/DK batch 9:** b11 C5 H3 (**new concept**), b12 C1-C5 (video68, 74, 56, 72, 71), b12.1 C1-C5 (video77, 75, 73, 76,
     70), b12.2 C1-C4 (video78, 80, 79, 81).
   - After that: new Swedish ads in upload order. Next in Sweden is our batch 12 concepts (`leverans/batch12/`, 15 ads), set
@@ -320,6 +319,18 @@ The next 15 Swedish ads in Meta order (b4.1 C9, b5 C1, b8.1 C1–C5 = video50, 5
   `textfri_08_mr10video37` (same film and timeline).
 - **Tools and lessons:** `leverans/underlag/nodk_batch6/` (tracked Facebook cards in b4.1 C9, the text ad video62, styled
   labels with `labelgen.py`, hiding captions where the Swedish shows the text as a box, captions moved off end cards).
+
+## NO/DK batch 7 (2026-12-31)
+
+The next 15 Swedish ads in Meta order (b9.1 C5 = video65 morfar Cooper, b10 C1 H1 to b10 C5 H2) are in both languages:
+- **Files:** `leverans/norge_batch7/Nordvask NO batch 7 - C1.mp4` to `C15.mp4` and `leverans/danmark_batch7/Nordvask DK batch 7 -
+  C1.mp4` to `C15.mp4` on `claude/funny-rubin-truuco`, each with an .srt; scripts with each ad's `check_vo_flow.py` line in
+  `manus/`. The READMEs map each file to its Swedish source. Every voice passes the flow gate (overlap 0, off picture 0).
+- **b10 ads:** the Swedish nb10 opening (Swedish words removed, NO/DA headline in a box at least as big as the Swedish one),
+  then the NO/DA parent from the same frame, its captions redone; the whole voice is re-read on the Swedish timeline.
+  C3 keeps the parent's 50 % offer and C5 its 999 kr line, as the Swedish nb10 ads do.
+- **Tools and lessons:** `leverans/underlag/nodk_batch7/` (the b10 build, a parent caption moved onto the affresh logo,
+  the rebuilt batch 6 music bed, Cooper's NO/DA graphics and closing still).
 
 ## Batch 11: new concepts for audiences without pets (2026-12-10)
 

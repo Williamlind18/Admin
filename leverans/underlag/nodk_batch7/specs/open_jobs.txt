@@ -1,0 +1,14 @@
+C1H1 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C1_H1_I1-b8.1C2_sv.mp4 207 0.606:0.706 30
+C1H2 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C1_H2_I1-b8.1C2_sv.mp4 162 0.606:0.706 30
+C1H3 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C1_H3_I1-b8.1C2_sv.mp4 210 0.606:0.706 30
+C2H1 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C2_H1_I4-b4C2_sv.mp4 247 0.650:0.750 29.97002997002997
+C2H2 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C2_H2_I4-b4C2_sv.mp4 242 0.650:0.750 29.97002997002997
+C2H3 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C2_H3_I4-b4C2_sv.mp4 314 0.650:0.750 29.97002997002997
+C3H1 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C3_H1_I1-b6C4H1_sv.mp4 298 0.700:0.800 30
+C3H2 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C3_H2_I1-b6C4H1_sv.mp4 229 0.700:0.800 30
+C3H3 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C3_H3_I1-b6C4H1_sv.mp4 167 0.700:0.800 30
+C4H1 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C4_H1_I1-b5C6_sv.mp4 93 0.660:0.760 30
+C4H2 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C4_H2_I1-b5C6_sv.mp4 141 0.660:0.760 30
+C4H3 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C4_H3_I1-b5C6_sv.mp4 123 0.660:0.760 30
+C5H1 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C5_H1_I2-b5C5_sv.mp4 141 0.700:0.800 30
+C5H2 /tmp/claude-0/s/088234394265/scratchpad/nodk7/sv/nb10_C5_H2_I2-b5C5_sv.mp4 124 0.700:0.800 30

@@ -1,4 +1,4 @@
-# Svenska videoannonser och deras NO/DK-versioner (kontroll 2026-12-20, batch 6 klar 2026-12-26)
+# Svenska videoannonser och deras NO/DK-versioner (kontroll 2026-12-20, batch 7 klar 2026-12-31)
 
 Alla svenska **videoannonser** i Meta i den ordning de laddades upp (annonsgruppens startdatum, sedan C-nummer), med vilken
 svensk film det är och vilken norsk/dansk version som finns. Uppdatera listan efter varje NO/DK-batch och när nya svenska
@@ -38,8 +38,8 @@ börjar, så att sidor och texter hinner göras för marknaden (användaren, 202
 | NO/DK-batch | Svenska annonser |
 |---|---|
 | 6 ✔ klar 2026-12-26 (`leverans/norge_batch6/`, `leverans/danmark_batch6/`) | b4.1 C9 (Maskinrent 7, tvättomaten), b5 C1 (Maskinrent 8, tvättknep), b8.1 C1 video50, b8.1 C2 video52, b8.1 C3 video51, b8.1 C4 video58, b8.1 C5 video57, b9 C1 video60, b9 C2 video63, b9 C3 video61, b9 C4 video64, b9 C5 video62, b9.1 C1 video59, b9.1 C2 video67, b9.1 C3 video65 (Maskinrent video65) |
-| **7** (nästa) | b9.1 C5 video65 (morfar Cooper), b10 C1 H1–H3, b10 C2 H1–H3, b10 C3 H1–H3, b10 C4 H1–H3, b10 C5 H1–H2 |
-| 8 (**egna landningssidor**: batch 11-koncepten) | b10 C5 H3, b11 C1 H1–H3, b11 C2 H1–H3, b11 C3 H1–H3, b11 C4 H1–H3, b11 C5 H1–H2 |
+| 7 ✔ klar 2026-12-31 (`leverans/norge_batch7/`, `leverans/danmark_batch7/`) | b9.1 C5 video65 (morfar Cooper), b10 C1 H1–H3, b10 C2 H1–H3, b10 C3 H1–H3, b10 C4 H1–H3, b10 C5 H1–H2 |
+| **8** (nästa; **egna landningssidor**: batch 11-koncepten) | b10 C5 H3, b11 C1 H1–H3, b11 C2 H1–H3, b11 C3 H1–H3, b11 C4 H1–H3, b11 C5 H1–H2 |
 | 9 (**egna landningssidor** för b11 C5 H3) | b11 C5 H3, b12 C1–C5 (video68, 74, 56, 72, 71), b12.1 C1–C5 (video77, 75, 73, 76, 70), b12.2 C1–C4 (video78, 80, 79, 81) |
 
 Filerna (svensk leverans @ gren): video50, 56, 59, 68, 74, 75 i `leverans/uproot_sv/` @ `claude/funny-rubin-truuco`; video51,
@@ -175,21 +175,21 @@ annonser lanseringssetet redan täcker, Black Friday, K1–K4 och dubbletter. Sk
 | 2026-12-06 | b9.1 C2 | 29.56 | video67 | NO/DK batch 6 C14 |
 | 2026-12-06 | b9.1 C3 | 225.16 | video65 (Maskinrent video65) | NO/DK batch 6 C15 |
 | 2026-12-06 | b9.1 C4 | 432.61 | video57 (samma som b8.1 C5) | dubblett (= NO/DK batch 6 C7) |
-| 2026-12-06 | b9.1 C5 | 363.61 | video65, morfar Cooper | kö |
-| 2026-12-10 | b10 C1 H1 | 282.97 | nb10_C1_H1 | kö |
-| 2026-12-10 | b10 C1 H2 | 281.46 | nb10_C1_H2 | kö |
-| 2026-12-10 | b10 C1 H3 | 283.06 | nb10_C1_H3 | kö |
-| 2026-12-10 | b10 C2 H1 | 226.44 | nb10_C2_H1 | kö |
-| 2026-12-10 | b10 C2 H2 | 226.27 | nb10_C2_H2 | kö |
-| 2026-12-10 | b10 C2 H3 | 228.67 | nb10_C2_H3 | kö |
-| 2026-12-10 | b10 C3 H1 | 188.92 | nb10_C3_H1 | kö |
-| 2026-12-10 | b10 C3 H2 | 186.64 | nb10_C3_H2 | kö |
-| 2026-12-10 | b10 C3 H3 | 184.56 | nb10_C3_H3 | kö |
-| 2026-12-10 | b10 C4 H1 | 109.7 | nb10_C4_H1 | kö |
-| 2026-12-10 | b10 C4 H2 | 111.3 | nb10_C4_H2 | kö |
-| 2026-12-10 | b10 C4 H3 | 110.7 | nb10_C4_H3 | kö |
-| 2026-12-10 | b10 C5 H1 | 53.07 | nb10_C5_H1 | kö |
-| 2026-12-10 | b10 C5 H2 | 52.5 | nb10_C5_H2 | kö |
+| 2026-12-06 | b9.1 C5 | 363.61 | video65, morfar Cooper | NO/DK batch 7 C1 |
+| 2026-12-10 | b10 C1 H1 | 282.97 | nb10_C1_H1 | NO/DK batch 7 C2 |
+| 2026-12-10 | b10 C1 H2 | 281.46 | nb10_C1_H2 | NO/DK batch 7 C3 |
+| 2026-12-10 | b10 C1 H3 | 283.06 | nb10_C1_H3 | NO/DK batch 7 C4 |
+| 2026-12-10 | b10 C2 H1 | 226.44 | nb10_C2_H1 | NO/DK batch 7 C5 |
+| 2026-12-10 | b10 C2 H2 | 226.27 | nb10_C2_H2 | NO/DK batch 7 C6 |
+| 2026-12-10 | b10 C2 H3 | 228.67 | nb10_C2_H3 | NO/DK batch 7 C7 |
+| 2026-12-10 | b10 C3 H1 | 188.92 | nb10_C3_H1 | NO/DK batch 7 C8 |
+| 2026-12-10 | b10 C3 H2 | 186.64 | nb10_C3_H2 | NO/DK batch 7 C9 |
+| 2026-12-10 | b10 C3 H3 | 184.56 | nb10_C3_H3 | NO/DK batch 7 C10 |
+| 2026-12-10 | b10 C4 H1 | 109.7 | nb10_C4_H1 | NO/DK batch 7 C11 |
+| 2026-12-10 | b10 C4 H2 | 111.3 | nb10_C4_H2 | NO/DK batch 7 C12 |
+| 2026-12-10 | b10 C4 H3 | 110.7 | nb10_C4_H3 | NO/DK batch 7 C13 |
+| 2026-12-10 | b10 C5 H1 | 53.07 | nb10_C5_H1 | NO/DK batch 7 C14 |
+| 2026-12-10 | b10 C5 H2 | 52.5 | nb10_C5_H2 | NO/DK batch 7 C15 |
 | 2026-12-10 | b10 C5 H3 | 54.8 | nb10_C5_H3 | kö |
 | 2026-12-14 | b11 C1 H1 | 258.3 | nb11_C1_H1 | kö (**egna landningssidor**) |
 | 2026-12-14 | b11 C1 H2 | 256.62 | nb11_C1_H2 | kö (**egna landningssidor**) |

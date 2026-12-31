@@ -1,0 +1,112 @@
+{
+ "C1": {
+  "no": [
+   "De tre store merkenes maskinrens bygger på det samme billige stoffet, og det biter ikke på hundelukt.",
+   "Dette satt under gummilisten i en vaskemaskin som fikk maskinrens hver måned.",
+   "Før du kjøper ny vaskemaskin fordi vasken lukter hund: Feilen sitter nesten aldri i maskinen."
+  ],
+  "da": [
+   "De tre store mærkers maskinrens bygger alle på det samme billige stof, og det bider slet ikke på hundelugt.",
+   "Det her sad under gummilisten i en vaskemaskine, der fik maskinrens hver måned.",
+   "Før du køber en ny vaskemaskine, fordi vasketøjet lugter af hund: Fejlen sidder næsten aldrig i maskinen."
+  ],
+  "head_no": [
+   "SAMME INNHOLD I ALLE TRE",
+   "UNDER GUMMILISTEN",
+   "IKKE KJØP NY MASKIN ENNÅ"
+  ],
+  "head_da": [
+   "SAMME INDHOLD I ALLE TRE",
+   "UNDER GUMMILISTEN",
+   "KØB IKKE NY MASKINE ENDNU"
+  ]
+ },
+ "C2": {
+  "no": [
+   "Hun kjøpte en ny maskinrens hver eneste måned. Alle sammen var det samme oksygenblekemiddelet, og det biter ikke på hundehår.",
+   "Dette er et halvt års belegg i en vaskemaskin som fikk maskinrens hver eneste måned. Jeg fikk det bort på bare tretti sekunder.",
+   "Lukter håndklærne våt hund allerede dagen etter vask, selv om du kjører maskinrens hver eneste måned? Eieren av denne maskinen hadde akkurat det samme problemet."
+  ],
+  "da": [
+   "Hun købte en ny maskinrens hver eneste måned. Men de var alle sammen det samme iltblegemiddel, og det bider ikke på hundehår.",
+   "Det her er et halvt års belægning i en vaskemaskine, der fik maskinrens hver eneste måned. Jeg fik det væk på bare tredive sekunder.",
+   "Lugter dine håndklæder af våd hund allerede dagen efter vask, selvom du kører maskinrens hver eneste måned? Ejeren af den her vaskemaskine havde faktisk præcis det samme problem som dig."
+  ],
+  "head_no": [
+   "SAMME BLEKEMIDDEL",
+   "ET HALVT ÅRS BELEGG",
+   "LUKTER HÅNDKLEET HUND?"
+  ],
+  "head_da": [
+   "SAMME BLEGEMIDDEL",
+   "ET HALVT ÅRS BELÆGNING",
+   "LUGTER HÅNDKLÆDET AF HUND?"
+  ]
+ },
+ "C3": {
+  "no": [
+   "Nesten hver maskinrens i butikken er oksygenblekemiddel. Det tar såpe og kalk, men ikke hundehår, og derfor sitter dette igjen i maskinen din.",
+   "Trekk unna gummipakningen på vaskemaskinen din i kveld. Ser det slik ut under, sitter lukten i maskinen og ikke i klærne.",
+   "Ni av ti vaskemaskiner jeg åpner i hjem med hund, ser slik ut under gummipakningen."
+  ],
+  "da": [
+   "Næsten alle maskinrens i butikken er bare iltblegemiddel. Det tager sæbe og kalk, men ikke hundehår, og derfor sidder det her stadig inde i din maskine.",
+   "Træk gummilisten tilbage på din vaskemaskine i aften. Ser det sådan ud nedenunder, sidder lugten i maskinen og ikke i tøjet.",
+   "Ni ud af ti vaskemaskiner, som jeg åbner i hjem med hund, ser sådan her ud under gummilisten."
+  ],
+  "head_no": [
+   "BARE BLEKEMIDDEL",
+   "TREKK UNNA GUMMIPAKNINGEN",
+   "9 AV 10 HJEM MED HUND"
+  ],
+  "head_da": [
+   "BARE BLEGEMIDDEL",
+   "TRÆK GUMMILISTEN TILBAGE",
+   "9 UD AF 10 HJEM MED HUND"
+  ]
+ },
+ "C4": {
+  "no": [
+   "Reparatøren sa at maskinen vår bare så ren ut.",
+   "Vi kjørte maskinrens fra butikken hver måned, og maskinen så ren ut.",
+   "Hjemme hos oss har vi to hunder, og vaskemaskinen vår så helt ren ut."
+  ],
+  "da": [
+   "Reparatøren sagde, at vores maskine kun så ren ud.",
+   "Vi kørte maskinrens fra butikken hver eneste måned, og maskinen så ren ud.",
+   "Herhjemme har vi to hunde, og vores vaskemaskine så helt ren ud."
+  ],
+  "head_no": [
+   "«DEN SER BARE REN UT»",
+   "MASKINRENS HVER MÅNED",
+   "TO HUNDER. «REN» MASKIN."
+  ],
+  "head_da": [
+   "»DEN SER BARE REN UD«",
+   "MASKINRENS HVER MÅNED",
+   "TO HUNDE. »REN« MASKINE."
+  ]
+ },
+ "C5": {
+  "no": [
+   "Spør en kjemiker hva som bryter ned dyrehår og hundefett, så får du tre ord:",
+   "Røyter hunden din mye? Da trenger maskinrensen din akkurat disse tre:",
+   "Dyrehår er protein, og derfor biter ikke vanlig maskinrens på det. Det som faktisk biter, heter:"
+  ],
+  "da": [
+   "Spørg en kemiker, hvad der nedbryder dyrehår og hundefedt, så får du tre ord:",
+   "Fælder din hund meget? Så skal din maskinrens have præcis de her tre:",
+   "Dyrehår er protein, og derfor bider almindelig maskinrens ikke på det. Det, der faktisk bider, hedder:"
+  ],
+  "head_no": [
+   "3 ORD Å SE ETTER",
+   "RØYTER HUNDEN?",
+   "DYREHÅR ER PROTEIN"
+  ],
+  "head_da": [
+   "3 ORD AT KIGGE EFTER",
+   "FÆLDER HUNDEN?",
+   "DYREHÅR ER PROTEIN"
+  ]
+ }
+}

@@ -100,3 +100,19 @@ tog slut före den femte, som är rensad med LaMa direkt på källan. Alla är 7
 | `textfri_63_video24.mp4` | GitHub-releasen `video24` | 3:43 | Vmake, sedan LaMa på resterna (4 556 bildrutor) |
 | `textfri_64_video42.mp4` | GitHub-releasen `video42` | 3:03 | LaMa direkt på källan: textpillren (y 794–858 av 1280), hookrutan de första 4,9 s och källans egen textruta nertill vid 2:28–2:30. Maskerna byggs av `../batch16/vm/v42_masks.py` och `v42_masks2.py`. Uproots slutkort ligger kvar sist |
 
+
+## Lagade 2027-01-02 (batch 17)
+
+Två av filerna ovan hade kvar engelska textplattor i korta partier, ofta bara några bildrutor i taget. De syntes som ett
+blink i färdiga annonser. Båda är lagade med LaMa och ersätter de gamla filerna under samma namn:
+
+| Fil | Vad som var kvar | Lagning |
+|---|---|---|
+| `textfri_46_video65_tekniker.mp4` | Textplattor i många korta partier genom hela filmen | LaMa på 437 bildrutor i två omgångar (masker ur OCR av textbandet och vita plattor, `../batch17/tools/bandocr.py`, `boxscan.py`, `mkmasks.py`). Ingen vit platta kvar |
+| `textfri_47_video69.mp4` | Sex korta partier med textplatta. Etikettklippet 2:14,4–2:18,5 hade förvrängd text i mittenrutan efter den gamla rensningen | LaMa på 81 bildrutor. Etikettklippet är ombyggt som en långsam zoom av en ren bildruta (`fixfinal.py`). Kvar: filmens eget slutkort |
+
+Äldre annonser som klippts ur de gamla filerna (till exempel batch 16) kan ha samma korta textblink.
+
+**Inte lagat, undvik:** `textfri_29_video39.mp4` har en engelsk textrest i några bildrutor av flagklippet i diskhon
+(0:02,1–0:02,7) och en textplatta i övertoningen vid 0:56,7–0:57,0. Börja klippen efter 0:02,8 respektive 0:57,0.
+Kör `segocr.py` med `REG=0.04,0.95` på färdiga klipplistor: den läser varje klipp bildruta för bildruta, i hela bilden.

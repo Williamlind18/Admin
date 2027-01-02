@@ -1,0 +1,88 @@
+@num 3
+@slug traden
+@title Tråden
+@iter I1 av b8.1 C5
+@parentkey b8.1C5_video57
+@src textfri_49_video57_danny
+@srcname video57
+@wpm 160
+@h Förälder: Danny (b8.1 C2) på hans andra film, b8.1 C5 (video57). Ryggrad: video57 i filmens egen ordning, nerkortad. Nytt: svaret kommer ur en sluten grupp för reparatörer, och Danny erkänner att han lämnade kunderna tomhänta.
+== HOOKS Jag heter Danny.
+#H1 (pekar på beviset, auktoritet, det oväntade)
+Det här lade en kollega upp i en sluten grupp för oss som lagar tvättmaskiner. | S 156.17 4.1 öppningsbild: en hand öser upp brunt vatten ur maskinen med ett mått
+Kommentarerna handlade inte om sörjan, utan om vad som får bort den. | B textfri_27_video33@338.50 1.97 en reparatör läser på telefonen + B textfri_b5-C2@119.93 2.1 en kollega på telefonens skärm
+Tre reparatörer skrev samma sak. | B textfri_b5.1-C3@156.33 2.6 en tablett hålls upp framför en öppnad maskin
+#H2 (auktoritet mot egen vinning, redan testat, pekar på beviset)
+För ett år sedan slutade jag rekommendera maskinrengörare till hundägare, och det här är skälet. | B video8@97.23 2.97 öppningsbild: grått, grumligt vatten i maskinen + S 144.30 2.6 den smutsiga trumman
+Det sitter kvar vilket märke du än kör. | B textfri_19_video74@139.70 2.8 en påse maskinrengörare öppnas
+Det jag säger i stället fick jag av tre andra reparatörer. | B textfri_19_video74@20.77 1.7 en reparatör arbetar vid en maskin + B textfri_21_video55@30.73 1.7 en reparatör vid en maskin
+#H3 (redan testat med siffra, pekar på beviset, snabb lösning)
+Nitton år som reparatör, och det här fick jag aldrig ut utan att plocka isär maskinen. | B textfri_27_video33@92.60 3.23 öppningsbild: en hand drar upp en tuss hår och sörja ur skummet + S 149.07 2.0 listen med beläggning
+Sen läste jag vad tre kollegor skrev i en sluten grupp. | B textfri_27_video33@338.50 1.97 en reparatör läser på telefonen + B textfri_b5-C2@119.93 1.6 en kollega på telefonens skärm
+Nu går det på en enda körning. | B textfri_50_video72@192.29 2.2 en blank, ren trumma
+== Danny
+Jag heter Danny. | B textfri_b5-C2@7.23 2.0 servicebilen
+Jag kör runt med min servicebil och lagar tvättmaskiner, och det har jag gjort i nitton år. | S 15.83 1.7 maskinen bakifrån med panelen av + B textfri_61_video65_cooper@42.08 1.6 reparatören undersöker en maskin + S 19.77 1.7 reparatörerna arbetar vid maskinen
+Nästan varje samtal handlar om samma sak, särskilt från hem med husdjur. | B textfri_61_video65_cooper@310.58 2.1 samtalet + B textfri_05_mr9tvattstuga@134.17 2.9 hundarna hemma i sin bädd
+Tvätten luktar unket, och de har testat allt. | B textfri_b3-C3@25.25 1.8 hon luktar på tvätten framför maskinrengörarna + B textfri_30_video52@16.33 1.7 hon luktar på tvätten och grimaserar
+Nio gånger av tio är det inget fel på maskinen. | S 29.47 1.6 mannen vid maskinen, nöjd + B textfri_b3-C3@3.90 1.6 reparatören med huvudet i maskinen, kunden ser på
+Problemet är något de aldrig har sett. | S 40.47 2.26 den smutsiga yttertrumman
+== bakom trumman
+Bakom trumman finns ett slutet utrymme som du inte kan se. | S 44.33 4.1 springan mellan trumman och höljet
+Vattnet rinner igenom där vid varje tvätt. | B textfri_61_video65_cooper@35.11 2.2 vatten rinner i glappet mellan trummorna
+Med tiden fastnar tvättmedelsrester, sköljmedel, kalk och djurhår på ytorna där inne. | B textfri_06_video34@30.70 2.0 sköljmedel hälls över tvätten + B textfri_36_video15_A3C4@58.33 2.0 ränder av beläggning vid gummilisten + S 146.90 1.8 hår och hinna i närbild
+Håren är täckta av hudfett, som fångar ännu mer. | S 57.77 1.6 handen drar ut en tuss hår och sörja + B textfri_47_video69@53.37 1.8 en hand drar ut en hårtova ur trumman
+Varje tvätt sköljer över beläggningen och tar med sig små partiklar tillbaka in i kläderna. | S 71.30 2.2 grått vatten med skum + S 74.23 3.2 tvätten i trumman
+Det är därifrån lukten kommer, inte från tvätten. | S 82.47 2.13 en hand öser upp brunt vatten
+== allt du har testat
+Och inget av det du har testat är gjort för att bryta ner det. | B textfri_61_video65_cooper@187.70 1.7 hyllan med medel ovanför maskinerna + S 90.07 1.9 handen drar undan listen, sörja
+Maskinrengörarna på hyllan har nästan alla samma aktiva ämne, och det är syreblekmedel. | B textfri_61_video65_cooper@192.95 1.9 två kartonger maskinrengörare i händerna + B textfri_47_video69@134.47 3.9 etiketterna, syreblekmedlet inringat
+Det tar tvålrester och kalk, men det kan inte bryta ner protein. | S 118.83 3.87 trumman
+Och djurhår är protein. | S 160.83 2.54 hårtussen
+Ättika är en svag syra, och bikarbonat rinner bara förbi. | B textfri_b4-C2@96.23 1.7 ättikan hålls upp + B video19@43.14 1.5 ättika hälls i tvättmedelsfacket + M huskurer baking soda poured into a washing machine
+Maskinens rengöringsprogram är varmt vatten som rinner samma väg. | B textfri_47_video69@32.14 2.0 vredet med rengöringsprogrammet + S 174.53 2.1 mörkt vatten och skum bakom luckan
+Så lukten försvinner i en dag eller två, och sen är den tillbaka. | S 193.27 1.6 hon luktar på tvätten + B textfri_b3-C3@19.06 2.0 hon luktar på de mörka kläderna och grimaserar
+Inte för att du gjorde fel, utan för att inget av det var gjort för det här. | S 198.20 2.1 listen med sörja + S 200.47 2.0 hårtussen
+== tomhänt
+I flera år visste jag allt det här, utan att ha något svar att ge folk. | S 206.73 4.0 teknikern arbetar vid maskinen
+Jag kunde skruva av panelen och visa exakt var lukten kom ifrån. | B textfri_44_video59@179.78 2.1 panelen skruvas av + S 184.60 1.9 listen med beläggning
+Sen tog jag betalt och lämnade dem tomhänta. | B textfri_61_video65_cooper@254.04 2.8 reparatören hos kunden vid maskinen
+Det har alltid stört mig. | S 213.83 2.4 teknikern arbetar
+== tråden
+För ungefär ett år sedan satt jag en kväll i en sluten grupp på Facebook. | S 218.23 4.6 mannen i mörkret, upplyst av telefonen
+Bara reparatörer, killar som jobbar med de här maskinerna varje dag. | B textfri_b5-C2@114.63 2.0 en reparatör vid en isärplockad maskin + B textfri_b3.1-C8@28.73 2.1 en reparatör öppnar en maskin på uppfarten
+Någon lade upp en bild på en frontmatare som han plockat isär åt en hundägare. | T 225.93 234.30
+Beläggning i hela springan, inget jag inte sett tusen gånger. | T 225.93 234.30
+Men kommentarerna handlade inte om beläggningen, utan om vad som får bort den. | S 171.27 3.2 listen med beläggning
+Tre olika reparatörer skrev samma sak: en enzymtablett från ett litet svenskt företag. | S 234.30 6.8 kommentarstråden (täcks av det svenska kortet)
+== tre enzymer
+De skrev att den har tre enzymer som gör var sitt jobb. | T 251.87 263.50
+Alfa-amylas löser upp hinnan av tvättmedel och sköljmedel som håller fast allt. | T 251.87 263.50
+Proteas bryter ner proteinet i djurhåren, så att de spolas ut i stället för att sitta kvar. | S 263.50 5.3 animationen av enzymerna
+Och lipas tar bort fettet som luktbakterierna lever av. | S 287.20 3.5 skummet
+Utan mat slutar lukten komma tillbaka. | S 297.07 2.7 animationen av maskinen
+Jag var skeptisk, för jag har testat allt på marknaden. | S 306.20 2.73 butikshyllan med maskinrengörare
+Men inget av det hade de här tre. | S 312.37 2.16 bilderna från kundernas maskiner
+== det värsta fallet
+Så jag beställde en kartong samma kväll och gav den till det värsta fallet på min lista. | S 316.53 2.1 kartongerna + S 322.07 2.6 mannen i verkstaden
+En kvinna med två huskies, som jag redan hade besökt tre gånger för samma lukt. | B textfri_50_video72@14.30 1.9 kvinnan med huskyn i dörren + B textfri_50_video72@27.19 1.6 två huskies i soffan + S 320.47 1.6 hennes maskin
+Hon ringde fem dagar senare. | S 326.03 1.7 kvinnan i telefon vid fönstret
+Handdukarna luktade ingenting, inte ens hundhanddukarna. | B textfri_61_video65_cooper@212.84 1.7 hon luktar på handduken och ler + S 327.73 2.4 kvinnan luktar på filten och ler
+Jag åkte dit och skruvade av panelen själv. | B textfri_b3.1-C8@12.07 1.7 panelen tas av + S 335.23 1.6 trumman inifrån
+Beläggningen var nästan helt nedbruten, utan att jag hade rört maskinen. | S 338.30 2.7 den blanka trumman + B textfri_50_video72@192.29 1.8 en blank, ren trumma
+En tablett klarade det som inget jag rekommenderat på nitton år ens hade rubbat. | S 344.87 1.6 mannen talar + S 347.87 3.5 maskinens lucka öppnas
+== systern
+Huskykvinnan berättade för sin syster, som har en golden retriever. | S 357.43 1.7 flickan kramar golden retrievern + B textfri_b1-C3@252.73 2.3 flickan går med golden retrievern
+Där luktade det så illa att de hade slutat tvätta hundbäddarna i maskinen. | S 360.47 2.9 kvinnan vid maskinen + S 364.60 1.6 den igensatta insatsen
+En vecka senare fick jag en bild på barnen, sovande på nytvättade filtar med hunden mellan sig. | S 366.20 2.9 kvinnan tittar i telefonen + S 369.23 1.97 barnet sover under filten med hunden
+Hon skrev: första gången de inte luktar blöt hund. | B textfri_27_video33@343.4 4.5 fotot på barnen och hunden, meddelandet på svenska
+Sedan dess har jag alltid en kartong i bilen. | S 404.77 1.93 tabletten i handen över kartongen
+== tabletten och erbjudandet
+Tabletten heter Maskinrent och kommer från svenska Norrtvätt. | S 418.37 2.4 kartongen öppnas + S 421.53 1.9 kartongen framför trumman
+Den är gjord för hem med husdjur. | B textfri_03_vsltvattomat@307.40 1.87 två hundar i soffan
+En tablett i tom trumma och ett varmt program, en gång i månaden. | S 423.57 3.03 tabletten hålls över trumman + M tablett_i_trumma a cleaning tablet dropped into an empty washing machine drum
+Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
+Det blir ungefär tjugo kronor per tablett. | OFFER
+Du har trettio dagars pengarna-tillbaka-garanti. | OFFER
+Funkar det inte skickar du bara tillbaka det. | OFFER
+Jag fick tipset av tre kollegor, nu har du fått det av mig. Klicka på länken. | S 412.67 1.66 hon ler med den rena handduken + S 414.33 1.9 tvätten tas ur maskinen + S 426.97 3.0 den rena trumman

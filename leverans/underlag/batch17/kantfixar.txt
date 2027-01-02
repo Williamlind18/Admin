@@ -10,3 +10,23 @@ c1 textfri_27_video33 254.44 254.52 2 rutor ur klippet före (fixedge2: klippet 
 c1 textfri_10_video45 172.40 172.40 slutet flyttat till 176.37 (infälld bild försvinner 176.40)
 c1 textfri_b3-C3 18.19 19.06 hoppklipp 0,8 s in i klippet
 c1 textfri_b3.1-C8 163.77 164.27 inzoomning 0,5 s in i klippet
+c2 textfri_47_video69 32.14 32.37 6 rutor ur klippet före
+c2 textfri_61_video65_cooper 201.49 201.56 1 ruta ur klippet före
+c2 textfri_46_video65_tekniker 100.54 100.80 7 rutor ur klippet före
+c2 textfri_46_video65_tekniker 120.92 121.15 6 rutor ur klippet före
+c2 textfri_b3-C3 3.97 4.23 7 rutor ur klippet före
+c2 textfri_27_video33 254.44 254.52 2 rutor ur klippet före
+c3 textfri_b3-C3 3.97 4.23 7 rutor ur klippet före
+c3 textfri_27_video33 254.44 254.52 2 rutor ur klippet före
+c3 textfri_47_video69 32.14 32.37 6 rutor ur klippet före
+c3 textfri_61_video65_cooper 254.11 254.31 4 rutor ur klippet före
+c3 textfri_49_video57_danny 229.24 229.31 1 ruta ur klippet före
+c3 textfri_49_video57_danny 251.94 252.07 3 rutor ur klippet före
+c3 textfri_49_video57_danny 306.27 306.47 5 rutor ur klippet före
+c3 textfri_b5.1-C3 31.00 31.07 1 ruta ur klippet före
+c3 textfri_49_video57_danny 312.44 312.57 3 rutor ur klippet före
+c3 textfri_06_video34 91.17 91.44 börjar i vitt
+c4 textfri_07_video36 12.67 12.74 2 rutor ur klippet före
+c4 textfri_07_video36 51.25 51.30 1 svartvit ruta efter skylten
+c4 textfri_07_video36 74.04 74.31 8 rutor ur klippet före
+c4 textfri_07_video36 105.44 105.64 6 rutor ur klippet före

@@ -1,0 +1,66 @@
+@num 4
+@slug tre-rad
+@title Tre råd
+@iter I1 av b5 C4
+@parentkey b5C4_video36
+@src textfri_07_video36
+@srcname video36
+@wpm 160
+@h Förälder: b5 C4 "tre misstag" (video36). Ryggrad: video36 i filmens ordning. Nytt: misstagen blir reparatörens egna tre råd som han har slutat ge. Skyltarna RÅD 1–3 läggs som egna skyltar; filmens MISSTAG-skyltar (0:17,5, 0:34,7, 0:50,6) används inte.
+== HOOKS Jag har lagat tvättmaskiner i nitton år.
+#H1 (redan testat med siffra, pekar på beviset, bekännelsen)
+Tre råd gav jag till alla hundägare i nitton år, och det här kom ut ur deras tvättmaskiner ändå. | B textfri_47_video69@144.77 3.5 öppningsbild: brunt, skummigt slem rinner ut över den vita ytan + B textfri_49_video57_danny@171.27 2.9 listen med beläggning
+Varmare tvätt, ättika och butikens tabletter. | B textfri_44_video59@23.94 1.8 vredet vrids upp + B textfri_19_video74@139.70 1.8 en påse maskinrengörare öppnas
+Jag har slutat ge alla tre. | B textfri_49_video57_danny@322.07 2.1 reparatören ser in i kameran
+#H2 (pekar på beviset, redan testat, auktoritet mot egen vinning)
+Det här sitter kvar i tvättmaskinen fast du gör precis som reparatören sa. | B textfri_27_video33@137.20 3.0 öppningsbild: brunt vatten med skum i maskinen + B textfri_49_video57_danny@149.07 1.6 listen med beläggning
+Jag vet, för det var jag som sa det. | B textfri_49_video57_danny@322.07 2.5 reparatören ser in i kameran
+Här är tre råd jag har slutat ge. | B textfri_61_video65_cooper@42.08 2.7 en reparatör vid en öppnad maskin
+#H3 (redan testat, pekar på beviset, snabb lösning)
+Ättika, nittio grader och en tablett från butiken, och det här kom ut ur tvättmaskinen ändå. | B textfri_11_video40@348.93 3.5 öppningsbild: mörkbrunt vatten i trumman + B textfri_49_video57_danny@171.27 2.5 listen med beläggning
+Det var mina råd, i nitton år. | B textfri_49_video57_danny@322.07 2.6 reparatören ser in i kameran
+Det som fick ut det tog en enda körning. | B textfri_b5.1-C3@156.33 2.9 en tablett hålls upp vid en tom trumma
+== vem jag är
+Jag har lagat tvättmaskiner i nitton år. | S 6.10 1.5 reparatören plockar isär en maskin i verkstaden + B textfri_21_video55@30.73 1.5 en reparatör lagar en maskin
+Nästan alla som ringer om unken tvätt har husdjur. | S 14.43 1.7 tvätten i trumman, lukten som ett grönt dis + B textfri_05_mr9tvattstuga@134.17 1.8 hundarna hemma i sin bädd
+Och i alla år gav jag dem samma tre råd. | B textfri_30_video52@114.20 2.9 kund och reparatör vid maskinen
+Inget av dem hjälpte, och i dag vet jag varför. | S 18.07 1.83 hon luktar på plagget och ser uppgiven ut + B textfri_30_video52@16.33 1.6 hon luktar på tvätten och grimaserar
+== råd ett
+Råd ett: byt tvättmedel och tvätta varmare. | B textfri_27_video33@9.97 2.0 tvättmedel hälls i maskinen + B video7@75.47 2.0 en knapp trycks in, displayen lyser
+Det lät klokt, men lukten kom aldrig från tvätten. | B textfri_b3-C3@25.25 1.8 hon luktar på tvätten framför maskinrengörarna + B textfri_49_video57_danny@190.90 1.8 hon luktar på tvätten och grimaserar
+Bakom trumman finns ett slutet utrymme där vattnet rinner. | S 21.43 1.57 trumman i genomskärning + B textfri_61_video65_cooper@35.11 2.2 vatten rinner i glappet mellan trummorna
+Där fastnar tvättmedel, mjäll och fettiga djurhår som drar till sig mer smuts. | S 23.97 2.0 maskinen med panelen av + S 26.17 1.8 hår mot trummans kant + S 28.07 1.6 beläggningen
+Varje tvätt för det tillbaka in i kläderna. | B textfri_49_video57_danny@74.23 2.8 tvätten i trumman
+Det är inte tvätten som luktar, det är maskinen. | S 12.60 1.7 maskinens lucka + S 49.00 1.5 maskinen täckt av beläggning
+== råd två
+Råd två: ättika, bikarbonat och maskinens rengöringsprogram. | B textfri_b4-C2@96.23 1.7 ättika och bikarbonat hålls upp + B textfri_47_video69@32.37 3.5 vredet med rengöringsprogrammet
+Ättikan blir för utspädd för att göra nytta. | S 38.37 2.2 ättikan hälls i maskinen
+Bikarbonat rinner bara förbi. | B textfri_47_video69@67.97 2.3 gummilisten dras undan: mögel och slem
+Och rengöringsprogrammet är bara varmt vatten. | B textfri_05_mr9tvattstuga@68.23 2.9 varmt vatten fylls på i en tom maskin
+De når smutsen, men bryter inte ner den. | S 46.10 2.9 den bruna baljan med beläggning
+== råd tre
+Råd tre: köp en maskinrengörare i butiken. | B textfri_b5.1-C3@31.07 1.7 butikshyllan med maskinrengörare + S 51.25 2.3 kartongerna i hyllan
+Alla är syrebaserat blekmedel, gjort för kalk och tvålrester. | B textfri_47_video69@134.47 4.0 etiketterna, syreblekmedlet inringat
+Men djurhår är protein, och blekmedel biter varken på protein eller fett. | B textfri_49_video57_danny@146.90 1.8 hår i närbild + S 61.80 1.6 pulvret över håren + S 65.53 1.87 beläggningen i närbild
+Lukten försvinner en dag, sen är den tillbaka. | B textfri_b3-C3@19.06 1.7 hon luktar på de mörka kläderna + B textfri_49_video57_danny@193.27 1.6 hon luktar på tvätten vid maskinen
+Kunderna gjorde som jag sa och fick ringa igen. | B textfri_61_video65_cooper@310.58 1.5 samtalet + B textfri_49_video57_danny@326.03 1.5 kvinnan i telefon vid fönstret
+Det var inte de som gjorde fel. | S 67.40 1.73 en hand håller upp den igensatta delen
+== enzymerna
+Det enda som bryter ner protein och fett är enzymer. | S 71.23 1.9 vattnet i maskinen + S 100.43 1.9 enzymerna (animation)
+Samma sort togs fram av NASA, för på rymdstationen kan ingen plocka isär rören. | S 73.97 1.9 astronauten på rymdstationen + S 78.77 1.6 mikroskopbilden + S 81.07 2.1 astronauten vrider ur handduken
+I din maskin gör tre enzymer jobbet. | S 94.37 2.66 animationen
+Alfa-amylas löser upp hinnan mot trumman, så att smutsen under kommer fram. | S 86.27 2.8 animationen av alfa-amylas + S 89.53 1.7 bakterierna (animation)
+Proteas bryter ner proteinet i djurhåren, så att de äntligen spolas ut. | S 91.23 3.1 animationen med skylten PROTEAS + B textfri_36_video15_A3C4@105.20 1.9 enzymerna (animation)
+Och lipas tar bort fettet som luktbakterierna lever av. | S 97.03 3.4 animationen med skylten LIPAS
+== det nya rådet
+Så nu ger jag ett enda råd. | B textfri_49_video57_danny@202.87 2.1 reparatören håller upp en tablett
+En enzymtablett i tom trumma och ett varmt program, en gång i månaden. | S 121.53 1.6 tabletten läggs i trumman + S 123.67 1.5 trumman + B textfri_47_video69@206.10 1.6 handen trycker på panelen
+Första maskinen jag körde den i lämnade svart vatten efter sig. | B textfri_10_video45@6.10 1.8 svart vatten ur slangen + B textfri_29_video39@58.60 1.8 smutsvatten ur slang eller avlopp
+Sedan dess har ingen av dem behövt ringa mig om lukten. | S 105.37 1.9 hon luktar på filten och ler + B textfri_61_video65_cooper@212.84 1.7 hon luktar på handduken och ler
+Tabletten heter Maskinrent och kommer från svenska Norrtvätt. | B video19@55.27 2.1 tabletten i handen + B textfri_44_video59@182.94 2.0 tabletten hålls vid trumman
+Den är framtagen för hem med husdjur, och över femtontusen kunder har testat den. | B textfri_47_video69@40.67 2.7 hunden tittar in i trumman + B textfri_30_video52@100.33 2.4 huskyn i maskinen
+== erbjudandet
+Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
+Det blir ungefär tjugo kronor per tablett. | OFFER
+Du har trettio dagars pengarna-tillbaka-garanti. | OFFER
+Tre råd mindre, en tablett i månaden. Klicka på länken. | B textfri_b3-C3@145.37 1.8 en hand håller upp tabletten + B textfri_50_video72@192.29 1.8 en blank, ren trumma + B textfri_b1-C3@250.23 1.9 tabletten i handen

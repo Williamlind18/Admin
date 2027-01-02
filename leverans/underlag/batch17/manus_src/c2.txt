@@ -29,7 +29,7 @@ Hon hade gjort det manualen säger och kört rengöringsprogrammet varje månad.
 Maskinen blinkade själv när det var dags. | B textfri_44_video59@23.94 2.46 vredet vrids, lamporna lyser
 Nu tänkte hon köpa en ny för sjutusen kronor. | S 22.29 1.7 trumman inifrån + B textfri_27_video33@292.27 1.6 en vit maskin i tvättstugan
 == jag öppnar den
-Så jag tog den. | S 20.52 1.77 mannen med maskinen på uppfarten
+Så jag tog den. | B textfri_b5-C2@7.23 2.0 servicebilen kör i väg
 Men i stället för att skrota den öppnar jag den, så att du får se vad programmet lämnade kvar. | B textfri_b3.1-C8@28.73 2.6 han öppnar maskinen (ren kopia av video65 0:28,9) + S 26.33 2.5 handsken mot yttertrumman
 Först tar vi av panelen. | S 32.80 2.37 han lyfter ur trumpaketet
 Det här är yttertrumman, bakom trumman som snurrar. | S 37.34 4.9 yttertrumman på uppfarten, täckt av beläggning

@@ -1,0 +1,87 @@
+@num 2
+@slug knappen
+@title Knappen
+@iter I1 av b9.1 C3
+@parentkey b9.1C3_video65
+@src textfri_46_video65_tekniker
+@srcname video65
+@wpm 160
+@h Förälder: berättelsen från b4 C2 på filmen från b9.1 C3 (video65). Ryggrad: video65 i filmens egen ordning. Nytt: maskinens eget rengöringsprogram är det hon redan har testat.
+== HOOKS Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen.
+#H1 (pekar på beviset, kundfall, pengarna, redan testat)
+Det här var det enda som var fel på tvättmaskinen hon tänkte byta ut för sjutusen kronor. | B textfri_36_video15_A3C4@69.5 3.6 öppningsbild: en hand lyfter ut ett filter fullt av brun sörja + S 84.32 1.67 tvättmedelsfacket täckt av beläggning
+Hon hade kört maskinens rengöringsprogram varje månad. | B textfri_47_video69@32.07 3.5 vredet med rengöringsprogrammet, ett finger trycker på knappen
+Jag fick ut det på en enda körning. | S 107.88 1.8 slangen tömmer brunt vatten i en balja
+#H2 (redan testat med siffra, pekar på beviset, snabb lösning)
+Rengöringsprogrammet varje månad i tre år, och det här kom ut ur tvättmaskinen ändå. | B video7@54.43 3.47 öppningsbild: skummigt brunt vatten bakom luckans glas + S 95.36 2.14 en hand öser upp det smutsiga vattnet
+Programmet är bara varmt vatten. | B textfri_47_video69@32.07 2.3 vredet med rengöringsprogrammet, ett finger trycker på knappen
+En tablett för tjugo kronor tog det på en enda körning. | S 120.85 2.2 en hand håller upp tabletten + S 107.88 1.7 slangen tömmer brunt vatten i en balja
+#H3 (auktoritet mot egen vinning, pekar på beviset, redan testat)
+Köp inte en ny tvättmaskin för att den gamla luktar, titta på det här först. | B textfri_11_video40@175.07 3.2 öppningsbild: grått vatten med bubblor mot trumman + S 84.32 1.6 tvättmedelsfacket täckt av beläggning
+Det satt kvar efter tre år med maskinens eget rengöringsprogram. | B textfri_47_video69@32.07 4.2 vredet med rengöringsprogrammet, ett finger trycker på knappen
+Jag fick ut det på en enda körning. | S 95.36 2.14 en hand öser upp det smutsiga vattnet
+== kunden
+Jag har lagat tvättmaskiner i nitton år och plockat isär över tusen. | S 8.68 1.6 mannen vid maskinen på uppfarten + S 10.54 1.5 han öppnar luckan + S 12.25 1.6 han böjer sig över maskinen
+Förra månaden bad en kund mig hämta hennes och skrota den. | B textfri_61_video65_cooper@106.92 3.7 kunden pratar med reparatören vid maskinen
+Den var bara tre år, men allt hon tvättade luktade unket. | B textfri_36_video15_A3C4@41.60 2.2 fingrar drar undan gummilisten, svart av beläggning + B textfri_30_video52@16.33 2.1 hon luktar på tvätten och grimaserar
+Handdukar, barnens kläder, hundens filtar. | B textfri_11_video40@48.53 1.8 en vit handduk i närbild + B textfri_05_mr9tvattstuga@139.73 1.9 ett barn och en hund på en filt
+Hon hade gjort det manualen säger och kört rengöringsprogrammet varje månad. | B video7@75.47 1.6 ett finger trycker på knappen, displayen lyser + B textfri_47_video69@206.10 1.6 handen trycker på panelen + B textfri_47_video69@9.70 1.6 handen pekar på maskinen, displayen lyser
+Maskinen blinkade själv när det var dags. | B textfri_44_video59@23.94 2.46 vredet vrids, lamporna lyser
+Nu tänkte hon köpa en ny för sjutusen kronor. | S 22.29 1.7 trumman inifrån + B textfri_27_video33@292.27 1.6 en vit maskin i tvättstugan
+== jag öppnar den
+Så jag tog den. | S 20.52 1.77 mannen med maskinen på uppfarten
+Men i stället för att skrota den öppnar jag den, så att du får se vad programmet lämnade kvar. | B textfri_b3.1-C8@28.73 2.6 han öppnar maskinen (ren kopia av video65 0:28,9) + S 26.33 2.5 handsken mot yttertrumman
+Först tar vi av panelen. | S 32.80 2.37 han lyfter ur trumpaketet
+Det här är yttertrumman, bakom trumman som snurrar. | S 37.34 4.9 yttertrumman på uppfarten, täckt av beläggning
+Varje tvätt skickar vatten genom glappet mellan dem. | S 43.91 1.6 trumkorset + B textfri_61_video65_cooper@35.11 1.7 vatten rinner i glappet mellan trummorna
+Ingen svamp når hit, och det är förseglat redan på fabriken. | S 47.28 1.97 trumman med beläggningen + B textfri_19_video74@123.50 2.0 fabriken där maskinerna sätts ihop
+== vad som växer där
+I ett hem med husdjur händer det här. | B textfri_05_mr9tvattstuga@134.17 2.7 en hund i sin bädd
+Tvättmedel och sköljmedel lämnar en kladdig hinna överallt. | B textfri_06_video34@30.70 1.6 sköljmedel hälls över tvätten + S 50.22 1.5 yttertrummans ytor med hinnan + S 53.09 1.5 listen med hinnan
+Djurhår fastnar i hinnan och släpper aldrig. | S 55.06 1.6 trumkorset med hår + S 57.66 1.7 en blå trasa dras över ytan och blir full av hår
+Mjäll och hudfett lägger sig ovanpå, och sen flyttar bakterierna in. | B textfri_19_video74@133.30 2.3 mikroskopbild av celler + B video7@185.97 2.5 bakterier i färg
+Ser du det brunaktiga lagret som täcker allt? | S 67.40 2.74 yttertrumman, brun av beläggning
+Det är inte smuts, det är en sköld som kolonin har byggt över sig själv. | T 70.14 77.94
+Den har överlevt varenda tvätt. | T 70.14 77.94
+== knappen
+Och här är det som fick mig. | B textfri_b3-C3@3.90 1.93 teknikern med huvudet i maskinen, kunden ser på
+Rengöringsprogrammet hon körde varje månad är bara varmt vatten. | B textfri_05_mr9tvattstuga@68.23 2.4 varmt vatten fylls på i en tom maskin + B textfri_50_video72@74.69 2.0 vatten bakom luckans glas
+Det är som att skölja en flottig stekpanna utan diskmedel. | B textfri_27_video33@119.90 1.87 vattnet skvalpar bakom glaset + B textfri_49_video57_danny@171.27 2.1 vattnet skummar i trumman
+Värme rubbar inte den här skölden, den trivs i varmt och fuktigt. | T 80.78 84.32 den smutsiga listen hålls upp, vattnet med flagor
+== butikens medel
+När programmet inte hjälpte fyllde hon skåpet ovanför maskinen. | B textfri_61_video65_cooper@187.70 2.0 hyllan med medel ovanför maskinerna + S 88.92 2.2 mannen i tvättstugan, hyllan med medel bakom honom
+Maskinrengörare, ättika, bikarbonat, allt man ska använda. | S 93.69 1.6 han håller upp medlen + B textfri_61_video65_cooper@192.95 1.6 två kartonger maskinrengörare i händerna + B textfri_19_video74@139.70 1.5 en påse maskinrengörare öppnas
+Kolla etiketterna, så ser du att nästan alla bygger på syrebaserat blekmedel. | B textfri_47_video69@134.40 3.4 etiketterna, syreblekmedlet inringat + S 100.47 1.7 kartongen med maskinrengörare
+Det tar kalk och tvålrester, men inte en hinna av protein och fett. | B textfri_36_video15_A3C4@58.33 2.3 ränder av beläggning vid gummilisten + B textfri_49_video57_danny@146.90 1.8 hår och hinna i närbild
+Så månad efter månad sköljde allt över skölden och lämnade kolonin kvar. | S 114.35 1.7 filtret spolas + B textfri_21_video55@69.40 1.8 trumbottnen täckt av brun beläggning + M trumma_smuts dirty brown residue inside a washing machine drum
+Det var inte hennes fel, hon gjorde precis det manualen och kartongerna sa. | B textfri_27_video33@63.10 1.6 hon fyller maskinen med tvätt + B textfri_11_video40@115.20 1.6 bruksanvisningen på kartongens baksida + S 117.88 1.6 trumman
+== testet
+Det som bryter isär beläggningen är varken värme eller blekmedel. | S 125.93 2.2 handsken torkar av ytan + S 134.74 1.7 den smutsiga ytan
+Det är enzymer. | B textfri_b3-C3@145.37 1.9 en hand håller upp tabletten
+De sköljer inte över lagret, de bryter ner det bit för bit. | S 129.43 2.0 tabletten läggs i maskinen + B textfri_61_video65_cooper@239.32 2.4 enzymerna bryter ner lagret (animation)
+Så jag gjorde ett test på just den här maskinen. | B textfri_b3.1-C8@0.07 1.7 maskinens baksida på uppfarten + S 141.11 1.5 han visar tabletten vid maskinen
+En enzymtablett och ett varmt program. | B textfri_44_video59@182.94 1.9 tabletten hålls vid trumman
+Inget annat. | S 143.78 1.6 han startar maskinen
+== medan den gick
+Medan den gick hände det här där inne. | S 146.88 3.04 vattnet forsar över den smutsiga yttertrumman
+Amylas löser upp den kladdiga hinnan som håller ihop allt. | S 149.92 3.2 en handske mot yttertrumman
+Proteas tar proteinet, alltså djurhåren. | S 153.12 3.17 hår och smuts som släpper
+Och lipas tar fettet som bakterierna lever av. | S 157.46 1.6 mannen håller upp en mugg med brunt vatten + B textfri_19_video74@64.00 1.6 bakterierna (animation)
+Ett blottar, ett förstör och ett svälter ut resten. | B textfri_36_video15_A3C4@105.20 2.1 enzymerna (animation) + B textfri_30_video52@209.13 2.1 enzymerna på metallytan (animation)
+Kolla nu vad som kom ut i avloppsvattnet. | S 164.46 2.5 slangen tömmer hårigt vatten i en vit hink
+Tre års beläggning, som rengöringsprogrammet aldrig rörde. | S 168.07 1.6 hinken med det bruna vattnet + B textfri_47_video69@53.37 2.6 en hand drar ut en hårtova ur trumman
+== titta nu
+Så jag öppnade den igen för att se själv. | T 169.74 178.98
+Samma panel, samma yttertrumma. | T 169.74 178.98
+Titta nu. | S 179.38 2.0 den rena, vita yttertrumman
+Maskinen hon ville skrota körde jag tillbaka till henne. | B textfri_61_video65_cooper@254.04 2.2 reparatören hos kunden vid maskinen
+Hon tvättade handdukar, ringde dagen efter och sa att de inte luktade något alls. | B textfri_b5-C2@150.60 1.6 ren vit tvätt i korgen + B textfri_61_video65_cooper@212.84 1.7 kunden luktar på handduken och ler + S 186.59 1.7 en kvinna med en vit handduk ler
+Första gången på tre år. | S 198.06 2.2 den rena ytan
+Hon trodde att maskinen var död, men det var aldrig fel på den. | S 191.52 3.9 filtret dras ut, rent
+== tabletten och erbjudandet
+Nu lägger hon i en tablett varje gång maskinen blinkar. | B video19@55.27 1.9 tabletten i handen över maskinen + B textfri_b5.1-C3@156.33 1.7 tabletten läggs i maskinen
+Tabletten heter Maskinrent och kommer från Norrtvätt, ett litet svenskt företag. | S 203.27 2.0 mannen håller kartongerna + S 209.04 1.9 mannen i tvättstugan med kartongen + S 211.54 1.6 kartongen i närbild
+Just nu får du fyra paket för priset av två, med fri frakt. | OFFER
+Det blir ungefär tjugo kronor per tablett, mot sjutusen för en ny maskin. | OFFER
+Du har trettio dagars pengarna-tillbaka-garanti. | OFFER
+Så innan du köper en ny maskin, tänk på vad som satt bakom panelen. Klicka på länken. | S 213.65 1.6 vattnet skummar i trumman + S 216.58 1.9 en kvinna pekar på det bruna vattnet bakom luckan + S 218.75 1.6 trumpaketet på uppfarten + S 220.39 1.7 trumpaketet på uppfarten

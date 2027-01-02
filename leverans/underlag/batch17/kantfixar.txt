@@ -1,0 +1,12 @@
+# Batch 17: klippstarter som flyttats i de låsta listorna (final/segs16_H*.json) efter edgescan4.py.
+# Format: koncept källa gammal_start ny_start [anm]
+c1 textfri_61_video65_cooper 18.54 18.80 5 rutor ur klippet före
+c1 textfri_b3-C3 25.00 25.25 7 rutor ur klippet före
+c1 textfri_50_video72 192.11 192.29 4 rutor ur klippet före
+c1 textfri_b1-C3 6.34 6.59 7 rutor ur klippet före
+c1 textfri_61_video65_cooper 310.49 310.58 delad bild glider in
+c1 textfri_b3-C3 18.07 18.19 3 rutor ur klippet före
+c1 textfri_27_video33 254.44 254.52 2 rutor ur klippet före (fixedge2: klippet före ligger kvar 0,06 s längre)
+c1 textfri_10_video45 172.40 172.40 slutet flyttat till 176.37 (infälld bild försvinner 176.40)
+c1 textfri_b3-C3 18.19 19.06 hoppklipp 0,8 s in i klippet
+c1 textfri_b3.1-C8 163.77 164.27 inzoomning 0,5 s in i klippet

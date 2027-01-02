@@ -5,10 +5,13 @@
   breakeven, CPA or ROAS calculation, use revenue as the customer pays it and never deduct 25 % VAT. Ark's own
   numbers (VAT mode off) are the basis. Put this rule in the prompt of every subagent or workflow agent that
   does money math.
-- **Always deduct the agency fee** when we calculate profit ourselves (user, 2026-12-09). The agency account
-  (Norrtvatt 1) charges a percentage of its ad spend; the rate stays out of this public repo, so ask the user if
-  you don't have it. Deduct rate x that account's spend (not a share of profit), and raise breakeven ROAS and
-  lower max CPA to match. Don't add the fee to Ark as a cost: Ark's profit stays without it.
+- **Deduct the agency fee only for the store's overall profit** (user, 2027-01-02; replaces the rule from
+  2026-12-09). When we analyse ads, ad sets, campaigns, batches or floors, never deduct the fee: use Ark's profit
+  as it is, and Ark's own breakeven ROAS and max CPA. Deduct it only when we analyse the store's overall profit
+  (the whole P&L for a period). The agency account (Norrtvatt 1) charges a percentage of its ad spend; the rate
+  stays out of this public repo, so ask the user if you don't have it. Then deduct rate x that account's spend
+  (not a share of profit). Don't add the fee to Ark as a cost: Ark's profit stays without it. Put this rule in
+  the prompt of every subagent or workflow agent that does money math.
 - For any video work, such as translating an ad video, a new voiceover, synced captions or swapping the
   script to the user's product, use the `ad-video-localizer` skill in `.claude/skills/ad-video-localizer/`
   and follow its SKILL.md step by step.
